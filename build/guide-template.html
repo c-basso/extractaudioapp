@@ -19,45 +19,45 @@
 
         <section class="guide-hero">
             <div class="wrap">
-                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{guide.eyebrow|attr}} · {{guide_ui.guide|attr}}</p>
+                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{guide.eyebrow|attr}} · {{guides.labels.guide|attr}}</p>
                 <h1>{{guide.h1|attr}}</h1>
-                <p class="guide-meta"><time datetime="{{guide.updated_iso}}">{{guide_ui.updated|attr}} {{guide.updated_label}}</time> · {{guide.reading_time}} · {{guide_ui.by|attr}} {{meta.author|attr}}</p>
-                <div class="answer-box"><strong>{{guide_ui.quick_answer|attr}}</strong>{{guide.quick_answer|attr}}</div>
+                <p class="guide-meta"><time datetime="{{guide.updated_iso}}">{{guides.labels.updated|attr}} {{guide.updated_label}}</time> · {{guide.reading_time}} · {{guides.labels.by|attr}} {{meta.author|attr}}</p>
+                <div class="answer-box"><strong>{{guides.labels.quick_answer|attr}}</strong>{{guide.quick_answer|attr}}</div>
             </div>
         </section>
         <div class="wrap guide-layout">
             <article class="guide-content">
                 {{guide.intro}}
-                <h2>{{guide_ui.step_by_step|attr}}</h2>
+                <h2>{{guides.labels.step_by_step|attr}}</h2>
                 <ol class="guide-steps">
 {{#each guide.steps.items as |step|}}                <li class="guide-step" id="step-{{step.number}}">
-                    <img src="/screenshots/{{step.image}}.webp" alt="{{guide_ui.step|attr}} {{step.number}}: {{step.name|attr}}" width="460" height="995" loading="lazy" decoding="async">
+                    <img src="/screenshots/{{step.image}}.webp" alt="{{guides.labels.step|attr}} {{step.number}}: {{step.name|attr}}" width="460" height="995" loading="lazy" decoding="async">
                     <div><h3><span>{{step.number}}.</span>{{step.name|attr}}</h3><p>{{step.text|attr}}</p></div>
                 </li>
 {{/each}}                </ol>
                 <div class="inline-cta">
                     <img class="icon" src="/images/logo.webp" alt="" width="56" height="56" loading="lazy">
-                    <p>{{app_info.name|attr}}<span>{{guide_ui.inline_cta_sub}}</span></p>
+                    <p>{{app_info.name|attr}}<span>{{guides.labels.inline_cta_sub}}</span></p>
                     {{> store-badge place="inline" width="144" height="48"}}
                 </div>
 {{#each guide.sections as |section|}}                <h2>{{section.heading|attr}}</h2>
 {{section.html}}
-{{/each}}                <h2>{{guide_ui.faq_title|attr}}</h2>
+{{/each}}                <h2>{{guides.labels.faq_title|attr}}</h2>
                 <div class="faq-list">
 {{#each guide.faq as |faq|}}                <details class="faq-item"><summary><h3>{{faq.question|attr}}</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>{{faq.answer|attr}}</p></div></details>
 {{/each}}                </div>
                 <section class="related" aria-labelledby="related-title">
-                    <h2 id="related-title">{{guide_ui.related|attr}}</h2>
+                    <h2 id="related-title">{{guides.labels.related|attr}}</h2>
                     <ul class="guide-grid">
 {{#each guide.related as |rel|}}                    {{> guide-card item="rel"}}
 {{/each}}                    </ul>
                 </section>
             </article>
-            <aside class="guide-aside" aria-label="{{guide_ui.aside_label|attr}}">
+            <aside class="guide-aside" aria-label="{{guides.labels.aside_label|attr}}">
                 <div class="aside-card">
-                    <img class="shot" src="{{guide.screenshot.src}}" alt="{{app_info.name|attr}} — {{guide_ui.aside_shot_alt|attr}}" width="460" height="995" loading="lazy">
+                    <img class="shot" src="{{guide.screenshot.src}}" alt="{{app_info.name|attr}} — {{guides.labels.aside_shot_alt|attr}}" width="460" height="995" loading="lazy">
                     <h2>{{app_info.name|attr}}</h2>
-                    <p>★ {{meta.rating_value}} · {{meta.rating_count}}+ {{guide_ui.ratings|attr}}<br>{{guide_ui.free|attr}} · {{meta.app_file_size}} · iOS {{meta.app_min_ios}}+</p>
+                    <p>★ {{meta.rating_value}} · {{meta.rating_count}}+ {{guides.labels.ratings|attr}}<br>{{guides.labels.free|attr}} · {{meta.app_file_size}} · iOS {{meta.app_min_ios}}+</p>
                     {{> store-badge place="aside" width="144" height="48"}}
                 </div>
             </aside>

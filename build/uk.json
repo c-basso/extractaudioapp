@@ -123,7 +123,21 @@
     "labels": {
       "home": "Головна",
       "guides": "Інструкції",
-      "reading_time": "{n} хв читання"
+      "reading_time": "{n} хв читання",
+      "guide": "Інструкція",
+      "updated": "Оновлено:",
+      "by": "автор —",
+      "quick_answer": "Коротко",
+      "step_by_step": "Покроково",
+      "faq_title": "Часті запитання",
+      "related": "Схожі інструкції",
+      "read_guide": "Читати",
+      "inline_cta_sub": "Безкоштовно в App Store · MP3 і M4A · на пристрої",
+      "aside_label": "Завантажити додаток",
+      "aside_shot_alt": "екран витягування аудіо",
+      "ratings": "оцінок",
+      "free": "Безкоштовно",
+      "step": "Крок"
     },
     "hub": {
       "title": "Інструкції: як витягнути звук з відео на iPhone (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "Завантажити безкоштовно"
-  },
-  "guide_ui": {
-    "guide": "Інструкція",
-    "updated": "Оновлено:",
-    "by": "автор —",
-    "quick_answer": "Коротко",
-    "step_by_step": "Покроково",
-    "faq_title": "Часті запитання",
-    "related": "Схожі інструкції",
-    "read_guide": "Читати",
-    "inline_cta_sub": "Безкоштовно в App Store · MP3 і M4A · на пристрої",
-    "aside_label": "Завантажити додаток",
-    "aside_shot_alt": "екран витягування аудіо",
-    "ratings": "оцінок",
-    "free": "Безкоштовно",
-    "step": "Крок"
   }
 }

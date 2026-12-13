@@ -180,7 +180,21 @@
     "labels": {
       "home": "Acasă",
       "guides": "Ghiduri",
-      "reading_time": "{n} min de citit"
+      "reading_time": "{n} min de citit",
+      "guide": "Ghid",
+      "updated": "Actualizat:",
+      "by": "de",
+      "quick_answer": "Răspuns rapid",
+      "step_by_step": "Pas cu pas",
+      "faq_title": "Întrebări frecvente",
+      "related": "Ghiduri similare",
+      "read_guide": "Citește ghidul",
+      "inline_cta_sub": "Gratuit în App Store · MP3 și M4A · pe dispozitiv",
+      "aside_label": "Descarcă aplicația",
+      "aside_shot_alt": "ecranul de extragere audio",
+      "ratings": "evaluări",
+      "free": "Gratuit",
+      "step": "Pasul"
     },
     "hub": {
       "title": "Ghiduri: cum extragi audio din video pe iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Descarcă gratuit"
-  },
-  "guide_ui": {
-    "guide": "Ghid",
-    "updated": "Actualizat:",
-    "by": "de",
-    "quick_answer": "Răspuns rapid",
-    "step_by_step": "Pas cu pas",
-    "faq_title": "Întrebări frecvente",
-    "related": "Ghiduri similare",
-    "read_guide": "Citește ghidul",
-    "inline_cta_sub": "Gratuit în App Store · MP3 și M4A · pe dispozitiv",
-    "aside_label": "Descarcă aplicația",
-    "aside_shot_alt": "ecranul de extragere audio",
-    "ratings": "evaluări",
-    "free": "Gratuit",
-    "step": "Pasul"
   }
 }

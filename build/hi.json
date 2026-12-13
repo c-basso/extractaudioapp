@@ -123,7 +123,21 @@
     "labels": {
       "home": "होम",
       "guides": "गाइड",
-      "reading_time": "{n} मिनट में पढ़ें"
+      "reading_time": "{n} मिनट में पढ़ें",
+      "guide": "गाइड",
+      "updated": "अपडेट:",
+      "by": "लेखक:",
+      "quick_answer": "छोटा जवाब",
+      "step_by_step": "चरण-दर-चरण",
+      "faq_title": "अक्सर पूछे जाने वाले सवाल",
+      "related": "संबंधित गाइड",
+      "read_guide": "पढ़ें",
+      "inline_cta_sub": "App Store पर मुफ़्त · MP3 और M4A · डिवाइस पर",
+      "aside_label": "ऐप डाउनलोड करें",
+      "aside_shot_alt": "ऑडियो निकालने की स्क्रीन",
+      "ratings": "रेटिंग",
+      "free": "मुफ़्त",
+      "step": "चरण"
     },
     "hub": {
       "title": "गाइड: iPhone पर वीडियो से ऑडियो कैसे निकालें (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "मुफ़्त डाउनलोड करें"
-  },
-  "guide_ui": {
-    "guide": "गाइड",
-    "updated": "अपडेट:",
-    "by": "लेखक:",
-    "quick_answer": "छोटा जवाब",
-    "step_by_step": "चरण-दर-चरण",
-    "faq_title": "अक्सर पूछे जाने वाले सवाल",
-    "related": "संबंधित गाइड",
-    "read_guide": "पढ़ें",
-    "inline_cta_sub": "App Store पर मुफ़्त · MP3 और M4A · डिवाइस पर",
-    "aside_label": "ऐप डाउनलोड करें",
-    "aside_shot_alt": "ऑडियो निकालने की स्क्रीन",
-    "ratings": "रेटिंग",
-    "free": "मुफ़्त",
-    "step": "चरण"
   }
 }

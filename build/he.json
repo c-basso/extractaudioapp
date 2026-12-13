@@ -123,7 +123,21 @@
     "labels": {
       "home": "דף הבית",
       "guides": "מדריכים",
-      "reading_time": "{n} דקות קריאה"
+      "reading_time": "{n} דקות קריאה",
+      "guide": "מדריך",
+      "updated": "עודכן:",
+      "by": "מאת",
+      "quick_answer": "תשובה קצרה",
+      "step_by_step": "צעד אחר צעד",
+      "faq_title": "שאלות נפוצות",
+      "related": "מדריכים קשורים",
+      "read_guide": "לקריאה",
+      "inline_cta_sub": "חינם ב‑App Store · MP3 ו‑M4A · במכשיר",
+      "aside_label": "הורדת האפליקציה",
+      "aside_shot_alt": "מסך חילוץ האודיו",
+      "ratings": "דירוגים",
+      "free": "חינם",
+      "step": "שלב"
     },
     "hub": {
       "title": "מדריכים: איך להוציא סאונד מסרטון באייפון (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "הורדה בחינם"
-  },
-  "guide_ui": {
-    "guide": "מדריך",
-    "updated": "עודכן:",
-    "by": "מאת",
-    "quick_answer": "תשובה קצרה",
-    "step_by_step": "צעד אחר צעד",
-    "faq_title": "שאלות נפוצות",
-    "related": "מדריכים קשורים",
-    "read_guide": "לקריאה",
-    "inline_cta_sub": "חינם ב‑App Store · MP3 ו‑M4A · במכשיר",
-    "aside_label": "הורדת האפליקציה",
-    "aside_shot_alt": "מסך חילוץ האודיו",
-    "ratings": "דירוגים",
-    "free": "חינם",
-    "step": "שלב"
   }
 }

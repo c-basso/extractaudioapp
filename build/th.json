@@ -180,7 +180,21 @@
     "labels": {
       "home": "หน้าแรก",
       "guides": "คู่มือ",
-      "reading_time": "{n} นาทีในการอ่าน"
+      "reading_time": "{n} นาทีในการอ่าน",
+      "guide": "คู่มือ",
+      "updated": "อัปเดต:",
+      "by": "โดย",
+      "quick_answer": "คำตอบสั้นๆ",
+      "step_by_step": "ทีละขั้นตอน",
+      "faq_title": "คำถามที่พบบ่อย",
+      "related": "คู่มือที่เกี่ยวข้อง",
+      "read_guide": "อ่านคู่มือ",
+      "inline_cta_sub": "ฟรีบน App Store · MP3 และ M4A · ประมวลผลบนเครื่อง",
+      "aside_label": "ดาวน์โหลดแอป",
+      "aside_shot_alt": "หน้าจอแยกเสียง",
+      "ratings": "คะแนน",
+      "free": "ฟรี",
+      "step": "ขั้นตอนที่"
     },
     "hub": {
       "title": "คู่มือแยกเสียงจากวิดีโอบน iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "ดาวน์โหลดฟรี"
-  },
-  "guide_ui": {
-    "guide": "คู่มือ",
-    "updated": "อัปเดต:",
-    "by": "โดย",
-    "quick_answer": "คำตอบสั้นๆ",
-    "step_by_step": "ทีละขั้นตอน",
-    "faq_title": "คำถามที่พบบ่อย",
-    "related": "คู่มือที่เกี่ยวข้อง",
-    "read_guide": "อ่านคู่มือ",
-    "inline_cta_sub": "ฟรีบน App Store · MP3 และ M4A · ประมวลผลบนเครื่อง",
-    "aside_label": "ดาวน์โหลดแอป",
-    "aside_shot_alt": "หน้าจอแยกเสียง",
-    "ratings": "คะแนน",
-    "free": "ฟรี",
-    "step": "ขั้นตอนที่"
   }
 }

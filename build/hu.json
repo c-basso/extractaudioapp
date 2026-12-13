@@ -123,7 +123,21 @@
     "labels": {
       "home": "Kezdőlap",
       "guides": "Útmutatók",
-      "reading_time": "{n} perc olvasás"
+      "reading_time": "{n} perc olvasás",
+      "guide": "Útmutató",
+      "updated": "Frissítve:",
+      "by": "szerző:",
+      "quick_answer": "Röviden",
+      "step_by_step": "Lépésről lépésre",
+      "faq_title": "Gyakori kérdések",
+      "related": "Kapcsolódó útmutatók",
+      "read_guide": "Olvasás",
+      "inline_cta_sub": "Ingyenes az App Store-ban · MP3 és M4A · a készüléken",
+      "aside_label": "Az alkalmazás letöltése",
+      "aside_shot_alt": "a hangkinyerő képernyő",
+      "ratings": "értékelés",
+      "free": "Ingyenes",
+      "step": "Lépés"
     },
     "hub": {
       "title": "Útmutatók: hang kinyerése videóból iPhone-on (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "Ingyenes letöltés"
-  },
-  "guide_ui": {
-    "guide": "Útmutató",
-    "updated": "Frissítve:",
-    "by": "szerző:",
-    "quick_answer": "Röviden",
-    "step_by_step": "Lépésről lépésre",
-    "faq_title": "Gyakori kérdések",
-    "related": "Kapcsolódó útmutatók",
-    "read_guide": "Olvasás",
-    "inline_cta_sub": "Ingyenes az App Store-ban · MP3 és M4A · a készüléken",
-    "aside_label": "Az alkalmazás letöltése",
-    "aside_shot_alt": "a hangkinyerő képernyő",
-    "ratings": "értékelés",
-    "free": "Ingyenes",
-    "step": "Lépés"
   }
 }

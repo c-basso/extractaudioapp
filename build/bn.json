@@ -123,7 +123,21 @@
     "labels": {
       "home": "হোম",
       "guides": "গাইড",
-      "reading_time": "{n} মিনিটে পড়ুন"
+      "reading_time": "{n} মিনিটে পড়ুন",
+      "guide": "গাইড",
+      "updated": "আপডেট:",
+      "by": "লেখক:",
+      "quick_answer": "সংক্ষিপ্ত উত্তর",
+      "step_by_step": "ধাপে ধাপে",
+      "faq_title": "প্রায়ই জিজ্ঞাসিত প্রশ্ন",
+      "related": "সম্পর্কিত গাইড",
+      "read_guide": "পড়ুন",
+      "inline_cta_sub": "App Store-এ বিনামূল্যে · MP3 ও M4A · ডিভাইসে",
+      "aside_label": "অ্যাপ ডাউনলোড করুন",
+      "aside_shot_alt": "অডিও বের করার স্ক্রিন",
+      "ratings": "রেটিং",
+      "free": "বিনামূল্যে",
+      "step": "ধাপ"
     },
     "hub": {
       "title": "গাইড: iPhone-এ ভিডিও থেকে অডিও কীভাবে বের করবেন (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "বিনামূল্যে ডাউনলোড করুন"
-  },
-  "guide_ui": {
-    "guide": "গাইড",
-    "updated": "আপডেট:",
-    "by": "লেখক:",
-    "quick_answer": "সংক্ষিপ্ত উত্তর",
-    "step_by_step": "ধাপে ধাপে",
-    "faq_title": "প্রায়ই জিজ্ঞাসিত প্রশ্ন",
-    "related": "সম্পর্কিত গাইড",
-    "read_guide": "পড়ুন",
-    "inline_cta_sub": "App Store-এ বিনামূল্যে · MP3 ও M4A · ডিভাইসে",
-    "aside_label": "অ্যাপ ডাউনলোড করুন",
-    "aside_shot_alt": "অডিও বের করার স্ক্রিন",
-    "ratings": "রেটিং",
-    "free": "বিনামূল্যে",
-    "step": "ধাপ"
   }
 }

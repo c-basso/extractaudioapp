@@ -180,7 +180,21 @@
     "labels": {
       "home": "Etusivu",
       "guides": "Oppaat",
-      "reading_time": "{n} min lukuaika"
+      "reading_time": "{n} min lukuaika",
+      "guide": "Opas",
+      "updated": "Päivitetty:",
+      "by": "kirjoittaja:",
+      "quick_answer": "Lyhyesti",
+      "step_by_step": "Vaihe vaiheelta",
+      "faq_title": "Usein kysyttyä",
+      "related": "Aiheeseen liittyvät oppaat",
+      "read_guide": "Lue",
+      "inline_cta_sub": "Ilmainen App Storessa · MP3 ja M4A · laitteella",
+      "aside_label": "Lataa sovellus",
+      "aside_shot_alt": "äänen irrotusnäkymä",
+      "ratings": "arviota",
+      "free": "Ilmainen",
+      "step": "Vaihe"
     },
     "hub": {
       "title": "Oppaat: irrota ääni videosta iPhonella (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Lataa ilmaiseksi"
-  },
-  "guide_ui": {
-    "guide": "Opas",
-    "updated": "Päivitetty:",
-    "by": "kirjoittaja:",
-    "quick_answer": "Lyhyesti",
-    "step_by_step": "Vaihe vaiheelta",
-    "faq_title": "Usein kysyttyä",
-    "related": "Aiheeseen liittyvät oppaat",
-    "read_guide": "Lue",
-    "inline_cta_sub": "Ilmainen App Storessa · MP3 ja M4A · laitteella",
-    "aside_label": "Lataa sovellus",
-    "aside_shot_alt": "äänen irrotusnäkymä",
-    "ratings": "arviota",
-    "free": "Ilmainen",
-    "step": "Vaihe"
   }
 }

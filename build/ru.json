@@ -180,7 +180,21 @@
     "labels": {
       "home": "Главная",
       "guides": "Инструкции",
-      "reading_time": "{n} мин чтения"
+      "reading_time": "{n} мин чтения",
+      "guide": "Инструкция",
+      "updated": "Обновлено:",
+      "by": "автор —",
+      "quick_answer": "Коротко",
+      "step_by_step": "Пошагово",
+      "faq_title": "Частые вопросы",
+      "related": "Похожие инструкции",
+      "read_guide": "Читать",
+      "inline_cta_sub": "Бесплатно в App Store · MP3 и M4A · на устройстве",
+      "aside_label": "Скачать приложение",
+      "aside_shot_alt": "экран извлечения аудио",
+      "ratings": "оценок",
+      "free": "Бесплатно",
+      "step": "Шаг"
     },
     "hub": {
       "title": "Инструкции: как извлечь звук из видео на iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Скачать бесплатно"
-  },
-  "guide_ui": {
-    "guide": "Инструкция",
-    "updated": "Обновлено:",
-    "by": "автор —",
-    "quick_answer": "Коротко",
-    "step_by_step": "Пошагово",
-    "faq_title": "Частые вопросы",
-    "related": "Похожие инструкции",
-    "read_guide": "Читать",
-    "inline_cta_sub": "Бесплатно в App Store · MP3 и M4A · на устройстве",
-    "aside_label": "Скачать приложение",
-    "aside_shot_alt": "экран извлечения аудио",
-    "ratings": "оценок",
-    "free": "Бесплатно",
-    "step": "Шаг"
   }
 }

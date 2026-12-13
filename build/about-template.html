@@ -10,6 +10,7 @@
     <meta property="og:url" content="{{meta.about_url}}">
     <meta property="og:title" content="{{about.title|attr}}">
     <meta property="og:description" content="{{about.description|attr}}">
+    <meta name="twitter:url" content="{{meta.about_url}}">
     <meta name="twitter:title" content="{{about.title|attr}}">
     <meta name="twitter:description" content="{{about.description|attr}}">
     <link rel="canonical" href="{{meta.about_url}}">
@@ -31,7 +32,7 @@
             <div class="wrap">
                 <p class="eyebrow"><span class="dot" aria-hidden="true"></span>About</p>
                 <h1>About {{app_info.name|attr}}</h1>
-                <p class="guide-meta"><time datetime="{{page.updated_iso}}">{{guide_ui.updated|attr}} {{page.updated_label}}</time> · {{guide_ui.by|attr}} Vladimir Ivakhnenko</p>
+                <p class="guide-meta"><time datetime="{{page.updated_iso}}">{{guides.labels.updated|attr}} {{page.updated_label}}</time> · {{guides.labels.by|attr}} Vladimir Ivakhnenko</p>
                 <div class="answer-box"><strong>In short</strong>{{app_info.name|attr}} is an iPhone app that turns videos into MP3 or M4A audio on the device. It is built and maintained by one independent developer, Vladimir Ivakhnenko, who publishes apps on the App Store as c-basso.</div>
             </div>
         </section>
@@ -62,11 +63,11 @@
                 <h2>Contact</h2>
                 <p>Questions, bug reports, feature requests or press: email <a href="mailto:c-basso@ya.ru">c-basso@ya.ru</a>. You can write in English or Russian.</p>
             </article>
-            <aside class="guide-aside" aria-label="{{guide_ui.aside_label|attr}}">
+            <aside class="guide-aside" aria-label="{{guides.labels.aside_label|attr}}">
                 <div class="aside-card">
                     <img class="shot" src="/screenshots/2.webp" alt="{{app_info.name|attr}} — audio extraction screen" width="460" height="995" loading="lazy">
                     <h2>{{app_info.name|attr}}</h2>
-                    <p>{{guide_ui.free|attr}} · iOS {{meta.app_min_ios}}+</p>
+                    <p>{{guides.labels.free|attr}} · iOS {{meta.app_min_ios}}+</p>
                     <a class="store-badge" href="{{header.download_url}}" data-cta="aside"><img src="/images/download.svg" alt="{{hero.download_alt|attr}}" width="144" height="48" loading="lazy"></a>
                 </div>
             </aside>

@@ -180,7 +180,21 @@
     "labels": {
       "home": "Strona główna",
       "guides": "Poradniki",
-      "reading_time": "{n} min czytania"
+      "reading_time": "{n} min czytania",
+      "guide": "Poradnik",
+      "updated": "Aktualizacja:",
+      "by": "autor:",
+      "quick_answer": "Krótka odpowiedź",
+      "step_by_step": "Krok po kroku",
+      "faq_title": "Najczęstsze pytania",
+      "related": "Podobne poradniki",
+      "read_guide": "Czytaj poradnik",
+      "inline_cta_sub": "Za darmo w App Store · MP3 i M4A · na urządzeniu",
+      "aside_label": "Pobierz aplikację",
+      "aside_shot_alt": "ekran wyodrębniania audio",
+      "ratings": "ocen",
+      "free": "Za darmo",
+      "step": "Krok"
     },
     "hub": {
       "title": "Poradniki: jak wyciągnąć dźwięk z filmu na iPhonie",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Pobierz za darmo"
-  },
-  "guide_ui": {
-    "guide": "Poradnik",
-    "updated": "Aktualizacja:",
-    "by": "autor:",
-    "quick_answer": "Krótka odpowiedź",
-    "step_by_step": "Krok po kroku",
-    "faq_title": "Najczęstsze pytania",
-    "related": "Podobne poradniki",
-    "read_guide": "Czytaj poradnik",
-    "inline_cta_sub": "Za darmo w App Store · MP3 i M4A · na urządzeniu",
-    "aside_label": "Pobierz aplikację",
-    "aside_shot_alt": "ekran wyodrębniania audio",
-    "ratings": "ocen",
-    "free": "Za darmo",
-    "step": "Krok"
   }
 }

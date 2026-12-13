@@ -180,7 +180,21 @@
     "labels": {
       "home": "Forside",
       "guides": "Guider",
-      "reading_time": "{n} min lesing"
+      "reading_time": "{n} min lesing",
+      "guide": "Guide",
+      "updated": "Oppdatert:",
+      "by": "av",
+      "quick_answer": "Kort svar",
+      "step_by_step": "Trinn for trinn",
+      "faq_title": "Vanlige spørsmål",
+      "related": "Relaterte guider",
+      "read_guide": "Les",
+      "inline_cta_sub": "Gratis i App Store · MP3 og M4A · på enheten",
+      "aside_label": "Last ned appen",
+      "aside_shot_alt": "skjerm for lyduttrekk",
+      "ratings": "vurderinger",
+      "free": "Gratis",
+      "step": "Trinn"
     },
     "hub": {
       "title": "Guider: trekk ut lyd fra video på iPhone (MP3 og M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Last ned gratis"
-  },
-  "guide_ui": {
-    "guide": "Guide",
-    "updated": "Oppdatert:",
-    "by": "av",
-    "quick_answer": "Kort svar",
-    "step_by_step": "Trinn for trinn",
-    "faq_title": "Vanlige spørsmål",
-    "related": "Relaterte guider",
-    "read_guide": "Les",
-    "inline_cta_sub": "Gratis i App Store · MP3 og M4A · på enheten",
-    "aside_label": "Last ned appen",
-    "aside_shot_alt": "skjerm for lyduttrekk",
-    "ratings": "vurderinger",
-    "free": "Gratis",
-    "step": "Trinn"
   }
 }

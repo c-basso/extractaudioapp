@@ -180,7 +180,21 @@
     "labels": {
       "home": "Domov",
       "guides": "Vodiči",
-      "reading_time": "{n} min branja"
+      "reading_time": "{n} min branja",
+      "guide": "Vodič",
+      "updated": "Posodobljeno:",
+      "by": "avtor:",
+      "quick_answer": "Kratek odgovor",
+      "step_by_step": "Korak za korakom",
+      "faq_title": "Pogosta vprašanja",
+      "related": "Sorodni vodiči",
+      "read_guide": "Preberite",
+      "inline_cta_sub": "Brezplačno v App Storu · MP3 in M4A · v napravi",
+      "aside_label": "Prenesite aplikacijo",
+      "aside_shot_alt": "zaslon za izvlek zvoka",
+      "ratings": "ocen",
+      "free": "Brezplačno",
+      "step": "Korak"
     },
     "hub": {
       "title": "Vodiči: kako izvleči zvok iz videa na iPhonu (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Prenesite brezplačno"
-  },
-  "guide_ui": {
-    "guide": "Vodič",
-    "updated": "Posodobljeno:",
-    "by": "avtor:",
-    "quick_answer": "Kratek odgovor",
-    "step_by_step": "Korak za korakom",
-    "faq_title": "Pogosta vprašanja",
-    "related": "Sorodni vodiči",
-    "read_guide": "Preberite",
-    "inline_cta_sub": "Brezplačno v App Storu · MP3 in M4A · v napravi",
-    "aside_label": "Prenesite aplikacijo",
-    "aside_shot_alt": "zaslon za izvlek zvoka",
-    "ratings": "ocen",
-    "free": "Brezplačno",
-    "step": "Korak"
   }
 }

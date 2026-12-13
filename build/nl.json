@@ -180,7 +180,21 @@
     "labels": {
       "home": "Home",
       "guides": "Handleidingen",
-      "reading_time": "{n} min leestijd"
+      "reading_time": "{n} min leestijd",
+      "guide": "Handleiding",
+      "updated": "Bijgewerkt:",
+      "by": "door",
+      "quick_answer": "Kort antwoord",
+      "step_by_step": "Stap voor stap",
+      "faq_title": "Veelgestelde vragen",
+      "related": "Gerelateerde handleidingen",
+      "read_guide": "Lees handleiding",
+      "inline_cta_sub": "Gratis in de App Store · MP3 en M4A · op je toestel",
+      "aside_label": "Download de app",
+      "aside_shot_alt": "extractiescherm",
+      "ratings": "beoordelingen",
+      "free": "Gratis",
+      "step": "Stap"
     },
     "hub": {
       "title": "Handleidingen: audio uit video halen op iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Gratis downloaden"
-  },
-  "guide_ui": {
-    "guide": "Handleiding",
-    "updated": "Bijgewerkt:",
-    "by": "door",
-    "quick_answer": "Kort antwoord",
-    "step_by_step": "Stap voor stap",
-    "faq_title": "Veelgestelde vragen",
-    "related": "Gerelateerde handleidingen",
-    "read_guide": "Lees handleiding",
-    "inline_cta_sub": "Gratis in de App Store · MP3 en M4A · op je toestel",
-    "aside_label": "Download de app",
-    "aside_shot_alt": "extractiescherm",
-    "ratings": "beoordelingen",
-    "free": "Gratis",
-    "step": "Stap"
   }
 }

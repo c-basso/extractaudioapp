@@ -161,7 +161,21 @@
     "labels": {
       "home": "Home",
       "guides": "Guides",
-      "reading_time": "{n} min read"
+      "reading_time": "{n} min read",
+      "guide": "Guide",
+      "updated": "Updated",
+      "by": "by",
+      "quick_answer": "Quick answer",
+      "step_by_step": "Step by step",
+      "faq_title": "Frequently asked questions",
+      "related": "Related guides",
+      "read_guide": "Read guide",
+      "inline_cta_sub": "Free on the App Store · MP3 &amp; M4A · on-device",
+      "aside_label": "Download the app",
+      "aside_shot_alt": "audio extraction screen",
+      "ratings": "ratings",
+      "free": "Free",
+      "step": "Step"
     },
     "hub": {
       "title": "Extract Audio from Video Guides for iPhone (MP3, M4A)",
@@ -277,22 +291,6 @@
       "On-device conversion, no upload",
       "Library of extracted audio files"
     ]
-  },
-  "guide_ui": {
-    "guide": "Guide",
-    "updated": "Updated",
-    "by": "by",
-    "quick_answer": "Quick answer",
-    "step_by_step": "Step by step",
-    "faq_title": "Frequently asked questions",
-    "related": "Related guides",
-    "read_guide": "Read guide",
-    "inline_cta_sub": "Free on the App Store · MP3 &amp; M4A · on-device",
-    "aside_label": "Download the app",
-    "aside_shot_alt": "audio extraction screen",
-    "ratings": "ratings",
-    "free": "Free",
-    "step": "Step"
   },
   "about": {
     "title": "About Extract Audio from Video⁺ — who makes it and how to reach us",

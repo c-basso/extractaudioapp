@@ -180,7 +180,21 @@
     "labels": {
       "home": "Home",
       "guides": "Mga gabay",
-      "reading_time": "{n} minutong basa"
+      "reading_time": "{n} minutong basa",
+      "guide": "Gabay",
+      "updated": "In-update:",
+      "by": "ni",
+      "quick_answer": "Maikling sagot",
+      "step_by_step": "Sunud-sunod na hakbang",
+      "faq_title": "Mga madalas itanong",
+      "related": "Kaugnay na mga gabay",
+      "read_guide": "Basahin",
+      "inline_cta_sub": "Libre sa App Store · MP3 at M4A · sa device",
+      "aside_label": "I-download ang app",
+      "aside_shot_alt": "screen ng pagkuha ng audio",
+      "ratings": "ratings",
+      "free": "Libre",
+      "step": "Hakbang"
     },
     "hub": {
       "title": "Mga gabay: kunin ang audio sa video sa iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "I-download nang libre"
-  },
-  "guide_ui": {
-    "guide": "Gabay",
-    "updated": "In-update:",
-    "by": "ni",
-    "quick_answer": "Maikling sagot",
-    "step_by_step": "Sunud-sunod na hakbang",
-    "faq_title": "Mga madalas itanong",
-    "related": "Kaugnay na mga gabay",
-    "read_guide": "Basahin",
-    "inline_cta_sub": "Libre sa App Store · MP3 at M4A · sa device",
-    "aside_label": "I-download ang app",
-    "aside_shot_alt": "screen ng pagkuha ng audio",
-    "ratings": "ratings",
-    "free": "Libre",
-    "step": "Hakbang"
   }
 }

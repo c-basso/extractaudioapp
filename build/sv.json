@@ -180,7 +180,21 @@
     "labels": {
       "home": "Startsida",
       "guides": "Guider",
-      "reading_time": "{n} min läsning"
+      "reading_time": "{n} min läsning",
+      "guide": "Guide",
+      "updated": "Uppdaterad:",
+      "by": "av",
+      "quick_answer": "Kort svar",
+      "step_by_step": "Steg för steg",
+      "faq_title": "Vanliga frågor",
+      "related": "Relaterade guider",
+      "read_guide": "Läs",
+      "inline_cta_sub": "Gratis på App Store · MP3 och M4A · på enheten",
+      "aside_label": "Ladda ner appen",
+      "aside_shot_alt": "skärm för ljudextrahering",
+      "ratings": "betyg",
+      "free": "Gratis",
+      "step": "Steg"
     },
     "hub": {
       "title": "Guider: extrahera ljud från video på iPhone (MP3 och M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Ladda ner gratis"
-  },
-  "guide_ui": {
-    "guide": "Guide",
-    "updated": "Uppdaterad:",
-    "by": "av",
-    "quick_answer": "Kort svar",
-    "step_by_step": "Steg för steg",
-    "faq_title": "Vanliga frågor",
-    "related": "Relaterade guider",
-    "read_guide": "Läs",
-    "inline_cta_sub": "Gratis på App Store · MP3 och M4A · på enheten",
-    "aside_label": "Ladda ner appen",
-    "aside_shot_alt": "skärm för ljudextrahering",
-    "ratings": "betyg",
-    "free": "Gratis",
-    "step": "Steg"
   }
 }

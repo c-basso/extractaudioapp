@@ -123,7 +123,21 @@
     "labels": {
       "home": "హోమ్",
       "guides": "గైడ్‌లు",
-      "reading_time": "{n} నిమిషాల పఠనం"
+      "reading_time": "{n} నిమిషాల పఠనం",
+      "guide": "గైడ్",
+      "updated": "నవీకరించబడింది:",
+      "by": "రచయిత:",
+      "quick_answer": "సంక్షిప్త సమాధానం",
+      "step_by_step": "దశలవారీగా",
+      "faq_title": "తరచుగా అడిగే ప్రశ్నలు",
+      "related": "సంబంధిత గైడ్‌లు",
+      "read_guide": "చదవండి",
+      "inline_cta_sub": "App Storeలో ఉచితం · MP3, M4A · డివైస్‌లోనే",
+      "aside_label": "యాప్ డౌన్‌లోడ్ చేయండి",
+      "aside_shot_alt": "ఆడియో తీసే స్క్రీన్",
+      "ratings": "రేటింగ్‌లు",
+      "free": "ఉచితం",
+      "step": "దశ"
     },
     "hub": {
       "title": "గైడ్‌లు: iPhoneలో వీడియో నుండి ఆడియో (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "ఉచితంగా డౌన్‌లోడ్ చేయండి"
-  },
-  "guide_ui": {
-    "guide": "గైడ్",
-    "updated": "నవీకరించబడింది:",
-    "by": "రచయిత:",
-    "quick_answer": "సంక్షిప్త సమాధానం",
-    "step_by_step": "దశలవారీగా",
-    "faq_title": "తరచుగా అడిగే ప్రశ్నలు",
-    "related": "సంబంధిత గైడ్‌లు",
-    "read_guide": "చదవండి",
-    "inline_cta_sub": "App Storeలో ఉచితం · MP3, M4A · డివైస్‌లోనే",
-    "aside_label": "యాప్ డౌన్‌లోడ్ చేయండి",
-    "aside_shot_alt": "ఆడియో తీసే స్క్రీన్",
-    "ratings": "రేటింగ్‌లు",
-    "free": "ఉచితం",
-    "step": "దశ"
   }
 }

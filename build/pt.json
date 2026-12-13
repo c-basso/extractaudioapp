@@ -180,7 +180,21 @@
     "labels": {
       "home": "Início",
       "guides": "Guias",
-      "reading_time": "{n} min de leitura"
+      "reading_time": "{n} min de leitura",
+      "guide": "Guia",
+      "updated": "Atualizado:",
+      "by": "por",
+      "quick_answer": "Resposta rápida",
+      "step_by_step": "Passo a passo",
+      "faq_title": "Perguntas frequentes",
+      "related": "Guias relacionados",
+      "read_guide": "Ler guia",
+      "inline_cta_sub": "Grátis na App Store · MP3 e M4A · no aparelho",
+      "aside_label": "Baixar o app",
+      "aside_shot_alt": "tela de extração de áudio",
+      "ratings": "avaliações",
+      "free": "Grátis",
+      "step": "Passo"
     },
     "hub": {
       "title": "Guias: extrair áudio de vídeo no iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Baixar grátis"
-  },
-  "guide_ui": {
-    "guide": "Guia",
-    "updated": "Atualizado:",
-    "by": "por",
-    "quick_answer": "Resposta rápida",
-    "step_by_step": "Passo a passo",
-    "faq_title": "Perguntas frequentes",
-    "related": "Guias relacionados",
-    "read_guide": "Ler guia",
-    "inline_cta_sub": "Grátis na App Store · MP3 e M4A · no aparelho",
-    "aside_label": "Baixar o app",
-    "aside_shot_alt": "tela de extração de áudio",
-    "ratings": "avaliações",
-    "free": "Grátis",
-    "step": "Passo"
   }
 }

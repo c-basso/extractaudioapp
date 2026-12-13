@@ -180,7 +180,21 @@
     "labels": {
       "home": "ホーム",
       "guides": "ガイド",
-      "reading_time": "{n} 分で読めます"
+      "reading_time": "{n} 分で読めます",
+      "guide": "ガイド",
+      "updated": "更新：",
+      "by": "著者：",
+      "quick_answer": "かんたんな答え",
+      "step_by_step": "手順",
+      "faq_title": "よくある質問",
+      "related": "関連ガイド",
+      "read_guide": "ガイドを読む",
+      "inline_cta_sub": "App Storeで無料 · MP3・M4A · 端末内処理",
+      "aside_label": "アプリをダウンロード",
+      "aside_shot_alt": "音声抽出画面",
+      "ratings": "件の評価",
+      "free": "無料",
+      "step": "ステップ"
     },
     "hub": {
       "title": "iPhoneで動画から音声を抽出するガイド一覧（MP3・M4A）",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "無料でダウンロード"
-  },
-  "guide_ui": {
-    "guide": "ガイド",
-    "updated": "更新：",
-    "by": "著者：",
-    "quick_answer": "かんたんな答え",
-    "step_by_step": "手順",
-    "faq_title": "よくある質問",
-    "related": "関連ガイド",
-    "read_guide": "ガイドを読む",
-    "inline_cta_sub": "App Storeで無料 · MP3・M4A · 端末内処理",
-    "aside_label": "アプリをダウンロード",
-    "aside_shot_alt": "音声抽出画面",
-    "ratings": "件の評価",
-    "free": "無料",
-    "step": "ステップ"
   }
 }

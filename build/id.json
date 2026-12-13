@@ -180,7 +180,21 @@
     "labels": {
       "home": "Beranda",
       "guides": "Panduan",
-      "reading_time": "{n} menit baca"
+      "reading_time": "{n} menit baca",
+      "guide": "Panduan",
+      "updated": "Diperbarui:",
+      "by": "oleh",
+      "quick_answer": "Jawaban singkat",
+      "step_by_step": "Langkah demi langkah",
+      "faq_title": "Pertanyaan umum",
+      "related": "Panduan terkait",
+      "read_guide": "Baca",
+      "inline_cta_sub": "Gratis di App Store · MP3 & M4A · di perangkat",
+      "aside_label": "Unduh aplikasi",
+      "aside_shot_alt": "layar ekstrak audio",
+      "ratings": "penilaian",
+      "free": "Gratis",
+      "step": "Langkah"
     },
     "hub": {
       "title": "Panduan: ambil audio dari video di iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Unduh gratis"
-  },
-  "guide_ui": {
-    "guide": "Panduan",
-    "updated": "Diperbarui:",
-    "by": "oleh",
-    "quick_answer": "Jawaban singkat",
-    "step_by_step": "Langkah demi langkah",
-    "faq_title": "Pertanyaan umum",
-    "related": "Panduan terkait",
-    "read_guide": "Baca",
-    "inline_cta_sub": "Gratis di App Store · MP3 & M4A · di perangkat",
-    "aside_label": "Unduh aplikasi",
-    "aside_shot_alt": "layar ekstrak audio",
-    "ratings": "penilaian",
-    "free": "Gratis",
-    "step": "Langkah"
   }
 }

@@ -123,7 +123,21 @@
     "labels": {
       "home": "Trang chủ",
       "guides": "Hướng dẫn",
-      "reading_time": "{n} phút đọc"
+      "reading_time": "{n} phút đọc",
+      "guide": "Hướng dẫn",
+      "updated": "Cập nhật:",
+      "by": "tác giả",
+      "quick_answer": "Trả lời nhanh",
+      "step_by_step": "Từng bước",
+      "faq_title": "Câu hỏi thường gặp",
+      "related": "Hướng dẫn liên quan",
+      "read_guide": "Đọc",
+      "inline_cta_sub": "Miễn phí trên App Store · MP3 và M4A · xử lý trên máy",
+      "aside_label": "Tải ứng dụng",
+      "aside_shot_alt": "màn hình tách âm thanh",
+      "ratings": "lượt đánh giá",
+      "free": "Miễn phí",
+      "step": "Bước"
     },
     "hub": {
       "title": "Hướng dẫn tách âm thanh từ video trên iPhone (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "Tải miễn phí"
-  },
-  "guide_ui": {
-    "guide": "Hướng dẫn",
-    "updated": "Cập nhật:",
-    "by": "tác giả",
-    "quick_answer": "Trả lời nhanh",
-    "step_by_step": "Từng bước",
-    "faq_title": "Câu hỏi thường gặp",
-    "related": "Hướng dẫn liên quan",
-    "read_guide": "Đọc",
-    "inline_cta_sub": "Miễn phí trên App Store · MP3 và M4A · xử lý trên máy",
-    "aside_label": "Tải ứng dụng",
-    "aside_shot_alt": "màn hình tách âm thanh",
-    "ratings": "lượt đánh giá",
-    "free": "Miễn phí",
-    "step": "Bước"
   }
 }

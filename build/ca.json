@@ -123,7 +123,21 @@
     "labels": {
       "home": "Inici",
       "guides": "Guies",
-      "reading_time": "{n} min de lectura"
+      "reading_time": "{n} min de lectura",
+      "guide": "Guia",
+      "updated": "Actualitzat:",
+      "by": "per",
+      "quick_answer": "Resposta ràpida",
+      "step_by_step": "Pas a pas",
+      "faq_title": "Preguntes freqüents",
+      "related": "Guies relacionades",
+      "read_guide": "Llegeix",
+      "inline_cta_sub": "Gratis a l’App Store · MP3 i M4A · al dispositiu",
+      "aside_label": "Descarrega l’app",
+      "aside_shot_alt": "pantalla d’extracció d’àudio",
+      "ratings": "valoracions",
+      "free": "Gratis",
+      "step": "Pas"
     },
     "hub": {
       "title": "Guies: com extreure l’àudio d’un vídeo a l’iPhone (MP3, M4A)",
@@ -172,21 +186,5 @@
   },
   "floating_cta": {
     "text": "Descarrega gratis"
-  },
-  "guide_ui": {
-    "guide": "Guia",
-    "updated": "Actualitzat:",
-    "by": "per",
-    "quick_answer": "Resposta ràpida",
-    "step_by_step": "Pas a pas",
-    "faq_title": "Preguntes freqüents",
-    "related": "Guies relacionades",
-    "read_guide": "Llegeix",
-    "inline_cta_sub": "Gratis a l’App Store · MP3 i M4A · al dispositiu",
-    "aside_label": "Descarrega l’app",
-    "aside_shot_alt": "pantalla d’extracció d’àudio",
-    "ratings": "valoracions",
-    "free": "Gratis",
-    "step": "Pas"
   }
 }

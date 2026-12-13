@@ -180,7 +180,21 @@
     "labels": {
       "home": "Početna",
       "guides": "Vodiči",
-      "reading_time": "{n} min čitanja"
+      "reading_time": "{n} min čitanja",
+      "guide": "Vodič",
+      "updated": "Ažurirano:",
+      "by": "autor:",
+      "quick_answer": "Kratki odgovor",
+      "step_by_step": "Korak po korak",
+      "faq_title": "Česta pitanja",
+      "related": "Povezani vodiči",
+      "read_guide": "Pročitajte",
+      "inline_cta_sub": "Besplatno u App Storeu · MP3 i M4A · na uređaju",
+      "aside_label": "Preuzmite aplikaciju",
+      "aside_shot_alt": "zaslon za izdvajanje zvuka",
+      "ratings": "ocjena",
+      "free": "Besplatno",
+      "step": "Korak"
     },
     "hub": {
       "title": "Vodiči: kako izdvojiti zvuk iz videa na iPhoneu (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Preuzmite besplatno"
-  },
-  "guide_ui": {
-    "guide": "Vodič",
-    "updated": "Ažurirano:",
-    "by": "autor:",
-    "quick_answer": "Kratki odgovor",
-    "step_by_step": "Korak po korak",
-    "faq_title": "Česta pitanja",
-    "related": "Povezani vodiči",
-    "read_guide": "Pročitajte",
-    "inline_cta_sub": "Besplatno u App Storeu · MP3 i M4A · na uređaju",
-    "aside_label": "Preuzmite aplikaciju",
-    "aside_shot_alt": "zaslon za izdvajanje zvuka",
-    "ratings": "ocjena",
-    "free": "Besplatno",
-    "step": "Korak"
   }
 }

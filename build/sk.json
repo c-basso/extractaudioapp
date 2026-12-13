@@ -180,7 +180,21 @@
     "labels": {
       "home": "Domov",
       "guides": "Návody",
-      "reading_time": "{n} min čítania"
+      "reading_time": "{n} min čítania",
+      "guide": "Návod",
+      "updated": "Aktualizované:",
+      "by": "autor:",
+      "quick_answer": "Stručne",
+      "step_by_step": "Krok za krokom",
+      "faq_title": "Časté otázky",
+      "related": "Súvisiace návody",
+      "read_guide": "Čítať",
+      "inline_cta_sub": "Zadarmo v App Store · MP3 a M4A · v zariadení",
+      "aside_label": "Stiahnuť aplikáciu",
+      "aside_shot_alt": "obrazovka extrakcie zvuku",
+      "ratings": "hodnotení",
+      "free": "Zadarmo",
+      "step": "Krok"
     },
     "hub": {
       "title": "Návody: ako vytiahnuť zvuk z videa na iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Stiahnuť zadarmo"
-  },
-  "guide_ui": {
-    "guide": "Návod",
-    "updated": "Aktualizované:",
-    "by": "autor:",
-    "quick_answer": "Stručne",
-    "step_by_step": "Krok za krokom",
-    "faq_title": "Časté otázky",
-    "related": "Súvisiace návody",
-    "read_guide": "Čítať",
-    "inline_cta_sub": "Zadarmo v App Store · MP3 a M4A · v zariadení",
-    "aside_label": "Stiahnuť aplikáciu",
-    "aside_shot_alt": "obrazovka extrakcie zvuku",
-    "ratings": "hodnotení",
-    "free": "Zadarmo",
-    "step": "Krok"
   }
 }

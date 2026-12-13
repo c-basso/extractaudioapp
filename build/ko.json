@@ -180,7 +180,21 @@
     "labels": {
       "home": "홈",
       "guides": "가이드",
-      "reading_time": "{n} 분 분량"
+      "reading_time": "{n} 분 분량",
+      "guide": "가이드",
+      "updated": "업데이트:",
+      "by": "작성:",
+      "quick_answer": "빠른 답변",
+      "step_by_step": "단계별 방법",
+      "faq_title": "자주 묻는 질문",
+      "related": "관련 가이드",
+      "read_guide": "가이드 보기",
+      "inline_cta_sub": "App Store 무료 · MP3·M4A · 기기 내 처리",
+      "aside_label": "앱 다운로드",
+      "aside_shot_alt": "오디오 추출 화면",
+      "ratings": "개 평가",
+      "free": "무료",
+      "step": "단계"
     },
     "hub": {
       "title": "아이폰 동영상 음원 추출 가이드 모음 (MP3·M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "무료 다운로드"
-  },
-  "guide_ui": {
-    "guide": "가이드",
-    "updated": "업데이트:",
-    "by": "작성:",
-    "quick_answer": "빠른 답변",
-    "step_by_step": "단계별 방법",
-    "faq_title": "자주 묻는 질문",
-    "related": "관련 가이드",
-    "read_guide": "가이드 보기",
-    "inline_cta_sub": "App Store 무료 · MP3·M4A · 기기 내 처리",
-    "aside_label": "앱 다운로드",
-    "aside_shot_alt": "오디오 추출 화면",
-    "ratings": "개 평가",
-    "free": "무료",
-    "step": "단계"
   }
 }

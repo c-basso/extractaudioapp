@@ -180,7 +180,21 @@
     "labels": {
       "home": "首页",
       "guides": "教程",
-      "reading_time": "{n} 分钟阅读"
+      "reading_time": "{n} 分钟阅读",
+      "guide": "教程",
+      "updated": "更新于：",
+      "by": "作者：",
+      "quick_answer": "简要回答",
+      "step_by_step": "分步操作",
+      "faq_title": "常见问题",
+      "related": "相关教程",
+      "read_guide": "阅读",
+      "inline_cta_sub": "App Store免费下载 · MP3和M4A · 本地处理",
+      "aside_label": "下载应用",
+      "aside_shot_alt": "音频提取界面",
+      "ratings": "个评分",
+      "free": "免费",
+      "step": "步骤"
     },
     "hub": {
       "title": "iPhone视频提取音频教程大全（MP3、M4A）",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "免费下载"
-  },
-  "guide_ui": {
-    "guide": "教程",
-    "updated": "更新于：",
-    "by": "作者：",
-    "quick_answer": "简要回答",
-    "step_by_step": "分步操作",
-    "faq_title": "常见问题",
-    "related": "相关教程",
-    "read_guide": "阅读",
-    "inline_cta_sub": "App Store免费下载 · MP3和M4A · 本地处理",
-    "aside_label": "下载应用",
-    "aside_shot_alt": "音频提取界面",
-    "ratings": "个评分",
-    "free": "免费",
-    "step": "步骤"
   }
 }

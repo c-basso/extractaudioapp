@@ -180,7 +180,21 @@
     "labels": {
       "home": "Startseite",
       "guides": "Anleitungen",
-      "reading_time": "{n} Min. Lesezeit"
+      "reading_time": "{n} Min. Lesezeit",
+      "guide": "Anleitung",
+      "updated": "Aktualisiert:",
+      "by": "von",
+      "quick_answer": "Kurze Antwort",
+      "step_by_step": "Schritt für Schritt",
+      "faq_title": "Häufige Fragen",
+      "related": "Ähnliche Anleitungen",
+      "read_guide": "Anleitung lesen",
+      "inline_cta_sub": "Kostenlos im App Store · MP3 &amp; M4A · auf dem Gerät",
+      "aside_label": "App laden",
+      "aside_shot_alt": "Bildschirm zum Extrahieren",
+      "ratings": "Bewertungen",
+      "free": "Gratis",
+      "step": "Schritt"
     },
     "hub": {
       "title": "Anleitungen: Video in MP3 umwandeln auf dem iPhone",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Kostenlos laden"
-  },
-  "guide_ui": {
-    "guide": "Anleitung",
-    "updated": "Aktualisiert:",
-    "by": "von",
-    "quick_answer": "Kurze Antwort",
-    "step_by_step": "Schritt für Schritt",
-    "faq_title": "Häufige Fragen",
-    "related": "Ähnliche Anleitungen",
-    "read_guide": "Anleitung lesen",
-    "inline_cta_sub": "Kostenlos im App Store · MP3 &amp; M4A · auf dem Gerät",
-    "aside_label": "App laden",
-    "aside_shot_alt": "Bildschirm zum Extrahieren",
-    "ratings": "Bewertungen",
-    "free": "Gratis",
-    "step": "Schritt"
   }
 }

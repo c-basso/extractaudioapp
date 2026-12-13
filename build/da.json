@@ -180,7 +180,21 @@
     "labels": {
       "home": "Forside",
       "guides": "Guides",
-      "reading_time": "{n} min. læsning"
+      "reading_time": "{n} min. læsning",
+      "guide": "Guide",
+      "updated": "Opdateret:",
+      "by": "af",
+      "quick_answer": "Kort svar",
+      "step_by_step": "Trin for trin",
+      "faq_title": "Ofte stillede spørgsmål",
+      "related": "Relaterede guides",
+      "read_guide": "Læs",
+      "inline_cta_sub": "Gratis i App Store · MP3 og M4A · på enheden",
+      "aside_label": "Hent appen",
+      "aside_shot_alt": "skærm til lydudtræk",
+      "ratings": "bedømmelser",
+      "free": "Gratis",
+      "step": "Trin"
     },
     "hub": {
       "title": "Guides: udtræk lyd fra video på iPhone (MP3 og M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Hent gratis"
-  },
-  "guide_ui": {
-    "guide": "Guide",
-    "updated": "Opdateret:",
-    "by": "af",
-    "quick_answer": "Kort svar",
-    "step_by_step": "Trin for trin",
-    "faq_title": "Ofte stillede spørgsmål",
-    "related": "Relaterede guides",
-    "read_guide": "Læs",
-    "inline_cta_sub": "Gratis i App Store · MP3 og M4A · på enheden",
-    "aside_label": "Hent appen",
-    "aside_shot_alt": "skærm til lydudtræk",
-    "ratings": "bedømmelser",
-    "free": "Gratis",
-    "step": "Trin"
   }
 }

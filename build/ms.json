@@ -180,7 +180,21 @@
     "labels": {
       "home": "Utama",
       "guides": "Panduan",
-      "reading_time": "{n} minit bacaan"
+      "reading_time": "{n} minit bacaan",
+      "guide": "Panduan",
+      "updated": "Dikemas kini:",
+      "by": "oleh",
+      "quick_answer": "Jawapan ringkas",
+      "step_by_step": "Langkah demi langkah",
+      "faq_title": "Soalan lazim",
+      "related": "Panduan berkaitan",
+      "read_guide": "Baca",
+      "inline_cta_sub": "Percuma di App Store · MP3 & M4A · pada peranti",
+      "aside_label": "Muat turun apl",
+      "aside_shot_alt": "skrin ekstrak audio",
+      "ratings": "penilaian",
+      "free": "Percuma",
+      "step": "Langkah"
     },
     "hub": {
       "title": "Panduan: ekstrak audio daripada video di iPhone (MP3, M4A)",
@@ -277,21 +291,5 @@
   },
   "floating_cta": {
     "text": "Muat turun percuma"
-  },
-  "guide_ui": {
-    "guide": "Panduan",
-    "updated": "Dikemas kini:",
-    "by": "oleh",
-    "quick_answer": "Jawapan ringkas",
-    "step_by_step": "Langkah demi langkah",
-    "faq_title": "Soalan lazim",
-    "related": "Panduan berkaitan",
-    "read_guide": "Baca",
-    "inline_cta_sub": "Percuma di App Store · MP3 & M4A · pada peranti",
-    "aside_label": "Muat turun apl",
-    "aside_shot_alt": "skrin ekstrak audio",
-    "ratings": "penilaian",
-    "free": "Percuma",
-    "step": "Langkah"
   }
 }
