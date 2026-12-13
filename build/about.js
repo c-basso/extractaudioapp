@@ -3,9 +3,8 @@
  * Who builds the app, how it handles files, how the guides are written, how to get in touch.
  * Uses build/guide-template.html (same header/footer as the guides) and the shared Organization entity.
  * Facts come from app.md / constants.js — keep them in sync when the App Store listing changes.
- * Called at the end of build.js.
+ * Rendered by the website-deploy standard generator as an extra page (`extraPages` in website.config.js).
  */
-const fs = require('fs');
 const path = require('path');
 
 const {
@@ -26,25 +25,23 @@ const {
     guidesPathFor,
     ROBOTS_INDEX
 } = require('./constants');
-const { renderTemplate } = require('./lib/templateEngine');
-const { readImageDimensions } = require('./lib/imageDimensions');
 const { lastModified } = require('./lib/lastModified');
 const { esc, jsonLdScripts, breadcrumbsHtml, breadcrumbLd } = require('./guides');
 
-const ROOT = path.join(__dirname, '..');
 const LANG = 'en';
 /** First App Store release (app.md). */
 const APP_FIRST_RELEASE = '2025-04-18';
 
-async function buildAbout() {
-    const data = JSON.parse(fs.readFileSync(path.join(__dirname, `${LANG}.json`), 'utf8'));
+/** Template data of the About page. */
+async function aboutPageData(ctx) {
+    const data = ctx.readJsonFile(path.join(ctx.buildDir, `${LANG}.json`));
     const gui = data.guide_ui;
     const appName = data.app_info.name;
     const modified = lastModified(['build/about.js']);
     const modifiedText = new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
         new Date(`${modified}T12:00:00Z`)
     );
-    const { width, height } = await readImageDimensions(path.join(ROOT, data.meta.og_image.replace(SITE_URL, '')));
+    const { width, height } = await ctx.readImageDimensions(path.join(ctx.rootDir, data.meta.og_image.replace(SITE_URL, '')));
     const guides = require(`./guides/${LANG}`);
     const hub = `/${guidesPathFor(LANG)}`;
 
@@ -57,7 +54,7 @@ async function buildAbout() {
         og_image: data.meta.og_image,
         og_image_width: String(width),
         og_image_height: String(height),
-        version: Date.now(),
+        version: ctx.buildTimestamp,
         today: modified,
         home_url: '/',
         hub_url: hub,
@@ -147,8 +144,7 @@ async function buildAbout() {
         breadcrumbLd(crumbs)
     ];
 
-    const template = fs.readFileSync(path.join(__dirname, 'guide-template.html'), 'utf8');
-    const html = renderTemplate(template, {
+    return {
         site,
         gui: { ...gui, dir: 'ltr' },
         ui: data.ui,
@@ -168,18 +164,7 @@ async function buildAbout() {
             breadcrumbs: breadcrumbsHtml(crumbs),
             body
         }
-    });
-    const dir = path.join(ROOT, 'about');
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
-    console.log('✅ Built /about/');
+    };
 }
 
-module.exports = { buildAbout };
-
-if (require.main === module) {
-    buildAbout().catch((e) => {
-        console.error('❌ About build failed:', e);
-        process.exit(1);
-    });
-}
+module.exports = { aboutPageData };

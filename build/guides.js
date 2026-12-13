@@ -1,12 +1,12 @@
 /**
- * Builds the keyword guides for every language in GUIDES_LANGUAGES:
+ * Template data of the keyword guides for every language in GUIDES_LANGUAGES:
  *   /<guidesPath>/index.html          – hub (all guides)            e.g. /guides/, /ru/guides/
  *   /<guidesPath>/<slug>/index.html   – one page per keyword         (content: build/guides/<lang>.js)
  * Uses build/guide-template.html + shared strings from build/<lang>.json (`nav`, `footer`, `cta`, `ui`, `guide_ui`).
  * Guides with the same slug in several languages are linked with hreflang alternates.
- * Called at the end of build.js.
+ * The pages are rendered by the website-deploy standard generator; build/hooks.js calls
+ * guidePageData() / hubPageData() from its prepareGuide / prepareHub hooks.
  */
-const fs = require('fs');
 const path = require('path');
 
 const {
@@ -33,10 +33,7 @@ const {
     guidesPathFor
 } = require('./constants');
 const { lastModified } = require('./lib/lastModified');
-const { renderTemplate } = require('./lib/templateEngine');
-const { readImageDimensions } = require('./lib/imageDimensions');
 
-const ROOT = path.join(__dirname, '..');
 const SHOT = (n) => `/screenshots/${n}.webp`;
 const ABS = (p) => `${SITE_URL}${p.replace(/^\//, '')}`;
 const homePathFor = (lang) => (lang === DEFAULT_LANGUAGE ? '/' : `/${lang}/`);
@@ -250,9 +247,17 @@ function guideJsonLd(g, site, gui, crumbs, url, lang) {
     ];
 }
 
-async function buildGuidesForLang(lang, template, slugsByLang) {
+/** Guide slugs per language, for the hreflang links between the language versions of a guide. */
+const slugsByLang = Object.fromEntries(
+    GUIDES_LANGUAGES.map((lang) => [lang, new Set(require(`./guides/${lang}`).map((g) => g.slug))])
+);
+
+/** What the guide pages and the hub of a language share: `site`, `gui` and the blocks of build/<lang>.json. */
+const sharedByLang = new Map();
+async function sharedFor(lang, ctx) {
+    if (sharedByLang.has(lang)) return sharedByLang.get(lang);
     const guides = require(`./guides/${lang}`);
-    const data = JSON.parse(fs.readFileSync(path.join(__dirname, `${lang}.json`), 'utf8'));
+    const data = ctx.readJsonFile(path.join(ctx.buildDir, `${lang}.json`));
     const gui = data.guide_ui;
     gui.dir = gui.dir || (lang === 'he' ? 'rtl' : 'ltr');
     const base = guidesPathFor(lang);
@@ -261,7 +266,7 @@ async function buildGuidesForLang(lang, template, slugsByLang) {
     const robots = indexed ? ROBOTS_INDEX : ROBOTS_NOINDEX;
 
     const ogImage = data.meta.og_image;
-    const { width, height } = await readImageDimensions(path.join(ROOT, ogImage.replace(SITE_URL, '')));
+    const { width, height } = await ctx.readImageDimensions(path.join(ctx.rootDir, ogImage.replace(SITE_URL, '')));
     const now = new Date();
     // Real content date: last commit of this language's guide copy (build/guides/<lang>.js), not the build time.
     const modified = lastModified([`build/guides/${lang}.js`]);
@@ -275,7 +280,7 @@ async function buildGuidesForLang(lang, template, slugsByLang) {
         og_image: ogImage,
         og_image_width: String(width),
         og_image_height: String(height),
-        version: Date.now(),
+        version: ctx.buildTimestamp,
         today: modified,
         about_url: SITE_ABOUT_URL,
         about_text: ABOUT_LABEL_BY_LANG[lang] || ABOUT_LABEL_BY_LANG[DEFAULT_LANGUAGE],
@@ -287,36 +292,38 @@ async function buildGuidesForLang(lang, template, slugsByLang) {
     };
     const shared = { site, gui, ui: data.ui, nav: data.nav, footer: data.footer, cta: data.cta, guides: data.guides, floating_cta: data.floating_cta };
 
-    const outDir = path.join(ROOT, base);
-    fs.mkdirSync(outDir, { recursive: true });
+    const result = { shared, guides, site, gui, base, home, indexed, robots, modified };
+    sharedByLang.set(lang, result);
+    return result;
+}
 
-    for (const g of guides) {
-        const pagePath = `/${base}${g.slug}/`;
-        const crumbs = [
-            { name: gui.home, path: home },
-            { name: gui.guides, path: `/${base}` },
-            { name: g.card.title, path: pagePath }
-        ];
-        const url = ABS(pagePath);
-        const page = {
-            title: esc(g.title),
-            description: esc(g.description),
-            canonical: url,
-            robots,
-            alternates: indexed ? alternatesHtml((l) => (slugsByLang[l] && slugsByLang[l].has(g.slug) ? `/${guidesPathFor(l)}${g.slug}/` : null)) : '',
-            og_type: 'article',
-            jsonld: jsonLdScripts(guideJsonLd(g, site, gui, crumbs, url, lang)),
-            breadcrumbs: breadcrumbsHtml(crumbs),
-            body: guideBody(g, guides, site, gui, base)
-        };
-        const html = renderTemplate(template, { ...shared, page });
-        const dir = path.join(outDir, g.slug);
-        fs.mkdirSync(dir, { recursive: true });
-        fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
-        console.log(`✅ Built guide ${pagePath}`);
-    }
+/** Template data of one guide page (`g` — an entry of build/guides/<lang>.js). */
+async function guidePageData(g, lang, ctx) {
+    const { shared, guides, site, gui, base, home, indexed, robots } = await sharedFor(lang, ctx);
+    const pagePath = `/${base}${g.slug}/`;
+    const crumbs = [
+        { name: gui.home, path: home },
+        { name: gui.guides, path: `/${base}` },
+        { name: g.card.title, path: pagePath }
+    ];
+    const url = ABS(pagePath);
+    const page = {
+        title: esc(g.title),
+        description: esc(g.description),
+        canonical: url,
+        robots,
+        alternates: indexed ? alternatesHtml((l) => (slugsByLang[l] && slugsByLang[l].has(g.slug) ? `/${guidesPathFor(l)}${g.slug}/` : null)) : '',
+        og_type: 'article',
+        jsonld: jsonLdScripts(guideJsonLd(g, site, gui, crumbs, url, lang)),
+        breadcrumbs: breadcrumbsHtml(crumbs),
+        body: guideBody(g, guides, site, gui, base)
+    };
+    return { ...shared, page };
+}
 
-    // Hub page
+/** Template data of the guides hub of a language. */
+async function hubPageData(lang, ctx) {
+    const { shared, guides, gui, base, home, indexed, robots, modified } = await sharedFor(lang, ctx);
     const hubCrumbs = [
         { name: gui.home, path: home },
         { name: gui.guides, path: `/${base}` }
@@ -355,7 +362,7 @@ async function buildGuidesForLang(lang, template, slugsByLang) {
                 </ul>
             </div>
         </section>`;
-    const hubHtml = renderTemplate(template, {
+    return {
         ...shared,
         page: {
             title: esc(gui.hub_title),
@@ -368,27 +375,7 @@ async function buildGuidesForLang(lang, template, slugsByLang) {
             breadcrumbs: breadcrumbsHtml(hubCrumbs),
             body: hubBody
         }
-    });
-    fs.writeFileSync(path.join(outDir, 'index.html'), hubHtml, 'utf8');
-    console.log(`✅ Built guides hub /${base}`);
+    };
 }
 
-async function buildGuides() {
-    const template = fs.readFileSync(path.join(__dirname, 'guide-template.html'), 'utf8');
-    const slugsByLang = {};
-    for (const lang of GUIDES_LANGUAGES) {
-        slugsByLang[lang] = new Set(require(`./guides/${lang}`).map((g) => g.slug));
-    }
-    for (const lang of GUIDES_LANGUAGES) {
-        await buildGuidesForLang(lang, template, slugsByLang);
-    }
-}
-
-module.exports = { buildGuides, esc, jsonLdScripts, breadcrumbsHtml, breadcrumbLd };
-
-if (require.main === module) {
-    buildGuides().catch((e) => {
-        console.error('❌ Guides build failed:', e);
-        process.exit(1);
-    });
-}
+module.exports = { guidePageData, hubPageData, esc, jsonLdScripts, breadcrumbsHtml, breadcrumbLd };

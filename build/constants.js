@@ -1,3 +1,6 @@
+const path = require('path');
+
+const ROOT_DIR = path.join(__dirname, '..');
 const SITE_URL = "https://extractaudioapp.com/";
 const DEFAULT_LANGUAGE = 'en';
 
@@ -52,6 +55,9 @@ const URLS = LANGUAGES.map((lang) => {
         entry.hreflangs = ['zh-Hans'];
     }
     entry.link_label = lang === 'zh' ? '中文' : lang;
+    // `code` / `hreflang`: the names the website-deploy tool reads (code = site path, hreflang = the announced language).
+    entry.code = lang;
+    entry.hreflang = entry.hreflangs ? entry.hreflangs[0] : lang;
     return entry;
 });
 
@@ -69,17 +75,6 @@ const EXPECTED_JSON_LD_TYPES = [
 ];
 
 const INDEX_NOW_KEY = '310407653a608d4d';
-
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
 
 /** Single App Store product URL for all locales (same app id). */
 const APP_STORE_APP_URL = 'https://apps.apple.com/app/id6744582065';
@@ -137,9 +132,6 @@ const APP_MIN_IOS = '18.6';
 const APP_RATING_US_VALUE = 4.7;
 const APP_RATING_US_COUNT = 40;
 
-/** Locales that render the new landing page (`build/landing-template.html`). Others use `build/template.html`. */
-const LANDING_V2_LANGUAGES = [DEFAULT_LANGUAGE, 'ru', 'de', 'es', 'fr', 'it', 'pt', 'ja', 'ko', 'nl', 'pl', 'ro', 'th', 'tr', 'uk', 'vi', 'cs', 'zh', 'da', 'el', 'fi', 'fil', 'he', 'hr', 'hu', 'id', 'ms', 'no', 'sk', 'sv', 'bg', 'sl', 'ca', 'hi', 'bn', 'ta', 'te', 'ml'];
-
 /** Keyword guides. Content lives in `build/guides/<lang>.js`; pages are written to /guides/<slug>/ (en) and /<lang>/guides/<slug>/. */
 const GUIDES_PATH = 'guides/';
 const GUIDES_LANGUAGES = [DEFAULT_LANGUAGE, 'ru', 'de', 'es', 'fr', 'it', 'pt', 'ja', 'ko', 'nl', 'pl', 'ro', 'th', 'tr', 'uk', 'vi', 'cs', 'zh', 'da', 'el', 'fi', 'fil', 'he', 'hr', 'hu', 'id', 'ms', 'no', 'sk', 'sv', 'bg', 'sl', 'ca', 'hi', 'bn', 'ta', 'te', 'ml'];
@@ -155,6 +147,28 @@ const ROBOTS_INDEX = 'index, follow, max-image-preview:large, max-snippet:-1, ma
 const ROBOTS_NOINDEX = 'noindex, follow';
 /** Site-relative guides hub path for a language, e.g. `guides/` or `ru/guides/` (no leading slash). */
 const guidesPathFor = (lang) => (lang === DEFAULT_LANGUAGE ? GUIDES_PATH : `${lang}/${GUIDES_PATH}`);
+
+/*
+ * Guide API read by the website-deploy standard generator (same names in every site).
+ * Every language in GUIDES_LANGUAGES is built; only GUIDES_INDEXED_LANGUAGES are announced:
+ * GUIDE_HUBS / GUIDE_URLS (urls.txt) and the hreflang alternates list the indexed languages only.
+ */
+const GUIDE_LANGUAGES = GUIDES_LANGUAGES;
+const getGuideSlugs = (lang = DEFAULT_LANGUAGE) => require(`./guides/${lang}`).map((g) => g.slug);
+const guideHubUrl = (lang = DEFAULT_LANGUAGE) => `${SITE_URL}${guidesPathFor(lang)}`;
+const guideUrlForSlug = (slug, lang = DEFAULT_LANGUAGE) => `${guideHubUrl(lang)}${slug}/`;
+const guideHubOutputPath = (lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), 'index.html');
+const guideOutputPathFor = (slug, lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), slug, 'index.html');
+const GUIDES_HUB_URL = guideHubUrl();
+const getGuideHubAlternates = () => GUIDES_INDEXED_LANGUAGES.map((lang) => ({ lang, hreflang: lang, url: guideHubUrl(lang) }));
+const getGuideAlternates = (slug, lang = DEFAULT_LANGUAGE) => {
+    const versions = GUIDES_INDEXED_LANGUAGES.filter((l) => getGuideSlugs(l).includes(slug));
+    return (versions.includes(lang) ? versions : [lang]).map((l) => ({ lang: l, hreflang: l, url: guideUrlForSlug(slug, l) }));
+};
+const GUIDE_HUBS = GUIDES_INDEXED_LANGUAGES.map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
+const GUIDE_URLS = GUIDES_INDEXED_LANGUAGES.flatMap((lang) =>
+    getGuideSlugs(lang).map((slug) => ({ slug, lang, url: guideUrlForSlug(slug, lang), outputPath: guideOutputPathFor(slug, lang) }))
+);
 
 const ADDITIONAL_URLS = [
     `${SITE_URL}llms.txt`,
@@ -223,7 +237,6 @@ module.exports = {
     LANGUAGES,
     EXPECTED_JSON_LD_TYPES,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
     APP_STORE_APP_URL,
     SITE_PRIVACY_URL,
@@ -248,12 +261,22 @@ module.exports = {
     APP_MIN_IOS,
     APP_RATING_US_VALUE,
     APP_RATING_US_COUNT,
-    LANDING_V2_LANGUAGES,
     GUIDES_PATH,
     GUIDES_LANGUAGES,
     GUIDES_INDEXED_LANGUAGES,
     isGuidesIndexed,
     ROBOTS_INDEX,
     ROBOTS_NOINDEX,
-    guidesPathFor
+    guidesPathFor,
+    GUIDE_LANGUAGES,
+    GUIDE_HUBS,
+    GUIDE_URLS,
+    GUIDES_HUB_URL,
+    getGuideSlugs,
+    guideHubUrl,
+    guideUrlForSlug,
+    guideHubOutputPath,
+    guideOutputPathFor,
+    getGuideHubAlternates,
+    getGuideAlternates
 };
