@@ -111,7 +111,7 @@ const ORGANIZATION_LD = {
     sameAs: [DEVELOPER_SITE_URL, APP_STORE_DEVELOPER_URL]
 };
 
-const APP_VERSION = '1.3.3';
+const APP_VERSION = '1.3.9';
 const APP_FILE_SIZE = '23.1 MB';
 /** Minimum iOS version from the App Store listing (see app.md). */
 const APP_MIN_IOS = '18.6';
