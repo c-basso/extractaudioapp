@@ -21,6 +21,8 @@ module.exports = {
         footerGuideCount: 100,
         // /pt/ is Brazilian Portuguese, /bn/ targets India (og:locale and date format).
         ogLocaleByLanguage: { pt: 'pt_BR', bn: 'bn_IN' },
+        // llms.txt is a short index; llms-full.txt has the guide texts, the guides of all 38 languages and the Q&A.
+        llmsFull: true,
         // English-only About page → /about/ (build/about-template.html; title and description in `about` of en.json)
         extraPages: [{ name: 'about', template: 'about-template.html', languages: [site.DEFAULT_LANGUAGE], slug: () => 'about/', priority: 0.5 }]
     }

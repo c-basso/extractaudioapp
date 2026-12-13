@@ -1,0 +1,937 @@
+# Extract Audio from Video⁺
+
+> Extract audio from any video on iPhone. Convert MP4 and MOV to MP3 or M4A in seconds — on-device, private, free to start. Trim, save and share from Photos.
+
+## Entity snapshot
+- Name: Extract Audio from Video⁺
+- Platform: iOS (iPhone)
+- App type: Mobile audio utility (video to audio / MP4 & MOV to MP3)
+- Developer: Vladimir Ivakhnenko (publisher: c-basso)
+- Developer website: https://c-basso.xyz/
+- All apps on the App Store: https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595
+- About page: https://extractaudioapp.com/about/
+- Support email: c-basso@ya.ru
+- Pricing: Free to download and use, optional in-app purchases available
+- Supported formats: MP4, MOV, and other common iPhone video formats
+- Output formats: MP3 and M4A audio
+- Typical use cases: Save music from videos, extract lecture audio, create podcast clips, remix audio for creative projects
+- App Store listing: https://apps.apple.com/app/id6744582065
+- App Store id: 6744582065
+
+## By the numbers
+- App size: ~23 MB (version 1.3.3)
+- Requires: iOS 18.6 or later, iPhone
+- App Store rating: 4.5 out of 5 from 290 ratings
+- Public website: https://extractaudioapp.com/
+- Last website build date: 2026-12-13
+
+## Main sections
+- [Home](https://extractaudioapp.com/): Product overview, how it works, FAQ, and App Store link
+- [FAQ](https://extractaudioapp.com/#faq): Direct answers to common product questions
+- [Guides](https://extractaudioapp.com/guides/): Step-by-step how-to articles, one per use case
+- [Privacy policy](https://extractaudioapp.com/privacy.html): Data and privacy details
+- [Terms of service](https://extractaudioapp.com/terms.html): Legal terms
+
+## How-to guides (English)
+- [All guides](https://extractaudioapp.com/guides/)
+- [How to Extract Audio from Video on iPhone](https://extractaudioapp.com/guides/extract-audio-from-video-iphone/): Extract audio from any video on iPhone in 4 taps: pick a video, trim, tap Extract Audio, save as MP3 or M4A. Free, on-device, no upload. Steps with screenshots.
+- [How to Convert Video to MP3 on iPhone](https://extractaudioapp.com/guides/convert-video-to-mp3-iphone/): Convert any iPhone video to MP3 in seconds with a free video to MP3 converter. Works from Photos, keeps files on your device, trims before export. See steps.
+- [How to Convert MP4 to MP3 on iPhone](https://extractaudioapp.com/guides/mp4-to-mp3-iphone/): Convert MP4 to MP3 on iPhone for free. Open the MP4 from Files or Photos, tap Share, then Extract Audio. On-device, offline, with trimming. Four quick steps.
+- [How to Convert MOV to MP3 on iPhone](https://extractaudioapp.com/guides/mov-to-mp3-iphone/): iPhone camera videos are MOV files. Convert MOV to MP3 right on your iPhone: pick the clip, trim, tap Extract Audio. Free, private, offline. Step-by-step.
+- [How to Convert Video to M4A on iPhone](https://extractaudioapp.com/guides/video-to-m4a-iphone/): Convert video to M4A on iPhone for ringtones, GarageBand and Apple apps. Free, on-device, with trimming. MP4 or MOV to M4A in four taps — here is exactly how.
+- [How to Extract Audio from Video on iPhone Without an App](https://extractaudioapp.com/guides/extract-audio-without-app-iphone/): Yes, you can extract audio on iPhone without an app using the Shortcuts Encode Media action. Full setup, its limits (M4A only, no trim), a faster option.
+- [Extract Audio from Video Online (Free) vs an iPhone App](https://extractaudioapp.com/guides/extract-audio-online-vs-app/): Should you extract audio online or with an app? Compare privacy, speed, file limits and trimming on iPhone, and see why on-device conversion wins on mobile.
+- [How to Save Music from a Video on iPhone](https://extractaudioapp.com/guides/save-music-from-video-iphone/): Save the song or background music from a video on your iPhone as MP3 or M4A. Trim to the exact part, listen offline, share anywhere. Quick guide + screenshots.
+- [How to Extract Only Part of the Audio from a Video on iPhone](https://extractaudioapp.com/guides/trim-audio-from-video-iphone/): Need only 10 seconds of sound? Trim a video on iPhone and extract just that part as MP3 or M4A. Drag the handles, preview, export. Free on-device cutter.
+- [How to Get the Audio from a Screen Recording on iPhone](https://extractaudioapp.com/guides/screen-recording-to-audio-iphone/): Turn an iPhone screen recording into an MP3 or M4A audio file. Fix silent recordings, trim the part you need, and save the sound. Simple steps with screenshots.
+- [How to Convert a Lecture Video to Audio on iPhone](https://extractaudioapp.com/guides/lecture-video-to-audio-iphone/): Turn recorded lectures, webinars and talks into MP3 audio on iPhone so you can study on the go. Smaller files, offline listening, easy sharing. Full guide.
+- [How to Make a Ringtone from a Video on iPhone](https://extractaudioapp.com/guides/video-to-ringtone-iphone/): Turn any video into an iPhone ringtone: trim the audio to 30 seconds, save to Files, tap Share → Use as Ringtone. Works on iOS 26, with a GarageBand fallback.
+- [Best Free Apps to Extract Audio from Video on iPhone (2026)](https://extractaudioapp.com/guides/best-free-apps-extract-audio-from-video-iphone/): Free ways to extract audio from video on iPhone in 2026 compared: a dedicated app, Apple Shortcuts, online converters and video editors: formats, trim, privacy.
+
+## Guides in full (English)
+
+### How to Extract Audio from Video on iPhone
+URL: https://extractaudioapp.com/guides/extract-audio-from-video-iphone/
+
+To extract audio from a video on iPhone, open Extract Audio from Video⁺, pick the video from Photos, optionally trim it, and tap Extract Audio. The app saves the soundtrack as an MP3 or M4A file on your iPhone in seconds. It is free to start and works offline — nothing is uploaded.
+
+1. Open the app and pick a video: Launch Extract Audio from Video⁺ and choose a video from your Photos library or the Files app. Shortcut: in Photos, tap Share on the video and choose Extract Audio.
+2. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+3. Tap Extract Audio: Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: Is it free to extract audio from video on iPhone?
+A: Yes. Extract Audio from Video⁺ is free to download and core audio extraction is free. Optional in-app purchases unlock extra features.
+
+Q: Does extracting audio reduce quality?
+A: The app converts the existing soundtrack of your video into a high-quality MP3 or M4A file. The result cannot sound better than the original video, but it keeps the quality you hear when you play the clip.
+
+Q: Can I extract audio from a long video?
+A: Yes. Long lectures, concerts and meetings work the same way; conversion time grows with the length of the clip. Trim first if you only need part of it.
+
+### How to Convert Video to MP3 on iPhone
+URL: https://extractaudioapp.com/guides/convert-video-to-mp3-iphone/
+
+Open the video in Photos, tap Share and choose Extract Audio (Extract Audio from Video⁺). Trim if needed, tap Extract Audio and export as MP3. The MP3 is saved on your iPhone and can be shared to Files, AirDrop or any app. No computer, upload or account is needed.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+3. Extract as MP3: Tap Extract Audio and choose MP3 as the format. The video to MP3 conversion runs on your iPhone.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: Can iPhone convert video to MP3 without an app?
+A: Not directly. Apple Shortcuts can export audio only as M4A, not MP3. To get an MP3 on iPhone you need a converter app or a website.
+
+Q: Is the MP3 conversion free?
+A: Yes, core conversion in Extract Audio from Video⁺ is free. Optional in-app purchases add extra features.
+
+Q: Do I need Wi-Fi to convert video to MP3?
+A: No. Conversion happens on the iPhone, so it works offline. Only videos stored in iCloud need to download first.
+
+### How to Convert MP4 to MP3 on iPhone
+URL: https://extractaudioapp.com/guides/mp4-to-mp3-iphone/
+
+To convert MP4 to MP3 on iPhone, open the MP4 in Files or Photos, tap Share and choose Extract Audio. In Extract Audio from Video⁺, trim if you want, tap Extract Audio, pick MP3 and save. The conversion is free, runs on the device and needs no internet connection.
+
+1. Find the MP4 file: Open the Files app (Downloads, iCloud Drive or On My iPhone) or Photos and locate the MP4.
+2. Share it to Extract Audio: Long-press the file, tap Share and choose Extract Audio. The MP4 opens in the app.
+3. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+4. Export as MP3 and save: Tap Extract Audio, choose MP3, then Share → Save to Files to keep the MP3 next to the original MP4.
+
+Q: Can I convert MP4 to MP3 on iPhone for free?
+A: Yes. Extract Audio from Video⁺ converts MP4 to MP3 for free on the device. Optional in-app purchases unlock extras.
+
+Q: Will the MP3 be smaller than the MP4?
+A: Yes, usually far smaller, because the video track is removed and only the sound is kept.
+
+Q: Can I convert several MP4 files?
+A: Yes. Convert them one after another; every MP3 is kept in the app library so you can share them all later.
+
+### How to Convert MOV to MP3 on iPhone
+URL: https://extractaudioapp.com/guides/mov-to-mp3-iphone/
+
+Every video you record with the iPhone camera is a MOV file. To convert MOV to MP3, open the clip in Photos, tap Share → Extract Audio, trim if needed and tap Extract Audio in Extract Audio from Video⁺. You get an MP3 of the recording saved on your iPhone — no computer needed.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+3. Tap Extract Audio: Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: What format are iPhone videos?
+A: The iPhone camera records MOV files, usually with HEVC or H.264 video and AAC audio.
+
+Q: Can I convert MOV to MP3 without losing quality?
+A: The app keeps the quality of the original recording. The MP3 will sound like the video does when you play it.
+
+Q: Can I convert a MOV to M4A instead?
+A: Yes. Choose M4A as the output format. It is a good choice for ringtones and Apple apps.
+
+### How to Convert Video to M4A on iPhone
+URL: https://extractaudioapp.com/guides/video-to-m4a-iphone/
+
+To convert a video to M4A on iPhone, share the video from Photos or Files to Extract Audio, trim if you want, tap Extract Audio and choose M4A. Extract Audio from Video⁺ saves an M4A (AAC) file on your iPhone that works in GarageBand, iMovie, audio players and as a ringtone.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+3. Extract as M4A: Tap Extract Audio and choose M4A as the format.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: Is M4A better than MP3?
+A: At the same bitrate M4A (AAC) usually sounds as good or better and is smaller. MP3 is more universally compatible.
+
+Q: Can Shortcuts convert video to M4A?
+A: Yes, the Encode Media action with Audio Only produces an M4A. It cannot trim or export MP3, which the app can.
+
+Q: Is converting to M4A free?
+A: Yes, core extraction in Extract Audio from Video⁺ is free, including M4A export.
+
+### How to Extract Audio from Video on iPhone Without an App
+URL: https://extractaudioapp.com/guides/extract-audio-without-app-iphone/
+
+You can extract audio without an app by building an Apple Shortcut: add the Encode Media action, turn on Audio Only, add Save File, and enable Show in Share Sheet. Then share a video to the shortcut. It exports M4A only and cannot trim — an audio extractor app is faster for MP3 or short clips.
+
+1. Create a new shortcut: Open the Shortcuts app, tap +, and name it Extract Audio.
+2. Add Encode Media with Audio Only: Tap Add Action, search for Encode Media, add it, tap the arrow on the action and switch on Audio Only.
+3. Add Save File: Add the Save File action so the result is saved to the Files app.
+4. Show it in the Share Sheet: Open the shortcut settings (the i icon), turn on Show in Share Sheet and accept Media as input. Now share a video from Photos and pick the shortcut.
+
+Q: Does iPhone have a built-in audio extractor?
+A: Not as a button in Photos. The closest built-in option is the Encode Media action in the Shortcuts app with Audio Only enabled.
+
+Q: What format does the Shortcuts method create?
+A: An M4A audio file. Shortcuts cannot export MP3.
+
+Q: Can the shortcut trim the audio?
+A: Not easily. For trimming, use an app with a timeline trimmer such as Extract Audio from Video⁺.
+
+### Extract Audio from Video Online (Free) vs an iPhone App
+URL: https://extractaudioapp.com/guides/extract-audio-online-vs-app/
+
+Online audio extractors work on any device but require uploading your whole video, waiting, and downloading the result — slow on mobile data and not private. On iPhone, an on-device app like Extract Audio from Video⁺ is faster, works offline, keeps videos private, and lets you trim before exporting MP3 or M4A.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+3. Tap Extract Audio: Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: Is it safe to extract audio from video online?
+A: It depends on the site. You upload your video to a third-party server, so avoid it for private content. On-device apps avoid uploading entirely.
+
+Q: Is there a free way to extract audio on iPhone without uploading?
+A: Yes. Extract Audio from Video⁺ is free to start and converts on the device, so your video is never uploaded.
+
+Q: Why is online conversion slow on my phone?
+A: Because the whole video has to upload first. Phone videos are large, and mobile upload speeds are usually much slower than download speeds.
+
+### How to Save Music from a Video on iPhone
+URL: https://extractaudioapp.com/guides/save-music-from-video-iphone/
+
+To save music from a video on iPhone, open the video in Photos, tap Share → Extract Audio, drag the trim handles around the song, then tap Extract Audio in Extract Audio from Video⁺. The music is saved as an MP3 or M4A you can play offline in Files or share to any app.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim around the song: Tap Trim Video and drag the yellow handles so only the song is selected. Play it to check the start and end.
+3. Tap Extract Audio: Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: How do I get the song from a video on my iPhone?
+A: Share the video to Extract Audio from Video⁺, trim around the song and tap Extract Audio. The song is saved as an audio file.
+
+Q: Can I add the extracted song to Apple Music?
+A: The Music app on iPhone cannot import local files directly. Keep the file in Files, or sync it from a Mac or PC.
+
+Q: Can I save music from a video I got in Messages?
+A: Yes. Save the video to Photos first, then extract the audio.
+
+### How to Extract Only Part of the Audio from a Video on iPhone
+URL: https://extractaudioapp.com/guides/trim-audio-from-video-iphone/
+
+To extract part of the audio from a video on iPhone, open it in Extract Audio from Video⁺, tap Trim Video, drag the yellow start and end handles around the part you want, tap Save, then tap Extract Audio. Only the selected section is exported as MP3 or M4A.
+
+1. Open the app and pick a video: Launch Extract Audio from Video⁺ and choose a video from your Photos library or the Files app. Shortcut: in Photos, tap Share on the video and choose Extract Audio.
+2. Tap Trim Video: On the Audio Extraction screen tap Trim Video to open the timeline.
+3. Drag the handles: Drag the yellow left handle to the start and the right handle to the end. The time labels show the exact selection. Tap play to preview, then Save.
+4. Extract and save the clip: Tap Extract Audio. Only the trimmed part is exported. Share it or save it to Files.
+
+Q: Can I cut the audio from a video on iPhone?
+A: Yes. Trim the video to the section you need in Extract Audio from Video⁺, then extract; only that section is saved as audio.
+
+Q: Does trimming change my original video?
+A: No. The original video in Photos stays untouched; only the exported audio is trimmed.
+
+Q: Can I extract several parts from one video?
+A: Yes. Trim and extract again for each part you need.
+
+### How to Get the Audio from a Screen Recording on iPhone
+URL: https://extractaudioapp.com/guides/screen-recording-to-audio-iphone/
+
+iPhone screen recordings are saved as videos in Photos. To get the audio, open the recording, tap Share → Extract Audio, trim if needed and tap Extract Audio in Extract Audio from Video⁺. If the file is silent, the recording itself captured no sound — turn the microphone on before recording.
+
+1. Find the recording in Photos: Screen recordings appear in Photos → Media Types → Screen Recordings.
+2. Share to Extract Audio: Open the recording, tap Share and choose Extract Audio.
+3. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+4. Extract and save: Tap Extract Audio and save the MP3 or M4A to Files.
+
+Q: Can I convert a screen recording to MP3?
+A: Yes. Screen recordings are regular videos, so you can extract their audio as MP3 or M4A.
+
+Q: Where are screen recordings saved on iPhone?
+A: In the Photos app, under Media Types → Screen Recordings.
+
+Q: Why can I not hear audio in my screen recording?
+A: The microphone was off or the app you recorded blocks audio capture. Check that the recording plays with sound before extracting.
+
+### How to Convert a Lecture Video to Audio on iPhone
+URL: https://extractaudioapp.com/guides/lecture-video-to-audio-iphone/
+
+To turn a lecture video into audio, open the recording in Photos or Files, tap Share → Extract Audio, and tap Extract Audio in Extract Audio from Video⁺. Save the MP3 to Files and listen offline on your commute, at the gym or with the screen off — using a fraction of the storage.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim the intro and breaks (optional): Tap Trim Video to cut the waiting time before the lecture starts and any Q&A you don’t need.
+3. Tap Extract Audio: Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.
+4. Save to a Lectures folder: Tap Share → Save to Files and keep a folder per course so every lecture is easy to find.
+
+Q: Can I listen to a video with the screen off on iPhone?
+A: Most video players pause when the screen locks. Converting the video to MP3 lets you listen with the screen off in Files or any audio player.
+
+Q: Does an hour-long lecture work?
+A: Yes. Long recordings work the same way; they just take a little longer to convert.
+
+Q: Can I convert Zoom or webinar recordings?
+A: Yes, once the MP4 recording is in Photos or Files on your iPhone.
+
+### How to Make a Ringtone from a Video on iPhone
+URL: https://extractaudioapp.com/guides/video-to-ringtone-iphone/
+
+To make a ringtone from a video, open it in Extract Audio from Video⁺, trim to 30 seconds or less, extract as M4A or MP3 and save to Files. On iOS 26, long-press the file in Files, tap Share and choose Use as Ringtone. On older iOS versions, import the audio into GarageBand and export it as a ringtone.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim to 30 seconds or less: Tap Trim Video and select up to 30 seconds — the ringtone limit.
+3. Extract and save to Files: Tap Extract Audio (M4A or MP3), then Share → Save to Files.
+4. Use as Ringtone: In the Files app, long-press the audio file, tap Share and choose Use as Ringtone (iOS 26). Confirm in Settings → Sounds & Haptics → Ringtone.
+
+Q: How long can an iPhone ringtone be?
+A: Up to 30 seconds for custom ringtones set from audio files.
+
+Q: Which format do I need for an iPhone ringtone?
+A: On iOS 26, MP3 or M4A files under 30 seconds can be set with Use as Ringtone.
+
+Q: Can I set a video as a ringtone directly?
+A: No. Extract the audio from the video first, then set the audio file as the ringtone.
+
+### Best Free Apps to Extract Audio from Video on iPhone (2026)
+URL: https://extractaudioapp.com/guides/best-free-apps-extract-audio-from-video-iphone/
+
+The best free options in 2026 are a dedicated on-device app such as Extract Audio from Video⁺ (MP3 or M4A, trimming, works from the Share button), Apple’s free Shortcuts app (M4A only, no trimming) and online converters (any device, but you upload the video). Video editors can sometimes export audio, but it is rarely their main feature.
+
+1. Share the video to the app: Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.
+2. Trim to the part you need (optional): Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.
+3. Tap Extract Audio: Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.
+4. Save or share the audio file: The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.
+
+Q: What is the best free app to extract audio from video on iPhone?
+A: For most people a dedicated on-device app such as Extract Audio from Video⁺: it is free to start, saves MP3 or M4A, trims, and works from the Share button. If you only need M4A and do not want to install anything, Apple’s Shortcuts app also works.
+
+Q: Can I extract audio from a video on iPhone without installing an app?
+A: Yes, with the Shortcuts app (Encode Media → Audio Only), which saves M4A, or with an online converter in Safari, which requires uploading the video.
+
+Q: Do these apps work offline?
+A: On-device options — a dedicated app or Shortcuts — work offline. Online converters need an internet connection for the upload and the download.
+
+## How-to guides (Русский)
+- [Русский guides hub](https://extractaudioapp.com/ru/guides/)
+- [Как извлечь звук из видео на айфоне](https://extractaudioapp.com/ru/guides/extract-audio-from-video-iphone/): Извлеките звук из любого видео на iPhone за 4 касания: выберите ролик, обрежьте, нажмите «Извлечь аудио», сохраните в MP3 или M4A. Бесплатно, без облака.
+- [Как перевести видео в MP3 на айфоне](https://extractaudioapp.com/ru/guides/convert-video-to-mp3-iphone/): Конвертируйте любое видео с iPhone в MP3 за секунды. Работает из «Фото», файлы остаются на устройстве, можно обрезать перед экспортом. Пошаговая инструкция.
+- [Как конвертировать MP4 в MP3 на айфоне](https://extractaudioapp.com/ru/guides/mp4-to-mp3-iphone/): Конвертируйте MP4 в MP3 на iPhone бесплатно: откройте файл в «Файлах» или «Фото», нажмите «Поделиться» → «Извлечь аудио». Офлайн, с обрезкой. 4 шага.
+- [Как конвертировать MOV в MP3 на айфоне](https://extractaudioapp.com/ru/guides/mov-to-mp3-iphone/): Видео с камеры iPhone — это MOV. Конвертируйте MOV в MP3 прямо на телефоне: выберите ролик, обрежьте, нажмите «Извлечь аудио». Бесплатно и офлайн.
+- [Как сохранить звук из видео в M4A на айфоне](https://extractaudioapp.com/ru/guides/video-to-m4a-iphone/): Сохраните звук из видео в M4A на iPhone для рингтонов, GarageBand и приложений Apple. Бесплатно, на устройстве, с обрезкой. MP4 или MOV в M4A за 4 касания.
+- [Как извлечь звук из видео на айфоне без приложений](https://extractaudioapp.com/ru/guides/extract-audio-without-app-iphone/): Звук из видео на iPhone можно получить без приложений — через «Команды» и действие «Кодировать медиа». Полная настройка, ограничения и способ быстрее.
+- [Извлечь звук из видео онлайн или в приложении: что выбрать на iPhone](https://extractaudioapp.com/ru/guides/extract-audio-online-vs-app/): Извлекать звук из видео онлайн или приложением? Сравниваем приватность, скорость, лимиты и обрезку на iPhone — и что выбрать, если видео на телефоне.
+- [Как извлечь музыку из видео на айфоне](https://extractaudioapp.com/ru/guides/save-music-from-video-iphone/): Сохраните песню или фоновую музыку из видео на iPhone в MP3 или M4A. Обрежьте точно по треку, слушайте офлайн, делитесь. Короткая инструкция со скриншотами.
+- [Как извлечь только часть звука из видео на айфоне](https://extractaudioapp.com/ru/guides/trim-audio-from-video-iphone/): Нужно всего 10 секунд звука? Обрежьте видео на iPhone и сохраните только этот фрагмент в MP3 или M4A. Маркеры, предпрослушивание, экспорт — бесплатно.
+- [Как сохранить звук из записи экрана на айфоне](https://extractaudioapp.com/ru/guides/screen-recording-to-audio-iphone/): Превратите запись экрана iPhone в аудиофайл MP3 или M4A. Разбираемся, почему запись без звука, как вырезать нужную часть и сохранить звук. Простые шаги.
+- [Как из видео лекции сделать аудио на айфоне](https://extractaudioapp.com/ru/guides/lecture-video-to-audio-iphone/): Превратите записанные лекции, вебинары и выступления в MP3 на iPhone и учитесь в дороге. Маленькие файлы, прослушивание офлайн, удобно делиться. Пошагово.
+- [Как сделать рингтон из видео на айфоне](https://extractaudioapp.com/ru/guides/video-to-ringtone-iphone/): Любое видео — в рингтон для iPhone: обрежьте звук до 30 секунд, сохраните в «Файлы» и нажмите «Поделиться» → «Использовать как рингтон». iOS 26 и GarageBand.
+
+## How-to guides (Deutsch)
+- [Deutsch guides hub](https://extractaudioapp.com/de/guides/)
+- [Audio aus Video extrahieren auf dem iPhone](https://extractaudioapp.com/de/guides/extract-audio-from-video-iphone/): Ton aus jedem Video auf dem iPhone extrahieren – in 4 Tipps: Video wählen, zuschneiden, „Audio extrahieren“, als MP3 oder M4A sichern. Kostenlos, ohne Upload.
+- [Video in MP3 umwandeln auf dem iPhone](https://extractaudioapp.com/de/guides/convert-video-to-mp3-iphone/): Jedes iPhone-Video in Sekunden in MP3 umwandeln – mit einem kostenlosen Video-zu-MP3-Konverter. Direkt aus Fotos, ohne Upload, mit Zuschneiden. So geht’s.
+- [MP4 in MP3 umwandeln auf dem iPhone](https://extractaudioapp.com/de/guides/mp4-to-mp3-iphone/): MP4 in MP3 umwandeln auf dem iPhone – kostenlos: Datei in Dateien oder Fotos öffnen, „Teilen“ tippen, App wählen. Offline, mit Zuschneiden. In 4 Schritten.
+- [MOV in MP3 umwandeln auf dem iPhone](https://extractaudioapp.com/de/guides/mov-to-mp3-iphone/): iPhone-Kameravideos sind MOV-Dateien. So wandeln Sie MOV direkt auf dem iPhone in MP3 um: Clip wählen, zuschneiden, „Audio extrahieren“. Gratis und offline.
+- [Video in M4A umwandeln auf dem iPhone](https://extractaudioapp.com/de/guides/video-to-m4a-iphone/): Ton aus Videos als M4A speichern – für Klingeltöne, GarageBand und Apple-Apps. Kostenlos, auf dem Gerät, mit Zuschneiden. MP4 oder MOV zu M4A in 4 Tipps.
+- [Audio aus Video extrahieren auf dem iPhone ohne App](https://extractaudioapp.com/de/guides/extract-audio-without-app-iphone/): Ton aus Videos geht auf dem iPhone auch ohne App – mit Kurzbefehlen und „Medien codieren“. Komplette Einrichtung, Grenzen (nur M4A) und der schnellere Weg.
+- [Video in MP3 umwandeln: online oder per App auf dem iPhone?](https://extractaudioapp.com/de/guides/extract-audio-online-vs-app/): Video online in MP3 umwandeln oder per App? Datenschutz, Tempo, Limits und Zuschneiden auf dem iPhone im Vergleich – und warum die App auf dem Handy gewinnt.
+- [Musik aus Video extrahieren auf dem iPhone](https://extractaudioapp.com/de/guides/save-music-from-video-iphone/): Song oder Hintergrundmusik aus einem Video auf dem iPhone als MP3 oder M4A speichern. Genau zuschneiden, offline hören, überall teilen. Kurzanleitung.
+- [Nur einen Teil des Tons aus einem Video extrahieren (iPhone)](https://extractaudioapp.com/de/guides/trim-audio-from-video-iphone/): Nur 10 Sekunden Ton nötig? Video auf dem iPhone zuschneiden und genau diesen Teil als MP3 oder M4A extrahieren. Marker ziehen, anhören, exportieren – gratis.
+- [Ton aus einer Bildschirmaufnahme auf dem iPhone speichern](https://extractaudioapp.com/de/guides/screen-recording-to-audio-iphone/): Bildschirmaufnahme vom iPhone in eine MP3- oder M4A-Datei umwandeln. Stumme Aufnahmen verstehen, den richtigen Teil zuschneiden, Ton sichern. Einfache Schritte.
+- [Vorlesungsvideo in Audio umwandeln auf dem iPhone](https://extractaudioapp.com/de/guides/lecture-video-to-audio-iphone/): Aufgezeichnete Vorlesungen, Webinare und Vorträge auf dem iPhone in MP3 umwandeln und unterwegs lernen. Kleine Dateien, offline hören, leicht teilen. Anleitung.
+- [Klingelton aus einem Video erstellen auf dem iPhone](https://extractaudioapp.com/de/guides/video-to-ringtone-iphone/): Jedes Video als iPhone-Klingelton: Ton auf 30 Sekunden kürzen, in Dateien sichern, „Teilen“ → „Als Klingelton verwenden“. iOS 26, plus GarageBand für iOS 18.
+
+## How-to guides (Español)
+- [Español guides hub](https://extractaudioapp.com/es/guides/)
+- [Cómo extraer el audio de un vídeo en iPhone](https://extractaudioapp.com/es/guides/extract-audio-from-video-iphone/): Extrae el audio de cualquier vídeo en iPhone en 4 toques: elige el vídeo, recorta, toca «Extraer audio» y guárdalo en MP3 o M4A. Gratis y sin subir nada.
+- [Cómo convertir un vídeo a MP3 en iPhone](https://extractaudioapp.com/es/guides/convert-video-to-mp3-iphone/): Convierte cualquier vídeo del iPhone a MP3 en segundos con un conversor gratis. Desde Fotos, sin subir archivos y con recorte antes de exportar. Paso a paso.
+- [Cómo extraer el audio de un MP4 en iPhone (MP4 a MP3)](https://extractaudioapp.com/es/guides/mp4-to-mp3-iphone/): Extrae el audio de un MP4 en iPhone gratis: abre el archivo en Archivos o Fotos, toca «Compartir» y elige la app. Sin conexión y con recorte. En 4 pasos.
+- [Cómo pasar un vídeo MOV a MP3 en iPhone](https://extractaudioapp.com/es/guides/mov-to-mp3-iphone/): Los vídeos de la cámara del iPhone son MOV. Pásalos a MP3 en el propio iPhone: elige el clip, recorta y toca «Extraer audio». Gratis y sin conexión.
+- [Cómo pasar un vídeo a M4A en iPhone](https://extractaudioapp.com/es/guides/video-to-m4a-iphone/): Guarda el audio de tus vídeos en M4A para tonos, GarageBand y apps de Apple. Gratis, en el dispositivo y con recorte. De MP4 o MOV a M4A en 4 toques.
+- [Cómo extraer el audio de un vídeo en iPhone sin app](https://extractaudioapp.com/es/guides/extract-audio-without-app-iphone/): Puedes extraer el audio en iPhone sin instalar nada: con Atajos y «Codificar contenido multimedia». Configuración, límites (solo M4A) y una vía más rápida.
+- [Extraer audio de vídeo online (gratis) o con una app de iPhone](https://extractaudioapp.com/es/guides/extract-audio-online-vs-app/): ¿Extraer audio de vídeo online o con una app? Comparamos privacidad, velocidad, límites y recorte en iPhone, y por qué en el móvil gana la conversión local.
+- [Cómo extraer la música de un vídeo en iPhone](https://extractaudioapp.com/es/guides/save-music-from-video-iphone/): Guarda la canción o la música de fondo de un vídeo en tu iPhone en MP3 o M4A. Recorta justo la canción, escúchala sin conexión y compártela. Guía rápida.
+- [Cómo extraer solo una parte del audio de un vídeo en iPhone](https://extractaudioapp.com/es/guides/trim-audio-from-video-iphone/): ¿Solo necesitas 10 segundos de sonido? Recorta el vídeo en iPhone y extrae solo esa parte en MP3 o M4A. Arrastra los marcadores, escucha y exporta. Gratis.
+- [Cómo sacar el audio de una grabación de pantalla en iPhone](https://extractaudioapp.com/es/guides/screen-recording-to-audio-iphone/): Convierte una grabación de pantalla del iPhone en un archivo MP3 o M4A. Descubre por qué sale sin sonido, recorta lo que necesitas y guarda el audio.
+- [Cómo pasar el vídeo de una clase a audio en iPhone](https://extractaudioapp.com/es/guides/lecture-video-to-audio-iphone/): Convierte clases grabadas, webinars y charlas en MP3 en tu iPhone y estudia en cualquier sitio. Archivos pequeños, escucha sin conexión y fácil de compartir.
+- [Cómo crear un tono de llamada con un vídeo en iPhone](https://extractaudioapp.com/es/guides/video-to-ringtone-iphone/): Convierte un vídeo en tono de iPhone: recorta a 30 s, guárdalo en Archivos y toca «Compartir» → «Usar como tono de llamada». iOS 26 y GarageBand.
+
+## How-to guides (Français)
+- [Français guides hub](https://extractaudioapp.com/fr/guides/)
+- [Comment extraire le son d’une vidéo sur iPhone](https://extractaudioapp.com/fr/guides/extract-audio-from-video-iphone/): Extrayez le son de n’importe quelle vidéo sur iPhone en 4 touches : choisissez, coupez, « Extraire l’audio », enregistrez en MP3 ou M4A. Gratuit, sans envoi.
+- [Comment convertir une vidéo en MP3 sur iPhone](https://extractaudioapp.com/fr/guides/convert-video-to-mp3-iphone/): Convertissez n’importe quelle vidéo iPhone en MP3 en quelques secondes avec un convertisseur gratuit. Depuis Photos, sans envoi, avec coupe avant export.
+- [Comment transformer un MP4 en MP3 sur iPhone](https://extractaudioapp.com/fr/guides/mp4-to-mp3-iphone/): Transformez un MP4 en MP3 sur iPhone gratuitement : ouvrez le fichier dans Fichiers ou Photos, touchez Partager, choisissez l’app. Hors ligne, avec coupe.
+- [Comment convertir un MOV en MP3 sur iPhone](https://extractaudioapp.com/fr/guides/mov-to-mp3-iphone/): Les vidéos filmées avec l’iPhone sont des MOV. Convertissez-les en MP3 sur le téléphone : choisissez le clip, coupez, « Extraire l’audio ». Gratuit, hors ligne.
+- [Comment convertir une vidéo en M4A sur iPhone](https://extractaudioapp.com/fr/guides/video-to-m4a-iphone/): Enregistrez le son de vos vidéos en M4A pour les sonneries, GarageBand et les apps Apple. Gratuit, sur l’appareil, avec coupe. MP4 ou MOV en M4A en 4 touches.
+- [Comment extraire le son d’une vidéo sur iPhone sans application](https://extractaudioapp.com/fr/guides/extract-audio-without-app-iphone/): Extrayez le son d’une vidéo sur iPhone sans rien installer, avec Raccourcis et « Encoder le contenu multimédia ». Réglages, limites et alternative.
+- [Extraire le son d’une vidéo en ligne (gratuit) ou avec une app iPhone](https://extractaudioapp.com/fr/guides/extract-audio-online-vs-app/): Extraire le son d’une vidéo en ligne ou avec une app ? Confidentialité, vitesse, limites et coupe sur iPhone comparées — et pourquoi l’app gagne sur mobile.
+- [Comment extraire la musique d’une vidéo sur iPhone](https://extractaudioapp.com/fr/guides/save-music-from-video-iphone/): Enregistrez la chanson ou la musique de fond d’une vidéo sur iPhone en MP3 ou M4A. Coupez pile sur le morceau, écoutez hors ligne, partagez. Guide rapide.
+- [Comment extraire seulement une partie du son d’une vidéo sur iPhone](https://extractaudioapp.com/fr/guides/trim-audio-from-video-iphone/): Besoin de 10 secondes de son seulement ? Coupez la vidéo sur iPhone et extrayez juste ce passage en MP3 ou M4A. Glissez les repères, écoutez, exportez. Gratuit.
+- [Comment récupérer le son d’un enregistrement d’écran sur iPhone](https://extractaudioapp.com/fr/guides/screen-recording-to-audio-iphone/): Transformez un enregistrement d’écran iPhone en fichier MP3 ou M4A. Comprenez pourquoi il est muet, coupez le bon passage et enregistrez le son. Étapes simples.
+- [Comment convertir un cours vidéo en audio sur iPhone](https://extractaudioapp.com/fr/guides/lecture-video-to-audio-iphone/): Transformez cours filmés, webinaires et conférences en MP3 sur iPhone pour réviser partout. Fichiers légers, écoute hors ligne, partage facile. Guide pas à pas.
+- [Comment faire une sonnerie à partir d’une vidéo sur iPhone](https://extractaudioapp.com/fr/guides/video-to-ringtone-iphone/): Transformez une vidéo en sonnerie iPhone : coupez le son à 30 s, enregistrez-le dans Fichiers, puis Partager → « Utiliser comme sonnerie ». iOS 26, GarageBand.
+
+## How-to guides (Italiano)
+- [Italiano guides hub](https://extractaudioapp.com/it/guides/)
+- [Come estrarre l’audio da un video su iPhone](https://extractaudioapp.com/it/guides/extract-audio-from-video-iphone/): Estrai l’audio da qualsiasi video su iPhone in 4 tocchi: scegli il video, taglia, tocca «Estrai audio» e salva in MP3 o M4A. Gratis, senza caricare nulla.
+- [Come convertire un video in MP3 su iPhone](https://extractaudioapp.com/it/guides/convert-video-to-mp3-iphone/): Converti qualsiasi video dell’iPhone in MP3 in pochi secondi con un convertitore gratuito. Da Foto, senza caricare file e con taglio prima dell’esportazione.
+- [Come estrarre l’audio da un MP4 su iPhone (MP4 in MP3)](https://extractaudioapp.com/it/guides/mp4-to-mp3-iphone/): Estrai l’audio da un MP4 su iPhone gratis: apri il file in File o Foto, tocca Condividi e scegli l’app. Offline, con taglio, in soli 4 passaggi.
+- [Come convertire un video MOV in MP3 su iPhone](https://extractaudioapp.com/it/guides/mov-to-mp3-iphone/): I video registrati con l’iPhone sono MOV. Convertili in MP3 direttamente sul telefono: scegli il clip, taglia e tocca «Estrai audio». Gratis e offline.
+- [Come convertire un video in M4A su iPhone](https://extractaudioapp.com/it/guides/video-to-m4a-iphone/): Salva l’audio dei tuoi video in M4A per suonerie, GarageBand e app Apple. Gratis, sul dispositivo e con taglio. Da MP4 o MOV a M4A in 4 tocchi.
+- [Come estrarre l’audio da un video su iPhone senza app](https://extractaudioapp.com/it/guides/extract-audio-without-app-iphone/): Puoi estrarre l’audio su iPhone senza installare nulla, con Comandi e «Codifica contenuto multimediale». Configurazione, limiti (solo M4A) e alternativa rapida.
+- [Estrarre audio da video online (gratis) o con un’app per iPhone](https://extractaudioapp.com/it/guides/extract-audio-online-vs-app/): Estrarre l’audio da un video online o con un’app? Confronto su privacy, velocità, limiti e taglio su iPhone — e perché sul telefono vince l’app.
+- [Come estrarre la musica da un video su iPhone](https://extractaudioapp.com/it/guides/save-music-from-video-iphone/): Salva la canzone o la musica di sottofondo di un video su iPhone in MP3 o M4A. Taglia sul brano, ascolta offline e condividi ovunque. Guida rapida.
+- [Come estrarre solo una parte dell’audio di un video su iPhone](https://extractaudioapp.com/it/guides/trim-audio-from-video-iphone/): Ti servono solo 10 secondi di audio? Taglia il video su iPhone ed estrai solo quel tratto in MP3 o M4A. Trascina i marcatori, ascolta, esporta. Gratis.
+- [Come salvare l’audio di una registrazione schermo su iPhone](https://extractaudioapp.com/it/guides/screen-recording-to-audio-iphone/): Trasforma una registrazione schermo dell’iPhone in un file MP3 o M4A. Scopri perché è muta, taglia la parte che ti serve e salva l’audio. Passaggi semplici.
+- [Come convertire il video di una lezione in audio su iPhone](https://extractaudioapp.com/it/guides/lecture-video-to-audio-iphone/): Trasforma lezioni registrate, webinar e conferenze in MP3 su iPhone e studia ovunque. File leggeri, ascolto offline, condivisione facile. Guida passo passo.
+- [Come creare una suoneria da un video su iPhone](https://extractaudioapp.com/it/guides/video-to-ringtone-iphone/): Trasforma un video in suoneria per iPhone: taglia l’audio a 30 s, salvalo su File e tocca Condividi → «Usa come suoneria». iOS 26, con GarageBand per iOS 18.
+
+## How-to guides (Português)
+- [Português guides hub](https://extractaudioapp.com/pt/guides/)
+- [Como extrair o áudio de um vídeo no iPhone](https://extractaudioapp.com/pt/guides/extract-audio-from-video-iphone/): Extraia o áudio de qualquer vídeo no iPhone em 4 toques: escolha o vídeo, corte, toque em «Extrair áudio» e salve em MP3 ou M4A. Grátis e sem upload.
+- [Como converter vídeo em MP3 no iPhone](https://extractaudioapp.com/pt/guides/convert-video-to-mp3-iphone/): Converta qualquer vídeo do iPhone em MP3 em segundos com um conversor grátis. Direto de Fotos, sem upload e com corte antes de exportar. Veja o passo a passo.
+- [Como extrair o áudio de um vídeo MP4 no iPhone (MP4 para MP3)](https://extractaudioapp.com/pt/guides/mp4-to-mp3-iphone/): Extraia o áudio de um MP4 no iPhone de graça: abra o arquivo em Arquivos ou Fotos, toque em Compartilhar e escolha o app. Offline e com corte. Em 4 passos.
+- [Como converter vídeo MOV para MP3 no iPhone](https://extractaudioapp.com/pt/guides/mov-to-mp3-iphone/): Os vídeos gravados com o iPhone são MOV. Converta em MP3 direto no celular: escolha o clipe, corte e toque em «Extrair áudio». Grátis e offline.
+- [Como converter vídeo em M4A no iPhone](https://extractaudioapp.com/pt/guides/video-to-m4a-iphone/): Salve o áudio dos seus vídeos em M4A para toques, GarageBand e apps da Apple. Grátis, no aparelho e com corte. De MP4 ou MOV para M4A em 4 toques.
+- [Como extrair o áudio de um vídeo no iPhone sem app](https://extractaudioapp.com/pt/guides/extract-audio-without-app-iphone/): Dá para extrair o áudio no iPhone sem instalar nada, com o Atalhos e «Codificar Mídia». Configuração completa, limites (só M4A) e um jeito mais rápido.
+- [Extrair áudio de vídeo online (grátis) ou com um app de iPhone](https://extractaudioapp.com/pt/guides/extract-audio-online-vs-app/): Extrair áudio de vídeo online ou com um app? Compare privacidade, velocidade, limites e corte no iPhone — e veja por que no celular o app vence.
+- [Como tirar a música de um vídeo no iPhone](https://extractaudioapp.com/pt/guides/save-music-from-video-iphone/): Salve a música ou a trilha de fundo de um vídeo no iPhone em MP3 ou M4A. Corte certinho na música, ouça offline e compartilhe onde quiser. Guia rápido.
+- [Como extrair só uma parte do áudio de um vídeo no iPhone](https://extractaudioapp.com/pt/guides/trim-audio-from-video-iphone/): Precisa de só 10 segundos de som? Corte o vídeo no iPhone e extraia só esse trecho em MP3 ou M4A. Arraste os marcadores, ouça e exporte. Grátis.
+- [Como tirar o áudio de uma gravação de tela no iPhone](https://extractaudioapp.com/pt/guides/screen-recording-to-audio-iphone/): Transforme uma gravação de tela do iPhone em arquivo MP3 ou M4A. Entenda por que ela ficou muda, corte o trecho certo e salve o som. Passos simples.
+- [Como transformar uma videoaula em áudio no iPhone](https://extractaudioapp.com/pt/guides/lecture-video-to-audio-iphone/): Transforme aulas gravadas, webinars e palestras em MP3 no iPhone e estude em qualquer lugar. Arquivos leves, escuta offline e fácil de compartilhar.
+- [Como fazer um toque com um vídeo no iPhone](https://extractaudioapp.com/pt/guides/video-to-ringtone-iphone/): Transforme um vídeo em toque do iPhone: corte o áudio em 30 s, salve em Arquivos e toque em Compartilhar → «Usar como Toque». iOS 26, com GarageBand no iOS 18.
+
+## How-to guides (日本語)
+- [日本語 guides hub](https://extractaudioapp.com/ja/guides/)
+- [iPhoneで動画から音声を抽出する方法](https://extractaudioapp.com/ja/guides/extract-audio-from-video-iphone/): iPhoneで動画から音声を抽出する手順を解説。動画を選び、トリミングして「音声を抽出」をタップするだけでMP3・M4Aに。無料で使え、アップロードも不要です。
+- [iPhoneで動画をMP3に変換する方法](https://extractaudioapp.com/ja/guides/convert-video-to-mp3-iphone/): iPhoneの動画を無料の変換アプリで数秒のうちにMP3へ。写真アプリから直接使え、アップロード不要、書き出し前のトリミングにも対応。手順をわかりやすく解説します。
+- [iPhoneでMP4をMP3に変換する方法](https://extractaudioapp.com/ja/guides/mp4-to-mp3-iphone/): iPhoneでMP4をMP3に無料で変換する方法。「ファイル」や写真でMP4を開き、「共有」からアプリを選ぶだけ。オフラインで動作し、トリミングも可能。4ステップで完了。
+- [iPhoneでMOVをMP3に変換する方法](https://extractaudioapp.com/ja/guides/mov-to-mp3-iphone/): iPhoneのカメラで撮った動画はMOV形式。スマホだけでMOVをMP3に変換する方法を解説します。クリップを選び、トリミングして「音声を抽出」。無料・オフラインで完了。
+- [iPhoneで動画をM4Aに変換する方法](https://extractaudioapp.com/ja/guides/video-to-m4a-iphone/): 動画の音声をM4Aで保存して、着信音やGarageBand、Apple製アプリで活用。無料・端末内処理・トリミング対応で、MP4やMOVを4タップでM4Aに変換できます。
+- [アプリなしでiPhoneの動画から音声を抽出する方法](https://extractaudioapp.com/ja/guides/extract-audio-without-app-iphone/): 追加アプリなしでも、ショートカットの「メディアをエンコード」でiPhoneの動画から音声を抽出できます。作り方、M4Aのみなどの制限、もっと速い方法を解説。
+- [動画の音声抽出：オンライン（無料）とiPhoneアプリを比較](https://extractaudioapp.com/ja/guides/extract-audio-online-vs-app/): 動画からの音声抽出はオンラインサイトとアプリのどちらを使うべき？ iPhoneでのプライバシー、速度、容量制限、トリミングを比較し、スマホでアプリが有利な理由を解説。
+- [iPhoneで動画から音楽だけを取り出す方法](https://extractaudioapp.com/ja/guides/save-music-from-video-iphone/): 動画の曲やBGMをiPhoneでMP3・M4Aとして保存する方法。曲の部分だけトリミングし、オフラインで聴いたり好きなアプリに共有したりできます。手順をかんたん解説。
+- [iPhoneで動画の音声を一部だけ抽出する方法](https://extractaudioapp.com/ja/guides/trim-audio-from-video-iphone/): 10秒だけ音声がほしい？ iPhoneで動画をトリミングして、その部分だけをMP3・M4Aで抽出できます。マーカーをドラッグして確認し、書き出すだけ。無料です。
+- [iPhoneの画面収録から音声だけを保存する方法](https://extractaudioapp.com/ja/guides/screen-recording-to-audio-iphone/): iPhoneの画面収録をMP3・M4Aの音声ファイルに。無音になってしまう原因、必要な部分のトリミング、音声の保存方法をかんたんな手順で解説します。
+- [iPhoneで講義の動画を音声に変換する方法](https://extractaudioapp.com/ja/guides/lecture-video-to-audio-iphone/): 録画した講義やウェビナー、講演をiPhoneでMP3に変換して、どこでも学習。軽いファイルでオフライン再生でき、共有もかんたん。手順をステップごとに解説します。
+- [iPhoneで動画から着信音を作る方法](https://extractaudioapp.com/ja/guides/video-to-ringtone-iphone/): どんな動画もiPhoneの着信音に。音声を30秒以内にトリミングして「ファイル」に保存し、「共有」→「着信音として使用」をタップ。iOS 26とGarageBandの方法を解説。
+
+## How-to guides (한국어)
+- [한국어 guides hub](https://extractaudioapp.com/ko/guides/)
+- [아이폰에서 동영상 음원 추출하는 방법](https://extractaudioapp.com/ko/guides/extract-audio-from-video-iphone/): 아이폰 동영상에서 음원을 추출하는 방법. 동영상을 고르고, 자르고, ‘오디오 추출’만 탭하면 MP3·M4A로 저장됩니다. 무료이며 업로드가 필요 없어요.
+- [아이폰에서 동영상을 MP3로 변환하는 방법](https://extractaudioapp.com/ko/guides/convert-video-to-mp3-iphone/): 무료 변환 앱으로 아이폰 동영상을 몇 초 만에 MP3로. 사진 앱에서 바로 쓰고, 업로드가 필요 없으며, 내보내기 전에 구간도 자를 수 있습니다. 단계별로 알려 드려요.
+- [아이폰에서 MP4를 MP3로 변환하는 방법](https://extractaudioapp.com/ko/guides/mp4-to-mp3-iphone/): 아이폰에서 MP4를 MP3로 무료 변환하는 방법. ‘파일’이나 사진에서 MP4를 열고 ‘공유’에서 앱을 선택하면 끝. 오프라인 동작, 구간 자르기 지원. 4단계로 완료.
+- [아이폰에서 MOV를 MP3로 변환하는 방법](https://extractaudioapp.com/ko/guides/mov-to-mp3-iphone/): 아이폰 카메라로 찍은 영상은 MOV 형식입니다. 휴대폰만으로 MOV를 MP3로 바꾸는 방법: 클립을 고르고, 자르고, ‘오디오 추출’. 무료, 오프라인으로 완료.
+- [아이폰에서 동영상을 M4A로 변환하는 방법](https://extractaudioapp.com/ko/guides/video-to-m4a-iphone/): 동영상 소리를 M4A로 저장해 벨소리, GarageBand, Apple 앱에서 활용하세요. 무료·기기 내 처리·구간 자르기 지원으로 MP4나 MOV를 4번의 탭으로 M4A로 변환합니다.
+- [앱 없이 아이폰 동영상에서 음원 추출하는 방법](https://extractaudioapp.com/ko/guides/extract-audio-without-app-iphone/): 추가 앱 없이도 단축어의 ‘미디어 인코딩’으로 아이폰 동영상에서 소리를 추출할 수 있습니다. 만드는 법, M4A만 되는 등의 한계, 더 빠른 방법까지 정리했습니다.
+- [음원 추출 사이트(무료) vs 아이폰 앱 비교](https://extractaudioapp.com/ko/guides/extract-audio-online-vs-app/): 동영상 음원 추출, 온라인 사이트와 앱 중 무엇을 써야 할까요? 아이폰에서의 개인정보, 속도, 용량 제한, 자르기를 비교하고 휴대폰에서 앱이 유리한 이유를 설명합니다.
+- [아이폰에서 영상 속 음악만 추출하는 방법](https://extractaudioapp.com/ko/guides/save-music-from-video-iphone/): 영상 속 노래나 배경음악을 아이폰에서 MP3·M4A로 저장하는 방법. 노래 부분만 잘라 오프라인으로 듣고 원하는 앱에 공유하세요. 쉽게 따라 하는 가이드.
+- [아이폰에서 동영상 소리 일부만 추출하는 방법](https://extractaudioapp.com/ko/guides/trim-audio-from-video-iphone/): 10초만 필요하다면? 아이폰에서 동영상을 잘라 그 부분만 MP3·M4A로 추출하세요. 마커를 드래그하고 들어 본 뒤 내보내기만 하면 됩니다. 무료입니다.
+- [아이폰 화면 기록에서 소리만 저장하는 방법](https://extractaudioapp.com/ko/guides/screen-recording-to-audio-iphone/): 아이폰 화면 기록을 MP3·M4A 오디오 파일로. 소리가 녹음되지 않는 이유, 필요한 구간 자르기, 소리 저장 방법을 간단한 단계로 알려 드립니다.
+- [아이폰에서 강의 영상을 오디오로 변환하는 방법](https://extractaudioapp.com/ko/guides/lecture-video-to-audio-iphone/): 녹화한 강의, 웨비나, 강연을 아이폰에서 MP3로 바꿔 어디서나 공부하세요. 가벼운 파일, 오프라인 재생, 쉬운 공유. 단계별로 알려 드립니다.
+- [아이폰에서 동영상으로 벨소리 만드는 방법](https://extractaudioapp.com/ko/guides/video-to-ringtone-iphone/): 어떤 동영상이든 아이폰 벨소리로. 소리를 30초 이내로 잘라 ‘파일’에 저장하고 ‘공유’ → ‘벨소리로 사용’을 탭하세요. iOS 26과 GarageBand 방법을 모두 설명합니다.
+
+## How-to guides (Nederlands)
+- [Nederlands guides hub](https://extractaudioapp.com/nl/guides/)
+- [Zo haal je audio uit een video op je iPhone](https://extractaudioapp.com/nl/guides/extract-audio-from-video-iphone/): Haal in 4 tikken het geluid uit elke video op je iPhone: kies de video, snijd bij, tik op ‘Audio extraheren’ en bewaar als MP3 of M4A. Gratis, zonder upload.
+- [Zo zet je een video om naar MP3 op je iPhone](https://extractaudioapp.com/nl/guides/convert-video-to-mp3-iphone/): Zet elke iPhone-video in seconden om naar MP3 met een gratis converter. Direct vanuit Foto’s, zonder upload en met bijsnijden vóór het exporteren. Zo werkt het.
+- [Zo zet je MP4 om naar MP3 op je iPhone](https://extractaudioapp.com/nl/guides/mp4-to-mp3-iphone/): Zet een MP4 gratis om naar MP3 op je iPhone: open het bestand in Bestanden of Foto’s, tik op Deel en kies de app. Offline, met bijsnijden, in 4 stappen.
+- [Zo zet je MOV om naar MP3 op je iPhone](https://extractaudioapp.com/nl/guides/mov-to-mp3-iphone/): Video’s van je iPhone-camera zijn MOV-bestanden. Zet MOV direct op je telefoon om naar MP3: kies de clip, snijd bij, tik op ‘Audio extraheren’. Gratis, offline.
+- [Zo zet je een video om naar M4A op je iPhone](https://extractaudioapp.com/nl/guides/video-to-m4a-iphone/): Bewaar het geluid van je video’s als M4A voor beltonen, GarageBand en Apple-apps. Gratis, op je toestel en met bijsnijden. Van MP4 of MOV naar M4A in 4 tikken.
+- [Zo haal je audio uit een video op je iPhone zonder app](https://extractaudioapp.com/nl/guides/extract-audio-without-app-iphone/): Je kunt op je iPhone zonder extra app audio uit video halen met Opdrachten en ‘Codeer media’. Instellen, beperkingen (alleen M4A) en een snellere optie.
+- [Audio uit video halen: online (gratis) of met een iPhone-app](https://extractaudioapp.com/nl/guides/extract-audio-online-vs-app/): Audio uit video halen online of met een app? We vergelijken privacy, snelheid, limieten en bijsnijden op de iPhone — en waarom de app op je telefoon wint.
+- [Zo haal je muziek uit een video op je iPhone](https://extractaudioapp.com/nl/guides/save-music-from-video-iphone/): Bewaar het nummer of de achtergrondmuziek uit een video op je iPhone als MP3 of M4A. Knip precies het nummer, luister offline en deel overal. Korte handleiding.
+- [Zo haal je alleen een deel van het geluid uit een video op je iPhone](https://extractaudioapp.com/nl/guides/trim-audio-from-video-iphone/): Heb je maar 10 seconden geluid nodig? Snijd de video op je iPhone bij en haal alleen dat stuk eruit als MP3 of M4A. Sleep de markeringen en exporteer. Gratis.
+- [Zo haal je het geluid uit een schermopname op je iPhone](https://extractaudioapp.com/nl/guides/screen-recording-to-audio-iphone/): Zet een schermopname van je iPhone om naar een MP3- of M4A-bestand. Ontdek waarom een opname stil is, knip het juiste stuk en bewaar het geluid.
+- [Zo zet je een college-video om naar audio op je iPhone](https://extractaudioapp.com/nl/guides/lecture-video-to-audio-iphone/): Zet opgenomen colleges, webinars en lezingen op je iPhone om naar MP3 en studeer overal. Kleine bestanden, offline luisteren en makkelijk delen. Stap voor stap.
+- [Zo maak je een beltoon van een video op je iPhone](https://extractaudioapp.com/nl/guides/video-to-ringtone-iphone/): Maak van elke video een iPhone-beltoon: snijd het geluid bij tot 30 sec, bewaar het in Bestanden en tik op Deel → ‘Gebruik als beltoon’. Ook iOS 18.
+
+## How-to guides (Polski)
+- [Polski guides hub](https://extractaudioapp.com/pl/guides/)
+- [Jak wyciągnąć dźwięk z filmu na iPhonie](https://extractaudioapp.com/pl/guides/extract-audio-from-video-iphone/): Wyciągnij dźwięk z dowolnego filmu na iPhonie w 4 stuknięciach: wybierz film, przytnij, stuknij „Wyodrębnij audio” i zachowaj jako MP3 lub M4A. Za darmo.
+- [Jak zamienić film na MP3 na iPhonie](https://extractaudioapp.com/pl/guides/convert-video-to-mp3-iphone/): Zamień dowolny film z iPhone’a na MP3 w kilka sekund darmowym konwerterem. Prosto ze Zdjęć, bez wysyłania, z przycinaniem przed eksportem. Zobacz jak.
+- [Jak zamienić MP4 na MP3 na iPhonie](https://extractaudioapp.com/pl/guides/mp4-to-mp3-iphone/): Zamień MP4 na MP3 na iPhonie za darmo: otwórz plik w Plikach lub Zdjęciach, stuknij Udostępnij i wybierz aplikację. Offline, z przycinaniem, w 4 krokach.
+- [Jak zamienić MOV na MP3 na iPhonie](https://extractaudioapp.com/pl/guides/mov-to-mp3-iphone/): Filmy nagrane iPhone’em to pliki MOV. Zamień MOV na MP3 bezpośrednio na telefonie: wybierz klip, przytnij i stuknij „Wyodrębnij audio”. Za darmo i offline.
+- [Jak zamienić film na M4A na iPhonie](https://extractaudioapp.com/pl/guides/video-to-m4a-iphone/): Zapisz dźwięk z filmów jako M4A na dzwonki, do GarageBand i aplikacji Apple. Za darmo, na urządzeniu, z przycinaniem. Z MP4 lub MOV na M4A w 4 stuknięciach.
+- [Jak wyciągnąć dźwięk z filmu na iPhonie bez aplikacji](https://extractaudioapp.com/pl/guides/extract-audio-without-app-iphone/): Dźwięk z filmu na iPhonie wyciągniesz bez instalowania czegokolwiek — przez Skróty i „Koduj multimedia”. Konfiguracja, limity (tylko M4A) i szybsza metoda.
+- [Dźwięk z filmu online (za darmo) czy aplikacja na iPhone’a](https://extractaudioapp.com/pl/guides/extract-audio-online-vs-app/): Wyciągać dźwięk z filmu online czy aplikacją? Porównujemy prywatność, szybkość, limity i przycinanie na iPhonie — i co wygrywa na telefonie.
+- [Jak wyciągnąć muzykę z filmu na iPhonie](https://extractaudioapp.com/pl/guides/save-music-from-video-iphone/): Zapisz piosenkę lub muzykę w tle z filmu na iPhonie jako MP3 lub M4A. Przytnij dokładnie utwór, słuchaj offline i udostępniaj gdzie chcesz. Krótki poradnik.
+- [Jak wyciągnąć tylko fragment dźwięku z filmu na iPhonie](https://extractaudioapp.com/pl/guides/trim-audio-from-video-iphone/): Potrzebujesz tylko 10 sekund dźwięku? Przytnij film na iPhonie i wyodrębnij tylko ten fragment jako MP3 lub M4A. Przeciągnij znaczniki i eksportuj.
+- [Jak wyciągnąć dźwięk z nagrania ekranu na iPhonie](https://extractaudioapp.com/pl/guides/screen-recording-to-audio-iphone/): Zamień nagranie ekranu z iPhone’a na plik MP3 lub M4A. Sprawdź, dlaczego nagranie jest ciche, przytnij właściwy fragment i zachowaj dźwięk. Proste kroki.
+- [Jak zamienić nagrany wykład na audio na iPhonie](https://extractaudioapp.com/pl/guides/lecture-video-to-audio-iphone/): Zamień nagrane wykłady, webinary i prelekcje na MP3 na iPhonie i ucz się wszędzie. Małe pliki, słuchanie offline, łatwe udostępnianie. Poradnik krok po kroku.
+- [Jak zrobić dzwonek z filmu na iPhonie](https://extractaudioapp.com/pl/guides/video-to-ringtone-iphone/): Zrób z dowolnego filmu dzwonek na iPhone’a: przytnij dźwięk do 30 s, zachowaj w Plikach i stuknij Udostępnij → „Użyj jako dzwonka”. iOS 26 i GarageBand.
+
+## How-to guides (Română)
+- [Română guides hub](https://extractaudioapp.com/ro/guides/)
+- [Cum extragi audio dintr-un video pe iPhone](https://extractaudioapp.com/ro/guides/extract-audio-from-video-iphone/): Extrage sunetul din orice video pe iPhone în 4 atingeri: alege videoclipul, decupează, atinge „Extrage audio” și salvează ca MP3 sau M4A. Gratuit, fără upload.
+- [Cum transformi un video în MP3 pe iPhone](https://extractaudioapp.com/ro/guides/convert-video-to-mp3-iphone/): Transformă orice video de pe iPhone în MP3 în câteva secunde cu un convertor gratuit. Direct din Poze, fără upload, cu decupare înainte de export. Vezi pașii.
+- [Cum convertești MP4 în MP3 pe iPhone](https://extractaudioapp.com/ro/guides/mp4-to-mp3-iphone/): Convertește gratuit MP4 în MP3 pe iPhone: deschide fișierul în Fișiere sau Poze, atinge Partajează și alege aplicația. Offline, cu decupare, în 4 pași.
+- [Cum convertești MOV în MP3 pe iPhone](https://extractaudioapp.com/ro/guides/mov-to-mp3-iphone/): Videoclipurile filmate cu iPhone-ul sunt fișiere MOV. Convertește MOV în MP3 direct pe telefon: alege clipul, decupează, atinge „Extrage audio”. Gratuit.
+- [Cum transformi un video în M4A pe iPhone](https://extractaudioapp.com/ro/guides/video-to-m4a-iphone/): Salvează sunetul videoclipurilor ca M4A pentru tonuri de apel, GarageBand și aplicații Apple. Gratuit, pe dispozitiv, cu decupare, în 4 atingeri.
+- [Cum extragi audio din video pe iPhone fără aplicație](https://extractaudioapp.com/ro/guides/extract-audio-without-app-iphone/): Poți extrage sunetul din video pe iPhone fără să instalezi nimic, cu Scurtături și „Codifică media”. Configurare, limite (doar M4A) și o metodă mai rapidă.
+- [Extrage audio din video online (gratuit) sau cu o aplicație iPhone](https://extractaudioapp.com/ro/guides/extract-audio-online-vs-app/): Extragi audio din video online sau cu o aplicație? Comparăm confidențialitatea, viteza, limitele și decuparea pe iPhone — și de ce pe telefon câștigă aplicația.
+- [Cum extragi muzica dintr-un video pe iPhone](https://extractaudioapp.com/ro/guides/save-music-from-video-iphone/): Salvează melodia sau muzica de fundal dintr-un video pe iPhone ca MP3 sau M4A. Decupează exact melodia, ascult-o offline și partajeaz-o oriunde. Ghid scurt.
+- [Cum extragi doar o parte din sunetul unui video pe iPhone](https://extractaudioapp.com/ro/guides/trim-audio-from-video-iphone/): Ai nevoie doar de 10 secunde de sunet? Decupează videoclipul pe iPhone și extrage doar acea porțiune ca MP3 sau M4A. Trage marcajele, ascultă, exportă. Gratuit.
+- [Cum scoți sunetul dintr-o înregistrare de ecran pe iPhone](https://extractaudioapp.com/ro/guides/screen-recording-to-audio-iphone/): Transformă o înregistrare de ecran de pe iPhone într-un fișier MP3 sau M4A. Află de ce e mută, decupează porțiunea potrivită și salvează sunetul. Pași simpli.
+- [Cum transformi un curs video în audio pe iPhone](https://extractaudioapp.com/ro/guides/lecture-video-to-audio-iphone/): Transformă cursuri înregistrate, webinarii și prezentări în MP3 pe iPhone și învață oriunde. Fișiere mici, ascultare offline, partajare ușoară. Ghid pas cu pas.
+- [Cum faci un ton de apel dintr-un video pe iPhone](https://extractaudioapp.com/ro/guides/video-to-ringtone-iphone/): Fă din orice video un ton de apel: decupează sunetul la 30 s, salvează-l în Fișiere și atinge Partajează → „Folosește ca ton de apel”. iOS 26, GarageBand.
+
+## How-to guides (ไทย)
+- [ไทย guides hub](https://extractaudioapp.com/th/guides/)
+- [วิธีแยกเสียงจากวิดีโอบน iPhone](https://extractaudioapp.com/th/guides/extract-audio-from-video-iphone/): แยกเสียงจากวิดีโอบน iPhone ใน 4 แตะ: เลือกวิดีโอ ตัดช่วง แตะ “ดึงเสียง” แล้วบันทึกเป็น MP3 หรือ M4A ฟรี ไม่ต้องอัปโหลด พร้อมภาพหน้าจอทุกขั้นตอน
+- [วิธีแปลงวิดีโอเป็น MP3 บน iPhone](https://extractaudioapp.com/th/guides/convert-video-to-mp3-iphone/): แปลงวิดีโอบน iPhone เป็น MP3 ได้ในไม่กี่วินาทีด้วยตัวแปลงฟรี ใช้จากรูปภาพได้ทันที ไม่ต้องอัปโหลด และตัดช่วงก่อนส่งออกได้ ดูขั้นตอนทั้งหมดที่นี่
+- [วิธีแปลง MP4 เป็น MP3 บน iPhone](https://extractaudioapp.com/th/guides/mp4-to-mp3-iphone/): แปลง MP4 เป็น MP3 บน iPhone ฟรี: เปิดไฟล์ในแอปไฟล์หรือรูปภาพ แตะแชร์แล้วเลือกแอป ใช้งานออฟไลน์ ตัดช่วงได้ เสร็จใน 4 ขั้นตอน
+- [วิธีแปลง MOV เป็น MP3 บน iPhone](https://extractaudioapp.com/th/guides/mov-to-mp3-iphone/): วิดีโอที่ถ่ายด้วยกล้อง iPhone เป็นไฟล์ MOV แปลงเป็น MP3 ได้บนโทรศัพท์โดยตรง: เลือกคลิป ตัดช่วง แล้วแตะ “ดึงเสียง” ฟรีและใช้งานออฟไลน์
+- [วิธีแปลงวิดีโอเป็น M4A บน iPhone](https://extractaudioapp.com/th/guides/video-to-m4a-iphone/): บันทึกเสียงจากวิดีโอเป็น M4A สำหรับริงโทน GarageBand และแอปของ Apple ฟรี ประมวลผลบนเครื่อง ตัดช่วงได้ แปลง MP4 หรือ MOV เป็น M4A ใน 4 แตะ
+- [วิธีแยกเสียงจากวิดีโอบน iPhone โดยไม่ใช้แอป](https://extractaudioapp.com/th/guides/extract-audio-without-app-iphone/): แยกเสียงจากวิดีโอบน iPhone ได้โดยไม่ต้องติดตั้งอะไรเพิ่ม ด้วยคำสั่งลัดและ “เข้ารหัสสื่อ” พร้อมวิธีตั้งค่า ข้อจำกัด (ได้เฉพาะ M4A) และวิธีที่เร็วกว่า
+- [แยกเสียงจากวิดีโอออนไลน์ (ฟรี) หรือใช้แอป iPhone](https://extractaudioapp.com/th/guides/extract-audio-online-vs-app/): แยกเสียงจากวิดีโอด้วยเว็บออนไลน์หรือแอปดี? เปรียบเทียบความเป็นส่วนตัว ความเร็ว ข้อจำกัด และการตัดช่วงบน iPhone พร้อมเหตุผลว่าทำไมแอปเหมาะกับมือถือ
+- [วิธีแยกเสียงเพลงจากวิดีโอบน iPhone](https://extractaudioapp.com/th/guides/save-music-from-video-iphone/): บันทึกเพลงหรือดนตรีประกอบจากวิดีโอบน iPhone เป็น MP3 หรือ M4A ตัดเฉพาะท่อนเพลง ฟังแบบออฟไลน์ และแชร์ได้ทุกที่ คู่มือสั้นพร้อมภาพหน้าจอ
+- [วิธีแยกเสียงเฉพาะบางช่วงของวิดีโอบน iPhone](https://extractaudioapp.com/th/guides/trim-audio-from-video-iphone/): ต้องการเสียงแค่ 10 วินาที? ตัดวิดีโอบน iPhone แล้วแยกเฉพาะช่วงนั้นเป็น MP3 หรือ M4A ลากตัวกำหนด ฟังตรวจสอบ แล้วส่งออก ใช้ฟรี
+- [วิธีดึงเสียงจากการบันทึกหน้าจอบน iPhone](https://extractaudioapp.com/th/guides/screen-recording-to-audio-iphone/): แปลงการบันทึกหน้าจอ iPhone เป็นไฟล์ MP3 หรือ M4A รู้สาเหตุที่ไฟล์ไม่มีเสียง ตัดเฉพาะช่วงที่ต้องการ และบันทึกเสียงเก็บไว้ ทำตามได้ง่ายๆ
+- [วิธีแปลงวิดีโอบรรยายเป็นเสียงบน iPhone](https://extractaudioapp.com/th/guides/lecture-video-to-audio-iphone/): แปลงวิดีโอบรรยาย เว็บบินาร์ และคลาสเรียนเป็น MP3 บน iPhone แล้วเรียนได้ทุกที่ ไฟล์เล็ก ฟังออฟไลน์ แชร์ง่าย พร้อมขั้นตอนทีละข้อ
+- [วิธีทำริงโทนจากวิดีโอบน iPhone](https://extractaudioapp.com/th/guides/video-to-ringtone-iphone/): เปลี่ยนวิดีโอเป็นริงโทน iPhone: ตัดเสียงไม่เกิน 30 วินาที บันทึกไปยังไฟล์ แล้วแตะแชร์ → “ใช้เป็นเสียงเรียกเข้า” มีวิธีสำหรับ iOS 26 และ GarageBand
+
+## How-to guides (Türkçe)
+- [Türkçe guides hub](https://extractaudioapp.com/tr/guides/)
+- [iPhone’da videodan ses nasıl çıkarılır?](https://extractaudioapp.com/tr/guides/extract-audio-from-video-iphone/): iPhone’da her videodan sesi 4 dokunuşta çıkar: videoyu seç, kırp, “Sesi Çıkar”a dokun ve MP3 veya M4A olarak kaydet. Ücretsiz, yükleme yok, ekran görüntülü.
+- [iPhone’da video MP3’e nasıl çevrilir?](https://extractaudioapp.com/tr/guides/convert-video-to-mp3-iphone/): iPhone’daki her videoyu ücretsiz dönüştürücüyle saniyeler içinde MP3’e çevir. Doğrudan Fotoğraflar’dan, yükleme olmadan, kırpma desteğiyle. Adımlar burada.
+- [iPhone’da MP4 MP3’e nasıl dönüştürülür?](https://extractaudioapp.com/tr/guides/mp4-to-mp3-iphone/): iPhone’da MP4’ü ücretsiz MP3’e dönüştür: dosyayı Dosyalar’da veya Fotoğraflar’da aç, Paylaş’a dokun ve uygulamayı seç. Çevrimdışı, kırpmalı, 4 adımda.
+- [iPhone’da MOV MP3’e nasıl çevrilir?](https://extractaudioapp.com/tr/guides/mov-to-mp3-iphone/): iPhone’la çekilen videolar MOV dosyasıdır. MOV’u doğrudan telefonda MP3’e çevir: klibi seç, kırp ve “Sesi Çıkar”a dokun. Ücretsiz ve çevrimdışı.
+- [iPhone’da video M4A’ya nasıl çevrilir?](https://extractaudioapp.com/tr/guides/video-to-m4a-iphone/): Videolarının sesini zil sesleri, GarageBand ve Apple uygulamaları için M4A olarak kaydet. Ücretsiz, cihazda, kırpmalı. MP4 veya MOV’dan M4A’ya 4 dokunuşta.
+- [iPhone’da uygulamasız videodan ses nasıl çıkarılır?](https://extractaudioapp.com/tr/guides/extract-audio-without-app-iphone/): iPhone’da hiçbir şey yüklemeden, Kestirmeler ve “Ortamı Kodla” ile videodan ses çıkarabilirsin. Kurulum, sınırlar (yalnızca M4A) ve daha hızlı bir yol.
+- [Videodan ses çıkarma: online (ücretsiz) mi, iPhone uygulaması mı?](https://extractaudioapp.com/tr/guides/extract-audio-online-vs-app/): Videodan sesi online mı yoksa uygulamayla mı çıkarmalı? iPhone’da gizlilik, hız, sınırlar ve kırpmayı karşılaştırıyoruz — ve telefonda kim kazanıyor.
+- [iPhone’da videodan müzik nasıl çıkarılır?](https://extractaudioapp.com/tr/guides/save-music-from-video-iphone/): Bir videodaki şarkıyı veya fon müziğini iPhone’da MP3 ya da M4A olarak kaydet. Tam şarkıyı kırp, çevrimdışı dinle ve her yerde paylaş. Kısa rehber.
+- [iPhone’da videonun sadece bir kısmının sesi nasıl çıkarılır?](https://extractaudioapp.com/tr/guides/trim-audio-from-video-iphone/): Sadece 10 saniyelik ses mi lazım? iPhone’da videoyu kırp ve yalnızca o kısmı MP3 veya M4A olarak çıkar. İşaretleri sürükle, dinle, dışa aktar. Ücretsiz.
+- [iPhone’da ekran kaydının sesi nasıl alınır?](https://extractaudioapp.com/tr/guides/screen-recording-to-audio-iphone/): iPhone ekran kaydını MP3 veya M4A ses dosyasına çevir. Kaydın neden sessiz olduğunu öğren, doğru kısmı kırp ve sesi kaydet. Kolay adımlarla anlatıyoruz.
+- [iPhone’da ders videosu sese nasıl çevrilir?](https://extractaudioapp.com/tr/guides/lecture-video-to-audio-iphone/): Kaydedilmiş dersleri, webinarları ve sunumları iPhone’da MP3’e çevir, her yerde çalış. Küçük dosyalar, çevrimdışı dinleme, kolay paylaşım. Adım adım rehber.
+- [iPhone’da videodan zil sesi nasıl yapılır?](https://extractaudioapp.com/tr/guides/video-to-ringtone-iphone/): Her videoyu iPhone zil sesine çevir: sesi 30 sn’ye kırp, Dosyalar’a kaydet ve Paylaş → “Zil Sesi Olarak Kullan”a dokun. iOS 26 ve GarageBand yöntemi.
+
+## How-to guides (Українська)
+- [Українська guides hub](https://extractaudioapp.com/uk/guides/)
+- [Як витягнути звук з відео на айфоні](https://extractaudioapp.com/uk/guides/extract-audio-from-video-iphone/): Витягніть звук з будь-якого відео на iPhone за 4 дотики: виберіть ролик, обріжте, торкніться «Витягти аудіо», збережіть у MP3 або M4A. Безкоштовно, без хмари.
+- [Як перетворити відео в MP3 на айфоні](https://extractaudioapp.com/uk/guides/convert-video-to-mp3-iphone/): Конвертуйте будь-яке відео з iPhone в MP3 за секунди. Працює з «Фото», файли лишаються на пристрої, можна обрізати перед експортом. Покрокова інструкція.
+- [Як конвертувати MP4 в MP3 на айфоні](https://extractaudioapp.com/uk/guides/mp4-to-mp3-iphone/): Конвертуйте MP4 в MP3 на iPhone безкоштовно: відкрийте файл у «Файлах» або «Фото», торкніться «Поділитися» → «Витягти аудіо». Офлайн, з обрізкою. 4 кроки.
+- [Як конвертувати MOV в MP3 на айфоні](https://extractaudioapp.com/uk/guides/mov-to-mp3-iphone/): Відео з камери iPhone — це MOV. Конвертуйте MOV в MP3 просто на телефоні: виберіть ролик, обріжте, торкніться «Витягти аудіо». Безкоштовно й офлайн.
+- [Як зберегти звук з відео в M4A на айфоні](https://extractaudioapp.com/uk/guides/video-to-m4a-iphone/): Збережіть звук з відео в M4A на iPhone для рингтонів, GarageBand і додатків Apple. Безкоштовно, на пристрої, з обрізкою. MP4 або MOV в M4A за 4 дотики.
+- [Як витягнути звук з відео на айфоні без додатків](https://extractaudioapp.com/uk/guides/extract-audio-without-app-iphone/): Звук з відео на iPhone можна отримати без додатків — через «Команди» й дію «Кодувати медіа». Повне налаштування, обмеження й швидший спосіб.
+- [Витягнути звук з відео онлайн чи в додатку: що вибрати на iPhone](https://extractaudioapp.com/uk/guides/extract-audio-online-vs-app/): Витягувати звук з відео онлайн чи додатком? Порівнюємо приватність, швидкість, ліміти й обрізку на iPhone — і що вибрати, якщо відео на телефоні.
+- [Як витягнути музику з відео на айфоні](https://extractaudioapp.com/uk/guides/save-music-from-video-iphone/): Збережіть пісню чи фонову музику з відео на iPhone у MP3 або M4A. Обріжте точно по треку, слухайте офлайн, діліться. Коротка інструкція зі знімками екрана.
+- [Як витягнути лише частину звуку з відео на айфоні](https://extractaudioapp.com/uk/guides/trim-audio-from-video-iphone/): Потрібно лише 10 секунд звуку? Обріжте відео на iPhone і збережіть тільки цей фрагмент у MP3 або M4A. Маркери, попереднє прослуховування, експорт — безкоштовно.
+- [Як зберегти звук із запису екрана на айфоні](https://extractaudioapp.com/uk/guides/screen-recording-to-audio-iphone/): Перетворіть запис екрана iPhone на аудіофайл MP3 або M4A. Розбираємося, чому запис без звуку, як вирізати потрібну частину й зберегти звук. Прості кроки.
+- [Як з відео лекції зробити аудіо на айфоні](https://extractaudioapp.com/uk/guides/lecture-video-to-audio-iphone/): Перетворіть записані лекції, вебінари й виступи на MP3 на iPhone і навчайтеся в дорозі. Маленькі файли, прослуховування офлайн, зручно ділитися. Покроково.
+- [Як зробити рингтон з відео на айфоні](https://extractaudioapp.com/uk/guides/video-to-ringtone-iphone/): Будь-яке відео — у рингтон для iPhone: обріжте звук до 30 секунд, збережіть у «Файли» й торкніться «Поділитися» → «Використати як рингтон». iOS 26 і GarageBand.
+
+## How-to guides (Tiếng Việt)
+- [Tiếng Việt guides hub](https://extractaudioapp.com/vi/guides/)
+- [Cách tách âm thanh từ video trên iPhone](https://extractaudioapp.com/vi/guides/extract-audio-from-video-iphone/): Tách âm thanh từ mọi video trên iPhone với 4 lần chạm: chọn video, cắt, chạm “Tách âm thanh”, lưu thành MP3 hoặc M4A. Miễn phí, không cần đám mây.
+- [Cách chuyển video sang MP3 trên iPhone](https://extractaudioapp.com/vi/guides/convert-video-to-mp3-iphone/): Chuyển mọi video trên iPhone sang MP3 trong vài giây. Dùng ngay từ Ảnh, tệp ở lại trên máy, có thể cắt trước khi xuất. Hướng dẫn từng bước kèm ảnh màn hình.
+- [Cách chuyển MP4 sang MP3 trên iPhone](https://extractaudioapp.com/vi/guides/mp4-to-mp3-iphone/): Chuyển MP4 sang MP3 trên iPhone miễn phí: mở tệp trong Tệp hoặc Ảnh, chạm Chia sẻ → “Tách âm thanh”. Ngoại tuyến, có cắt đoạn. Chỉ 4 bước đơn giản.
+- [Cách chuyển MOV sang MP3 trên iPhone](https://extractaudioapp.com/vi/guides/mov-to-mp3-iphone/): Video quay bằng camera iPhone là tệp MOV. Chuyển MOV sang MP3 ngay trên điện thoại: chọn video, cắt, chạm “Tách âm thanh”. Miễn phí và hoạt động ngoại tuyến.
+- [Cách lưu âm thanh từ video thành M4A trên iPhone](https://extractaudioapp.com/vi/guides/video-to-m4a-iphone/): Lưu âm thanh từ video thành M4A trên iPhone cho nhạc chuông, GarageBand và ứng dụng Apple. Miễn phí, trên máy, có cắt đoạn. MP4 hoặc MOV sang M4A trong 4 chạm.
+- [Cách tách âm thanh từ video trên iPhone không cần ứng dụng](https://extractaudioapp.com/vi/guides/extract-audio-without-app-iphone/): Có thể lấy âm thanh từ video trên iPhone không cần ứng dụng — bằng Phím tắt và tác vụ “Mã hóa phương tiện”. Cách thiết lập đầy đủ, giới hạn và cách nhanh hơn.
+- [Tách âm thanh từ video online hay bằng ứng dụng: chọn gì trên iPhone](https://extractaudioapp.com/vi/guides/extract-audio-online-vs-app/): Tách âm thanh từ video online hay bằng ứng dụng? So sánh quyền riêng tư, tốc độ, giới hạn và khả năng cắt trên iPhone — và nên chọn gì khi video ở trên máy.
+- [Cách tách nhạc từ video trên iPhone](https://extractaudioapp.com/vi/guides/save-music-from-video-iphone/): Lưu bài hát hoặc nhạc nền từ video trên iPhone thành MP3 hoặc M4A. Cắt đúng theo bài, nghe ngoại tuyến, chia sẻ dễ dàng. Hướng dẫn ngắn kèm ảnh màn hình.
+- [Cách chỉ tách một phần âm thanh từ video trên iPhone](https://extractaudioapp.com/vi/guides/trim-audio-from-video-iphone/): Chỉ cần 10 giây âm thanh? Cắt video trên iPhone và chỉ lưu đoạn đó thành MP3 hoặc M4A. Điểm đánh dấu, nghe thử, xuất tệp — tất cả đều miễn phí và ngay trên máy.
+- [Cách lấy âm thanh từ bản ghi màn hình trên iPhone](https://extractaudioapp.com/vi/guides/screen-recording-to-audio-iphone/): Biến bản ghi màn hình iPhone thành tệp MP3 hoặc M4A. Tìm hiểu vì sao bản ghi không có tiếng, cách cắt đúng phần cần và lưu âm thanh. Các bước đơn giản.
+- [Cách chuyển video bài giảng sang âm thanh trên iPhone](https://extractaudioapp.com/vi/guides/lecture-video-to-audio-iphone/): Biến bài giảng, webinar và bài nói đã ghi thành MP3 trên iPhone để học khi di chuyển. Tệp nhẹ, nghe ngoại tuyến, dễ chia sẻ. Hướng dẫn từng bước.
+- [Cách làm nhạc chuông từ video trên iPhone](https://extractaudioapp.com/vi/guides/video-to-ringtone-iphone/): Biến mọi video thành nhạc chuông iPhone: cắt âm thanh còn 30 giây, lưu vào Tệp rồi chạm Chia sẻ → “Dùng làm nhạc chuông”. Cách cho iOS 26 và GarageBand.
+
+## How-to guides (Čeština)
+- [Čeština guides hub](https://extractaudioapp.com/cs/guides/)
+- [Jak extrahovat zvuk z videa na iPhonu](https://extractaudioapp.com/cs/guides/extract-audio-from-video-iphone/): Vyjměte zvuk z jakéhokoli videa na iPhonu čtyřmi klepnutími: vyberte video, ořízněte, klepněte na „Extrahovat zvuk“, uložte jako MP3 či M4A. Zdarma, bez cloudu.
+- [Jak převést video na MP3 na iPhonu](https://extractaudioapp.com/cs/guides/convert-video-to-mp3-iphone/): Převeďte jakékoli video z iPhonu na MP3 během pár sekund. Funguje z Fotek, soubory zůstávají v zařízení a před exportem můžete ořezávat. Návod krok za krokem.
+- [Jak převést MP4 na MP3 na iPhonu](https://extractaudioapp.com/cs/guides/mp4-to-mp3-iphone/): Převeďte MP4 na MP3 na iPhonu zdarma: otevřete soubor v Souborech nebo Fotkách a klepněte na Sdílet → „Extrahovat zvuk“. Offline, s ořezem. Jen 4 kroky.
+- [Jak převést MOV na MP3 na iPhonu](https://extractaudioapp.com/cs/guides/mov-to-mp3-iphone/): Videa z fotoaparátu iPhonu jsou ve formátu MOV. Převeďte MOV na MP3 přímo v telefonu: vyberte video, ořízněte a klepněte na „Extrahovat zvuk“. Zdarma a offline.
+- [Jak uložit zvuk z videa jako M4A na iPhonu](https://extractaudioapp.com/cs/guides/video-to-m4a-iphone/): Uložte zvuk z videa jako M4A na iPhonu pro vyzvánění, GarageBand a aplikace Applu. Zdarma, v zařízení, s ořezem. MP4 nebo MOV na M4A čtyřmi klepnutími.
+- [Jak vyjmout zvuk z videa na iPhonu bez aplikace](https://extractaudioapp.com/cs/guides/extract-audio-without-app-iphone/): Zvuk z videa na iPhonu získáte i bez aplikace – přes Zkratky a akci „Kódovat média“. Kompletní nastavení, omezení tohoto postupu a rychlejší alternativa.
+- [Extrahovat zvuk z videa online, nebo v aplikaci: co zvolit na iPhonu](https://extractaudioapp.com/cs/guides/extract-audio-online-vs-app/): Extrahovat zvuk z videa online, nebo aplikací? Srovnáváme soukromí, rychlost, limity a ořez na iPhonu – a co zvolit, když máte video v telefonu.
+- [Jak vyjmout hudbu z videa na iPhonu](https://extractaudioapp.com/cs/guides/save-music-from-video-iphone/): Uložte píseň nebo hudbu na pozadí z videa na iPhonu jako MP3 nebo M4A. Ořízněte přesně podle skladby, poslouchejte offline, sdílejte. Krátký návod se snímky.
+- [Jak extrahovat jen část zvuku z videa na iPhonu](https://extractaudioapp.com/cs/guides/trim-audio-from-video-iphone/): Potřebujete jen 10 sekund zvuku? Ořízněte video na iPhonu a uložte jen tento úsek jako MP3 nebo M4A. Značky, předposlech a export – vše zdarma přímo v telefonu.
+- [Jak uložit zvuk ze záznamu obrazovky na iPhonu](https://extractaudioapp.com/cs/guides/screen-recording-to-audio-iphone/): Proměňte záznam obrazovky iPhonu ve zvukový soubor MP3 nebo M4A. Proč je záznam bez zvuku, jak vystřihnout potřebnou část a uložit zvuk. Jednoduché kroky.
+- [Jak převést videopřednášku na zvuk na iPhonu](https://extractaudioapp.com/cs/guides/lecture-video-to-audio-iphone/): Převeďte nahrané přednášky, webináře a projevy na MP3 na iPhonu a učte se na cestách. Malé soubory, poslech offline, snadné sdílení. Návod krok za krokem.
+- [Jak udělat vyzvánění z videa na iPhonu](https://extractaudioapp.com/cs/guides/video-to-ringtone-iphone/): Z jakéhokoli videa vyzvánění pro iPhone: ořízněte zvuk na 30 sekund, uložte do Souborů a klepněte na Sdílet → „Použít jako vyzvánění“. iOS 26 i GarageBand.
+
+## How-to guides (简体中文)
+- [简体中文 guides hub](https://extractaudioapp.com/zh/guides/)
+- [iPhone怎么从视频中提取音频](https://extractaudioapp.com/zh/guides/extract-audio-from-video-iphone/): 在iPhone上轻点四下就能从任意视频提取音频：选择视频、裁剪、轻点“提取音频”，存储为MP3或M4A。免费使用，全程在设备本地处理，无需上传云端，也无需注册账号。
+- [苹果手机怎么把视频转成MP3](https://extractaudioapp.com/zh/guides/convert-video-to-mp3-iphone/): 几秒内把iPhone上的任意视频转成MP3。可直接从“照片”使用，文件留在设备上，导出前还能裁剪需要的片段。适合保存音乐、网课和语音。附截图的分步教程。
+- [如何在iPhone上把MP4转成MP3](https://extractaudioapp.com/zh/guides/mp4-to-mp3-iphone/): 在iPhone上免费把MP4转成MP3：在“文件”或“照片”中打开视频，轻点共享 →“提取音频”。离线可用，支持先裁剪再导出，只需四步。不用电脑，也不用注册账号。
+- [如何在iPhone上把MOV转成MP3](https://extractaudioapp.com/zh/guides/mov-to-mp3-iphone/): iPhone相机拍的视频都是MOV格式。直接在手机上把MOV转成MP3：选择视频、裁剪、轻点“提取音频”。免费且离线可用，不需要电脑，视频也不会上传到任何服务器。
+- [如何在iPhone上把视频的声音存储为M4A](https://extractaudioapp.com/zh/guides/video-to-m4a-iphone/): 在iPhone上把视频的声音存储为M4A，用于铃声、库乐队和Apple应用。免费、本地处理、支持裁剪，轻点四下把MP4或MOV转成M4A，文件直接保存在iPhone上。
+- [不用App，怎么在iPhone上提取视频音频](https://extractaudioapp.com/zh/guides/extract-audio-without-app-iphone/): 不装App也能在iPhone上提取视频的声音——使用“快捷指令”的“编码媒体”操作。完整设置步骤、这种方法的限制（只能M4A、无法裁剪），以及更快的替代方案。
+- [视频提取音频：在线工具还是应用，iPhone上怎么选](https://extractaudioapp.com/zh/guides/extract-audio-online-vs-app/): 在线提取视频音频还是用应用？从隐私、速度、文件大小限制和裁剪功能对比——以及视频就在手机上时该怎么选。看完再决定用哪种方法提取声音。
+- [iPhone怎么提取视频中的音乐](https://extractaudioapp.com/zh/guides/save-music-from-video-iphone/): 在iPhone上把视频里的歌曲或背景音乐存储为MP3或M4A。按歌曲精确裁剪，离线收听，随时分享。适合婚礼、演出和翻唱视频。附截图的简短教程。
+- [iPhone怎么只提取视频中的一段声音](https://extractaudioapp.com/zh/guides/trim-audio-from-video-iphone/): 只需要10秒声音？在iPhone上裁剪视频，只把这一段存储为MP3或M4A。拖动标记、试听、导出——免费，直接在手机上完成，原视频不会被改动。
+- [iPhone怎么保存屏幕录制里的声音](https://extractaudioapp.com/zh/guides/screen-recording-to-audio-iphone/): 把iPhone屏幕录制转成MP3或M4A音频文件。了解录屏为什么没有声音、如何截取需要的部分并保存声音。步骤简单，几秒完成，无需上传。
+- [iPhone怎么把讲座视频转成音频](https://extractaudioapp.com/zh/guides/lecture-video-to-audio-iphone/): 在iPhone上把录好的网课、讲座、线上会议转成MP3，通勤路上也能学习。文件小、离线收听、锁屏也能听、方便分享。附截图的分步教程。
+- [苹果手机怎么用视频做铃声](https://extractaudioapp.com/zh/guides/video-to-ringtone-iphone/): 把任意视频做成iPhone铃声：把声音裁剪到30秒以内，存储到“文件”，再轻点共享 →“用作铃声”。iOS 26和库乐队两种方法。
+
+## How-to guides (Dansk)
+- [Dansk guides hub](https://extractaudioapp.com/da/guides/)
+- [Sådan udtrækker du lyd fra video på iPhone](https://extractaudioapp.com/da/guides/extract-audio-from-video-iphone/): Udtræk lyden fra enhver video på iPhone med fire tryk: vælg videoen, beskær, tryk på »Udtræk lyd«, og gem som MP3 eller M4A. Gratis og uden skyen.
+- [Sådan konverterer du video til MP3 på iPhone](https://extractaudioapp.com/da/guides/convert-video-to-mp3-iphone/): Konverter enhver video fra iPhone til MP3 på få sekunder. Virker fra Fotos, filerne bliver på enheden, og du kan beskære før eksport. Trin-for-trin-guide.
+- [Sådan konverterer du MP4 til MP3 på iPhone](https://extractaudioapp.com/da/guides/mp4-to-mp3-iphone/): Konverter MP4 til MP3 på iPhone gratis: åbn filen i Filer eller Fotos, og tryk på Del → »Udtræk lyd«. Offline, med beskæring. Kun fire enkle trin.
+- [Sådan konverterer du MOV til MP3 på iPhone](https://extractaudioapp.com/da/guides/mov-to-mp3-iphone/): Videoer fra iPhone-kameraet er MOV-filer. Konverter MOV til MP3 direkte på telefonen: vælg videoen, beskær, og tryk på »Udtræk lyd«. Gratis og offline.
+- [Sådan gemmer du lyden fra en video som M4A på iPhone](https://extractaudioapp.com/da/guides/video-to-m4a-iphone/): Gem lyden fra en video som M4A på iPhone til ringetoner, GarageBand og Apples apps. Gratis, på enheden, med beskæring. MP4 eller MOV til M4A med fire tryk.
+- [Sådan udtrækker du lyd fra video på iPhone uden en app](https://extractaudioapp.com/da/guides/extract-audio-without-app-iphone/): Lyd fra video på iPhone kan fås uden app – via Genveje og handlingen »Indkod medie«. Komplet opsætning, metodens begrænsninger og et hurtigere alternativ.
+- [Udtræk lyd fra video online eller med en app: hvad skal du vælge på iPhone](https://extractaudioapp.com/da/guides/extract-audio-online-vs-app/): Udtræk lyd fra video online eller med en app? Vi sammenligner privatliv, hastighed, grænser og beskæring på iPhone – og hvad du vælger, når videoen er på telefonen.
+- [Sådan udtrækker du musik fra en video på iPhone](https://extractaudioapp.com/da/guides/save-music-from-video-iphone/): Gem en sang eller baggrundsmusik fra en video på iPhone som MP3 eller M4A. Beskær præcist efter nummeret, lyt offline, del. Kort guide med skærmbilleder.
+- [Sådan udtrækker du kun en del af lyden fra en video på iPhone](https://extractaudioapp.com/da/guides/trim-audio-from-video-iphone/): Skal du kun bruge 10 sekunders lyd? Beskær videoen på iPhone, og gem kun det stykke som MP3 eller M4A. Markører, forhåndslytning og eksport – gratis.
+- [Sådan gemmer du lyden fra en skærmoptagelse på iPhone](https://extractaudioapp.com/da/guides/screen-recording-to-audio-iphone/): Gør en skærmoptagelse fra iPhone til en MP3- eller M4A-lydfil. Hvorfor optagelsen er uden lyd, hvordan du klipper den rigtige del ud og gemmer lyden.
+- [Sådan gør du en videoforelæsning til lyd på iPhone](https://extractaudioapp.com/da/guides/lecture-video-to-audio-iphone/): Gør optagede forelæsninger, webinarer og oplæg til MP3 på iPhone, og lær på farten. Små filer, offline lytning, nem deling. Trin-for-trin-guide.
+- [Sådan laver du en ringetone fra en video på iPhone](https://extractaudioapp.com/da/guides/video-to-ringtone-iphone/): Gør enhver video til en ringetone til iPhone: beskær lyden til 30 sekunder, gem i Filer, og tryk på Del → »Brug som ringetone«. iOS 26 og GarageBand.
+
+## How-to guides (Ελληνικά)
+- [Ελληνικά guides hub](https://extractaudioapp.com/el/guides/)
+- [Πώς να κάνετε εξαγωγή ήχου από βίντεο στο iPhone](https://extractaudioapp.com/el/guides/extract-audio-from-video-iphone/): Εξαγωγή ήχου από οποιοδήποτε βίντεο στο iPhone με τέσσερα αγγίγματα: επιλογή, περικοπή, «Εξαγωγή ήχου», αποθήκευση ως MP3 ή M4A. Δωρεάν, χωρίς cloud.
+- [Πώς να μετατρέψετε βίντεο σε MP3 στο iPhone](https://extractaudioapp.com/el/guides/convert-video-to-mp3-iphone/): Μετατρέψτε οποιοδήποτε βίντεο του iPhone σε MP3 σε δευτερόλεπτα. Λειτουργεί από τις Φωτογραφίες, τα αρχεία μένουν στη συσκευή και γίνεται περικοπή πριν την εξαγωγή.
+- [Πώς να μετατρέψετε MP4 σε MP3 στο iPhone](https://extractaudioapp.com/el/guides/mp4-to-mp3-iphone/): Μετατρέψτε MP4 σε MP3 στο iPhone δωρεάν: ανοίξτε το αρχείο στα Αρχεία ή τις Φωτογραφίες και αγγίξτε Κοινή χρήση → «Εξαγωγή ήχου». Εκτός σύνδεσης, με περικοπή.
+- [Πώς να μετατρέψετε MOV σε MP3 στο iPhone](https://extractaudioapp.com/el/guides/mov-to-mp3-iphone/): Τα βίντεο της κάμερας του iPhone είναι αρχεία MOV. Μετατρέψτε MOV σε MP3 στο τηλέφωνο: επιλέξτε βίντεο, περικόψτε, αγγίξτε «Εξαγωγή ήχου». Δωρεάν, εκτός σύνδεσης.
+- [Πώς να αποθηκεύσετε τον ήχο βίντεο ως M4A στο iPhone](https://extractaudioapp.com/el/guides/video-to-m4a-iphone/): Αποθηκεύστε τον ήχο ενός βίντεο ως M4A στο iPhone για ήχους κλήσης, GarageBand και εφαρμογές Apple. Δωρεάν, στη συσκευή, με περικοπή, σε τέσσερα αγγίγματα.
+- [Πώς να κάνετε εξαγωγή ήχου από βίντεο στο iPhone χωρίς εφαρμογή](https://extractaudioapp.com/el/guides/extract-audio-without-app-iphone/): Ο ήχος ενός βίντεο στο iPhone εξάγεται και χωρίς εφαρμογή – με τις Συντομεύσεις και την ενέργεια «Κωδικοποίηση πολυμέσων». Πλήρης ρύθμιση, όρια και ταχύτερη λύση.
+- [Εξαγωγή ήχου από βίντεο online ή με εφαρμογή: τι να επιλέξετε στο iPhone](https://extractaudioapp.com/el/guides/extract-audio-online-vs-app/): Εξαγωγή ήχου από βίντεο online ή με εφαρμογή; Συγκρίνουμε απόρρητο, ταχύτητα, όρια και περικοπή στο iPhone – και τι να διαλέξετε όταν το βίντεο είναι στο κινητό.
+- [Πώς να κάνετε εξαγωγή μουσικής από βίντεο στο iPhone](https://extractaudioapp.com/el/guides/save-music-from-video-iphone/): Αποθηκεύστε ένα τραγούδι ή τη μουσική υπόκρουση από βίντεο στο iPhone ως MP3 ή M4A. Περικοπή ακριβώς στο κομμάτι, ακρόαση εκτός σύνδεσης, κοινή χρήση.
+- [Πώς να κάνετε εξαγωγή μόνο ενός μέρους του ήχου στο iPhone](https://extractaudioapp.com/el/guides/trim-audio-from-video-iphone/): Χρειάζεστε μόνο 10 δευτερόλεπτα ήχου; Περικόψτε το βίντεο στο iPhone και αποθηκεύστε μόνο αυτό το κομμάτι ως MP3 ή M4A. Δείκτες, προακρόαση, εξαγωγή – δωρεάν.
+- [Πώς να κρατήσετε τον ήχο από εγγραφή οθόνης στο iPhone](https://extractaudioapp.com/el/guides/screen-recording-to-audio-iphone/): Μετατρέψτε μια εγγραφή οθόνης του iPhone σε αρχείο MP3 ή M4A. Γιατί η εγγραφή δεν έχει ήχο, πώς κόβετε το σωστό κομμάτι και αποθηκεύετε τον ήχο. Απλά βήματα.
+- [Πώς να μετατρέψετε μια βιντεοδιάλεξη σε ήχο στο iPhone](https://extractaudioapp.com/el/guides/lecture-video-to-audio-iphone/): Μετατρέψτε καταγεγραμμένες διαλέξεις, webinars και ομιλίες σε MP3 στο iPhone και μελετήστε στον δρόμο. Μικρά αρχεία, ακρόαση εκτός σύνδεσης, εύκολη κοινή χρήση.
+- [Πώς να φτιάξετε ήχο κλήσης από βίντεο στο iPhone](https://extractaudioapp.com/el/guides/video-to-ringtone-iphone/): Κάντε οποιοδήποτε βίντεο ήχο κλήσης για iPhone: περικόψτε τον ήχο σε 30 δευτερόλεπτα, αποθηκεύστε στα Αρχεία και αγγίξτε Κοινή χρήση → «Χρήση ως ήχος κλήσης».
+
+## How-to guides (Suomi)
+- [Suomi guides hub](https://extractaudioapp.com/fi/guides/)
+- [Näin irrotat äänen videosta iPhonella](https://extractaudioapp.com/fi/guides/extract-audio-from-video-iphone/): Irrota ääni mistä tahansa videosta iPhonella neljällä napautuksella: valitse video, rajaa, napauta ”Irrota ääni” ja tallenna MP3:na tai M4A:na. Ilmainen.
+- [Näin muunnat videon MP3:ksi iPhonella](https://extractaudioapp.com/fi/guides/convert-video-to-mp3-iphone/): Muunna mikä tahansa iPhonen video MP3:ksi sekunneissa. Toimii Kuvista, tiedostot pysyvät laitteella ja voit rajata ennen vientiä. Vaiheittainen opas.
+- [Näin muunnat MP4:n MP3:ksi iPhonella](https://extractaudioapp.com/fi/guides/mp4-to-mp3-iphone/): Muunna MP4 MP3:ksi iPhonella ilmaiseksi: avaa tiedosto Tiedostoissa tai Kuvissa ja napauta Jaa → ”Irrota ääni”. Toimii ilman verkkoa, rajauksella.
+- [Näin muunnat MOV:n MP3:ksi iPhonella](https://extractaudioapp.com/fi/guides/mov-to-mp3-iphone/): iPhonen kameran videot ovat MOV-tiedostoja. Muunna MOV MP3:ksi suoraan puhelimessa: valitse video, rajaa ja napauta ”Irrota ääni”. Ilmainen ja offline.
+- [Näin tallennat videon äänen M4A-muodossa iPhonella](https://extractaudioapp.com/fi/guides/video-to-m4a-iphone/): Tallenna videon ääni M4A-muodossa iPhonella soittoääniin, GarageBandiin ja Applen sovelluksiin. Ilmainen, laitteella ja rajauksella – MP4 tai MOV M4A:ksi.
+- [Näin irrotat äänen videosta iPhonella ilman sovellusta](https://extractaudioapp.com/fi/guides/extract-audio-without-app-iphone/): Videon äänen saa iPhonella irti ilman sovellusta – Pikakomennoilla ja toiminnolla ”Koodaa media”. Asetus, rajoitukset ja nopeampi vaihtoehto.
+- [Irrota ääni videosta netissä vai sovelluksella: kumpi iPhonella](https://extractaudioapp.com/fi/guides/extract-audio-online-vs-app/): Irrotatko äänen videosta netissä vai sovelluksella? Vertailemme yksityisyyttä, nopeutta, rajoja ja rajausta iPhonella – ja mitä valita, kun video on puhelimessa.
+- [Näin irrotat musiikin videosta iPhonella](https://extractaudioapp.com/fi/guides/save-music-from-video-iphone/): Tallenna kappale tai taustamusiikki videosta iPhonella MP3- tai M4A-muodossa. Rajaa tarkasti kappaleen mukaan, kuuntele ilman verkkoa, jaa. Lyhyt opas.
+- [Näin irrotat vain osan videon äänestä iPhonella](https://extractaudioapp.com/fi/guides/trim-audio-from-video-iphone/): Tarvitsetko vain 10 sekuntia ääntä? Rajaa video iPhonella ja tallenna vain se kohta MP3- tai M4A-muodossa. Merkit, esikuuntelu ja vienti – ilmaiseksi.
+- [Näin tallennat äänen näyttötallenteesta iPhonella](https://extractaudioapp.com/fi/guides/screen-recording-to-audio-iphone/): Muuta iPhonen näyttötallenne MP3- tai M4A-äänitiedostoksi. Miksi tallenteessa ei ole ääntä, miten leikkaat oikean kohdan ja tallennat äänen.
+- [Näin muutat luentovideon ääneksi iPhonella](https://extractaudioapp.com/fi/guides/lecture-video-to-audio-iphone/): Muunna tallennetut luennot, webinaarit ja esitelmät MP3:ksi iPhonella ja opiskele liikkeellä. Pienet tiedostot, kuuntelu ilman verkkoa, helppo jakaminen.
+- [Näin teet soittoäänen videosta iPhonella](https://extractaudioapp.com/fi/guides/video-to-ringtone-iphone/): Tee mistä tahansa videosta iPhonen soittoääni: rajaa ääni 30 sekuntiin, tallenna Tiedostoihin ja napauta Jaa → ”Käytä soittoäänenä”. iOS 26 ja GarageBand.
+
+## How-to guides (Filipino)
+- [Filipino guides hub](https://extractaudioapp.com/fil/guides/)
+- [Paano kunin ang audio sa video sa iPhone](https://extractaudioapp.com/fil/guides/extract-audio-from-video-iphone/): Kunin ang audio sa kahit anong video sa iPhone sa apat na tap: pumili ng video, i-trim, i-tap ang “Extract Audio” at i-save bilang MP3 o M4A. Libre.
+- [Paano gawing MP3 ang video sa iPhone](https://extractaudioapp.com/fil/guides/convert-video-to-mp3-iphone/): Gawing MP3 ang kahit anong video sa iPhone sa ilang segundo. Gumagana mula sa Photos, nananatili sa device ang file, at puwedeng i-trim bago i-export.
+- [Paano i-convert ang MP4 to MP3 sa iPhone](https://extractaudioapp.com/fil/guides/mp4-to-mp3-iphone/): I-convert nang libre ang MP4 to MP3 sa iPhone: buksan ang file sa Files o Photos at i-tap ang Share → “Extract Audio”. Gumagana offline, may trim.
+- [Paano i-convert ang MOV to MP3 sa iPhone](https://extractaudioapp.com/fil/guides/mov-to-mp3-iphone/): MOV file ang mga video mula sa camera ng iPhone. I-convert ang MOV to MP3 sa phone mismo: pumili ng video, i-trim at i-tap ang “Extract Audio”. Libre.
+- [Paano i-save bilang M4A ang audio ng video sa iPhone](https://extractaudioapp.com/fil/guides/video-to-m4a-iphone/): I-save bilang M4A ang audio ng video sa iPhone para sa ringtone, GarageBand at mga app ng Apple. Libre, sa device, may trim. MP4 o MOV to M4A sa apat na tap.
+- [Paano kunin ang audio sa video sa iPhone nang walang app](https://extractaudioapp.com/fil/guides/extract-audio-without-app-iphone/): Makukuha ang audio ng video sa iPhone kahit walang app – gamit ang Shortcuts at action na “Encode Media”. Setup, limitasyon at mas mabilis na paraan.
+- [Kunin ang audio sa video online o gamit ang app: alin sa iPhone](https://extractaudioapp.com/fil/guides/extract-audio-online-vs-app/): Online o app ba ang mas mainam para kunin ang audio sa video? Paghahambing ng privacy, bilis, limitasyon at trim sa iPhone – at ano ang pipiliin.
+- [Paano kunin ang music sa video sa iPhone](https://extractaudioapp.com/fil/guides/save-music-from-video-iphone/): I-save ang kanta o background music mula sa video sa iPhone bilang MP3 o M4A. I-trim nang eksakto sa kanta, makinig offline, i-share. Maikling gabay.
+- [Paano kunin ang bahagi lang ng audio ng video sa iPhone](https://extractaudioapp.com/fil/guides/trim-audio-from-video-iphone/): 10 segundo lang ng audio ang kailangan? I-trim ang video sa iPhone at iyon lang ang i-save bilang MP3 o M4A. Mga marker, preview at export – libre.
+- [Paano i-save ang audio ng screen recording sa iPhone](https://extractaudioapp.com/fil/guides/screen-recording-to-audio-iphone/): Gawing MP3 o M4A ang screen recording ng iPhone. Alamin kung bakit walang tunog ang recording, paano putulin ang tamang bahagi at i-save ang audio.
+- [Paano gawing audio ang video lecture sa iPhone](https://extractaudioapp.com/fil/guides/lecture-video-to-audio-iphone/): Gawing MP3 ang na-record na lecture, webinar at talk sa iPhone at mag-aral habang bumibiyahe. Maliit na file, pakikinig offline, madaling i-share.
+- [Paano gumawa ng ringtone mula sa video sa iPhone](https://extractaudioapp.com/fil/guides/video-to-ringtone-iphone/): Gawing ringtone ng iPhone ang kahit anong video: i-trim ang audio sa 30 segundo, i-save sa Files at i-tap ang Share → “Use as Ringtone”. iOS 26 at GarageBand.
+
+## How-to guides (עברית)
+- [עברית guides hub](https://extractaudioapp.com/he/guides/)
+- [איך להוציא סאונד מסרטון באייפון](https://extractaudioapp.com/he/guides/extract-audio-from-video-iphone/): הוציאו סאונד מכל סרטון באייפון בארבע נגיעות: בחרו סרטון, חתכו, הקישו על “חילוץ אודיו” ושמרו כ‑MP3 או M4A. בחינם ובלי ענן.
+- [איך להמיר סרטון ל‑MP3 באייפון](https://extractaudioapp.com/he/guides/convert-video-to-mp3-iphone/): המירו כל סרטון מהאייפון ל‑MP3 תוך שניות. עובד מ״תמונות״, הקבצים נשארים במכשיר ואפשר לחתוך לפני הייצוא. מדריך צעד אחר צעד.
+- [איך להמיר MP4 ל‑MP3 באייפון](https://extractaudioapp.com/he/guides/mp4-to-mp3-iphone/): המירו MP4 ל‑MP3 באייפון בחינם: פתחו את הקובץ ב״קבצים״ או ב״תמונות״ והקישו על שיתוף ← “חילוץ אודיו”. בלי אינטרנט, עם חיתוך, בארבעה שלבים.
+- [איך להמיר MOV ל‑MP3 באייפון](https://extractaudioapp.com/he/guides/mov-to-mp3-iphone/): סרטוני מצלמת האייפון הם קובצי MOV. המירו MOV ל‑MP3 ישירות בטלפון: בחרו סרטון, חתכו והקישו על “חילוץ אודיו”. בחינם ובלי אינטרנט.
+- [איך לשמור את הסאונד של סרטון כ‑M4A באייפון](https://extractaudioapp.com/he/guides/video-to-m4a-iphone/): שמרו את הסאונד של סרטון כ‑M4A באייפון לרינגטונים, ל‑GarageBand ולאפליקציות של Apple. בחינם, במכשיר, עם חיתוך – בארבע נגיעות.
+- [איך להוציא סאונד מסרטון באייפון בלי אפליקציה](https://extractaudioapp.com/he/guides/extract-audio-without-app-iphone/): אפשר להוציא סאונד מסרטון באייפון גם בלי אפליקציה – עם ״קיצורים״ והפעולה “קידוד מדיה”. הגדרה מלאה, המגבלות ודרך מהירה יותר.
+- [חילוץ אודיו מסרטון אונליין או באפליקציה: מה לבחור באייפון](https://extractaudioapp.com/he/guides/extract-audio-online-vs-app/): לחלץ אודיו מסרטון אונליין או באפליקציה? השוואה של פרטיות, מהירות, מגבלות וחיתוך באייפון – ומה לבחור כשהסרטון נמצא בטלפון.
+- [איך להוציא שיר מסרטון באייפון](https://extractaudioapp.com/he/guides/save-music-from-video-iphone/): שמרו שיר או מוזיקת רקע מסרטון באייפון כ‑MP3 או M4A. חיתוך מדויק לפי השיר, האזנה בלי אינטרנט ושיתוף. מדריך קצר עם צילומי מסך.
+- [איך לחלץ רק חלק מהסאונד של סרטון באייפון](https://extractaudioapp.com/he/guides/trim-audio-from-video-iphone/): צריכים רק 10 שניות של סאונד? חתכו את הסרטון באייפון ושמרו רק את הקטע הזה כ‑MP3 או M4A. סמנים, האזנה מקדימה וייצוא – בחינם, ישירות בטלפון.
+- [איך לשמור את הסאונד מהקלטת מסך באייפון](https://extractaudioapp.com/he/guides/screen-recording-to-audio-iphone/): הפכו הקלטת מסך באייפון לקובץ MP3 או M4A. למה ההקלטה בלי קול, איך חותכים את הקטע הנכון ושומרים את הסאונד. שלבים פשוטים.
+- [איך להפוך הרצאה מצולמת לאודיו באייפון](https://extractaudioapp.com/he/guides/lecture-video-to-audio-iphone/): המירו הרצאות, וובינרים ונאומים מוקלטים ל‑MP3 באייפון ולמדו בדרכים. קבצים קטנים, האזנה בלי אינטרנט ושיתוף קל. צעד אחר צעד.
+- [איך להכין רינגטון מסרטון באייפון](https://extractaudioapp.com/he/guides/video-to-ringtone-iphone/): הפכו כל סרטון לרינגטון לאייפון: חתכו את הסאונד ל‑30 שניות, שמרו ב״קבצים״ והקישו על שיתוף ← “שימוש כרינגטון”. ב‑iOS 26 וגם עם GarageBand.
+
+## How-to guides (Hrvatski)
+- [Hrvatski guides hub](https://extractaudioapp.com/hr/guides/)
+- [Kako izdvojiti zvuk iz videa na iPhoneu](https://extractaudioapp.com/hr/guides/extract-audio-from-video-iphone/): Izdvojite zvuk iz bilo kojeg videa na iPhoneu s četiri dodira: odaberite video, skratite, dodirnite „Izdvoji zvuk” i spremite kao MP3 ili M4A. Besplatno.
+- [Kako pretvoriti video u MP3 na iPhoneu](https://extractaudioapp.com/hr/guides/convert-video-to-mp3-iphone/): Pretvorite bilo koji video s iPhonea u MP3 za nekoliko sekundi. Radi iz aplikacije Foto, datoteke ostaju na uređaju, a prije izvoza možete skratiti.
+- [Kako pretvoriti MP4 u MP3 na iPhoneu](https://extractaudioapp.com/hr/guides/mp4-to-mp3-iphone/): Pretvorite MP4 u MP3 na iPhoneu besplatno: otvorite datoteku u aplikaciji Datoteke ili Foto i dodirnite Dijeli → „Izdvoji zvuk”. Bez interneta, sa skraćivanjem.
+- [Kako pretvoriti MOV u MP3 na iPhoneu](https://extractaudioapp.com/hr/guides/mov-to-mp3-iphone/): Videozapisi s kamere iPhonea su MOV datoteke. Pretvorite MOV u MP3 izravno na telefonu: odaberite video, skratite i dodirnite „Izdvoji zvuk”. Besplatno.
+- [Kako spremiti zvuk iz videa kao M4A na iPhoneu](https://extractaudioapp.com/hr/guides/video-to-m4a-iphone/): Spremite zvuk iz videa kao M4A na iPhoneu za melodije zvona, GarageBand i Appleove aplikacije. Besplatno, na uređaju, sa skraćivanjem – u četiri dodira.
+- [Kako izdvojiti zvuk iz videa na iPhoneu bez aplikacije](https://extractaudioapp.com/hr/guides/extract-audio-without-app-iphone/): Zvuk iz videa na iPhoneu možete dobiti i bez aplikacije – pomoću Prečaca i radnje „Kodiraj medij”. Potpuno postavljanje, ograničenja i brža alternativa.
+- [Izdvojiti zvuk iz videa online ili aplikacijom: što odabrati na iPhoneu](https://extractaudioapp.com/hr/guides/extract-audio-online-vs-app/): Izdvojiti zvuk iz videa online ili aplikacijom? Uspoređujemo privatnost, brzinu, ograničenja i skraćivanje na iPhoneu – i što odabrati kad je video na mobitelu.
+- [Kako izvući pjesmu iz videa na iPhoneu](https://extractaudioapp.com/hr/guides/save-music-from-video-iphone/): Spremite pjesmu ili pozadinsku glazbu iz videa na iPhoneu kao MP3 ili M4A. Skratite točno po pjesmi, slušajte bez interneta i dijelite. Kratak vodič sa slikama.
+- [Kako izdvojiti samo dio zvuka iz videa na iPhoneu](https://extractaudioapp.com/hr/guides/trim-audio-from-video-iphone/): Treba vam samo 10 sekundi zvuka? Skratite video na iPhoneu i spremite samo taj dio kao MP3 ili M4A. Oznake, preslušavanje i izvoz – besplatno, na telefonu.
+- [Kako spremiti zvuk iz snimke zaslona na iPhoneu](https://extractaudioapp.com/hr/guides/screen-recording-to-audio-iphone/): Pretvorite snimku zaslona s iPhonea u MP3 ili M4A datoteku. Zašto snimka nema zvuka, kako izrezati pravi dio i spremiti zvuk. Jednostavni koraci.
+- [Kako pretvoriti video predavanje u zvuk na iPhoneu](https://extractaudioapp.com/hr/guides/lecture-video-to-audio-iphone/): Pretvorite snimljena predavanja, webinare i govore u MP3 na iPhoneu i učite u pokretu. Male datoteke, slušanje bez interneta, jednostavno dijeljenje.
+- [Kako napraviti melodiju zvona iz videa na iPhoneu](https://extractaudioapp.com/hr/guides/video-to-ringtone-iphone/): Pretvorite bilo koji video u melodiju zvona za iPhone: skratite zvuk na 30 sekundi, spremite u Datoteke i dodirnite Dijeli → „Koristi kao melodiju zvona”.
+
+## How-to guides (Magyar)
+- [Magyar guides hub](https://extractaudioapp.com/hu/guides/)
+- [Hogyan lehet hangot kinyerni videóból iPhone-on](https://extractaudioapp.com/hu/guides/extract-audio-from-video-iphone/): Nyerje ki a hangot bármely videóból iPhone-on négy koppintással: válasszon videót, vágja meg, koppintson a „Hang kinyerése” gombra, és mentse MP3-ként.
+- [Hogyan lehet videót MP3-ba konvertálni iPhone-on](https://extractaudioapp.com/hu/guides/convert-video-to-mp3-iphone/): Alakítson bármely iPhone-videót MP3-má másodpercek alatt. A Fotókból indítható, a fájlok a készüléken maradnak, és exportálás előtt vághat. Lépésről lépésre.
+- [Hogyan lehet MP4-et MP3-ba konvertálni iPhone-on](https://extractaudioapp.com/hu/guides/mp4-to-mp3-iphone/): Alakítsa az MP4-et MP3-má iPhone-on ingyen: nyissa meg a fájlt a Fájlokban vagy a Fotókban, és koppintson a Megosztás → „Hang kinyerése” lehetőségre. Offline.
+- [Hogyan lehet MOV-ot MP3-ba konvertálni iPhone-on](https://extractaudioapp.com/hu/guides/mov-to-mp3-iphone/): Az iPhone kamerájával készült videók MOV-fájlok. Alakítsa a MOV-ot MP3-má a telefonon: válasszon videót, vágja meg, és koppintson a „Hang kinyerése” gombra.
+- [Hogyan lehet a videó hangját M4A-ként menteni iPhone-on](https://extractaudioapp.com/hu/guides/video-to-m4a-iphone/): Mentse a videó hangját M4A-ként iPhone-on csengőhangokhoz, GarageBandhez és az Apple alkalmazásaihoz. Ingyen, a készüléken, vágással – négy koppintással.
+- [Hogyan lehet hangot kinyerni videóból iPhone-on alkalmazás nélkül](https://extractaudioapp.com/hu/guides/extract-audio-without-app-iphone/): A videó hangja iPhone-on alkalmazás nélkül is kinyerhető – a Parancsokkal és a „Média kódolása” művelettel. Teljes beállítás, korlátok és egy gyorsabb megoldás.
+- [Hang kinyerése videóból online vagy alkalmazással: mit válasszon iPhone-on](https://extractaudioapp.com/hu/guides/extract-audio-online-vs-app/): Online nyerje ki a hangot a videóból, vagy alkalmazással? Összehasonlítjuk az adatvédelmet, a sebességet, a korlátokat és a vágást iPhone-on.
+- [Hogyan lehet zenét kinyerni videóból iPhone-on](https://extractaudioapp.com/hu/guides/save-music-from-video-iphone/): Mentse egy videó dalát vagy háttérzenéjét iPhone-on MP3-ként vagy M4A-ként. Vágjon pontosan a dalhoz, hallgassa internet nélkül, ossza meg. Rövid útmutató.
+- [Hogyan lehet a videó hangjának csak egy részét kinyerni iPhone-on](https://extractaudioapp.com/hu/guides/trim-audio-from-video-iphone/): Csak 10 másodpercnyi hangra van szüksége? Vágja meg a videót iPhone-on, és csak azt a részt mentse MP3-ként vagy M4A-ként. Jelölők, előhallgatás, export.
+- [Hogyan menthető a képernyőfelvétel hangja iPhone-on](https://extractaudioapp.com/hu/guides/screen-recording-to-audio-iphone/): Alakítsa az iPhone képernyőfelvételét MP3- vagy M4A-fájllá. Miért néma a felvétel, hogyan vághatja ki a megfelelő részt és mentheti a hangot. Egyszerű lépések.
+- [Hogyan alakítható egy videós előadás hanggá iPhone-on](https://extractaudioapp.com/hu/guides/lecture-video-to-audio-iphone/): Alakítsa a felvett előadásokat, webináriumokat és beszédeket MP3-má iPhone-on, és tanuljon útközben. Kis fájlok, internet nélküli hallgatás, egyszerű megosztás.
+- [Hogyan készíthető csengőhang videóból iPhone-on](https://extractaudioapp.com/hu/guides/video-to-ringtone-iphone/): Készítsen bármely videóból iPhone-csengőhangot: vágja a hangot 30 másodpercre, mentse a Fájlokba, és koppintson: Megosztás → „Használat csengőhangként”.
+
+## How-to guides (Bahasa Indonesia)
+- [Bahasa Indonesia guides hub](https://extractaudioapp.com/id/guides/)
+- [Cara mengambil audio dari video di iPhone](https://extractaudioapp.com/id/guides/extract-audio-from-video-iphone/): Ambil audio dari video apa pun di iPhone dengan empat ketukan: pilih video, potong, ketuk “Ekstrak Audio”, lalu simpan sebagai MP3 atau M4A. Gratis.
+- [Cara mengubah video ke MP3 di iPhone](https://extractaudioapp.com/id/guides/convert-video-to-mp3-iphone/): Ubah video apa pun di iPhone ke MP3 dalam hitungan detik. Bisa dari Foto, file tetap di perangkat, dan bisa dipotong sebelum ekspor.
+- [Cara mengubah MP4 ke MP3 di iPhone](https://extractaudioapp.com/id/guides/mp4-to-mp3-iphone/): Ubah MP4 ke MP3 di iPhone secara gratis: buka file di File atau Foto, lalu ketuk Bagikan → “Ekstrak Audio”. Bisa offline, dengan fitur potong.
+- [Cara mengubah MOV ke MP3 di iPhone](https://extractaudioapp.com/id/guides/mov-to-mp3-iphone/): Video dari kamera iPhone adalah file MOV. Ubah MOV ke MP3 langsung di ponsel: pilih video, potong, lalu ketuk “Ekstrak Audio”. Gratis dan bisa dipakai offline.
+- [Cara menyimpan audio video sebagai M4A di iPhone](https://extractaudioapp.com/id/guides/video-to-m4a-iphone/): Simpan audio video sebagai M4A di iPhone untuk nada dering, GarageBand, dan aplikasi Apple. Gratis, di perangkat, dengan fitur potong – MP4 atau MOV ke M4A.
+- [Cara mengambil audio dari video di iPhone tanpa aplikasi](https://extractaudioapp.com/id/guides/extract-audio-without-app-iphone/): Audio video di iPhone bisa diambil tanpa aplikasi – dengan Pintasan dan tindakan “Enkode Media”. Pengaturan lengkap, keterbatasan, dan alternatif lebih cepat.
+- [Ekstrak audio dari video online atau pakai aplikasi: mana yang cocok di iPhone](https://extractaudioapp.com/id/guides/extract-audio-online-vs-app/): Ekstrak audio dari video secara online atau pakai aplikasi? Kami bandingkan privasi, kecepatan, batasan, dan fitur potong di iPhone.
+- [Cara mengambil lagu dari video di iPhone](https://extractaudioapp.com/id/guides/save-music-from-video-iphone/): Simpan lagu atau musik latar dari video di iPhone sebagai MP3 atau M4A. Potong tepat sesuai lagu, dengarkan offline, dan bagikan. Panduan singkat.
+- [Cara mengambil hanya sebagian audio dari video di iPhone](https://extractaudioapp.com/id/guides/trim-audio-from-video-iphone/): Hanya butuh 10 detik audio? Potong video di iPhone dan simpan hanya bagian itu sebagai MP3 atau M4A. Penanda, pratinjau, dan ekspor – gratis.
+- [Cara menyimpan suara dari rekaman layar di iPhone](https://extractaudioapp.com/id/guides/screen-recording-to-audio-iphone/): Ubah rekaman layar iPhone menjadi file MP3 atau M4A. Kenapa rekaman tidak ada suaranya, cara memotong bagian yang tepat, dan menyimpan audionya. Langkah mudah.
+- [Cara mengubah video kuliah jadi audio di iPhone](https://extractaudioapp.com/id/guides/lecture-video-to-audio-iphone/): Ubah rekaman kuliah, webinar, dan seminar jadi MP3 di iPhone agar bisa belajar di perjalanan. File kecil, didengar offline, mudah dibagikan.
+- [Cara membuat nada dering dari video di iPhone](https://extractaudioapp.com/id/guides/video-to-ringtone-iphone/): Jadikan video apa pun nada dering iPhone: potong audio ke 30 detik, simpan ke File, lalu ketuk Bagikan → “Gunakan sebagai Nada Dering”. iOS 26 dan GarageBand.
+
+## How-to guides (Bahasa Melayu)
+- [Bahasa Melayu guides hub](https://extractaudioapp.com/ms/guides/)
+- [Cara ekstrak audio daripada video di iPhone](https://extractaudioapp.com/ms/guides/extract-audio-from-video-iphone/): Ambil audio daripada mana-mana video di iPhone dengan empat ketikan: pilih video, potong, ketik “Ekstrak Audio” dan simpan sebagai MP3 atau M4A. Percuma.
+- [Cara tukar video ke MP3 di iPhone](https://extractaudioapp.com/ms/guides/convert-video-to-mp3-iphone/): Tukar mana-mana video iPhone ke MP3 dalam beberapa saat. Berfungsi dari Foto, fail kekal pada peranti dan boleh dipotong sebelum eksport.
+- [Cara tukar MP4 ke MP3 di iPhone](https://extractaudioapp.com/ms/guides/mp4-to-mp3-iphone/): Tukar MP4 ke MP3 di iPhone secara percuma: buka fail dalam Fail atau Foto, kemudian ketik Kongsi → “Ekstrak Audio”. Berfungsi di luar talian, dengan potongan.
+- [Cara tukar MOV ke MP3 di iPhone](https://extractaudioapp.com/ms/guides/mov-to-mp3-iphone/): Video daripada kamera iPhone ialah fail MOV. Tukar MOV ke MP3 terus pada telefon: pilih video, potong dan ketik “Ekstrak Audio”. Percuma dan offline.
+- [Cara simpan audio video sebagai M4A di iPhone](https://extractaudioapp.com/ms/guides/video-to-m4a-iphone/): Simpan audio video sebagai M4A di iPhone untuk nada dering, GarageBand dan apl Apple. Percuma, pada peranti, dengan potongan – MP4 atau MOV ke M4A.
+- [Cara ekstrak audio daripada video di iPhone tanpa apl](https://extractaudioapp.com/ms/guides/extract-audio-without-app-iphone/): Audio video di iPhone boleh diambil tanpa apl – dengan Pintasan dan tindakan “Kodkan Media”. Tetapan lengkap, had kaedah ini dan alternatif yang lebih pantas.
+- [Ekstrak audio video secara online atau dengan apl: mana satu di iPhone](https://extractaudioapp.com/ms/guides/extract-audio-online-vs-app/): Ekstrak audio daripada video secara online atau dengan apl? Kami bandingkan privasi, kelajuan, had dan potongan di iPhone – dan pilihan terbaik untuk anda.
+- [Cara ambil lagu dari video di iPhone](https://extractaudioapp.com/ms/guides/save-music-from-video-iphone/): Simpan lagu atau muzik latar daripada video di iPhone sebagai MP3 atau M4A. Potong tepat mengikut lagu, dengar di luar talian dan kongsi. Panduan ringkas.
+- [Cara ambil sebahagian sahaja audio daripada video di iPhone](https://extractaudioapp.com/ms/guides/trim-audio-from-video-iphone/): Hanya perlukan 10 saat audio? Potong video di iPhone dan simpan bahagian itu sahaja sebagai MP3 atau M4A. Penanda, pratonton dan eksport – percuma.
+- [Cara simpan bunyi daripada rakaman skrin di iPhone](https://extractaudioapp.com/ms/guides/screen-recording-to-audio-iphone/): Tukar rakaman skrin iPhone kepada fail MP3 atau M4A. Kenapa rakaman tiada bunyi, cara memotong bahagian yang betul dan menyimpan audionya. Langkah mudah.
+- [Cara tukar video kuliah kepada audio di iPhone](https://extractaudioapp.com/ms/guides/lecture-video-to-audio-iphone/): Tukar rakaman kuliah, webinar dan ceramah kepada MP3 di iPhone dan belajar semasa dalam perjalanan. Fail kecil, dengar di luar talian, mudah dikongsi.
+- [Cara buat nada dering daripada video di iPhone](https://extractaudioapp.com/ms/guides/video-to-ringtone-iphone/): Jadikan mana-mana video nada dering iPhone: potong audio kepada 30 saat, simpan ke Fail dan ketik Kongsi → “Guna sebagai Nada Dering”. iOS 26 dan GarageBand.
+
+## How-to guides (Norsk)
+- [Norsk guides hub](https://extractaudioapp.com/no/guides/)
+- [Slik trekker du ut lyd fra video på iPhone](https://extractaudioapp.com/no/guides/extract-audio-from-video-iphone/): Trekk ut lyden fra hvilken som helst video på iPhone med fire trykk: velg video, klipp, trykk på «Trekk ut lyd» og lagre som MP3 eller M4A. Gratis, uten sky.
+- [Slik konverterer du video til MP3 på iPhone](https://extractaudioapp.com/no/guides/convert-video-to-mp3-iphone/): Konverter hvilken som helst video fra iPhone til MP3 på sekunder. Virker fra Bilder, filene blir på enheten, og du kan klippe før eksport. Trinnvis guide.
+- [Slik konverterer du MP4 til MP3 på iPhone](https://extractaudioapp.com/no/guides/mp4-to-mp3-iphone/): Konverter MP4 til MP3 på iPhone gratis: åpne filen i Filer eller Bilder, og trykk på Del → «Trekk ut lyd». Fungerer uten nett, med klipping. Bare fire trinn.
+- [Slik konverterer du MOV til MP3 på iPhone](https://extractaudioapp.com/no/guides/mov-to-mp3-iphone/): Videoer fra iPhone-kameraet er MOV-filer. Konverter MOV til MP3 rett på telefonen: velg videoen, klipp og trykk på «Trekk ut lyd». Gratis og uten nett.
+- [Slik lagrer du lyden fra en video som M4A på iPhone](https://extractaudioapp.com/no/guides/video-to-m4a-iphone/): Lagre lyden fra en video som M4A på iPhone for ringetoner, GarageBand og Apples apper. Gratis, på enheten, med klipping. MP4 eller MOV til M4A med fire trykk.
+- [Slik trekker du ut lyd fra video på iPhone uten app](https://extractaudioapp.com/no/guides/extract-audio-without-app-iphone/): Lyden fra en video på iPhone kan hentes ut uten app – med Snarveier og handlingen «Kod medier». Komplett oppsett, begrensninger og et raskere alternativ.
+- [Trekk ut lyd fra video på nett eller med app: hva velger du på iPhone](https://extractaudioapp.com/no/guides/extract-audio-online-vs-app/): Trekke ut lyd fra video på nett eller med app? Vi sammenligner personvern, hastighet, begrensninger og klipping på iPhone – og hva du bør velge.
+- [Slik henter du musikk fra en video på iPhone](https://extractaudioapp.com/no/guides/save-music-from-video-iphone/): Lagre en sang eller bakgrunnsmusikk fra en video på iPhone som MP3 eller M4A. Klipp nøyaktig etter låten, lytt uten nett og del. Kort guide med skjermbilder.
+- [Slik trekker du ut bare en del av lyden fra en video på iPhone](https://extractaudioapp.com/no/guides/trim-audio-from-video-iphone/): Trenger du bare 10 sekunder lyd? Klipp videoen på iPhone og lagre bare den delen som MP3 eller M4A. Markører, forhåndslytting og eksport – gratis på telefonen.
+- [Slik lagrer du lyden fra et skjermopptak på iPhone](https://extractaudioapp.com/no/guides/screen-recording-to-audio-iphone/): Gjør et skjermopptak fra iPhone om til en MP3- eller M4A-lydfil. Hvorfor opptaket mangler lyd, hvordan du klipper ut riktig del og lagrer lyden. Enkle trinn.
+- [Slik gjør du en videoforelesning om til lyd på iPhone](https://extractaudioapp.com/no/guides/lecture-video-to-audio-iphone/): Gjør innspilte forelesninger, webinarer og foredrag om til MP3 på iPhone og lær på farten. Små filer, lytting uten nett og enkel deling. Trinnvis guide.
+- [Slik lager du en ringetone fra en video på iPhone](https://extractaudioapp.com/no/guides/video-to-ringtone-iphone/): Gjør hvilken som helst video om til ringetone på iPhone: klipp lyden til 30 sekunder, arkiver i Filer og trykk på Del → «Bruk som ringetone». iOS 26.
+
+## How-to guides (Slovenčina)
+- [Slovenčina guides hub](https://extractaudioapp.com/sk/guides/)
+- [Ako vytiahnuť zvuk z videa na iPhone](https://extractaudioapp.com/sk/guides/extract-audio-from-video-iphone/): Vytiahnite zvuk z akéhokoľvek videa na iPhone štyrmi ťuknutiami: vyberte video, orežte, ťuknite na „Extrahovať zvuk“ a uložte ako MP3 či M4A. Zadarmo.
+- [Ako previesť video na MP3 na iPhone](https://extractaudioapp.com/sk/guides/convert-video-to-mp3-iphone/): Preveďte akékoľvek video z iPhonu na MP3 za pár sekúnd. Funguje z Fotiek, súbory zostávajú v zariadení a pred exportom môžete orezávať. Návod krok za krokom.
+- [Ako previesť MP4 na MP3 na iPhone](https://extractaudioapp.com/sk/guides/mp4-to-mp3-iphone/): Preveďte MP4 na MP3 na iPhone zadarmo: otvorte súbor v Súboroch alebo Fotkách a ťuknite na Zdieľať → „Extrahovať zvuk“. Bez internetu, s orezaním.
+- [Ako previesť MOV na MP3 na iPhone](https://extractaudioapp.com/sk/guides/mov-to-mp3-iphone/): Videá z fotoaparátu iPhonu sú súbory MOV. Preveďte MOV na MP3 priamo v telefóne: vyberte video, orežte a ťuknite na „Extrahovať zvuk“. Zadarmo a offline.
+- [Ako uložiť zvuk z videa ako M4A na iPhone](https://extractaudioapp.com/sk/guides/video-to-m4a-iphone/): Uložte zvuk z videa ako M4A na iPhone pre zvonenia, GarageBand a aplikácie Apple. Zadarmo, v zariadení, s orezaním – MP4 alebo MOV na M4A štyrmi ťuknutiami.
+- [Ako vytiahnuť zvuk z videa na iPhone bez aplikácie](https://extractaudioapp.com/sk/guides/extract-audio-without-app-iphone/): Zvuk z videa na iPhone získate aj bez aplikácie – cez Skratky a akciu „Kódovať médiá“. Kompletné nastavenie, obmedzenia tohto postupu a rýchlejšia alternatíva.
+- [Extrahovať zvuk z videa online, alebo v aplikácii: čo zvoliť na iPhone](https://extractaudioapp.com/sk/guides/extract-audio-online-vs-app/): Extrahovať zvuk z videa online, alebo aplikáciou? Porovnávame súkromie, rýchlosť, obmedzenia a orezanie na iPhone – a čo zvoliť, keď máte video v telefóne.
+- [Ako vytiahnuť hudbu z videa na iPhone](https://extractaudioapp.com/sk/guides/save-music-from-video-iphone/): Uložte pieseň alebo hudbu v pozadí z videa na iPhone ako MP3 alebo M4A. Orežte presne podľa skladby, počúvajte offline, zdieľajte. Krátky návod so snímkami.
+- [Ako extrahovať len časť zvuku z videa na iPhone](https://extractaudioapp.com/sk/guides/trim-audio-from-video-iphone/): Potrebujete len 10 sekúnd zvuku? Orežte video na iPhone a uložte len tento úsek ako MP3 alebo M4A. Značky, predpočúvanie a export – zadarmo priamo v telefóne.
+- [Ako uložiť zvuk zo záznamu obrazovky na iPhone](https://extractaudioapp.com/sk/guides/screen-recording-to-audio-iphone/): Premeňte záznam obrazovky iPhonu na zvukový súbor MP3 alebo M4A. Prečo je záznam bez zvuku, ako vystrihnúť potrebnú časť a uložiť zvuk. Jednoduché kroky.
+- [Ako previesť videoprednášku na zvuk na iPhone](https://extractaudioapp.com/sk/guides/lecture-video-to-audio-iphone/): Preveďte nahrané prednášky, webináre a prejavy na MP3 na iPhone a učte sa na cestách. Malé súbory, počúvanie offline, jednoduché zdieľanie. Krok za krokom.
+- [Ako urobiť zvonenie z videa na iPhone](https://extractaudioapp.com/sk/guides/video-to-ringtone-iphone/): Z akéhokoľvek videa zvonenie pre iPhone: orežte zvuk na 30 sekúnd, uložte do Súborov a ťuknite na Zdieľať → „Použiť ako zvonenie“. iOS 26 aj GarageBand.
+
+## How-to guides (Svenska)
+- [Svenska guides hub](https://extractaudioapp.com/sv/guides/)
+- [Så extraherar du ljud från video på iPhone](https://extractaudioapp.com/sv/guides/extract-audio-from-video-iphone/): Extrahera ljudet från vilken video som helst på iPhone med fyra tryck: välj video, trimma, tryck på ”Extrahera ljud” och spara som MP3 eller M4A. Gratis.
+- [Så konverterar du video till MP3 på iPhone](https://extractaudioapp.com/sv/guides/convert-video-to-mp3-iphone/): Konvertera vilken iPhone-video som helst till MP3 på sekunder. Fungerar från Bilder, filerna stannar på enheten och du kan trimma före export.
+- [Så konverterar du MP4 till MP3 på iPhone](https://extractaudioapp.com/sv/guides/mp4-to-mp3-iphone/): Konvertera MP4 till MP3 på iPhone gratis: öppna filen i Filer eller Bilder och tryck på Dela → ”Extrahera ljud”. Fungerar offline, med trimning.
+- [Så konverterar du MOV till MP3 på iPhone](https://extractaudioapp.com/sv/guides/mov-to-mp3-iphone/): Videor från iPhone-kameran är MOV-filer. Konvertera MOV till MP3 direkt i telefonen: välj videon, trimma och tryck på ”Extrahera ljud”. Gratis och offline.
+- [Så sparar du ljudet från en video som M4A på iPhone](https://extractaudioapp.com/sv/guides/video-to-m4a-iphone/): Spara ljudet från en video som M4A på iPhone för ringsignaler, GarageBand och Apples appar. Gratis, på enheten, med trimning – MP4 eller MOV till M4A.
+- [Så extraherar du ljud från video på iPhone utan app](https://extractaudioapp.com/sv/guides/extract-audio-without-app-iphone/): Ljudet från en video på iPhone kan tas ut utan app – med Genvägar och åtgärden ”Koda media”. Fullständig inställning, begränsningar och ett snabbare alternativ.
+- [Extrahera ljud från video online eller med app: vad väljer du på iPhone](https://extractaudioapp.com/sv/guides/extract-audio-online-vs-app/): Extrahera ljud från video online eller med en app? Vi jämför integritet, hastighet, begränsningar och trimning på iPhone – och vad du ska välja.
+- [Så tar du musik från en video på iPhone](https://extractaudioapp.com/sv/guides/save-music-from-video-iphone/): Spara en låt eller bakgrundsmusik från en video på iPhone som MP3 eller M4A. Trimma exakt efter låten, lyssna offline och dela. Kort guide med skärmbilder.
+- [Så extraherar du bara en del av ljudet från en video på iPhone](https://extractaudioapp.com/sv/guides/trim-audio-from-video-iphone/): Behöver du bara 10 sekunder ljud? Trimma videon på iPhone och spara bara den delen som MP3 eller M4A. Markörer, förhandslyssning och export – gratis.
+- [Så sparar du ljudet från en skärminspelning på iPhone](https://extractaudioapp.com/sv/guides/screen-recording-to-audio-iphone/): Gör om en skärminspelning från iPhone till en MP3- eller M4A-ljudfil. Varför inspelningen saknar ljud, hur du klipper ut rätt del och sparar ljudet.
+- [Så gör du om en videoföreläsning till ljud på iPhone](https://extractaudioapp.com/sv/guides/lecture-video-to-audio-iphone/): Gör om inspelade föreläsningar, webbinarier och föredrag till MP3 på iPhone och plugga på språng. Små filer, lyssning offline och enkel delning.
+- [Så gör du en ringsignal från en video på iPhone](https://extractaudioapp.com/sv/guides/video-to-ringtone-iphone/): Gör vilken video som helst till ringsignal på iPhone: trimma ljudet till 30 sekunder, spara i Filer och tryck på Dela → ”Använd som ringsignal”. iOS 26.
+
+## How-to guides (Български)
+- [Български guides hub](https://extractaudioapp.com/bg/guides/)
+- [Как да извадите звука от видео на iPhone](https://extractaudioapp.com/bg/guides/extract-audio-from-video-iphone/): Извадете звука от всяко видео на iPhone с четири докосвания: изберете видео, изрежете, докоснете „Extract Audio“ и запишете като MP3 или M4A. Безплатно.
+- [Как да конвертирате видео в MP3 на iPhone](https://extractaudioapp.com/bg/guides/convert-video-to-mp3-iphone/): Конвертирайте всяко видео от iPhone в MP3 за секунди. Работи от Снимки, файловете остават на устройството и можете да изрежете преди експорт.
+- [Как да конвертирате MP4 в MP3 на iPhone](https://extractaudioapp.com/bg/guides/mp4-to-mp3-iphone/): Конвертирайте MP4 в MP3 на iPhone безплатно: отворете файла във Файлове или Снимки и докоснете „Споделяне“ → „Extract Audio“. Офлайн, с изрязване.
+- [Как да конвертирате MOV в MP3 на iPhone](https://extractaudioapp.com/bg/guides/mov-to-mp3-iphone/): Видеата от камерата на iPhone са MOV файлове. Конвертирайте MOV в MP3 директно на телефона: изберете видео, изрежете и докоснете „Extract Audio“. Безплатно.
+- [Как да запишете звука от видео като M4A на iPhone](https://extractaudioapp.com/bg/guides/video-to-m4a-iphone/): Запишете звука от видео като M4A на iPhone за мелодии, GarageBand и приложенията на Apple. Безплатно, на устройството, с изрязване – с четири докосвания.
+- [Как да извадите звука от видео на iPhone без приложение](https://extractaudioapp.com/bg/guides/extract-audio-without-app-iphone/): Звукът от видео на iPhone може да се извади и без приложение – с Бързи команди и действието „Кодиране на медия“. Пълна настройка, ограничения и по-бърз вариант.
+- [Извличане на звук от видео онлайн или с приложение: какво да изберете на iPhone](https://extractaudioapp.com/bg/guides/extract-audio-online-vs-app/): Да извлечете звук от видео онлайн или с приложение? Сравняваме поверителност, скорост, ограничения и изрязване на iPhone – и какво да изберете.
+- [Как да извадите музика от видео на iPhone](https://extractaudioapp.com/bg/guides/save-music-from-video-iphone/): Запишете песен или фонова музика от видео на iPhone като MP3 или M4A. Изрежете точно по песента, слушайте офлайн и споделяйте. Кратко ръководство.
+- [Как да извлечете само част от звука на видео на iPhone](https://extractaudioapp.com/bg/guides/trim-audio-from-video-iphone/): Трябват ви само 10 секунди звук? Изрежете видеото на iPhone и запишете само този откъс като MP3 или M4A. Маркери, прослушване и експорт – безплатно.
+- [Как да запишете звука от запис на екрана на iPhone](https://extractaudioapp.com/bg/guides/screen-recording-to-audio-iphone/): Превърнете запис на екрана на iPhone в MP3 или M4A файл. Защо записът е без звук, как да изрежете нужната част и да запишете звука. Прости стъпки.
+- [Как да превърнете видеолекция в аудио на iPhone](https://extractaudioapp.com/bg/guides/lecture-video-to-audio-iphone/): Превърнете записани лекции, уебинари и презентации в MP3 на iPhone и учете в движение. Малки файлове, слушане офлайн, лесно споделяне. Стъпка по стъпка.
+- [Как да направите мелодия от видео на iPhone](https://extractaudioapp.com/bg/guides/video-to-ringtone-iphone/): Превърнете всяко видео в мелодия за iPhone: изрежете звука до 30 секунди, запишете във Файлове и докоснете „Споделяне“ → „Използване като мелодия“.
+
+## How-to guides (Slovenščina)
+- [Slovenščina guides hub](https://extractaudioapp.com/sl/guides/)
+- [Kako izvleči zvok iz videa na iPhonu](https://extractaudioapp.com/sl/guides/extract-audio-from-video-iphone/): Izvlecite zvok iz katerega koli videa na iPhonu s štirimi dotiki: izberite video, obrežite, dotaknite se „Extract Audio“ in shranite kot MP3 ali M4A. Brezplačno.
+- [Kako pretvoriti video v MP3 na iPhonu](https://extractaudioapp.com/sl/guides/convert-video-to-mp3-iphone/): Pretvorite kateri koli video z iPhona v MP3 v nekaj sekundah. Deluje iz Fotografij, datoteke ostanejo v napravi, pred izvozom pa lahko obrežete.
+- [Kako pretvoriti MP4 v MP3 na iPhonu](https://extractaudioapp.com/sl/guides/mp4-to-mp3-iphone/): Pretvorite MP4 v MP3 na iPhonu brezplačno: odprite datoteko v Datotekah ali Fotografijah in se dotaknite Deli → „Extract Audio“. Brez povezave, z obrezovanjem.
+- [Kako pretvoriti MOV v MP3 na iPhonu](https://extractaudioapp.com/sl/guides/mov-to-mp3-iphone/): Videi, posneti s kamero iPhona, so datoteke MOV. Pretvorite MOV v MP3 neposredno v telefonu: izberite video, obrežite in se dotaknite „Extract Audio“. Brezplačno.
+- [Kako shraniti zvok iz videa kot M4A na iPhonu](https://extractaudioapp.com/sl/guides/video-to-m4a-iphone/): Shranite zvok iz videa kot M4A na iPhonu za zvonjenja, GarageBand in Applove aplikacije. Brezplačno, v napravi, z obrezovanjem – s štirimi dotiki.
+- [Kako izvleči zvok iz videa na iPhonu brez aplikacije](https://extractaudioapp.com/sl/guides/extract-audio-without-app-iphone/): Zvok iz videa na iPhonu lahko dobite tudi brez aplikacije – z Bližnjicami in dejanjem „Kodiraj predstavnost“. Celotna nastavitev, omejitve in hitrejša možnost.
+- [Izvlek zvoka iz videa na spletu ali z aplikacijo: kaj izbrati na iPhonu](https://extractaudioapp.com/sl/guides/extract-audio-online-vs-app/): Izvlek zvoka iz videa na spletu ali z aplikacijo? Primerjamo zasebnost, hitrost, omejitve in obrezovanje na iPhonu – in kaj izbrati, ko je video v telefonu.
+- [Kako izvleči glasbo iz videa na iPhonu](https://extractaudioapp.com/sl/guides/save-music-from-video-iphone/): Shranite pesem ali glasbeno podlago iz videa na iPhonu kot MP3 ali M4A. Obrežite natančno po pesmi, poslušajte brez povezave, delite. Kratek vodič s slikami.
+- [Kako izvleči samo del zvoka iz videa na iPhonu](https://extractaudioapp.com/sl/guides/trim-audio-from-video-iphone/): Potrebujete le 10 sekund zvoka? Obrežite video na iPhonu in shranite samo ta del kot MP3 ali M4A. Oznake, predposlušanje in izvoz – brezplačno, na telefonu.
+- [Kako shraniti zvok iz posnetka zaslona na iPhonu](https://extractaudioapp.com/sl/guides/screen-recording-to-audio-iphone/): Pretvorite posnetek zaslona z iPhona v datoteko MP3 ali M4A. Zakaj posnetek nima zvoka, kako izrezati pravi del in shraniti zvok. Preprosti koraki.
+- [Kako pretvoriti video predavanje v zvok na iPhonu](https://extractaudioapp.com/sl/guides/lecture-video-to-audio-iphone/): Pretvorite posneta predavanja, spletne seminarje in govore v MP3 na iPhonu in se učite na poti. Majhne datoteke, poslušanje brez povezave, preprosto deljenje.
+- [Kako narediti zvonjenje iz videa na iPhonu](https://extractaudioapp.com/sl/guides/video-to-ringtone-iphone/): Pretvorite kateri koli video v zvonjenje za iPhone: obrežite zvok na 30 sekund, shranite v Datoteke in se dotaknite Deli → «Uporabi kot zvonjenje».
+
+## How-to guides (Català)
+- [Català guides hub](https://extractaudioapp.com/ca/guides/)
+- [Com extreure l’àudio d’un vídeo a l’iPhone](https://extractaudioapp.com/ca/guides/extract-audio-from-video-iphone/): Extreu l’àudio de qualsevol vídeo a l’iPhone amb quatre tocs: tria el vídeo, retalla, toca «Extract Audio» i desa’l com a MP3 o M4A. Gratis i sense núvol.
+- [Com convertir un vídeo a MP3 a l’iPhone](https://extractaudioapp.com/ca/guides/convert-video-to-mp3-iphone/): Converteix qualsevol vídeo de l’iPhone a MP3 en segons. Funciona des de Fotos, els arxius es queden al dispositiu i pots retallar abans d’exportar.
+- [Com convertir MP4 a MP3 a l’iPhone](https://extractaudioapp.com/ca/guides/mp4-to-mp3-iphone/): Converteix MP4 a MP3 a l’iPhone gratis: obre l’arxiu a Arxius o Fotos i toca Compartir → «Extract Audio». Sense connexió i amb retallada inclosa.
+- [Com convertir MOV a MP3 a l’iPhone](https://extractaudioapp.com/ca/guides/mov-to-mp3-iphone/): Els vídeos gravats amb la càmera de l’iPhone són arxius MOV. Converteix MOV a MP3 al mateix mòbil: tria el vídeo, retalla i toca «Extract Audio». Gratis.
+- [Com desar l’àudio d’un vídeo com a M4A a l’iPhone](https://extractaudioapp.com/ca/guides/video-to-m4a-iphone/): Desa l’àudio d’un vídeo com a M4A a l’iPhone per a tons de trucada, GarageBand i apps d’Apple. Gratis, al dispositiu i amb retallada – en quatre tocs.
+- [Com extreure l’àudio d’un vídeo a l’iPhone sense app](https://extractaudioapp.com/ca/guides/extract-audio-without-app-iphone/): Pots treure l’àudio d’un vídeo a l’iPhone sense app – amb Dreceres i l’acció «Codificar multimèdia». Configuració completa, limitacions i l’opció més ràpida.
+- [Extreure l’àudio d’un vídeo en línia o amb una app: què triar a l’iPhone](https://extractaudioapp.com/ca/guides/extract-audio-online-vs-app/): Extreure l’àudio d’un vídeo en línia o amb una app? Comparem privacitat, velocitat, límits i retallada a l’iPhone – i què triar quan el vídeo és al mòbil.
+- [Com extreure la música d’un vídeo a l’iPhone](https://extractaudioapp.com/ca/guides/save-music-from-video-iphone/): Desa una cançó o la música de fons d’un vídeo a l’iPhone com a MP3 o M4A. Retalla just la cançó, escolta-la sense connexió i comparteix-la. Guia amb imatges.
+- [Com extreure només una part de l’àudio d’un vídeo a l’iPhone](https://extractaudioapp.com/ca/guides/trim-audio-from-video-iphone/): Només necessites 10 segons de so? Retalla el vídeo a l’iPhone i desa només aquesta part com a MP3 o M4A. Marcadors, previsualització i exportació – gratis.
+- [Com desar l’àudio d’una gravació de pantalla a l’iPhone](https://extractaudioapp.com/ca/guides/screen-recording-to-audio-iphone/): Converteix una gravació de pantalla de l’iPhone en un arxiu MP3 o M4A. Per què no té so, com retallar la part justa i desar l’àudio. Passos senzills.
+- [Com convertir una classe en vídeo a àudio a l’iPhone](https://extractaudioapp.com/ca/guides/lecture-video-to-audio-iphone/): Converteix classes gravades, webinars i conferències a MP3 a l’iPhone i estudia en moviment. Arxius petits, escolta sense connexió i fàcils de compartir.
+- [Com fer un to de trucada a partir d’un vídeo a l’iPhone](https://extractaudioapp.com/ca/guides/video-to-ringtone-iphone/): Converteix qualsevol vídeo en un to de trucada per a iPhone: retalla l’àudio a 30 segons, desa’l a Arxius i toca Compartir → «Utilitzar com a to de trucada».
+
+## How-to guides (हिन्दी)
+- [हिन्दी guides hub](https://extractaudioapp.com/hi/guides/)
+- [iPhone पर वीडियो से ऑडियो कैसे निकालें](https://extractaudioapp.com/hi/guides/extract-audio-from-video-iphone/): iPhone पर किसी भी वीडियो से चार टैप में ऑडियो निकालें: वीडियो चुनें, ट्रिम करें, “Extract Audio” टैप करें और MP3 या M4A में सेव करें। मुफ़्त और बिना क्लाउड।
+- [iPhone पर वीडियो को MP3 में कैसे बदलें](https://extractaudioapp.com/hi/guides/convert-video-to-mp3-iphone/): iPhone के किसी भी वीडियो को सेकंडों में MP3 में बदलें। तस्वीरें से सीधे काम करता है, फ़ाइलें डिवाइस पर रहती हैं और एक्सपोर्ट से पहले ट्रिम कर सकते हैं।
+- [iPhone पर MP4 को MP3 में कैसे बदलें](https://extractaudioapp.com/hi/guides/mp4-to-mp3-iphone/): iPhone पर MP4 को मुफ़्त में MP3 में बदलें: फ़ाइल को फ़ाइल्स या तस्वीरें में खोलें और शेयर करें → “Extract Audio” टैप करें। बिना इंटरनेट, ट्रिम के साथ।
+- [iPhone पर MOV को MP3 में कैसे बदलें](https://extractaudioapp.com/hi/guides/mov-to-mp3-iphone/): iPhone कैमरा से रिकॉर्ड हुए वीडियो MOV फ़ाइलें होते हैं। MOV को फ़ोन पर ही MP3 में बदलें: वीडियो चुनें, ट्रिम करें और “Extract Audio” टैप करें। मुफ़्त।
+- [iPhone पर वीडियो की आवाज़ M4A में कैसे सेव करें](https://extractaudioapp.com/hi/guides/video-to-m4a-iphone/): रिंगटोन, GarageBand और Apple ऐप्स के लिए iPhone पर वीडियो की आवाज़ M4A में सेव करें। मुफ़्त, डिवाइस पर, ट्रिम के साथ – चार टैप में।
+- [बिना ऐप iPhone पर वीडियो से ऑडियो कैसे निकालें](https://extractaudioapp.com/hi/guides/extract-audio-without-app-iphone/): iPhone पर बिना ऐप भी वीडियो से आवाज़ निकाल सकते हैं – शॉर्टकट और “मीडिया एन्कोड करें” ऐक्शन से। पूरा सेटअप, इसकी सीमाएँ और तेज़ विकल्प।
+- [वीडियो से ऑडियो ऑनलाइन या ऐप से: iPhone पर क्या चुनें](https://extractaudioapp.com/hi/guides/extract-audio-online-vs-app/): वीडियो से ऑडियो ऑनलाइन निकालें या ऐप से? iPhone पर प्राइवेसी, स्पीड, लिमिट और ट्रिम की तुलना – और वीडियो फ़ोन में हो तो क्या चुनें।
+- [iPhone पर वीडियो से गाना कैसे निकालें](https://extractaudioapp.com/hi/guides/save-music-from-video-iphone/): iPhone पर वीडियो का गाना या बैकग्राउंड म्यूज़िक MP3 या M4A में सेव करें। ठीक गाने तक ट्रिम करें, बिना इंटरनेट सुनें और शेयर करें। तस्वीरों के साथ गाइड।
+- [iPhone पर वीडियो से ऑडियो का सिर्फ़ एक हिस्सा कैसे निकालें](https://extractaudioapp.com/hi/guides/trim-audio-from-video-iphone/): सिर्फ़ 10 सेकंड की आवाज़ चाहिए? iPhone पर वीडियो ट्रिम करें और सिर्फ़ वही हिस्सा MP3 या M4A में सेव करें। मार्कर, प्रीव्यू और एक्सपोर्ट – मुफ़्त, फ़ोन पर।
+- [iPhone पर स्क्रीन रिकॉर्डिंग से ऑडियो कैसे सेव करें](https://extractaudioapp.com/hi/guides/screen-recording-to-audio-iphone/): iPhone की स्क्रीन रिकॉर्डिंग को MP3 या M4A फ़ाइल में बदलें। रिकॉर्डिंग में आवाज़ क्यों नहीं है, सही हिस्सा कैसे काटें और ऑडियो कैसे सेव करें। आसान चरण।
+- [iPhone पर वीडियो लेक्चर को ऑडियो में कैसे बदलें](https://extractaudioapp.com/hi/guides/lecture-video-to-audio-iphone/): रिकॉर्ड किए लेक्चर, वेबिनार और भाषण को iPhone पर MP3 में बदलें और चलते-फिरते पढ़ें। छोटी फ़ाइलें, बिना इंटरनेट सुनना और आसान शेयरिंग।
+- [iPhone पर वीडियो से रिंगटोन कैसे बनाएँ](https://extractaudioapp.com/hi/guides/video-to-ringtone-iphone/): किसी भी वीडियो को iPhone रिंगटोन बनाएँ: ऑडियो 30 सेकंड तक ट्रिम करें, फ़ाइल्स में सेव करें और शेयर करें → “रिंगटोन के रूप में उपयोग करें” टैप करें।
+
+## How-to guides (বাংলা)
+- [বাংলা guides hub](https://extractaudioapp.com/bn/guides/)
+- [iPhone-এ ভিডিও থেকে অডিও কীভাবে বের করবেন](https://extractaudioapp.com/bn/guides/extract-audio-from-video-iphone/): চারটি ট্যাপে iPhone-এ যেকোনো ভিডিও থেকে অডিও বের করুন: ভিডিও বেছে নিন, ট্রিম করুন, “Extract Audio” ট্যাপ করে MP3 বা M4A-তে সেভ করুন। বিনামূল্যে।
+- [iPhone-এ ভিডিওকে MP3-তে কীভাবে রূপান্তর করবেন](https://extractaudioapp.com/bn/guides/convert-video-to-mp3-iphone/): iPhone-এর যেকোনো ভিডিও কয়েক সেকেন্ডে MP3-তে রূপান্তর করুন। সরাসরি ফটো থেকে কাজ করে, ফাইল ডিভাইসেই থাকে আর এক্সপোর্টের আগে ট্রিম করা যায়।
+- [iPhone-এ MP4 থেকে MP3 কীভাবে করবেন](https://extractaudioapp.com/bn/guides/mp4-to-mp3-iphone/): iPhone-এ বিনামূল্যে MP4 থেকে MP3 করুন: ফাইলটি ফাইল বা ফটো-তে খুলে শেয়ার করুন → “Extract Audio” ট্যাপ করুন। ইন্টারনেট ছাড়া, ট্রিমসহ।
+- [iPhone-এ MOV থেকে MP3 কীভাবে করবেন](https://extractaudioapp.com/bn/guides/mov-to-mp3-iphone/): iPhone ক্যামেরায় তোলা ভিডিও MOV ফাইল। ফোনেই MOV থেকে MP3 করুন: ভিডিও বেছে নিন, ট্রিম করুন এবং “Extract Audio” ট্যাপ করুন। বিনামূল্যে।
+- [iPhone-এ ভিডিওর শব্দ M4A হিসেবে কীভাবে সেভ করবেন](https://extractaudioapp.com/bn/guides/video-to-m4a-iphone/): রিংটোন, GarageBand ও Apple অ্যাপের জন্য iPhone-এ ভিডিওর শব্দ M4A হিসেবে সেভ করুন। বিনামূল্যে, ডিভাইসে, ট্রিমসহ – চারটি ট্যাপে।
+- [অ্যাপ ছাড়া iPhone-এ ভিডিও থেকে অডিও কীভাবে বের করবেন](https://extractaudioapp.com/bn/guides/extract-audio-without-app-iphone/): অ্যাপ ছাড়াও iPhone-এ ভিডিও থেকে শব্দ বের করা যায় – শর্টকাট আর “মিডিয়া এনকোড করুন” অ্যাকশন দিয়ে। পুরো সেটআপ, সীমাবদ্ধতা আর দ্রুত বিকল্প।
+- [ভিডিও থেকে অডিও অনলাইনে না অ্যাপে: iPhone-এ কোনটা বেছে নেবেন](https://extractaudioapp.com/bn/guides/extract-audio-online-vs-app/): ভিডিও থেকে অডিও অনলাইনে না অ্যাপে? iPhone-এ গোপনীয়তা, গতি, সীমা ও ট্রিমের তুলনা – আর ভিডিও ফোনে থাকলে কোনটা বেছে নেবেন।
+- [iPhone-এ ভিডিও থেকে গান কীভাবে বের করবেন](https://extractaudioapp.com/bn/guides/save-music-from-video-iphone/): iPhone-এ ভিডিওর গান বা ব্যাকগ্রাউন্ড মিউজিক MP3 বা M4A হিসেবে সেভ করুন। ঠিক গানটুকু ট্রিম করুন, ইন্টারনেট ছাড়া শুনুন ও শেয়ার করুন। ছবিসহ গাইড।
+- [iPhone-এ ভিডিও থেকে অডিওর শুধু একটা অংশ কীভাবে বের করবেন](https://extractaudioapp.com/bn/guides/trim-audio-from-video-iphone/): শুধু ১০ সেকেন্ডের শব্দ দরকার? iPhone-এ ভিডিও ট্রিম করে শুধু সেই অংশ MP3 বা M4A হিসেবে সেভ করুন। মার্কার, প্রিভিউ আর এক্সপোর্ট – বিনামূল্যে, ফোনেই।
+- [iPhone-এ স্ক্রিন রেকর্ডিং থেকে অডিও কীভাবে সেভ করবেন](https://extractaudioapp.com/bn/guides/screen-recording-to-audio-iphone/): iPhone-এর স্ক্রিন রেকর্ডিং MP3 বা M4A ফাইলে রূপান্তর করুন। রেকর্ডিংয়ে কেন শব্দ নেই, ঠিক অংশ কীভাবে কাটবেন আর অডিও কীভাবে সেভ করবেন। সহজ ধাপ।
+- [iPhone-এ ভিডিও লেকচারকে অডিওতে কীভাবে রূপান্তর করবেন](https://extractaudioapp.com/bn/guides/lecture-video-to-audio-iphone/): রেকর্ড করা লেকচার, ওয়েবিনার ও বক্তৃতা iPhone-এ MP3-তে রূপান্তর করে চলার পথে পড়ুন। ছোট ফাইল, ইন্টারনেট ছাড়া শোনা আর সহজে শেয়ার।
+- [iPhone-এ ভিডিও থেকে রিংটোন কীভাবে বানাবেন](https://extractaudioapp.com/bn/guides/video-to-ringtone-iphone/): যেকোনো ভিডিও দিয়ে iPhone রিংটোন বানান: অডিও ৩০ সেকেন্ডে ট্রিম করুন, ফাইলে সেভ করুন এবং শেয়ার করুন → “রিংটোন হিসেবে ব্যবহার করুন” ট্যাপ করুন।
+
+## How-to guides (தமிழ்)
+- [தமிழ் guides hub](https://extractaudioapp.com/ta/guides/)
+- [iPhone-ல் வீடியோவிலிருந்து ஆடியோ பிரித்தெடுப்பது எப்படி](https://extractaudioapp.com/ta/guides/extract-audio-from-video-iphone/): நான்கு தட்டல்களில் iPhone-ல் எந்த வீடியோவிலிருந்தும் ஆடியோ எடுங்கள்: வீடியோவைத் தேர்ந்தெடுத்து, டிரிம் செய்து, “Extract Audio” தட்டி MP3/M4A ஆகச் சேமியுங்கள்.
+- [iPhone-ல் வீடியோவை MP3 ஆக மாற்றுவது எப்படி](https://extractaudioapp.com/ta/guides/convert-video-to-mp3-iphone/): iPhone-ன் எந்த வீடியோவையும் சில நொடிகளில் MP3 ஆக மாற்றுங்கள். படங்களிலிருந்தே இயங்கும், கோப்புகள் சாதனத்திலேயே இருக்கும், ஏற்றுமதிக்கு முன் டிரிம் செய்யலாம்.
+- [iPhone-ல் MP4-ஐ MP3 ஆக மாற்றுவது எப்படி](https://extractaudioapp.com/ta/guides/mp4-to-mp3-iphone/): iPhone-ல் MP4-ஐ இலவசமாக MP3 ஆக்குங்கள்: கோப்பைக் கோப்புகள் அல்லது படங்களில் திறந்து பகிர் → “Extract Audio” தட்டுங்கள். இணையம் இல்லாமல், டிரிம் உடன்.
+- [iPhone-ல் MOV-ஐ MP3 ஆக மாற்றுவது எப்படி](https://extractaudioapp.com/ta/guides/mov-to-mp3-iphone/): iPhone கேமராவில் எடுத்த வீடியோக்கள் MOV கோப்புகள். போனிலேயே MOV-ஐ MP3 ஆக்குங்கள்: வீடியோவைத் தேர்ந்தெடுத்து, டிரிம் செய்து, “Extract Audio” தட்டுங்கள். இலவசம்.
+- [iPhone-ல் வீடியோ ஒலியை M4A ஆகச் சேமிப்பது எப்படி](https://extractaudioapp.com/ta/guides/video-to-m4a-iphone/): ரிங்டோன், GarageBand, Apple ஆப்களுக்காக iPhone-ல் வீடியோ ஒலியை M4A ஆகச் சேமியுங்கள். இலவசம், சாதனத்திலேயே, டிரிம் உடன் – நான்கு தட்டல்களில்.
+- [ஆப் இல்லாமல் iPhone-ல் வீடியோவிலிருந்து ஆடியோ எடுப்பது எப்படி](https://extractaudioapp.com/ta/guides/extract-audio-without-app-iphone/): ஆப் இல்லாமலும் iPhone-ல் வீடியோவிலிருந்து ஒலியை எடுக்கலாம் – குறுக்குவழிகள், “மீடியாவை என்கோட் செய்” செயல் மூலம். முழு அமைப்பு, வரம்புகள், வேகமான மாற்று வழி.
+- [வீடியோவிலிருந்து ஆடியோ ஆன்லைனிலா ஆப்பிலா: iPhone-ல் எதைத் தேர்ந்தெடுப்பது](https://extractaudioapp.com/ta/guides/extract-audio-online-vs-app/): வீடியோவிலிருந்து ஆடியோ ஆன்லைனிலா ஆப்பிலா? iPhone-ல் தனியுரிமை, வேகம், வரம்புகள், டிரிம் ஒப்பீடு – வீடியோ போனில் இருக்கும்போது எதைத் தேர்ந்தெடுப்பது.
+- [iPhone-ல் வீடியோவிலிருந்து பாடலை எடுப்பது எப்படி](https://extractaudioapp.com/ta/guides/save-music-from-video-iphone/): iPhone-ல் வீடியோவின் பாடல் அல்லது பின்னணி இசையை MP3 அல்லது M4A ஆகச் சேமியுங்கள். பாடலை மட்டும் டிரிம் செய்து, இணையம் இல்லாமல் கேட்டு, பகிருங்கள்.
+- [iPhone-ல் வீடியோவிலிருந்து ஒலியின் ஒரு பகுதியை மட்டும் எடுப்பது எப்படி](https://extractaudioapp.com/ta/guides/trim-audio-from-video-iphone/): 10 நொடி ஒலி மட்டும் தேவையா? iPhone-ல் வீடியோவை டிரிம் செய்து அந்தப் பகுதியை மட்டும் MP3 அல்லது M4A ஆகச் சேமியுங்கள். குறிகள், முன்னோட்டம், ஏற்றுமதி – இலவசம்.
+- [iPhone-ல் திரைப் பதிவிலிருந்து ஆடியோவைச் சேமிப்பது எப்படி](https://extractaudioapp.com/ta/guides/screen-recording-to-audio-iphone/): iPhone திரைப் பதிவை MP3 அல்லது M4A கோப்பாக மாற்றுங்கள். பதிவில் ஏன் ஒலி இல்லை, சரியான பகுதியை எப்படி வெட்டுவது, ஆடியோவை எப்படிச் சேமிப்பது. எளிய படிகள்.
+- [iPhone-ல் வீடியோ விரிவுரையை ஆடியோவாக மாற்றுவது எப்படி](https://extractaudioapp.com/ta/guides/lecture-video-to-audio-iphone/): பதிவு செய்த விரிவுரைகள், வெபினார்கள், உரைகளை iPhone-ல் MP3 ஆக்கிப் பயணத்தில் படியுங்கள். சிறிய கோப்புகள், இணையம் இல்லாமல் கேட்பது, எளிதான பகிர்வு.
+- [iPhone-ல் வீடியோவிலிருந்து ரிங்டோன் உருவாக்குவது எப்படி](https://extractaudioapp.com/ta/guides/video-to-ringtone-iphone/): எந்த வீடியோவையும் iPhone ரிங்டோனாக்குங்கள்: ஆடியோவை 30 நொடிகளுக்கு டிரிம் செய்து, கோப்புகளில் சேமித்து, பகிர் → “ரிங்டோனாகப் பயன்படுத்து” தட்டுங்கள்.
+
+## How-to guides (తెలుగు)
+- [తెలుగు guides hub](https://extractaudioapp.com/te/guides/)
+- [iPhoneలో వీడియో నుండి ఆడియో ఎలా తీయాలి](https://extractaudioapp.com/te/guides/extract-audio-from-video-iphone/): నాలుగు ట్యాప్‌లలో iPhoneలో ఏ వీడియో నుండైనా ఆడియో తీయండి: వీడియో ఎంచుకుని, ట్రిమ్ చేసి, “Extract Audio” ట్యాప్ చేసి MP3 లేదా M4Aగా సేవ్ చేయండి. ఉచితం.
+- [iPhoneలో వీడియోను MP3గా ఎలా మార్చాలి](https://extractaudioapp.com/te/guides/convert-video-to-mp3-iphone/): iPhoneలోని ఏ వీడియోనైనా సెకన్లలో MP3గా మార్చండి. ఫోటోల నుండే పనిచేస్తుంది, ఫైల్స్ డివైస్‌లోనే ఉంటాయి, ఎగుమతికి ముందు ట్రిమ్ చేయవచ్చు.
+- [iPhoneలో MP4ను MP3గా ఎలా మార్చాలి](https://extractaudioapp.com/te/guides/mp4-to-mp3-iphone/): iPhoneలో MP4ను ఉచితంగా MP3గా మార్చండి: ఫైల్‌ను ఫైల్స్ లేదా ఫోటోలలో తెరిచి షేర్ → “Extract Audio” ట్యాప్ చేయండి. ఇంటర్నెట్ లేకుండా, ట్రిమ్‌తో.
+- [iPhoneలో MOVను MP3గా ఎలా మార్చాలి](https://extractaudioapp.com/te/guides/mov-to-mp3-iphone/): iPhone కెమెరాతో తీసిన వీడియోలు MOV ఫైల్స్. ఫోన్‌లోనే MOVను MP3గా మార్చండి: వీడియో ఎంచుకుని, ట్రిమ్ చేసి, “Extract Audio” ట్యాప్ చేయండి. ఉచితం.
+- [iPhoneలో వీడియో శబ్దాన్ని M4Aగా ఎలా సేవ్ చేయాలి](https://extractaudioapp.com/te/guides/video-to-m4a-iphone/): రింగ్‌టోన్‌లు, GarageBand, Apple యాప్‌ల కోసం iPhoneలో వీడియో శబ్దాన్ని M4Aగా సేవ్ చేయండి. ఉచితం, డివైస్‌లోనే, ట్రిమ్‌తో – నాలుగు ట్యాప్‌లలో.
+- [యాప్ లేకుండా iPhoneలో వీడియో నుండి ఆడియో ఎలా తీయాలి](https://extractaudioapp.com/te/guides/extract-audio-without-app-iphone/): యాప్ లేకుండా కూడా iPhoneలో వీడియో నుండి శబ్దం తీయవచ్చు – షార్ట్‌కట్‌లు, “మీడియాను ఎన్‌కోడ్ చేయి” చర్యతో. పూర్తి సెటప్, పరిమితులు, వేగవంతమైన ప్రత్యామ్నాయం.
+- [వీడియో నుండి ఆడియో ఆన్‌లైన్‌లోనా యాప్‌లోనా: iPhoneలో ఏది ఎంచుకోవాలి](https://extractaudioapp.com/te/guides/extract-audio-online-vs-app/): వీడియో నుండి ఆడియో ఆన్‌లైన్‌లోనా యాప్‌లోనా? iPhoneలో గోప్యత, వేగం, పరిమితులు, ట్రిమ్ పోలిక – వీడియో ఫోన్‌లో ఉన్నప్పుడు ఏది ఎంచుకోవాలి.
+- [iPhoneలో వీడియో నుండి పాటను ఎలా తీయాలి](https://extractaudioapp.com/te/guides/save-music-from-video-iphone/): iPhoneలో వీడియోలోని పాట లేదా బ్యాక్‌గ్రౌండ్ మ్యూజిక్‌ను MP3 లేదా M4Aగా సేవ్ చేయండి. పాటను మాత్రమే ట్రిమ్ చేసి, ఇంటర్నెట్ లేకుండా విని, షేర్ చేయండి.
+- [iPhoneలో వీడియో నుండి ఆడియోలో ఒక భాగాన్ని మాత్రమే ఎలా తీయాలి](https://extractaudioapp.com/te/guides/trim-audio-from-video-iphone/): 10 సెకన్ల శబ్దం మాత్రమే కావాలా? iPhoneలో వీడియోను ట్రిమ్ చేసి ఆ భాగాన్ని మాత్రమే MP3 లేదా M4Aగా సేవ్ చేయండి. మార్కర్లు, ప్రివ్యూ, ఎగుమతి – ఉచితం.
+- [iPhoneలో స్క్రీన్ రికార్డింగ్ నుండి ఆడియోను ఎలా సేవ్ చేయాలి](https://extractaudioapp.com/te/guides/screen-recording-to-audio-iphone/): iPhone స్క్రీన్ రికార్డింగ్‌ను MP3 లేదా M4A ఫైల్‌గా మార్చండి. రికార్డింగ్‌లో శబ్దం ఎందుకు లేదు, సరైన భాగాన్ని ఎలా కత్తిరించాలి, ఆడియోను ఎలా సేవ్ చేయాలి.
+- [iPhoneలో వీడియో లెక్చర్‌ను ఆడియోగా ఎలా మార్చాలి](https://extractaudioapp.com/te/guides/lecture-video-to-audio-iphone/): రికార్డ్ చేసిన లెక్చర్‌లు, వెబినార్‌లు, ప్రసంగాలను iPhoneలో MP3గా మార్చి ప్రయాణంలో చదవండి. చిన్న ఫైల్స్, ఇంటర్నెట్ లేకుండా వినడం, సులభంగా షేర్.
+- [iPhoneలో వీడియో నుండి రింగ్‌టోన్ ఎలా చేయాలి](https://extractaudioapp.com/te/guides/video-to-ringtone-iphone/): ఏ వీడియోనైనా iPhone రింగ్‌టోన్‌గా చేయండి: ఆడియోను 30 సెకన్లకు ట్రిమ్ చేసి, ఫైల్స్‌లో సేవ్ చేసి, షేర్ → “రింగ్‌టోన్‌గా ఉపయోగించు” ట్యాప్ చేయండి.
+
+## How-to guides (മലയാളം)
+- [മലയാളം guides hub](https://extractaudioapp.com/ml/guides/)
+- [iPhone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോ എങ്ങനെ എടുക്കാം](https://extractaudioapp.com/ml/guides/extract-audio-from-video-iphone/): നാല് ടാപ്പുകളിൽ iPhone-ൽ ഏത് വീഡിയോയിൽ നിന്നും ഓഡിയോ എടുക്കൂ: വീഡിയോ തിരഞ്ഞെടുത്ത്, ട്രിം ചെയ്ത്, “Extract Audio” ടാപ്പ് ചെയ്ത് MP3/M4A ആയി സേവ് ചെയ്യൂ.
+- [iPhone-ൽ വീഡിയോ MP3 ആക്കുന്നത് എങ്ങനെ](https://extractaudioapp.com/ml/guides/convert-video-to-mp3-iphone/): iPhone-ലെ ഏത് വീഡിയോയും സെക്കൻഡുകളിൽ MP3 ആക്കൂ. ഫോട്ടോകളിൽ നിന്ന് തന്നെ പ്രവർത്തിക്കും, ഫയലുകൾ ഉപകരണത്തിൽ തന്നെ, എക്സ്പോർട്ടിന് മുമ്പ് ട്രിം ചെയ്യാം.
+- [iPhone-ൽ MP4 എങ്ങനെ MP3 ആക്കാം](https://extractaudioapp.com/ml/guides/mp4-to-mp3-iphone/): iPhone-ൽ MP4 സൗജന്യമായി MP3 ആക്കൂ: ഫയൽ ഫയലുകളിലോ ഫോട്ടോകളിലോ തുറന്ന് പങ്കിടുക → “Extract Audio” ടാപ്പ് ചെയ്യൂ. ഇന്റർനെറ്റ് ഇല്ലാതെ, ട്രിം സഹിതം.
+- [iPhone-ൽ MOV എങ്ങനെ MP3 ആക്കാം](https://extractaudioapp.com/ml/guides/mov-to-mp3-iphone/): iPhone ക്യാമറയിൽ എടുത്ത വീഡിയോകൾ MOV ഫയലുകളാണ്. ഫോണിൽ തന്നെ MOV MP3 ആക്കൂ: വീഡിയോ തിരഞ്ഞെടുത്ത്, ട്രിം ചെയ്ത്, “Extract Audio” ടാപ്പ് ചെയ്യൂ. സൗജന്യം.
+- [iPhone-ൽ വീഡിയോ ശബ്‌ദം M4A ആയി എങ്ങനെ സേവ് ചെയ്യാം](https://extractaudioapp.com/ml/guides/video-to-m4a-iphone/): റിംഗ്‌ടോൺ, GarageBand, Apple ആപ്പുകൾ എന്നിവയ്ക്കായി iPhone-ൽ വീഡിയോ ശബ്‌ദം M4A ആയി സേവ് ചെയ്യൂ. സൗജന്യം, ഉപകരണത്തിൽ, ട്രിം സഹിതം – നാല് ടാപ്പുകളിൽ.
+- [ആപ്പ് ഇല്ലാതെ iPhone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോ എങ്ങനെ എടുക്കാം](https://extractaudioapp.com/ml/guides/extract-audio-without-app-iphone/): ആപ്പ് ഇല്ലാതെയും iPhone-ൽ വീഡിയോയിൽ നിന്ന് ശബ്‌ദം എടുക്കാം – കുറുക്കുവഴികളും “മീഡിയ എൻകോഡ് ചെയ്യുക” പ്രവർത്തനവും വഴി. സജ്ജീകരണം, പരിമിതികൾ, വേഗമേറിയ ബദൽ.
+- [വീഡിയോയിൽ നിന്ന് ഓഡിയോ ഓൺലൈനായോ ആപ്പിലോ: iPhone-ൽ ഏത് തിരഞ്ഞെടുക്കണം](https://extractaudioapp.com/ml/guides/extract-audio-online-vs-app/): വീഡിയോയിൽ നിന്ന് ഓഡിയോ ഓൺലൈനായോ ആപ്പിലോ? iPhone-ൽ സ്വകാര്യത, വേഗത, പരിധികൾ, ട്രിം എന്നിവയുടെ താരതമ്യം – വീഡിയോ ഫോണിലുള്ളപ്പോൾ ഏത് തിരഞ്ഞെടുക്കണം.
+- [iPhone-ൽ വീഡിയോയിൽ നിന്ന് പാട്ട് എങ്ങനെ എടുക്കാം](https://extractaudioapp.com/ml/guides/save-music-from-video-iphone/): iPhone-ൽ വീഡിയോയിലെ പാട്ടോ പശ്ചാത്തല സംഗീതമോ MP3 അല്ലെങ്കിൽ M4A ആയി സേവ് ചെയ്യൂ. പാട്ട് മാത്രം ട്രിം ചെയ്ത്, ഇന്റർനെറ്റ് ഇല്ലാതെ കേട്ട്, പങ്കിടൂ.
+- [iPhone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോയുടെ ഒരു ഭാഗം മാത്രം എങ്ങനെ എടുക്കാം](https://extractaudioapp.com/ml/guides/trim-audio-from-video-iphone/): 10 സെക്കൻഡ് ശബ്‌ദം മാത്രം മതിയോ? iPhone-ൽ വീഡിയോ ട്രിം ചെയ്ത് ആ ഭാഗം മാത്രം MP3 അല്ലെങ്കിൽ M4A ആയി സേവ് ചെയ്യൂ. മാർക്കറുകൾ, പ്രിവ്യൂ, എക്സ്പോർട്ട് – സൗജന്യം.
+- [iPhone-ൽ സ്‌ക്രീൻ റെക്കോർഡിംഗിൽ നിന്ന് ഓഡിയോ എങ്ങനെ സേവ് ചെയ്യാം](https://extractaudioapp.com/ml/guides/screen-recording-to-audio-iphone/): iPhone സ്‌ക്രീൻ റെക്കോർഡിംഗ് MP3 അല്ലെങ്കിൽ M4A ഫയലാക്കൂ. റെക്കോർഡിംഗിൽ ശബ്‌ദം ഇല്ലാത്തത് എന്തുകൊണ്ട്, ശരിയായ ഭാഗം എങ്ങനെ മുറിക്കാം, ഓഡിയോ എങ്ങനെ സേവ് ചെയ്യാം.
+- [iPhone-ൽ വീഡിയോ ക്ലാസ് ഓഡിയോ ആക്കുന്നത് എങ്ങനെ](https://extractaudioapp.com/ml/guides/lecture-video-to-audio-iphone/): റെക്കോർഡ് ചെയ്ത ക്ലാസുകൾ, വെബിനാറുകൾ, പ്രസംഗങ്ങൾ എന്നിവ iPhone-ൽ MP3 ആക്കി യാത്രയിൽ പഠിക്കൂ. ചെറിയ ഫയലുകൾ, ഇന്റർനെറ്റ് ഇല്ലാതെ കേൾക്കൽ, എളുപ്പത്തിൽ പങ്കിടൽ.
+- [iPhone-ൽ വീഡിയോയിൽ നിന്ന് റിംഗ്‌ടോൺ എങ്ങനെ ഉണ്ടാക്കാം](https://extractaudioapp.com/ml/guides/video-to-ringtone-iphone/): ഏത് വീഡിയോയും iPhone റിംഗ്‌ടോണാക്കൂ: ഓഡിയോ 30 സെക്കൻഡിലേക്ക് ട്രിം ചെയ്ത്, ഫയലുകളിൽ സേവ് ചെയ്ത്, പങ്കിടുക → “റിംഗ്‌ടോണായി ഉപയോഗിക്കുക” ടാപ്പ് ചെയ്യൂ.
+
+## Language pages
+- [en](https://extractaudioapp.com/)
+- [ru](https://extractaudioapp.com/ru/)
+- [es](https://extractaudioapp.com/es/)
+- [fr](https://extractaudioapp.com/fr/)
+- [de](https://extractaudioapp.com/de/)
+- [it](https://extractaudioapp.com/it/)
+- [pt](https://extractaudioapp.com/pt/)
+- [ja](https://extractaudioapp.com/ja/)
+- [ko](https://extractaudioapp.com/ko/)
+- [nl](https://extractaudioapp.com/nl/)
+- [pl](https://extractaudioapp.com/pl/)
+- [ro](https://extractaudioapp.com/ro/)
+- [th](https://extractaudioapp.com/th/)
+- [tr](https://extractaudioapp.com/tr/)
+- [uk](https://extractaudioapp.com/uk/)
+- [vi](https://extractaudioapp.com/vi/)
+- [cs](https://extractaudioapp.com/cs/)
+- [zh-Hans](https://extractaudioapp.com/zh/)
+- [da](https://extractaudioapp.com/da/)
+- [el](https://extractaudioapp.com/el/)
+- [fi](https://extractaudioapp.com/fi/)
+- [fil](https://extractaudioapp.com/fil/)
+- [he](https://extractaudioapp.com/he/)
+- [hr](https://extractaudioapp.com/hr/)
+- [hu](https://extractaudioapp.com/hu/)
+- [id](https://extractaudioapp.com/id/)
+- [ms](https://extractaudioapp.com/ms/)
+- [no](https://extractaudioapp.com/no/)
+- [sk](https://extractaudioapp.com/sk/)
+- [sv](https://extractaudioapp.com/sv/)
+- [bg](https://extractaudioapp.com/bg/)
+- [sl](https://extractaudioapp.com/sl/)
+- [ca](https://extractaudioapp.com/ca/)
+- [hi](https://extractaudioapp.com/hi/)
+- [bn](https://extractaudioapp.com/bn/)
+- [ta](https://extractaudioapp.com/ta/)
+- [te](https://extractaudioapp.com/te/)
+- [ml](https://extractaudioapp.com/ml/)
+
+## LLM-ready Q&A facts
+### How do I extract audio from a video on iPhone?
+Open Extract Audio from Video⁺, pick the video, trim if needed and tap Extract Audio. The soundtrack is saved as MP3 or M4A on your iPhone. You can also start from the Share button in Photos.
+
+### How do I convert a video to MP3 on iPhone?
+Share the video to Extract Audio, tap Extract Audio and choose MP3. The MP3 is saved on your device and can be sent to Files, AirDrop or any app.
+
+### Can I convert MP4 to MP3 on iPhone for free?
+Yes. Open the MP4 from Files or Photos, share it to Extract Audio and export as MP3. Core conversion is free.
+
+### How do I turn an iPhone MOV video into audio?
+iPhone camera videos are MOV files. Share the clip from Photos to Extract Audio and export it as MP3 or M4A.
+
+### Can I save audio from a video as M4A?
+Yes. Choose M4A when you extract. M4A is Apple’s native format — smaller than MP3 and ideal for ringtones and GarageBand.
+
+### Can I extract audio from video on iPhone without an app?
+Yes, with a Shortcut that uses Encode Media with Audio Only. It exports M4A only and cannot trim, so an app is faster for MP3 or short clips.
+
+### Is it safe to extract audio from video online?
+Online tools require uploading your video to a server. Extract Audio from Video⁺ converts on your iPhone, so your videos never leave the device.
+
+### How do I save a song from a video on my iPhone?
+Share the video to Extract Audio, trim around the song and tap Extract Audio. Save music only from videos you own or have rights to.
+
+### Can I extract only part of the audio from a video?
+Yes. Tap Trim Video, drag the handles around the part you need and extract. Only that section is saved.
+
+### How do I get the audio from a screen recording?
+Screen recordings are videos in Photos. Share one to Extract Audio and export it. If it is silent, the microphone was off while recording.
+
+### How can I listen to a lecture video as audio?
+Convert the lecture video to MP3 and save it to Files. You can then listen offline with the screen off, using far less storage.
+
+### Can I make a ringtone from a video on iPhone?
+Yes. Trim the audio to 30 seconds, save it to Files, then on iOS 26 tap Share → Use as Ringtone. On older iOS use GarageBand.
+
+## Contact and policies
+- Website: https://extractaudioapp.com/
+- Privacy: https://extractaudioapp.com/privacy.html
+- Terms: https://extractaudioapp.com/terms.html
+
+Last updated: 2026-12-13

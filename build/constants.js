@@ -164,7 +164,7 @@ const GUIDE_URLS = GUIDES_INDEXED_LANGUAGES.flatMap((lang) =>
     getGuideSlugs(lang).map((slug) => ({ slug, lang, url: guideUrlForSlug(slug, lang), outputPath: guideOutputPathFor(slug, lang) }))
 );
 
-const ADDITIONAL_URLS = [`${SITE_URL}llms.txt`, SITE_ABOUT_URL, ...GUIDE_HUBS.map(({ url }) => url), ...GUIDE_URLS.map(({ url }) => url)];
+const ADDITIONAL_URLS = [`${SITE_URL}llms.txt`, `${SITE_URL}llms-full.txt`, SITE_ABOUT_URL, ...GUIDE_HUBS.map(({ url }) => url), ...GUIDE_URLS.map(({ url }) => url)];
 
 /** JSON-LD AggregateRating — sync with App Store (sum of storefront rating counts). */
 const SCHEMA_AGGREGATE_RATING_VALUE = 4.5;
