@@ -19,22 +19,22 @@
       {
         "name": "사진에서 기록 찾기",
         "text": "화면 기록은 사진의 ‘미디어 유형’ → ‘화면 기록’에 있습니다.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "앱으로 보내기",
         "text": "기록을 열고 ‘공유’를 탭한 뒤 앱을 선택하세요.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "필요한 구간 자르기(선택)",
         "text": "‘영상 자르기’를 탭하고 노란색 마커를 원하는 구간의 시작과 끝으로 드래그한 뒤, 들어 보고 ‘저장’을 탭하세요.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "추출하고 저장",
         "text": "‘오디오 추출’을 탭하고 MP3나 M4A를 ‘파일’에 저장하세요.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

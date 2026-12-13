@@ -19,22 +19,22 @@
       {
         "name": "Avaa sovellus ja valitse video",
         "text": "Avaa Irrota ääni videosta⁺ ja valitse video Kuvista tai Tiedostoista. Nopeammin: napauta Kuvissa videon Jaa-painiketta ja valitse ”Irrota ääni”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Napauta ”Rajaa video”",
         "text": "Napauta irrotusnäkymässä ”Rajaa video” avataksesi aikajanan.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vedä merkkejä",
         "text": "Vedä vasen keltainen merkki alkuun ja oikea loppuun. Valinnan aika näkyy vieressä. Kuuntele ja napauta ”Tallenna”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Irrota ja tallenna",
         "text": "Napauta ”Irrota ääni” – vain rajattu osa viedään. Lähetä se tai tallenna Tiedostoihin.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Pošlete video do aplikace",
         "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ořízněte na 30 sekund",
         "text": "Klepněte na „Oříznout video“ a vyberte nejvýše 30 sekund – to je limit pro vyzvánění.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahujte a uložte do Souborů",
         "text": "Klepněte na „Extrahovat zvuk“ (M4A nebo MP3) a pak Sdílet → Uložit do Souborů.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Použít jako vyzvánění",
         "text": "V Souborech podržte zvukový soubor a klepněte na Sdílet → „Použít jako vyzvánění“ (iOS 26). Zkontrolujte v Nastavení → Zvuky a haptika → Vyzvánění.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

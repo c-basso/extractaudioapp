@@ -19,22 +19,22 @@
       {
         "name": "Öppna appen och välj en video",
         "text": "Öppna Extrahera ljud från video⁺ och välj en video från Bilder eller Filer. Snabbare: tryck på Dela på videon i Bilder och välj ”Extrahera ljud”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tryck på ”Trimma video”",
         "text": "Tryck på ”Trimma video” på extraheringsskärmen för att öppna tidslinjen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dra markörerna",
         "text": "Dra den vänstra gula markören till början och den högra till slutet. Tiden för urvalet visas bredvid. Lyssna och tryck på ”Spara”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahera och spara",
         "text": "Tryck på ”Extrahera ljud” – bara den trimmade delen exporteras. Skicka den eller spara den i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

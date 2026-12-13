@@ -19,22 +19,22 @@
       {
         "name": "Pošljite video v aplikacijo",
         "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Obrežite na 30 sekund",
         "text": "Dotaknite se „Trim Video“ in izberite največ 30 sekund – to je omejitev za zvonjenje.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izvlecite in shranite v Datoteke",
         "text": "Dotaknite se „Extract Audio“ (M4A ali MP3), nato Deli → Shrani v Datoteke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Uporabi kot zvonjenje",
         "text": "V Datotekah pridržite zvočno datoteko in se dotaknite Deli → «Uporabi kot zvonjenje» (iOS 26). Preverite v Nastavitve → Zvoki in haptika → Zvonjenje.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

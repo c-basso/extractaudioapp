@@ -19,22 +19,22 @@
       {
         "name": "Napravite novi prečac",
         "text": "Otvorite Prečace, dodirnite + i nazovite prečac „Zvuk iz videa”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodajte „Kodiraj medij”",
         "text": "Dodirnite „Dodaj radnju”, potražite „Kodiraj medij”, dodajte je, proširite opcije strelicom i uključite „Samo zvuk”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodajte „Spremi datoteku”",
         "text": "Dodajte radnju „Spremi datoteku” kako bi rezultat završio u Datotekama.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Prikaz u izborniku Dijeli",
         "text": "Otvorite pojedinosti prečaca (ikona i), uključite „Prikaži u listu za dijeljenje” i dopustite vrstu „Mediji”. Sada pošaljite video iz aplikacije Foto i odaberite prečac.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

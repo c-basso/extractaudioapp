@@ -19,22 +19,22 @@
       {
         "name": "Ustvarite novo bližnjico",
         "text": "Odprite Bližnjice, se dotaknite + in bližnjico poimenujte „Zvok iz videa“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodajte „Kodiraj predstavnost“",
         "text": "Dotaknite se „Dodaj dejanje“, poiščite „Kodiraj predstavnost“, ga dodajte, s puščico razširite možnosti in vklopite „Samo zvok“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodajte „Shrani datoteko“",
         "text": "Dodajte dejanje „Shrani datoteko“, da rezultat pristane v Datotekah.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Prikaz v meniju Deli",
         "text": "Odprite podrobnosti bližnjice (ikona i), vklopite „Pokaži na listu za deljenje“ in dovolite vrsto „Predstavnost“. Zdaj pošljite video iz Fotografij in izberite bližnjico.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

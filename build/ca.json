@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Extreure àudio de vídeo",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "EUR"
-  },
   "nav": {
     "how": "Com funciona",
     "guides": "Guies",
@@ -45,15 +38,7 @@
     "ratings": "valoracions",
     "trim_alt": "Retallada de l’àudio del vídeo abans d’extreure’l",
     "screenshots_label": "Captures de pantalla de l’app",
-    "step": "Pas",
-    "iphone_app": "app per a iPhone",
-    "features": [
-      "Extracció d’àudio de vídeo a MP3 o M4A",
-      "Retallada del vídeo abans d’extreure l’àudio",
-      "Extensió Compartir per a Fotos i Arxius",
-      "Conversió al dispositiu, sense pujades",
-      "Biblioteca d’arxius d’àudio extrets"
-    ]
+    "step": "Pas"
   },
   "hero": {
     "eyebrow": "Extractor d’àudio gratuït per a iPhone",
@@ -78,15 +63,36 @@
     "title": "App gratuïta per extreure l’àudio d’un vídeo",
     "subtitle": "La descàrrega és gratuïta i l’extracció bàsica d’àudio funciona de seguida. Funcions extra amb compres dins l’app – pots començar sense pagar.",
     "facts": [
-      { "value": "Gratis", "label": "descàrrega" },
-      { "value": "MP3 · M4A", "label": "formats" },
-      { "value": "23,1 MB", "label": "mida" },
-      { "value": "iOS 18.6+", "label": "iPhone" }
+      {
+        "value": "Gratis",
+        "label": "descàrrega"
+      },
+      {
+        "value": "MP3 · M4A",
+        "label": "formats"
+      },
+      {
+        "value": "23,1 MB",
+        "label": "mida"
+      },
+      {
+        "value": "iOS 18.6+",
+        "label": "iPhone"
+      }
     ],
     "points": [
-      { "title": "Privat", "text": "El vídeo es converteix al teu iPhone. No es puja res a cap servidor." },
-      { "title": "Segons, no minuts", "text": "Sense pujades, cues ni descàrregues del resultat. També funciona sense connexió." },
-      { "title": "Integrat a iOS", "text": "Envia qualsevol vídeo des de Fotos o Arxius amb Compartir." }
+      {
+        "title": "Privat",
+        "text": "El vídeo es converteix al teu iPhone. No es puja res a cap servidor."
+      },
+      {
+        "title": "Segons, no minuts",
+        "text": "Sense pujades, cues ni descàrregues del resultat. També funciona sense connexió."
+      },
+      {
+        "title": "Integrat a iOS",
+        "text": "Envia qualsevol vídeo des de Fotos o Arxius amb Compartir."
+      }
     ]
   },
   "screenshots": {
@@ -94,24 +100,58 @@
     "title": "L’app en acció",
     "subtitle": "Cinc pantalles, una sola feina: treure l’àudio del vídeo.",
     "items": [
-      { "src": "/screenshots/1.webp", "alt": "Extract Audio from Video – extractor d’àudio per a iPhone", "caption": "Extreu l’àudio del vídeo" },
-      { "src": "/screenshots/2.webp", "alt": "Pantalla d’extracció: conversió de vídeo a àudio a l’iPhone", "caption": "Vídeo a àudio" },
-      { "src": "/screenshots/3.webp", "alt": "Retallada de l’àudio del vídeo amb marcadors d’inici i final abans d’extreure", "caption": "Retalla la part justa" },
-      { "src": "/screenshots/4.webp", "alt": "Menú Compartir amb l’arxiu d’àudio acabat", "caption": "Desa o comparteix" },
-      { "src": "/screenshots/5.webp", "alt": "Biblioteca d’arxius MP3 extrets a l’app", "caption": "Tots els arxius en una biblioteca" }
+      {
+        "src": "/screenshots/1.webp",
+        "alt": "Extract Audio from Video – extractor d’àudio per a iPhone",
+        "caption": "Extreu l’àudio del vídeo"
+      },
+      {
+        "src": "/screenshots/2.webp",
+        "alt": "Pantalla d’extracció: conversió de vídeo a àudio a l’iPhone",
+        "caption": "Vídeo a àudio"
+      },
+      {
+        "src": "/screenshots/3.webp",
+        "alt": "Retallada de l’àudio del vídeo amb marcadors d’inici i final abans d’extreure",
+        "caption": "Retalla la part justa"
+      },
+      {
+        "src": "/screenshots/4.webp",
+        "alt": "Menú Compartir amb l’arxiu d’àudio acabat",
+        "caption": "Desa o comparteix"
+      },
+      {
+        "src": "/screenshots/5.webp",
+        "alt": "Biblioteca d’arxius MP3 extrets a l’app",
+        "caption": "Tots els arxius en una biblioteca"
+      }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Com funciona",
-    "title": "Com extreure l’àudio d’un vídeo a l’iPhone",
-    "subtitle": "Quatre tocs i tens un MP3 o un M4A. Comença a l’app o amb el botó Compartir de Fotos."
-  },
-  "howto_steps": {
+    "heading": "Com extreure l’àudio d’un vídeo a l’iPhone",
+    "intro": "Quatre tocs i tens un MP3 o un M4A. Comença a l’app o amb el botó Compartir de Fotos.",
     "items": [
-      { "name": "Tria un vídeo", "text": "Obre l’app i tria un vídeo de Fotos o Arxius – o, en qualsevol vídeo, toca Compartir i tria «Extract Audio».", "image": "/screenshots/2.webp" },
-      { "name": "Retalla si cal", "text": "Toca «Trim Video» i arrossega els marcadors grocs perquè quedi només la part que necessites. Opcional.", "image": "/screenshots/3.webp" },
-      { "name": "Toca «Extract Audio»", "text": "La pista d’àudio es converteix a MP3 o M4A en segons, directament a l’iPhone.", "image": "/screenshots/2.webp" },
-      { "name": "Desa o comparteix", "text": "Desa l’àudio a Arxius, envia’l per AirDrop o a qualsevol app. Tots els arxius queden a la biblioteca.", "image": "/screenshots/4.webp" }
+      {
+        "name": "Tria un vídeo",
+        "text": "Obre l’app i tria un vídeo de Fotos o Arxius – o, en qualsevol vídeo, toca Compartir i tria «Extract Audio».",
+        "image": "/screenshots/2.webp"
+      },
+      {
+        "name": "Retalla si cal",
+        "text": "Toca «Trim Video» i arrossega els marcadors grocs perquè quedi només la part que necessites. Opcional.",
+        "image": "/screenshots/3.webp"
+      },
+      {
+        "name": "Toca «Extract Audio»",
+        "text": "La pista d’àudio es converteix a MP3 o M4A en segons, directament a l’iPhone.",
+        "image": "/screenshots/2.webp"
+      },
+      {
+        "name": "Desa o comparteix",
+        "text": "Desa l’àudio a Arxius, envia’l per AirDrop o a qualsevol app. Tots els arxius queden a la biblioteca.",
+        "image": "/screenshots/4.webp"
+      }
     ]
   },
   "guides": {
@@ -146,23 +186,89 @@
       "description": "Guies pas a pas per a iPhone: àudio de vídeo, MP4 i MOV a MP3 o M4A, retallar àudio, música de vídeos i tons de trucada. Gratis i sense núvol."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Preguntes",
     "title": "Preguntes freqüents sobre l’àudio dels vídeos",
-    "learn_more": "Més informació",
-    "items": [
-      { "question": "Com s’extreu l’àudio d’un vídeo a l’iPhone?", "answer": "Obre Extract Audio from Video⁺, tria el vídeo, retalla’l si cal i toca «Extract Audio». L’àudio es desa com a MP3 o M4A a l’iPhone. També pots començar amb el botó Compartir de Fotos.", "url": "/ca/guides/extract-audio-from-video-iphone/" },
-      { "question": "Com es converteix un vídeo a MP3 a l’iPhone?", "answer": "Envia el vídeo a l’app amb Compartir, toca «Extract Audio» i tria MP3. L’arxiu es desa al dispositiu i el pots enviar a Arxius, per AirDrop o a qualsevol app.", "url": "/ca/guides/convert-video-to-mp3-iphone/" },
-      { "question": "Puc convertir MP4 a MP3 gratis a l’iPhone?", "answer": "Sí. Obre l’MP4 a Arxius o Fotos, envia’l a l’app i desa’l com a MP3. La conversió bàsica és gratuïta.", "url": "/ca/guides/mp4-to-mp3-iphone/" },
-      { "question": "Com trec l’àudio d’un vídeo MOV gravat amb la càmera de l’iPhone?", "answer": "La càmera de l’iPhone grava en format MOV. Envia el vídeo des de Fotos a l’app i desa l’àudio com a MP3 o M4A.", "url": "/ca/guides/mov-to-mp3-iphone/" },
-      { "question": "Puc desar l’àudio d’un vídeo com a M4A?", "answer": "Sí, tria M4A en extreure. És el format propi d’Apple – més petit que l’MP3 i ideal per a tons de trucada i GarageBand.", "url": "/ca/guides/video-to-m4a-iphone/" },
-      { "question": "Puc extreure l’àudio d’un vídeo a l’iPhone sense app?", "answer": "Sí, amb Dreceres i l’acció «Codificar multimèdia» amb l’opció «Només àudio». Però el resultat és només M4A i sense retallada – l’app és més ràpida per a MP3 i fragments curts.", "url": "/ca/guides/extract-audio-without-app-iphone/" },
-      { "question": "És segur extreure l’àudio d’un vídeo en línia?", "answer": "Els serveis en línia et demanen pujar el vídeo a un servidor aliè. Extract Audio from Video⁺ converteix a l’iPhone, així que el vídeo no surt mai del dispositiu.", "url": "/ca/guides/extract-audio-online-vs-app/" },
-      { "question": "Com s’extreu la música d’un vídeo a l’iPhone?", "answer": "Envia el vídeo a l’app, retalla al voltant de la cançó i toca «Extract Audio». Desa música només dels teus vídeos o d’aquells sobre els quals tens drets.", "url": "/ca/guides/save-music-from-video-iphone/" },
-      { "question": "Puc retallar només una part de l’àudio d’un vídeo?", "answer": "Sí. Toca «Trim Video», tria el fragment amb els marcadors i extreu-lo – només es desa aquesta part.", "url": "/ca/guides/trim-audio-from-video-iphone/" },
-      { "question": "Com trec l’àudio d’una gravació de pantalla?", "answer": "Les gravacions de pantalla es desen a Fotos com a vídeos normals. Envia la gravació a l’app i extreu-ne l’àudio. Si l’arxiu no té so, el micròfon estava desactivat en gravar.", "url": "/ca/guides/screen-recording-to-audio-iphone/" },
-      { "question": "Com puc escoltar una classe en vídeo com a àudio?", "answer": "Converteix el vídeo de la classe a MP3 i desa’l a Arxius. Escolta’l sense connexió amb la pantalla apagada – l’arxiu ocupa molt menys espai.", "url": "/ca/guides/lecture-video-to-audio-iphone/" },
-      { "question": "Puc fer un to de trucada a partir d’un vídeo a l’iPhone?", "answer": "Sí. Retalla l’àudio a 30 segons com a màxim, desa’l a Arxius i, a iOS 26, toca Compartir → «Utilitzar com a to de trucada». En versions anteriors d’iOS, amb GarageBand.", "url": "/ca/guides/video-to-ringtone-iphone/" }
+    "learn_more_label": "Més informació"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extreure àudio de vídeo",
+        "offers": {
+          "priceCurrency": "EUR"
+        },
+        "featureList": [
+          "Extracció d’àudio de vídeo a MP3 o M4A",
+          "Retallada del vídeo abans d’extreure l’àudio",
+          "Extensió Compartir per a Fotos i Arxius",
+          "Conversió al dispositiu, sense pujades",
+          "Biblioteca d’arxius d’àudio extrets"
+        ]
+      }
+    },
+    "faq": [
+      {
+        "question": "Com s’extreu l’àudio d’un vídeo a l’iPhone?",
+        "answer": "Obre Extract Audio from Video⁺, tria el vídeo, retalla’l si cal i toca «Extract Audio». L’àudio es desa com a MP3 o M4A a l’iPhone. També pots començar amb el botó Compartir de Fotos.",
+        "guide": "extract-audio-from-video-iphone"
+      },
+      {
+        "question": "Com es converteix un vídeo a MP3 a l’iPhone?",
+        "answer": "Envia el vídeo a l’app amb Compartir, toca «Extract Audio» i tria MP3. L’arxiu es desa al dispositiu i el pots enviar a Arxius, per AirDrop o a qualsevol app.",
+        "guide": "convert-video-to-mp3-iphone"
+      },
+      {
+        "question": "Puc convertir MP4 a MP3 gratis a l’iPhone?",
+        "answer": "Sí. Obre l’MP4 a Arxius o Fotos, envia’l a l’app i desa’l com a MP3. La conversió bàsica és gratuïta.",
+        "guide": "mp4-to-mp3-iphone"
+      },
+      {
+        "question": "Com trec l’àudio d’un vídeo MOV gravat amb la càmera de l’iPhone?",
+        "answer": "La càmera de l’iPhone grava en format MOV. Envia el vídeo des de Fotos a l’app i desa l’àudio com a MP3 o M4A.",
+        "guide": "mov-to-mp3-iphone"
+      },
+      {
+        "question": "Puc desar l’àudio d’un vídeo com a M4A?",
+        "answer": "Sí, tria M4A en extreure. És el format propi d’Apple – més petit que l’MP3 i ideal per a tons de trucada i GarageBand.",
+        "guide": "video-to-m4a-iphone"
+      },
+      {
+        "question": "Puc extreure l’àudio d’un vídeo a l’iPhone sense app?",
+        "answer": "Sí, amb Dreceres i l’acció «Codificar multimèdia» amb l’opció «Només àudio». Però el resultat és només M4A i sense retallada – l’app és més ràpida per a MP3 i fragments curts.",
+        "guide": "extract-audio-without-app-iphone"
+      },
+      {
+        "question": "És segur extreure l’àudio d’un vídeo en línia?",
+        "answer": "Els serveis en línia et demanen pujar el vídeo a un servidor aliè. Extract Audio from Video⁺ converteix a l’iPhone, així que el vídeo no surt mai del dispositiu.",
+        "guide": "extract-audio-online-vs-app"
+      },
+      {
+        "question": "Com s’extreu la música d’un vídeo a l’iPhone?",
+        "answer": "Envia el vídeo a l’app, retalla al voltant de la cançó i toca «Extract Audio». Desa música només dels teus vídeos o d’aquells sobre els quals tens drets.",
+        "guide": "save-music-from-video-iphone"
+      },
+      {
+        "question": "Puc retallar només una part de l’àudio d’un vídeo?",
+        "answer": "Sí. Toca «Trim Video», tria el fragment amb els marcadors i extreu-lo – només es desa aquesta part.",
+        "guide": "trim-audio-from-video-iphone"
+      },
+      {
+        "question": "Com trec l’àudio d’una gravació de pantalla?",
+        "answer": "Les gravacions de pantalla es desen a Fotos com a vídeos normals. Envia la gravació a l’app i extreu-ne l’àudio. Si l’arxiu no té so, el micròfon estava desactivat en gravar.",
+        "guide": "screen-recording-to-audio-iphone"
+      },
+      {
+        "question": "Com puc escoltar una classe en vídeo com a àudio?",
+        "answer": "Converteix el vídeo de la classe a MP3 i desa’l a Arxius. Escolta’l sense connexió amb la pantalla apagada – l’arxiu ocupa molt menys espai.",
+        "guide": "lecture-video-to-audio-iphone"
+      },
+      {
+        "question": "Puc fer un to de trucada a partir d’un vídeo a l’iPhone?",
+        "answer": "Sí. Retalla l’àudio a 30 segons com a màxim, desa’l a Arxius i, a iOS 26, toca Compartir → «Utilitzar com a to de trucada». En versions anteriors d’iOS, amb GarageBand.",
+        "guide": "video-to-ringtone-iphone"
+      }
     ]
   },
   "cta": {

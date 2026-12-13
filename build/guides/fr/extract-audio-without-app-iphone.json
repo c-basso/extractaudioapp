@@ -19,22 +19,22 @@
       {
         "name": "Créez un nouveau raccourci",
         "text": "Ouvrez Raccourcis, touchez + et nommez-le « Son de la vidéo ».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ajoutez « Encoder le contenu multimédia »",
         "text": "Touchez « Ajouter une action », cherchez « Encoder le contenu multimédia », ajoutez-la, dépliez ses options et activez « Audio uniquement ».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ajoutez « Enregistrer le fichier »",
         "text": "Ajoutez l’action « Enregistrer le fichier » pour que le résultat aille dans Fichiers.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Affichez-le dans Partager",
         "text": "Ouvrez les réglages du raccourci (icône i), activez « Afficher dans la feuille de partage » et autorisez « Contenu multimédia ». Partagez ensuite une vidéo depuis Photos et choisissez le raccourci.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

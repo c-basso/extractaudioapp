@@ -19,22 +19,22 @@
       {
         "name": "Buksan ang app at pumili ng video",
         "text": "Buksan ang Extract Audio from Video⁺ at pumili ng video mula sa Photos o Files. Mas mabilis: sa Photos, i-tap ang Share sa video at piliin ang “Extract Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-trim ang gustong bahagi (opsyonal)",
         "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "I-tap ang “Extract Audio”",
         "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-save o ipadala ang file",
         "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

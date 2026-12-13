@@ -19,22 +19,22 @@
       {
         "name": "Găsește fișierul MP4",
         "text": "Deschide Fișiere (Descărcări, iCloud Drive sau „Pe iPhone”) sau Poze și găsește MP4-ul.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trimite-l în aplicație",
         "text": "Ține apăsat pe fișier, atinge Partajează și alege aplicația. MP4-ul se deschide în ea.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Decupează porțiunea dorită (opțional)",
         "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Salvează ca MP3",
         "text": "Atinge „Extrage audio”, alege MP3, apoi Partajează → Salvează în Fișiere ca să pui MP3-ul lângă MP4-ul original.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

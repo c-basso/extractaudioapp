@@ -19,22 +19,22 @@
       {
         "name": "Otvorte aplikáciu a vyberte video",
         "text": "Spustite Extrahovať zvuk z videa⁺ a vyberte video z Fotiek alebo Súborov. Rýchlejšie: vo Fotkách pri videu ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Orežte potrebný úsek (nepovinné)",
         "text": "Ťuknite na „Orezať video“, posuňte žlté značky na začiatok a koniec požadovanej časti, vypočujte si ju a ťuknite na „Uložiť“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ťuknite na „Extrahovať zvuk“",
         "text": "Ťuknite na „Extrahovať zvuk“ – zvuková stopa sa prevedie priamo v iPhone za pár sekúnd a nič sa neodosiela na internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uložte alebo pošlite súbor",
         "text": "Hotový zvukový súbor sa zobrazí v knižnici. Ťuknutím na Zdieľať ho uložíte do Súborov, pošlete cez AirDrop alebo do ľubovoľnej aplikácie.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

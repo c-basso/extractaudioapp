@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Videodan Ses Çıkarma — MP3 ve M4A",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "TRY"
-  },
   "nav": {
     "how": "Nasıl çalışır",
     "guides": "Rehberler",
@@ -45,15 +38,7 @@
     "ratings": "değerlendirme",
     "trim_alt": "Sesi çıkarmadan önce videoyu kırpma",
     "screenshots_label": "Uygulama ekran görüntüleri",
-    "step": "Adım",
-    "iphone_app": "iPhone uygulaması",
-    "features": [
-      "Videodan MP3 veya M4A olarak ses çıkarma",
-      "Sesi çıkarmadan önce videoyu kırpma",
-      "Fotoğraflar ve Dosyalar için paylaşım uzantısı",
-      "Cihazda dönüştürme, yükleme yok",
-      "Çıkarılan ses dosyaları arşivi"
-    ]
+    "step": "Adım"
   },
   "hero": {
     "eyebrow": "iPhone için ücretsiz ses çıkarıcı",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Nasıl çalışır",
-    "title": "iPhone’da videodan ses nasıl çıkarılır",
-    "subtitle": "Videodan MP3 veya M4A’ya dört dokunuş. Uygulamadan ya da Fotoğraflar’daki Paylaş’tan başla."
-  },
-  "howto_steps": {
+    "heading": "iPhone’da videodan ses nasıl çıkarılır",
+    "intro": "Videodan MP3 veya M4A’ya dört dokunuş. Uygulamadan ya da Fotoğraflar’daki Paylaş’tan başla.",
     "items": [
       {
         "name": "Bir video seç",
@@ -203,70 +186,88 @@
       "description": "iPhone için adım adım rehberler: videodan ses çıkarma, MP4 ve MOV’u MP3 veya M4A’ya çevirme, ses kırpma, müzik kaydetme, zil sesi yapma. Ücretsiz."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "SSS",
     "title": "Videodan ses hakkında sık sorulan sorular",
-    "learn_more": "Devamını oku",
-    "items": [
+    "learn_more_label": "Devamını oku"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Videodan Ses Çıkarma — MP3 ve M4A",
+        "offers": {
+          "priceCurrency": "TRY"
+        },
+        "featureList": [
+          "Videodan MP3 veya M4A olarak ses çıkarma",
+          "Sesi çıkarmadan önce videoyu kırpma",
+          "Fotoğraflar ve Dosyalar için paylaşım uzantısı",
+          "Cihazda dönüştürme, yükleme yok",
+          "Çıkarılan ses dosyaları arşivi"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "iPhone’da videodan ses nasıl çıkarılır?",
         "answer": "Extract Audio from Video⁺ uygulamasını aç, videoyu seç, gerekirse kırp ve “Sesi Çıkar”a dokun. Ses parçası iPhone’a MP3 veya M4A olarak kaydedilir. Fotoğraflar’daki Paylaş’tan da başlayabilirsin.",
-        "url": "/tr/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "iPhone’da video MP3’e nasıl çevrilir?",
         "answer": "Videoyu Paylaş ile uygulamaya gönder, “Sesi Çıkar”a dokun ve MP3’ü seç. Dosya cihazda kalır; Dosyalar’a kaydedebilir, AirDrop ile ya da herhangi bir uygulamaya gönderebilirsin.",
-        "url": "/tr/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "iPhone’da MP4’ü ücretsiz MP3’e çevirebilir miyim?",
         "answer": "Evet. MP4’ü Dosyalar’da veya Fotoğraflar’da aç, uygulamaya gönder ve MP3 olarak dışa aktar. Temel dönüştürme ücretsizdir.",
-        "url": "/tr/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "iPhone’un MOV videosu nasıl sese çevrilir?",
         "answer": "iPhone kamerası MOV formatında kaydeder. Klibi Fotoğraflar’dan uygulamaya gönder ve sesi MP3 veya M4A olarak dışa aktar.",
-        "url": "/tr/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Videonun sesini M4A olarak kaydedebilir miyim?",
         "answer": "Evet, çıkarırken M4A’yı seç. Apple’ın kendi formatıdır: MP3’ten küçüktür, zil sesleri ve GarageBand için idealdir.",
-        "url": "/tr/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "iPhone’da uygulamasız videodan ses çıkarılır mı?",
         "answer": "Evet, “Ortamı Kodla” ve “Yalnızca Ses” kullanan bir kestirmeyle. Ama yalnızca M4A üretir ve kırpamaz; MP3 veya kısa parçalar için uygulama daha hızlıdır.",
-        "url": "/tr/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Videodan online ses çıkarmak güvenli mi?",
         "answer": "Online siteler videoyu başkasının sunucusuna yüklemeni ister. Extract Audio from Video⁺ iPhone’da dönüştürür, yani videoların cihazdan çıkmaz.",
-        "url": "/tr/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "iPhone’da videodan müzik nasıl çıkarılır?",
         "answer": "Videoyu uygulamaya gönder, şarkının çevresini kırp ve “Sesi Çıkar”a dokun. Yalnızca kendi videolarından ya da hakkına sahip olduğun videolardan müzik kaydet.",
-        "url": "/tr/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Videonun sesinin sadece bir kısmını çıkarabilir miyim?",
         "answer": "Evet. “Videoyu Kırp”a dokun, ihtiyacın olan kısmı seç ve çıkar — yalnızca o kısım kaydedilir.",
-        "url": "/tr/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Ekran kaydının sesi nasıl alınır?",
         "answer": "Ekran kayıtları Fotoğraflar’da video olarak saklanır. Birini uygulamaya gönder ve sesi çıkar. Dosya sessizse kayıt sırasında mikrofon kapalıydı.",
-        "url": "/tr/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Ders videosu ses olarak nasıl dinlenir?",
         "answer": "Ders videosunu MP3’e çevir ve Dosyalar’a kaydet. Ekran kapalıyken çevrimdışı dinlersin ve çok daha az yer kaplar.",
-        "url": "/tr/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "iPhone’da videodan zil sesi yapabilir miyim?",
         "answer": "Evet. Sesi 30 saniyeye kırp, Dosyalar’a kaydet ve iOS 26’da Paylaş → “Zil Sesi Olarak Kullan”a dokun. Eski sürümlerde GarageBand kullan.",
-        "url": "/tr/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

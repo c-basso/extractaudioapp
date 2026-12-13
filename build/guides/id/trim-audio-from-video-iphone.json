@@ -19,22 +19,22 @@
       {
         "name": "Buka aplikasi dan pilih video",
         "text": "Buka Ekstrak Audio dari Video⁺ dan pilih video dari Foto atau File. Lebih cepat: di Foto, ketuk Bagikan pada video lalu pilih “Ekstrak Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ketuk “Potong Video”",
         "text": "Di layar ekstrak, ketuk “Potong Video” untuk membuka timeline.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Geser penandanya",
         "text": "Geser penanda kuning kiri ke titik awal dan kanan ke titik akhir. Waktu pilihan ditampilkan di sampingnya. Dengarkan, lalu ketuk “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ekstrak dan simpan",
         "text": "Ketuk “Ekstrak Audio” – hanya bagian yang dipotong yang diekspor. Kirim atau simpan ke File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

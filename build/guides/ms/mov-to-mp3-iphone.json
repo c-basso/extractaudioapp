@@ -19,22 +19,22 @@
       {
         "name": "Hantar video ke apl",
         "text": "Buka video dalam Foto atau Fail, ketik Kongsi dan pilih “Ekstrak Audio”. Apl dibuka dengan video yang sudah dimuatkan.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Potong bahagian yang dikehendaki (pilihan)",
         "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ketik “Ekstrak Audio”",
         "text": "Ketik “Ekstrak Audio” – trek audio ditukar terus di iPhone dalam beberapa saat, dan tiada apa-apa dimuat naik ke internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Simpan atau hantar fail",
         "text": "Fail audio yang siap muncul dalam pustaka. Ketik Kongsi untuk menyimpannya ke Fail, menghantarnya melalui AirDrop atau ke mana-mana apl.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

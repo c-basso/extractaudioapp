@@ -19,22 +19,22 @@
       {
         "name": "Envia el vídeo a l’app",
         "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Treu la introducció i les pauses (opcional)",
         "text": "Toca «Trim Video» per eliminar l’espera abans de començar i la part de preguntes que no necessites.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Toca «Extract Audio»",
         "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Desa-la a una carpeta «Classes»",
         "text": "Toca Compartir → Desar a Arxius i crea una carpeta per a cada assignatura per trobar les gravacions de seguida.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

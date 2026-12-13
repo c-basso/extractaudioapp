@@ -19,22 +19,22 @@
       {
         "name": "Åpne appen og velg en video",
         "text": "Åpne Trekk ut lyd fra video⁺ og velg en video fra Bilder eller Filer. Raskere: I Bilder trykker du på Del på videoen og velger «Trekk ut lyd».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trykk på «Klipp video»",
         "text": "Trykk på «Klipp video» på uttrekksskjermen for å åpne tidslinjen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dra markørene",
         "text": "Dra den venstre gule markøren til starten og den høyre til slutten. Tiden for utvalget vises ved siden av. Lytt og trykk på «Lagre».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Trekk ut og lagre",
         "text": "Trykk på «Trekk ut lyd» – bare den klipte delen eksporteres. Send den, eller arkiver den i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

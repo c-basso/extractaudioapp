@@ -19,22 +19,22 @@
       {
         "name": "Buat pintasan baru",
         "text": "Buka Pintasan, ketuk +, lalu beri nama pintasan “Audio dari video”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tambahkan “Enkode Media”",
         "text": "Ketuk “Tambah Tindakan”, cari “Enkode Media”, tambahkan, buka opsinya dengan panah, lalu aktifkan “Hanya Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tambahkan “Simpan File”",
         "text": "Tambahkan tindakan “Simpan File” agar hasilnya masuk ke File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Tampilkan di menu Bagikan",
         "text": "Buka detail pintasan (ikon i), aktifkan “Tampilkan di Lembar Bagikan”, dan izinkan jenis “Media”. Sekarang kirim video dari Foto dan pilih pintasannya.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

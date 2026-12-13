@@ -19,22 +19,22 @@
       {
         "name": "Mở ứng dụng và chọn video",
         "text": "Mở Tách âm thanh từ video⁺ và chọn video từ Ảnh hoặc Tệp. Nhanh hơn: trong Ảnh, chạm Chia sẻ trên video và chọn “Tách âm thanh”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Chạm “Cắt video”",
         "text": "Trên màn hình tách, chạm “Cắt video” để mở dòng thời gian.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Kéo điểm đánh dấu",
         "text": "Kéo điểm đánh dấu vàng bên trái tới điểm bắt đầu, bên phải tới điểm kết thúc. Thời gian của đoạn chọn hiển thị bên cạnh. Nghe thử rồi chạm “Lưu”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tách và lưu",
         "text": "Chạm “Tách âm thanh” — chỉ phần đã cắt được xuất ra. Gửi đi hoặc lưu vào Tệp.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

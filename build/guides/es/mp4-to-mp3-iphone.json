@@ -19,22 +19,22 @@
       {
         "name": "Busca el MP4",
         "text": "Abre Archivos (Descargas, iCloud Drive o «En mi iPhone») o Fotos y localiza el MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Envíalo a la app",
         "text": "Mantén pulsado el archivo, toca «Compartir» y elige la app. El MP4 se abrirá en ella.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Recorta la parte que necesitas (opcional)",
         "text": "Toca «Recortar vídeo», arrastra los marcadores amarillos al inicio y al final de la parte que quieres, escúchala y toca «Guardar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Guárdalo como MP3",
         "text": "Toca «Extraer audio», elige MP3 y luego «Compartir» → «Guardar en Archivos» para dejar el MP3 junto al MP4 original.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Wyślij film do aplikacji",
         "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Przytnij do 30 sekund",
         "text": "Stuknij „Przytnij wideo” i zaznacz maksymalnie 30 sekund — to limit dla dzwonków.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Wyodrębnij i zachowaj w Plikach",
         "text": "Stuknij „Wyodrębnij audio” (M4A lub MP3), a potem Udostępnij → Zachowaj w Plikach.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Użyj jako dzwonka",
         "text": "W Plikach przytrzymaj plik audio, stuknij Udostępnij → „Użyj jako dzwonka” (iOS 26). Sprawdź w Ustawienia → Dźwięki i haptyka → Dzwonek.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

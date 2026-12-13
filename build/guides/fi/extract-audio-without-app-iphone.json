@@ -19,22 +19,22 @@
       {
         "name": "Luo uusi pikakomento",
         "text": "Avaa Pikakomennot, napauta + ja nimeä pikakomento ”Ääni videosta”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lisää ”Koodaa media”",
         "text": "Napauta ”Lisää toiminto”, etsi ”Koodaa media”, lisää se, avaa valinnat nuolesta ja laita ”Vain ääni” päälle.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lisää ”Tallenna tiedosto”",
         "text": "Lisää toiminto ”Tallenna tiedosto”, jotta tulos päätyy Tiedostoihin.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Näytä Jaa-valikossa",
         "text": "Avaa pikakomennon tiedot (i-kuvake), laita ”Näytä jakotaulukossa” päälle ja salli tyyppi ”Media”. Lähetä nyt video Kuvista ja valitse pikakomento.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Tách âm thanh từ video⁺"
   },
-  "app_info": {
-    "name": "Tách âm thanh từ video⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "VND"
-  },
   "nav": {
     "how": "Cách hoạt động",
     "guides": "Hướng dẫn",
@@ -45,15 +38,7 @@
     "ratings": "lượt đánh giá",
     "trim_alt": "Cắt âm thanh video trước khi tách",
     "screenshots_label": "Ảnh chụp màn hình ứng dụng",
-    "step": "Bước",
-    "iphone_app": "ứng dụng iPhone",
-    "features": [
-      "Tách âm thanh từ video sang MP3 hoặc M4A",
-      "Cắt video trước khi tách âm thanh",
-      "Tiện ích Chia sẻ cho Ảnh và Tệp",
-      "Chuyển đổi trên máy, không tải lên",
-      "Thư viện các tệp âm thanh đã tách"
-    ]
+    "step": "Bước"
   },
   "hero": {
     "eyebrow": "Ứng dụng tách âm thanh miễn phí cho iPhone",
@@ -78,15 +63,36 @@
     "title": "Ứng dụng miễn phí để tách âm thanh từ video",
     "subtitle": "Tải về miễn phí, tính năng tách âm thanh cơ bản dùng được ngay. Tính năng bổ sung qua mua trong ứng dụng — bắt đầu không cần trả tiền.",
     "facts": [
-      { "value": "Miễn phí", "label": "tải về" },
-      { "value": "MP3 · M4A", "label": "định dạng" },
-      { "value": "23,1 MB", "label": "dung lượng" },
-      { "value": "iOS 18.6+", "label": "iPhone" }
+      {
+        "value": "Miễn phí",
+        "label": "tải về"
+      },
+      {
+        "value": "MP3 · M4A",
+        "label": "định dạng"
+      },
+      {
+        "value": "23,1 MB",
+        "label": "dung lượng"
+      },
+      {
+        "value": "iOS 18.6+",
+        "label": "iPhone"
+      }
     ],
     "points": [
-      { "title": "Riêng tư", "text": "Video được chuyển đổi trên iPhone của bạn. Không có gì bị tải lên máy chủ." },
-      { "title": "Vài giây, không phải vài phút", "text": "Không tải lên, không xếp hàng, không phải tải kết quả về. Hoạt động ngoại tuyến." },
-      { "title": "Tích hợp vào iOS", "text": "Gửi bất kỳ video nào từ Ảnh hoặc Tệp qua nút Chia sẻ." }
+      {
+        "title": "Riêng tư",
+        "text": "Video được chuyển đổi trên iPhone của bạn. Không có gì bị tải lên máy chủ."
+      },
+      {
+        "title": "Vài giây, không phải vài phút",
+        "text": "Không tải lên, không xếp hàng, không phải tải kết quả về. Hoạt động ngoại tuyến."
+      },
+      {
+        "title": "Tích hợp vào iOS",
+        "text": "Gửi bất kỳ video nào từ Ảnh hoặc Tệp qua nút Chia sẻ."
+      }
     ]
   },
   "screenshots": {
@@ -94,24 +100,58 @@
     "title": "Ứng dụng khi hoạt động",
     "subtitle": "Năm màn hình — một việc: lấy âm thanh ra khỏi video.",
     "items": [
-      { "src": "/screenshots/1.webp", "alt": "Tách âm thanh từ video — ứng dụng tách âm thanh số 1 cho iPhone", "caption": "Tách âm thanh từ video" },
-      { "src": "/screenshots/2.webp", "alt": "Màn hình tách âm thanh: chuyển video sang âm thanh trên iPhone", "caption": "Video sang âm thanh" },
-      { "src": "/screenshots/3.webp", "alt": "Cắt âm thanh video bằng điểm đầu và điểm cuối trước khi tách", "caption": "Cắt đúng đoạn cần" },
-      { "src": "/screenshots/4.webp", "alt": "Menu Chia sẻ với tệp âm thanh đã sẵn sàng", "caption": "Lưu hoặc gửi đi" },
-      { "src": "/screenshots/5.webp", "alt": "Thư viện các tệp MP3 đã tách trong ứng dụng", "caption": "Mọi tệp trong một thư viện" }
+      {
+        "src": "/screenshots/1.webp",
+        "alt": "Tách âm thanh từ video — ứng dụng tách âm thanh số 1 cho iPhone",
+        "caption": "Tách âm thanh từ video"
+      },
+      {
+        "src": "/screenshots/2.webp",
+        "alt": "Màn hình tách âm thanh: chuyển video sang âm thanh trên iPhone",
+        "caption": "Video sang âm thanh"
+      },
+      {
+        "src": "/screenshots/3.webp",
+        "alt": "Cắt âm thanh video bằng điểm đầu và điểm cuối trước khi tách",
+        "caption": "Cắt đúng đoạn cần"
+      },
+      {
+        "src": "/screenshots/4.webp",
+        "alt": "Menu Chia sẻ với tệp âm thanh đã sẵn sàng",
+        "caption": "Lưu hoặc gửi đi"
+      },
+      {
+        "src": "/screenshots/5.webp",
+        "alt": "Thư viện các tệp MP3 đã tách trong ứng dụng",
+        "caption": "Mọi tệp trong một thư viện"
+      }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Cách hoạt động",
-    "title": "Cách tách âm thanh từ video trên iPhone",
-    "subtitle": "Bốn lần chạm là có MP3 hoặc M4A. Bắt đầu trong ứng dụng hoặc từ nút Chia sẻ trong Ảnh."
-  },
-  "howto_steps": {
+    "heading": "Cách tách âm thanh từ video trên iPhone",
+    "intro": "Bốn lần chạm là có MP3 hoặc M4A. Bắt đầu trong ứng dụng hoặc từ nút Chia sẻ trong Ảnh.",
     "items": [
-      { "name": "Chọn video", "text": "Mở ứng dụng và chọn video từ Ảnh hoặc Tệp — hoặc chạm Chia sẻ trên bất kỳ video nào rồi chọn “Tách âm thanh”.", "image": "/screenshots/2.webp" },
-      { "name": "Cắt nếu cần", "text": "Chạm “Cắt video” và kéo hai điểm đánh dấu màu vàng để chỉ giữ lại phần cần thiết. Không bắt buộc.", "image": "/screenshots/3.webp" },
-      { "name": "Chạm “Tách âm thanh”", "text": "Rãnh âm thanh được chuyển sang MP3 hoặc M4A ngay trên iPhone trong vài giây.", "image": "/screenshots/2.webp" },
-      { "name": "Lưu hoặc gửi đi", "text": "Lưu âm thanh vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ. Mọi tệp đều nằm trong thư viện.", "image": "/screenshots/4.webp" }
+      {
+        "name": "Chọn video",
+        "text": "Mở ứng dụng và chọn video từ Ảnh hoặc Tệp — hoặc chạm Chia sẻ trên bất kỳ video nào rồi chọn “Tách âm thanh”.",
+        "image": "/screenshots/2.webp"
+      },
+      {
+        "name": "Cắt nếu cần",
+        "text": "Chạm “Cắt video” và kéo hai điểm đánh dấu màu vàng để chỉ giữ lại phần cần thiết. Không bắt buộc.",
+        "image": "/screenshots/3.webp"
+      },
+      {
+        "name": "Chạm “Tách âm thanh”",
+        "text": "Rãnh âm thanh được chuyển sang MP3 hoặc M4A ngay trên iPhone trong vài giây.",
+        "image": "/screenshots/2.webp"
+      },
+      {
+        "name": "Lưu hoặc gửi đi",
+        "text": "Lưu âm thanh vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ. Mọi tệp đều nằm trong thư viện.",
+        "image": "/screenshots/4.webp"
+      }
     ]
   },
   "guides": {
@@ -146,23 +186,89 @@
       "description": "Hướng dẫn từng bước cho iPhone: tách âm thanh từ video, MP4 và MOV sang MP3 hoặc M4A, cắt âm thanh, lưu nhạc, làm nhạc chuông. Miễn phí, không đám mây."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Hỏi đáp",
     "title": "Câu hỏi thường gặp về tách âm thanh từ video",
-    "learn_more": "Tìm hiểu thêm",
-    "items": [
-      { "question": "Cách tách âm thanh từ video trên iPhone?", "answer": "Mở Tách âm thanh từ video⁺, chọn video, cắt nếu cần rồi chạm “Tách âm thanh”. Âm thanh được lưu dưới dạng MP3 hoặc M4A trên iPhone. Bạn cũng có thể bắt đầu từ nút Chia sẻ trong Ảnh.", "url": "/vi/guides/extract-audio-from-video-iphone/" },
-      { "question": "Cách chuyển video sang MP3 trên iPhone?", "answer": "Gửi video vào ứng dụng qua Chia sẻ, chạm “Tách âm thanh” và chọn MP3. Tệp được lưu trên máy, có thể gửi vào Tệp, qua AirDrop hoặc sang ứng dụng bất kỳ.", "url": "/vi/guides/convert-video-to-mp3-iphone/" },
-      { "question": "Có thể chuyển MP4 sang MP3 miễn phí trên iPhone không?", "answer": "Có. Mở MP4 trong Tệp hoặc Ảnh, gửi vào ứng dụng và lưu thành MP3. Chuyển đổi cơ bản là miễn phí.", "url": "/vi/guides/mp4-to-mp3-iphone/" },
-      { "question": "Làm sao lấy âm thanh từ video MOV quay bằng iPhone?", "answer": "Camera iPhone quay ở định dạng MOV. Gửi video từ Ảnh vào ứng dụng và lưu âm thanh thành MP3 hoặc M4A.", "url": "/vi/guides/mov-to-mp3-iphone/" },
-      { "question": "Có thể lưu âm thanh từ video thành M4A không?", "answer": "Có, chọn M4A khi tách. Đây là định dạng gốc của Apple — nhẹ hơn MP3 và phù hợp cho nhạc chuông và GarageBand.", "url": "/vi/guides/video-to-m4a-iphone/" },
-      { "question": "Có thể tách âm thanh từ video trên iPhone không cần ứng dụng?", "answer": "Có, bằng Phím tắt với tác vụ “Mã hóa phương tiện” và tùy chọn “Chỉ âm thanh”. Nhưng kết quả chỉ là M4A và không cắt được — ứng dụng nhanh hơn cho MP3 và đoạn ngắn.", "url": "/vi/guides/extract-audio-without-app-iphone/" },
-      { "question": "Tách âm thanh từ video online có an toàn không?", "answer": "Dịch vụ online yêu cầu tải video lên máy chủ của người khác. Tách âm thanh từ video⁺ chuyển đổi trên iPhone nên video không rời khỏi máy.", "url": "/vi/guides/extract-audio-online-vs-app/" },
-      { "question": "Cách tách nhạc từ video trên iPhone?", "answer": "Gửi video vào ứng dụng, cắt quanh bài hát rồi chạm “Tách âm thanh”. Chỉ lưu nhạc từ video của bạn hoặc video bạn có quyền sử dụng.", "url": "/vi/guides/save-music-from-video-iphone/" },
-      { "question": "Có thể cắt chỉ một phần âm thanh của video không?", "answer": "Có. Chạm “Cắt video”, kéo điểm đánh dấu quanh đoạn cần rồi tách — chỉ đoạn đó được lưu.", "url": "/vi/guides/trim-audio-from-video-iphone/" },
-      { "question": "Làm sao lấy âm thanh từ bản ghi màn hình?", "answer": "Bản ghi màn hình được lưu trong Ảnh như video thường. Gửi bản ghi vào ứng dụng và tách âm thanh. Nếu tệp không có tiếng — micrô đã tắt khi ghi.", "url": "/vi/guides/screen-recording-to-audio-iphone/" },
-      { "question": "Làm sao nghe video bài giảng dưới dạng âm thanh?", "answer": "Chuyển video bài giảng sang MP3 và lưu vào Tệp. Nghe ngoại tuyến khi đã tắt màn hình — tệp nhẹ hơn rất nhiều.", "url": "/vi/guides/lecture-video-to-audio-iphone/" },
-      { "question": "Có thể làm nhạc chuông từ video trên iPhone không?", "answer": "Có. Cắt âm thanh còn tối đa 30 giây, lưu vào Tệp, sau đó trên iOS 26 chạm Chia sẻ → “Dùng làm nhạc chuông”. Trên iOS cũ hơn — dùng GarageBand.", "url": "/vi/guides/video-to-ringtone-iphone/" }
+    "learn_more_label": "Tìm hiểu thêm"
+  },
+  "seo": {
+    "breadcrumb_home": "Tách âm thanh từ video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "VND"
+        },
+        "featureList": [
+          "Tách âm thanh từ video sang MP3 hoặc M4A",
+          "Cắt video trước khi tách âm thanh",
+          "Tiện ích Chia sẻ cho Ảnh và Tệp",
+          "Chuyển đổi trên máy, không tải lên",
+          "Thư viện các tệp âm thanh đã tách"
+        ]
+      }
+    },
+    "faq": [
+      {
+        "question": "Cách tách âm thanh từ video trên iPhone?",
+        "answer": "Mở Tách âm thanh từ video⁺, chọn video, cắt nếu cần rồi chạm “Tách âm thanh”. Âm thanh được lưu dưới dạng MP3 hoặc M4A trên iPhone. Bạn cũng có thể bắt đầu từ nút Chia sẻ trong Ảnh.",
+        "guide": "extract-audio-from-video-iphone"
+      },
+      {
+        "question": "Cách chuyển video sang MP3 trên iPhone?",
+        "answer": "Gửi video vào ứng dụng qua Chia sẻ, chạm “Tách âm thanh” và chọn MP3. Tệp được lưu trên máy, có thể gửi vào Tệp, qua AirDrop hoặc sang ứng dụng bất kỳ.",
+        "guide": "convert-video-to-mp3-iphone"
+      },
+      {
+        "question": "Có thể chuyển MP4 sang MP3 miễn phí trên iPhone không?",
+        "answer": "Có. Mở MP4 trong Tệp hoặc Ảnh, gửi vào ứng dụng và lưu thành MP3. Chuyển đổi cơ bản là miễn phí.",
+        "guide": "mp4-to-mp3-iphone"
+      },
+      {
+        "question": "Làm sao lấy âm thanh từ video MOV quay bằng iPhone?",
+        "answer": "Camera iPhone quay ở định dạng MOV. Gửi video từ Ảnh vào ứng dụng và lưu âm thanh thành MP3 hoặc M4A.",
+        "guide": "mov-to-mp3-iphone"
+      },
+      {
+        "question": "Có thể lưu âm thanh từ video thành M4A không?",
+        "answer": "Có, chọn M4A khi tách. Đây là định dạng gốc của Apple — nhẹ hơn MP3 và phù hợp cho nhạc chuông và GarageBand.",
+        "guide": "video-to-m4a-iphone"
+      },
+      {
+        "question": "Có thể tách âm thanh từ video trên iPhone không cần ứng dụng?",
+        "answer": "Có, bằng Phím tắt với tác vụ “Mã hóa phương tiện” và tùy chọn “Chỉ âm thanh”. Nhưng kết quả chỉ là M4A và không cắt được — ứng dụng nhanh hơn cho MP3 và đoạn ngắn.",
+        "guide": "extract-audio-without-app-iphone"
+      },
+      {
+        "question": "Tách âm thanh từ video online có an toàn không?",
+        "answer": "Dịch vụ online yêu cầu tải video lên máy chủ của người khác. Tách âm thanh từ video⁺ chuyển đổi trên iPhone nên video không rời khỏi máy.",
+        "guide": "extract-audio-online-vs-app"
+      },
+      {
+        "question": "Cách tách nhạc từ video trên iPhone?",
+        "answer": "Gửi video vào ứng dụng, cắt quanh bài hát rồi chạm “Tách âm thanh”. Chỉ lưu nhạc từ video của bạn hoặc video bạn có quyền sử dụng.",
+        "guide": "save-music-from-video-iphone"
+      },
+      {
+        "question": "Có thể cắt chỉ một phần âm thanh của video không?",
+        "answer": "Có. Chạm “Cắt video”, kéo điểm đánh dấu quanh đoạn cần rồi tách — chỉ đoạn đó được lưu.",
+        "guide": "trim-audio-from-video-iphone"
+      },
+      {
+        "question": "Làm sao lấy âm thanh từ bản ghi màn hình?",
+        "answer": "Bản ghi màn hình được lưu trong Ảnh như video thường. Gửi bản ghi vào ứng dụng và tách âm thanh. Nếu tệp không có tiếng — micrô đã tắt khi ghi.",
+        "guide": "screen-recording-to-audio-iphone"
+      },
+      {
+        "question": "Làm sao nghe video bài giảng dưới dạng âm thanh?",
+        "answer": "Chuyển video bài giảng sang MP3 và lưu vào Tệp. Nghe ngoại tuyến khi đã tắt màn hình — tệp nhẹ hơn rất nhiều.",
+        "guide": "lecture-video-to-audio-iphone"
+      },
+      {
+        "question": "Có thể làm nhạc chuông từ video trên iPhone không?",
+        "answer": "Có. Cắt âm thanh còn tối đa 30 giây, lưu vào Tệp, sau đó trên iOS 26 chạm Chia sẻ → “Dùng làm nhạc chuông”. Trên iOS cũ hơn — dùng GarageBand.",
+        "guide": "video-to-ringtone-iphone"
+      }
     ]
   },
   "cta": {

@@ -19,22 +19,22 @@
       {
         "name": "Share the video to the app",
         "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trim to the part you need (optional)",
         "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extract as M4A",
         "text": "Tap Extract Audio and choose M4A as the format.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Save or share the audio file",
         "text": "The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

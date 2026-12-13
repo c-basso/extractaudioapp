@@ -19,22 +19,22 @@
       {
         "name": "Video an die App senden",
         "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Um den Song zuschneiden",
         "text": "Tippen Sie auf „Video zuschneiden“ und ziehen Sie die gelben Marker so, dass nur der Song ausgewählt ist. Anfang und Ende kurz anhören.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Auf „Audio extrahieren“ tippen",
         "text": "Tippen Sie auf „Audio extrahieren“. Die Tonspur wird in Sekunden direkt auf dem iPhone umgewandelt – nichts wird hochgeladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Audiodatei sichern oder teilen",
         "text": "Die neue Audiodatei erscheint in der Mediathek. Tippen Sie auf „Teilen“, um sie in Dateien zu sichern, per AirDrop zu senden oder an jede App weiterzugeben.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

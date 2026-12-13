@@ -19,22 +19,22 @@
       {
         "name": "Crea un atajo nuevo",
         "text": "Abre Atajos, toca + y llámalo «Audio del vídeo».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Añade «Codificar contenido multimedia»",
         "text": "Toca «Añadir acción», busca «Codificar contenido multimedia», añádela, despliega sus opciones y activa «Solo audio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Añade «Guardar archivo»",
         "text": "Añade la acción «Guardar archivo» para que el resultado vaya a Archivos.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Muéstralo en «Compartir»",
         "text": "Abre los ajustes del atajo (icono i), activa «Mostrar en la hoja de compartir» y permite «Contenido multimedia». Ahora comparte un vídeo desde Fotos y elige el atajo.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

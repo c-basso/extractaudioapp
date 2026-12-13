@@ -19,22 +19,22 @@
       {
         "name": "Kirim video ke aplikasi",
         "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Potong ke 30 detik",
         "text": "Ketuk “Potong Video” dan pilih maksimal 30 detik – itu batas untuk nada dering.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ekstrak dan simpan ke File",
         "text": "Ketuk “Ekstrak Audio” (M4A atau MP3), lalu Bagikan → Simpan ke File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Gunakan sebagai Nada Dering",
         "text": "Di File, tekan lama file audio lalu ketuk Bagikan → “Gunakan sebagai Nada Dering” (iOS 26). Periksa di Pengaturan → Suara & Haptik → Nada Dering.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

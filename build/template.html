@@ -11,8 +11,8 @@
     <meta name="theme-color" content="#1a1220">
     <meta name="color-scheme" content="light">
     <meta name="format-detection" content="telephone=no">
-    <meta name="application-name" content="{{app_info.name}}">
-    <meta name="apple-mobile-web-app-title" content="{{app_info.name}}">
+    <meta name="application-name" content="{{header.app_name}}">
+    <meta name="apple-mobile-web-app-title" content="{{header.app_name}}">
     <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
 
     <meta property="og:type" content="website">
@@ -43,116 +43,13 @@
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "{{meta.title}}",
-        "description": "{{meta.description}}",
-        "url": "{{meta.canonical}}",
-        "inLanguage": "{{meta.lang}}",
-        "isPartOf": { "@type": "WebSite", "name": "{{app_info.name}}", "url": "{{meta.canonical}}" },
-        "dateModified": "{{meta.last_updated_iso}}",
-        "publisher": { "@id": "https://extractaudioapp.com/#organization" },
-        "primaryImageOfPage": "https://extractaudioapp.com/screenshots/2.webp",
-        "about": { "@type": "SoftwareApplication", "name": "{{app_info.name}}", "applicationCategory": "{{app_info.application_category}}" }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "{{app_info.name}}",
-        "url": "{{meta.canonical}}",
-        "inLanguage": "{{meta.lang}}",
-        "publisher": { "@id": "https://extractaudioapp.com/#organization" }
-    }
-    </script>
-    <script type="application/ld+json">{{meta.organization_ld|json}}</script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "{{app_info.name}}",
-        "alternateName": "{{app_info.alternate_name}}",
-        "description": "{{meta.description}}",
-        "url": "{{meta.canonical}}",
-        "image": "https://extractaudioapp.com/store/app-icon-512.webp",
-        "applicationCategory": "{{app_info.application_category}}",
-        "applicationSubCategory": "{{app_info.application_sub_category}}",
-        "operatingSystem": "iOS {{meta.app_min_ios}} or later",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{app_info.price_currency}}", "availability": "https://schema.org/InStock" },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": {{meta.aggregate_rating_ld.ratingValue}},
-            "ratingCount": {{meta.aggregate_rating_ld.ratingCount}},
-            "bestRating": {{meta.aggregate_rating_ld.bestRating}},
-            "worstRating": {{meta.aggregate_rating_ld.worstRating}}
-        },
-        "author": { "@type": "Person", "name": "{{meta.author}}" },
-        "publisher": { "@id": "https://extractaudioapp.com/#organization" },
-        "screenshot": [
-            {{#each screenshots.items as |shot|}}
-            "https://extractaudioapp.com{{shot.src}}",
-            {{/each}}
-        ],
-        "downloadUrl": "{{header.download_url}}",
-        "installUrl": "{{header.download_url}}",
-        "softwareVersion": "{{meta.app_version}}",
-        "fileSize": "{{meta.app_file_size}}",
-        "featureList": [
-            {{#each ui.features as |feat|}}
-            "{{feat}}",
-            {{/each}}
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": "{{demo.title}}",
-        "description": "{{demo.subtitle}}",
-        "image": "https://extractaudioapp.com/screenshots/2.webp",
-        "totalTime": "PT1M",
-        "estimatedCost": { "@type": "MonetaryAmount", "currency": "{{app_info.price_currency}}", "value": "0" },
-        "tool": [{ "@type": "HowToTool", "name": "{{app_info.name}} ({{ui.iphone_app}})" }],
-        "step": [
-            {{#each howto_steps.items as |step|}}
-            {
-                "@type": "HowToStep",
-                "position": {{step_index}},
-                "name": "{{step.name}}",
-                "text": "{{step.text}}",
-                "image": "https://extractaudioapp.com{{step.image}}",
-                "url": "{{meta.canonical}}#step-{{step_index}}"
-            },
-            {{/each}}
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {{#each faq.items as |item|}}
-            {
-                "@type": "Question",
-                "name": "{{item.question}}",
-                "acceptedAnswer": { "@type": "Answer", "text": "{{item.answer}}"{{#if guides.items}}{{#if item.url}}, "url": "https://extractaudioapp.com{{item.url}}"{{/if}}{{/if}} }
-            },
-            {{/each}}
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "{{app_info.name}}", "item": "{{meta.canonical}}" }]
-    }
-    </script>
+    <script type="application/ld+json">{{seo.structured_data.webpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.website|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.software_application|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
 
     <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -165,9 +62,9 @@
 
     <header class="site-header">
         <div class="wrap header-inner">
-            <a class="brand" href="{{meta.canonical}}" aria-label="{{app_info.name}} — {{ui.home}}">
+            <a class="brand" href="{{meta.canonical}}" aria-label="{{header.app_name}} — {{ui.home}}">
                 <img src="/images/logo.webp" alt="" width="36" height="36">
-                <span>{{app_info.name}}</span>
+                <span>{{header.app_name}}</span>
             </a>
             <nav class="nav" aria-label="{{ui.primary_nav}}">
                 <a href="#how-it-works">{{nav.how}}</a>
@@ -273,11 +170,11 @@
     <!-- HOW IT WORKS -->
     <section class="how" id="how-it-works" aria-labelledby="how-title">
         <div class="wrap">
-            <p class="eyebrow">{{demo.eyebrow}}</p>
-            <h2 id="how-title">{{demo.title}}</h2>
-            <p class="section-sub">{{demo.subtitle}}</p>
+            <p class="eyebrow">{{steps.eyebrow}}</p>
+            <h2 id="how-title">{{steps.heading}}</h2>
+            <p class="section-sub">{{steps.intro}}</p>
             <ol class="steps">
-                {{#each howto_steps.items as |step|}}
+                {{#each steps.items as |step|}}
                 <li class="step" id="step-{{step_index}}">
                     <div class="step-shot"><img src="{{step.image}}" alt="{{ui.step}} {{step_index}}: {{step.name}}" width="460" height="995" loading="lazy" decoding="async"></div>
                     <div class="step-body">
@@ -319,15 +216,15 @@
     <!-- FAQ -->
     <section class="faq" id="faq" aria-labelledby="faq-title">
         <div class="wrap wrap-narrow">
-            <p class="eyebrow">{{faq.eyebrow}}</p>
-            <h2 id="faq-title">{{faq.title}}</h2>
+            <p class="eyebrow">{{faq_section.eyebrow}}</p>
+            <h2 id="faq-title">{{faq_section.title}}</h2>
             <div class="faq-list">
-                {{#each faq.items as |item|}}
+                {{#each seo.faq as |item|}}
                 <details class="faq-item">
                     <summary><h3>{{item.question}}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
                     <div class="faq-answer">
                         <p>{{item.answer}}</p>
-                        {{#if guides.items}}{{#if item.url}}<a class="learn-more" href="{{item.url}}">{{faq.learn_more}} <span aria-hidden="true">→</span></a>{{/if}}{{/if}}
+                        {{#if item.learn_more_url}}<a class="learn-more" href="{{item.learn_more_url}}">{{item.link_label}} <span aria-hidden="true">→</span></a>{{/if}}
                     </div>
                 </details>
                 {{/each}}
@@ -353,7 +250,7 @@
     <footer class="site-footer">
         <div class="wrap footer-grid">
             <div class="footer-brand">
-                <a class="brand" href="{{meta.canonical}}"><img src="/images/logo.webp" alt="" width="36" height="36" loading="lazy"><span>{{app_info.name}}</span></a>
+                <a class="brand" href="{{meta.canonical}}"><img src="/images/logo.webp" alt="" width="36" height="36" loading="lazy"><span>{{header.app_name}}</span></a>
                 <p>{{footer.tagline}}</p>
                 <a class="store-badge" href="{{header.download_url}}" data-cta="footer"><img src="/images/download.svg" alt="{{hero.download_alt}}" width="150" height="50" loading="lazy"></a>
             </div>

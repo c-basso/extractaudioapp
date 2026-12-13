@@ -19,22 +19,22 @@
       {
         "name": "Pošlite video do aplikácie",
         "text": "Otvorte video vo Fotkách alebo Súboroch, ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“. Aplikácia sa otvorí s už načítaným videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vyberte skladbu",
         "text": "Ťuknite na „Orezať video“ a posuňte žlté značky tak, aby zostala len skladba. Vypočujte si začiatok aj koniec.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ťuknite na „Extrahovať zvuk“",
         "text": "Ťuknite na „Extrahovať zvuk“ – zvuková stopa sa prevedie priamo v iPhone za pár sekúnd a nič sa neodosiela na internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uložte alebo pošlite súbor",
         "text": "Hotový zvukový súbor sa zobrazí v knižnici. Ťuknutím na Zdieľať ho uložíte do Súborov, pošlete cez AirDrop alebo do ľubovoľnej aplikácie.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

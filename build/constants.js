@@ -69,6 +69,9 @@ const EXPECTED_JSON_LD_TYPES = [
 const EXPECTED_GUIDE_JSON_LD_TYPES = ['Article', 'HowTo', 'FAQPage', 'BreadcrumbList', 'SoftwareApplication', 'Organization'];
 const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = ['CollectionPage', 'ItemList', 'BreadcrumbList', 'Organization'];
 
+/** App Store id: llms.txt, site.webmanifest. */
+const APP_ID = '6744582065';
+
 const INDEX_NOW_KEY = '310407653a608d4d';
 
 /** Single App Store product URL for all locales (same app id). */
@@ -149,10 +152,12 @@ const guideUrlForSlug = (slug, lang = DEFAULT_LANGUAGE) => `${guideHubUrl(lang)}
 const guideHubOutputPath = (lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), 'index.html');
 const guideOutputPathFor = (slug, lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), slug, 'index.html');
 const GUIDES_HUB_URL = guideHubUrl();
-const getGuideHubAlternates = () => GUIDES_INDEXED_LANGUAGES.map((lang) => ({ lang, hreflang: lang, url: guideHubUrl(lang) }));
+/** A guide is announced with the same hreflang as the home page of its language. */
+const hreflangOf = (lang) => URLS.find(({ code }) => code === lang).hreflang;
+const getGuideHubAlternates = () => GUIDES_INDEXED_LANGUAGES.map((lang) => ({ lang, hreflang: hreflangOf(lang), url: guideHubUrl(lang) }));
 const getGuideAlternates = (slug, lang = DEFAULT_LANGUAGE) => {
     const versions = GUIDES_INDEXED_LANGUAGES.filter((l) => getGuideSlugs(l).includes(slug));
-    return (versions.includes(lang) ? versions : [lang]).map((l) => ({ lang: l, hreflang: l, url: guideUrlForSlug(slug, l) }));
+    return (versions.includes(lang) ? versions : [lang]).map((l) => ({ lang: l, hreflang: hreflangOf(l), url: guideUrlForSlug(slug, l) }));
 };
 const GUIDE_HUBS = GUIDES_INDEXED_LANGUAGES.map((lang) => ({ lang, url: guideHubUrl(lang), outputPath: guideHubOutputPath(lang) }));
 const GUIDE_URLS = GUIDES_INDEXED_LANGUAGES.flatMap((lang) =>
@@ -177,15 +182,37 @@ const SHARED_SITE_META = {
     app_file_size: APP_FILE_SIZE,
     app_min_ios: APP_MIN_IOS,
     rating_value: SCHEMA_AGGREGATE_RATING_VALUE,
-    rating_count: SCHEMA_AGGREGATE_RATING_COUNT,
-    aggregate_rating_ld: {
-        '@type': 'AggregateRating',
-        ratingValue: SCHEMA_AGGREGATE_RATING_VALUE,
-        ratingCount: SCHEMA_AGGREGATE_RATING_COUNT,
-        bestRating: SCHEMA_AGGREGATE_BEST_RATING,
-        worstRating: SCHEMA_AGGREGATE_WORST_RATING
+    rating_count: SCHEMA_AGGREGATE_RATING_COUNT
+};
+
+/** JSON-LD AggregateRating of the app (SoftwareApplication on every page, llms.txt). */
+const SOFTWARE_APPLICATION_AGGREGATE_RATING = {
+    '@type': 'AggregateRating',
+    ratingValue: SCHEMA_AGGREGATE_RATING_VALUE,
+    ratingCount: SCHEMA_AGGREGATE_RATING_COUNT,
+    bestRating: SCHEMA_AGGREGATE_BEST_RATING,
+    worstRating: SCHEMA_AGGREGATE_WORST_RATING
+};
+
+/**
+ * JSON-LD shared by every language (website-deploy: STRUCTURED_DATA). The locale JSON adds the localized
+ * part of the app (`seo.structured_data.software_application`: alternateName, offers.priceCurrency, featureList).
+ */
+const STRUCTURED_DATA = {
+    organization: ORGANIZATION_LD,
+    software_application: {
+        applicationCategory: 'MultimediaApplication',
+        applicationSubCategory: 'Audio',
+        operatingSystem: `iOS ${APP_MIN_IOS} or later`,
+        image: `${SITE_URL}store/app-icon-512.webp`,
+        offers: { '@type': 'Offer', price: '0', availability: 'https://schema.org/InStock' },
+        author: { '@type': 'Person', name: DEVELOPER_NAME },
+        installUrl: APP_STORE_URL,
+        softwareVersion: APP_VERSION,
+        fileSize: APP_FILE_SIZE
     },
-    organization_ld: { '@context': 'https://schema.org', ...ORGANIZATION_LD }
+    webpage: { primaryImageOfPage: `${SITE_URL}screenshots/2.webp` },
+    howto: { image: `${SITE_URL}screenshots/2.webp`, totalTime: 'PT1M' }
 };
 
 module.exports = {
@@ -198,7 +225,10 @@ module.exports = {
     EXPECTED_JSON_LD_TYPES,
     EXPECTED_GUIDE_JSON_LD_TYPES,
     EXPECTED_GUIDES_HUB_JSON_LD_TYPES,
+    APP_ID,
     APP_STORE_URL,
+    SOFTWARE_APPLICATION_AGGREGATE_RATING,
+    STRUCTURED_DATA,
     FOOTER_PRIVACY_URL,
     FOOTER_TERMS_URL,
     SHARED_SITE_META,

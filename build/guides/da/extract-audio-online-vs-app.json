@@ -19,22 +19,22 @@
       {
         "name": "Send videoen til appen",
         "text": "Åbn videoen i Fotos eller Filer, tryk på Del, og vælg »Udtræk lyd«. Appen åbner med videoen allerede indlæst.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Beskær det ønskede stykke (valgfrit)",
         "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tryk på »Udtræk lyd«",
         "text": "Tryk på »Udtræk lyd« – lydsporet konverteres direkte på iPhone på få sekunder, og intet uploades til internettet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Gem eller send filen",
         "text": "Den færdige lydfil vises i biblioteket. Tryk på Del for at gemme den i Filer, sende den med AirDrop eller til en hvilken som helst app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

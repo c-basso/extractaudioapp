@@ -19,22 +19,22 @@
       {
         "name": "在“照片”中找到录屏",
         "text": "屏幕录制位于“照片”→“媒体类型”→“屏幕录制”。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "发送到“提取音频”",
         "text": "打开录屏，轻点共享按钮并选择“提取音频”。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "裁剪需要的片段（可选）",
         "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "提取并存储",
         "text": "轻点“提取音频”，把MP3或M4A存储到“文件”。",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

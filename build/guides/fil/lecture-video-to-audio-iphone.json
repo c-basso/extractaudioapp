@@ -19,22 +19,22 @@
       {
         "name": "Ipadala ang video sa app",
         "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Alisin ang intro at break (opsyonal)",
         "text": "I-tap ang “Trim Video” para alisin ang paghihintay bago magsimula at ang Q&A na hindi mo kailangan.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "I-tap ang “Extract Audio”",
         "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-save sa folder na “Lectures”",
         "text": "I-tap ang Share → Save to Files at gumawa ng folder para sa bawat subject para mabilis mahanap ang mga recording.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Envie o vídeo para o app",
         "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Corte em 30 segundos",
         "text": "Toque em «Cortar vídeo» e selecione no máximo 30 segundos — o limite para toques.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraia e salve em Arquivos",
         "text": "Toque em «Extrair áudio» (M4A ou MP3) e depois em Compartilhar → Salvar em Arquivos.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Usar como Toque",
         "text": "No Arquivos, toque e segure o áudio, toque em Compartilhar → «Usar como Toque» (iOS 26). Confira em Ajustes → Sons e Tátil → Toque.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

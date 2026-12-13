@@ -19,22 +19,22 @@
       {
         "name": "Otwórz aplikację i wybierz film",
         "text": "Uruchom Extract Audio from Video⁺ i wybierz film ze Zdjęć lub Plików. Szybciej: w Zdjęciach stuknij Udostępnij przy filmie i wybierz aplikację.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Stuknij „Przytnij wideo”",
         "text": "Na ekranie wyodrębniania stuknij „Przytnij wideo”, aby otworzyć oś czasu.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Przeciągnij znaczniki",
         "text": "Przesuń lewy żółty znacznik na początek, a prawy na koniec. Czasy pokazują dokładny zakres. Odsłuchaj i stuknij „Zachowaj”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Wyodrębnij i zachowaj fragment",
         "text": "Stuknij „Wyodrębnij audio”. Wyeksportowana zostanie tylko przycięta część — udostępnij ją lub zachowaj w Plikach.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

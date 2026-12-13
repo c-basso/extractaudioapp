@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Ekstrak Audio dari Video⁺"
   },
-  "app_info": {
-    "name": "Ekstrak Audio dari Video⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "IDR"
-  },
   "nav": {
     "how": "Cara kerja",
     "guides": "Panduan",
@@ -45,15 +38,7 @@
     "ratings": "penilaian",
     "trim_alt": "Memotong audio video sebelum diekstrak",
     "screenshots_label": "Tangkapan layar aplikasi",
-    "step": "Langkah",
-    "iphone_app": "aplikasi iPhone",
-    "features": [
-      "Ekstrak audio dari video ke MP3 atau M4A",
-      "Potong video sebelum mengambil audio",
-      "Ekstensi Bagikan untuk Foto dan File",
-      "Konversi di perangkat, tanpa upload",
-      "Pustaka file audio hasil ekstrak"
-    ]
+    "step": "Langkah"
   },
   "hero": {
     "eyebrow": "Ekstraktor audio gratis untuk iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Cara kerja",
-    "title": "Cara mengambil audio dari video di iPhone",
-    "subtitle": "Empat ketukan dan MP3 atau M4A sudah jadi. Mulai di aplikasi atau dari tombol Bagikan di Foto."
-  },
-  "howto_steps": {
+    "heading": "Cara mengambil audio dari video di iPhone",
+    "intro": "Empat ketukan dan MP3 atau M4A sudah jadi. Mulai di aplikasi atau dari tombol Bagikan di Foto.",
     "items": [
       {
         "name": "Pilih video",
@@ -203,70 +186,88 @@
       "description": "Panduan langkah demi langkah untuk iPhone: audio dari video, MP4 dan MOV ke MP3 atau M4A, potong audio, lagu dari video, nada dering. Gratis tanpa cloud."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Tanya jawab",
     "title": "Pertanyaan umum tentang audio dari video",
-    "learn_more": "Selengkapnya",
-    "items": [
+    "learn_more_label": "Selengkapnya"
+  },
+  "seo": {
+    "breadcrumb_home": "Ekstrak Audio dari Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "IDR"
+        },
+        "featureList": [
+          "Ekstrak audio dari video ke MP3 atau M4A",
+          "Potong video sebelum mengambil audio",
+          "Ekstensi Bagikan untuk Foto dan File",
+          "Konversi di perangkat, tanpa upload",
+          "Pustaka file audio hasil ekstrak"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Bagaimana cara mengambil audio dari video di iPhone?",
         "answer": "Buka Ekstrak Audio dari Video⁺, pilih video, potong jika perlu, lalu ketuk “Ekstrak Audio”. Audio disimpan sebagai MP3 atau M4A di iPhone. Anda juga bisa mulai dari tombol Bagikan di Foto.",
-        "url": "/id/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Bagaimana cara mengubah video ke MP3 di iPhone?",
         "answer": "Kirim video ke aplikasi lewat Bagikan, ketuk “Ekstrak Audio”, lalu pilih MP3. File tersimpan di perangkat dan bisa dikirim ke File, lewat AirDrop, atau ke aplikasi apa pun.",
-        "url": "/id/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Bisakah MP4 diubah ke MP3 gratis di iPhone?",
         "answer": "Bisa. Buka MP4 di File atau Foto, kirim ke aplikasi, lalu simpan sebagai MP3. Konversi dasar gratis.",
-        "url": "/id/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Bagaimana mengambil suara dari video MOV kamera iPhone?",
         "answer": "Kamera iPhone merekam dalam format MOV. Kirim video dari Foto ke aplikasi, lalu simpan suaranya sebagai MP3 atau M4A.",
-        "url": "/id/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Bisakah audio video disimpan sebagai M4A?",
         "answer": "Bisa, pilih M4A saat mengekstrak. Ini format bawaan Apple – lebih kecil dari MP3 dan cocok untuk nada dering serta GarageBand.",
-        "url": "/id/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Bisakah mengambil audio dari video di iPhone tanpa aplikasi?",
         "answer": "Bisa, lewat Pintasan dengan tindakan “Enkode Media” dan opsi “Hanya Audio”. Tapi hasilnya hanya M4A dan tanpa potong – aplikasi lebih cepat untuk MP3 dan klip pendek.",
-        "url": "/id/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Amankah ekstrak audio dari video secara online?",
         "answer": "Layanan online mengharuskan video diunggah ke server orang lain. Ekstrak Audio dari Video⁺ mengonversi di iPhone, jadi video tidak pernah keluar dari perangkat.",
-        "url": "/id/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Bagaimana cara mengambil lagu dari video di iPhone?",
         "answer": "Kirim video ke aplikasi, potong di sekitar lagu, lalu ketuk “Ekstrak Audio”. Simpan musik hanya dari video Anda sendiri atau video yang Anda punya haknya.",
-        "url": "/id/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Bisakah hanya memotong sebagian audio dari video?",
         "answer": "Bisa. Ketuk “Potong Video”, tandai bagian yang diinginkan dengan penanda, lalu ekstrak – hanya bagian itu yang disimpan.",
-        "url": "/id/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Bagaimana mengambil suara dari rekaman layar?",
         "answer": "Rekaman layar tersimpan di Foto seperti video biasa. Kirim rekaman ke aplikasi dan ekstrak audionya. Jika file tanpa suara, mikrofon mati saat merekam.",
-        "url": "/id/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Bagaimana mendengarkan video kuliah sebagai audio?",
         "answer": "Ubah video kuliah ke MP3 dan simpan ke File. Dengarkan offline dengan layar mati – file jauh lebih kecil.",
-        "url": "/id/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Bisakah membuat nada dering dari video di iPhone?",
         "answer": "Bisa. Potong audio maksimal 30 detik, simpan ke File, lalu di iOS 26 ketuk Bagikan → “Gunakan sebagai Nada Dering”. Di iOS lama, pakai GarageBand.",
-        "url": "/id/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Etsi tallenne Kuvista",
         "text": "Näyttötallenteet löytyvät Kuvat → Mediatyypit → Näyttötallenteet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lähetä ”Irrota ääni” -sovellukseen",
         "text": "Avaa tallenne, napauta Jaa ja valitse ”Irrota ääni”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Rajaa haluamasi kohta (valinnainen)",
         "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Irrota ja tallenna",
         "text": "Napauta ”Irrota ääni” ja tallenna MP3 tai M4A Tiedostoihin.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Trimite videoclipul în aplicație",
         "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Decupează la 30 de secunde",
         "text": "Atinge „Decupează video” și selectează cel mult 30 de secunde — limita pentru tonuri de apel.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrage și salvează în Fișiere",
         "text": "Atinge „Extrage audio” (M4A sau MP3), apoi Partajează → Salvează în Fișiere.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Folosește ca ton de apel",
         "text": "În Fișiere ține apăsat pe fișierul audio, atinge Partajează → „Folosește ca ton de apel” (iOS 26). Verifică în Configurări → Sunete și haptică → Ton de apel.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

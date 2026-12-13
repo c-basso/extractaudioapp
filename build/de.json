@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Audio aus Video – MP3 & M4A"
   },
-  "app_info": {
-    "name": "Audio aus Video – MP3 & M4A",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "EUR"
-  },
   "nav": {
     "how": "So funktioniert’s",
     "guides": "Anleitungen",
@@ -45,15 +38,7 @@
     "ratings": "Bewertungen",
     "trim_alt": "Videoton vor dem Extrahieren zuschneiden",
     "screenshots_label": "Screenshots der App",
-    "step": "Schritt",
-    "iphone_app": "iPhone-App",
-    "features": [
-      "Audio aus Video als MP3 oder M4A extrahieren",
-      "Video vor dem Extrahieren zuschneiden",
-      "Teilen-Erweiterung für Fotos und Dateien",
-      "Umwandlung auf dem Gerät, kein Upload",
-      "Mediathek aller extrahierten Audiodateien"
-    ]
+    "step": "Schritt"
   },
   "hero": {
     "eyebrow": "Kostenloser Audio-Extraktor fürs iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "So funktioniert’s",
-    "title": "So wandeln Sie ein Video auf dem iPhone in MP3 um",
-    "subtitle": "Vier Tipps vom Video zu MP3 oder M4A. Starten Sie in der App oder über „Teilen“ in Fotos."
-  },
-  "howto_steps": {
+    "heading": "So wandeln Sie ein Video auf dem iPhone in MP3 um",
+    "intro": "Vier Tipps vom Video zu MP3 oder M4A. Starten Sie in der App oder über „Teilen“ in Fotos.",
     "items": [
       {
         "name": "Video auswählen",
@@ -203,70 +186,88 @@
       "description": "Schritt-für-Schritt-Anleitungen fürs iPhone: Audio aus Video extrahieren, MP4 und MOV in MP3 oder M4A umwandeln, zuschneiden, Klingelton erstellen. Kostenlos."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "FAQ",
     "title": "Häufige Fragen zu Video in Audio",
-    "learn_more": "Mehr erfahren",
-    "items": [
+    "learn_more_label": "Mehr erfahren"
+  },
+  "seo": {
+    "breadcrumb_home": "Audio aus Video – MP3 & M4A",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "EUR"
+        },
+        "featureList": [
+          "Audio aus Video als MP3 oder M4A extrahieren",
+          "Video vor dem Extrahieren zuschneiden",
+          "Teilen-Erweiterung für Fotos und Dateien",
+          "Umwandlung auf dem Gerät, kein Upload",
+          "Mediathek aller extrahierten Audiodateien"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Wie extrahiere ich Audio aus einem Video auf dem iPhone?",
         "answer": "Öffnen Sie Audio aus Video – MP3 & M4A, wählen Sie das Video, schneiden Sie es bei Bedarf zu und tippen Sie auf „Audio extrahieren“. Die Tonspur wird als MP3 oder M4A auf dem iPhone gesichert – auch direkt über „Teilen“ in Fotos.",
-        "url": "/de/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Wie kann ich ein Video auf dem iPhone in MP3 umwandeln?",
         "answer": "Senden Sie das Video über „Teilen“ an die App, tippen Sie auf „Audio extrahieren“ und wählen Sie MP3. Die Datei bleibt auf dem Gerät und lässt sich in Dateien sichern, per AirDrop oder an jede App senden.",
-        "url": "/de/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Kann ich MP4 auf dem iPhone kostenlos in MP3 umwandeln?",
         "answer": "Ja. Öffnen Sie die MP4 in Dateien oder Fotos, senden Sie sie an die App und exportieren Sie als MP3. Die Grundumwandlung ist kostenlos.",
-        "url": "/de/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Wie wird aus einem MOV-Video vom iPhone eine Audiodatei?",
         "answer": "Die iPhone-Kamera nimmt MOV-Dateien auf. Senden Sie den Clip aus Fotos an die App und exportieren Sie den Ton als MP3 oder M4A.",
-        "url": "/de/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Kann ich Audio aus einem Video als M4A speichern?",
         "answer": "Ja, wählen Sie beim Extrahieren M4A. Das ist Apples eigenes Format – kleiner als MP3 und ideal für Klingeltöne und GarageBand.",
-        "url": "/de/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Geht das auf dem iPhone auch ohne App?",
         "answer": "Ja, mit einem Kurzbefehl mit „Medien codieren“ und „Nur Audio“. Er liefert aber nur M4A und kann nicht zuschneiden – für MP3 oder kurze Ausschnitte ist die App schneller.",
-        "url": "/de/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Ist es sicher, Videos online in MP3 umzuwandeln?",
         "answer": "Online-Konverter verlangen den Upload Ihres Videos auf fremde Server. Audio aus Video – MP3 & M4A wandelt auf dem iPhone um – Ihre Videos verlassen das Gerät nicht.",
-        "url": "/de/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Wie speichere ich Musik aus einem Video auf dem iPhone?",
         "answer": "Senden Sie das Video an die App, schneiden Sie rund um den Song zu und tippen Sie auf „Audio extrahieren“. Speichern Sie nur Musik aus eigenen Videos oder solchen, an denen Sie die Rechte haben.",
-        "url": "/de/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Kann ich nur einen Teil des Tons aus einem Video extrahieren?",
         "answer": "Ja. Tippen Sie auf „Video zuschneiden“, markieren Sie den gewünschten Abschnitt und extrahieren Sie – nur dieser Teil wird gespeichert.",
-        "url": "/de/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Wie bekomme ich den Ton aus einer Bildschirmaufnahme?",
         "answer": "Bildschirmaufnahmen liegen als Videos in Fotos. Senden Sie eine an die App und extrahieren Sie den Ton. Ist die Datei stumm, war beim Aufnehmen das Mikrofon aus.",
-        "url": "/de/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Wie höre ich ein Vorlesungsvideo als Audio?",
         "answer": "Wandeln Sie das Video in MP3 um und sichern Sie es in Dateien. So hören Sie offline mit ausgeschaltetem Bildschirm – bei viel weniger Speicherplatz.",
-        "url": "/de/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Kann ich aus einem Video einen Klingelton machen?",
         "answer": "Ja. Kürzen Sie den Ton auf 30 Sekunden, sichern Sie ihn in Dateien und tippen Sie unter iOS 26 auf „Teilen“ → „Als Klingelton verwenden“. Bei älteren iOS-Versionen geht es über GarageBand.",
-        "url": "/de/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

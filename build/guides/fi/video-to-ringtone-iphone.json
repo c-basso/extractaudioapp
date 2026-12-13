@@ -19,22 +19,22 @@
       {
         "name": "Lähetä video sovellukseen",
         "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Rajaa 30 sekuntiin",
         "text": "Napauta ”Rajaa video” ja valitse enintään 30 sekuntia – se on soittoäänen yläraja.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Irrota ja tallenna Tiedostoihin",
         "text": "Napauta ”Irrota ääni” (M4A tai MP3) ja sitten Jaa → Tallenna Tiedostoihin.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Käytä soittoäänenä",
         "text": "Paina Tiedostoissa äänitiedostoa pitkään ja napauta Jaa → ”Käytä soittoäänenä” (iOS 26). Tarkista kohdasta Asetukset → Äänet ja haptiikka → Soittoääni.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

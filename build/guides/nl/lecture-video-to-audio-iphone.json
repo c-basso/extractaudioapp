@@ -19,22 +19,22 @@
       {
         "name": "Stuur de video naar de app",
         "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Knip wachttijd en pauzes weg (optioneel)",
         "text": "Tik op ‘Video bijsnijden’ om de wachttijd voor het begin en een vragenronde die je niet nodig hebt weg te knippen.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tik op ‘Audio extraheren’",
         "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Bewaar in een map Colleges",
         "text": "Tik op Deel → Bewaar in Bestanden en maak per vak een map, zodat je alles snel terugvindt.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Küldje a videót az alkalmazásba",
         "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Jelölje ki a dalt",
         "text": "Koppintson a „Videó vágása” gombra, és húzza a sárga jelölőket úgy, hogy csak a dal maradjon. Hallgassa meg az elejét és a végét.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Koppintson a „Hang kinyerése” gombra",
         "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Mentse vagy küldje el a fájlt",
         "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

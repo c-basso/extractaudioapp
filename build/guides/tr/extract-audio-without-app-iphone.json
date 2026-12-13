@@ -19,22 +19,22 @@
       {
         "name": "Yeni bir kestirme oluştur",
         "text": "Kestirmeler’i aç, +’ya dokun ve adını “Videodan ses” koy.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "“Ortamı Kodla”yı ekle",
         "text": "“Eylem Ekle”ye dokun, “Ortamı Kodla”yı ara ve ekle, seçenekleri genişlet ve “Yalnızca Ses”i aç.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "“Dosyayı Kaydet”i ekle",
         "text": "Sonuç Dosyalar’a gitsin diye “Dosyayı Kaydet” eylemini ekle.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Paylaş menüsünde göster",
         "text": "Kestirme ayarlarını aç (i simgesi), “Paylaşma Sayfasında Göster”i aç ve “Ortam”a izin ver. Şimdi Fotoğraflar’dan bir video paylaş ve kestirmeyi seç.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

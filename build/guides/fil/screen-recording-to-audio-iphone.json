@@ -19,22 +19,22 @@
       {
         "name": "Hanapin ang recording sa Photos",
         "text": "Nasa Photos → Media Types → Screen Recordings ang mga screen recording.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ipadala sa “Extract Audio”",
         "text": "Buksan ang recording, i-tap ang Share at piliin ang “Extract Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-trim ang gustong bahagi (opsyonal)",
         "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "I-extract at i-save",
         "text": "I-tap ang “Extract Audio” at i-save ang MP3 o M4A sa Files.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

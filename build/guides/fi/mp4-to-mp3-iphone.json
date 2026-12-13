@@ -19,22 +19,22 @@
       {
         "name": "Etsi MP4-tiedosto",
         "text": "Avaa Tiedostot (Lataukset, iCloud Drive tai ”iPhonessa”) tai Kuvat ja etsi MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lähetä ”Irrota ääni” -sovellukseen",
         "text": "Paina tiedostoa pitkään ja valitse Jaa → ”Irrota ääni”. MP4 avautuu sovelluksessa.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Rajaa haluamasi kohta (valinnainen)",
         "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tallenna MP3:na",
         "text": "Napauta ”Irrota ääni”, valitse MP3 ja sitten Jaa → Tallenna Tiedostoihin, jolloin MP3 on alkuperäisen MP4:n vieressä.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

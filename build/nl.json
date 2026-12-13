@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Audio uit Video naar MP3⁺"
   },
-  "app_info": {
-    "name": "Audio uit Video naar MP3⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "EUR"
-  },
   "nav": {
     "how": "Hoe het werkt",
     "guides": "Handleidingen",
@@ -45,15 +38,7 @@
     "ratings": "beoordelingen",
     "trim_alt": "Geluid van de video bijsnijden voor het extraheren",
     "screenshots_label": "Screenshots van de app",
-    "step": "Stap",
-    "iphone_app": "iPhone-app",
-    "features": [
-      "Audio uit video halen als MP3 of M4A",
-      "Video bijsnijden voor het extraheren",
-      "Deel-extensie voor Foto’s en Bestanden",
-      "Omzetten op je toestel, geen upload",
-      "Bibliotheek met alle geëxtraheerde audio"
-    ]
+    "step": "Stap"
   },
   "hero": {
     "eyebrow": "Gratis audio-extractor voor iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Hoe het werkt",
-    "title": "Zo haal je audio uit een video op je iPhone",
-    "subtitle": "Vier tikken van video naar MP3 of M4A. Begin in de app of via Deel in Foto’s."
-  },
-  "howto_steps": {
+    "heading": "Zo haal je audio uit een video op je iPhone",
+    "intro": "Vier tikken van video naar MP3 of M4A. Begin in de app of via Deel in Foto’s.",
     "items": [
       {
         "name": "Kies een video",
@@ -203,70 +186,88 @@
       "description": "Stap-voor-stap handleidingen voor iPhone: audio uit video halen, MP4 en MOV naar MP3 of M4A, audio bijsnijden, muziek bewaren en beltonen maken. Gratis."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "FAQ",
     "title": "Veelgestelde vragen over audio uit video",
-    "learn_more": "Meer lezen",
-    "items": [
+    "learn_more_label": "Meer lezen"
+  },
+  "seo": {
+    "breadcrumb_home": "Audio uit Video naar MP3⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "EUR"
+        },
+        "featureList": [
+          "Audio uit video halen als MP3 of M4A",
+          "Video bijsnijden voor het extraheren",
+          "Deel-extensie voor Foto’s en Bestanden",
+          "Omzetten op je toestel, geen upload",
+          "Bibliotheek met alle geëxtraheerde audio"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Hoe haal je audio uit een video op je iPhone?",
         "answer": "Open Audio uit Video naar MP3⁺, kies de video, snijd bij als dat nodig is en tik op ‘Audio extraheren’. Het geluidsspoor wordt als MP3 of M4A op je iPhone bewaard. Je kunt ook beginnen via Deel in Foto’s.",
-        "url": "/nl/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Hoe zet je een video om naar MP3 op je iPhone?",
         "answer": "Stuur de video via Deel naar de app, tik op ‘Audio extraheren’ en kies MP3. Het bestand blijft op je toestel en kun je bewaren in Bestanden, via AirDrop versturen of naar elke app sturen.",
-        "url": "/nl/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Kan ik MP4 gratis naar MP3 omzetten op mijn iPhone?",
         "answer": "Ja. Open de MP4 in Bestanden of Foto’s, stuur hem naar de app en exporteer als MP3. De basisconversie is gratis.",
-        "url": "/nl/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Hoe maak je van een MOV-video van je iPhone audio?",
         "answer": "De iPhone-camera filmt in MOV. Stuur de clip vanuit Foto’s naar de app en exporteer het geluid als MP3 of M4A.",
-        "url": "/nl/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Kan ik het geluid van een video als M4A bewaren?",
         "answer": "Ja, kies M4A bij het extraheren. Dat is Apples eigen formaat: kleiner dan MP3 en ideaal voor beltonen en GarageBand.",
-        "url": "/nl/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Kun je zonder app audio uit een video halen op je iPhone?",
         "answer": "Ja, met een opdracht die ‘Codeer media’ met ‘Alleen audio’ gebruikt. Maar die maakt alleen M4A en kan niet bijsnijden; voor MP3 of korte stukjes is de app sneller.",
-        "url": "/nl/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Is het veilig om online audio uit een video te halen?",
         "answer": "Online tools vragen je om je video naar een server van iemand anders te uploaden. Audio uit Video naar MP3⁺ zet om op je iPhone, dus je video’s verlaten je toestel niet.",
-        "url": "/nl/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Hoe haal je muziek uit een video op je iPhone?",
         "answer": "Stuur de video naar de app, snijd bij rond het nummer en tik op ‘Audio extraheren’. Bewaar alleen muziek uit je eigen video’s of video’s waarvan je de rechten hebt.",
-        "url": "/nl/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Kan ik maar een deel van het geluid uit een video halen?",
         "answer": "Ja. Tik op ‘Video bijsnijden’, selecteer het stuk dat je nodig hebt en extraheer: alleen dat deel wordt bewaard.",
-        "url": "/nl/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Hoe haal je het geluid uit een schermopname?",
         "answer": "Schermopnamen staan als video in Foto’s. Stuur er een naar de app en haal het geluid eruit. Is het bestand stil, dan stond de microfoon uit tijdens het opnemen.",
-        "url": "/nl/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Hoe luister je een college-video als audio?",
         "answer": "Zet de video van het college om naar MP3 en bewaar hem in Bestanden. Zo luister je offline met het scherm uit en gebruik je veel minder opslag.",
-        "url": "/nl/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Kan ik van een video een beltoon maken op mijn iPhone?",
         "answer": "Ja. Snijd het geluid bij tot 30 seconden, bewaar het in Bestanden en tik in iOS 26 op Deel → ‘Gebruik als beltoon’. In oudere versies gebruik je GarageBand.",
-        "url": "/nl/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

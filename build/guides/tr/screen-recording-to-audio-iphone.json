@@ -19,22 +19,22 @@
       {
         "name": "Kaydı Fotoğraflar’da bul",
         "text": "Ekran kayıtları Fotoğraflar → “Ortam Türleri” → “Ekran Kayıtları”nda bulunur.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uygulamaya gönder",
         "text": "Kaydı aç, Paylaş’a dokun ve uygulamayı seç.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "İstediğin kısmı kırp (isteğe bağlı)",
         "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Çıkar ve kaydet",
         "text": "“Sesi Çıkar”a dokun ve MP3’ü ya da M4A’yı Dosyalar’a kaydet.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

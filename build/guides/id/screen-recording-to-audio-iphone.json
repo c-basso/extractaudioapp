@@ -19,22 +19,22 @@
       {
         "name": "Cari rekaman di Foto",
         "text": "Rekaman layar ada di Foto → Jenis Media → Rekaman Layar.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Kirim ke “Ekstrak Audio”",
         "text": "Buka rekaman, ketuk Bagikan, lalu pilih “Ekstrak Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Potong bagian yang diinginkan (opsional)",
         "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ekstrak dan simpan",
         "text": "Ketuk “Ekstrak Audio” lalu simpan MP3 atau M4A ke File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

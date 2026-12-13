@@ -19,22 +19,22 @@
       {
         "name": "Envie o vídeo para o app",
         "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tire a espera e as pausas (opcional)",
         "text": "Toque em «Cortar vídeo» para tirar a espera antes do início e as perguntas que você não precisa.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Toque em «Extrair áudio»",
         "text": "Toque em «Extrair áudio». A faixa de som é convertida no seu iPhone em segundos — nada é enviado para a internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Salve numa pasta de aulas",
         "text": "Toque em Compartilhar → Salvar em Arquivos e crie uma pasta por matéria para achar tudo rápido.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

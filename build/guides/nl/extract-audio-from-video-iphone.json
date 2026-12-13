@@ -19,22 +19,22 @@
       {
         "name": "Open de app en kies een video",
         "text": "Start Audio uit Video naar MP3⁺ en kies een video uit Foto’s of Bestanden. Sneller: tik in Foto’s bij de video op Deel en kies de app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Snijd het gewenste stuk bij (optioneel)",
         "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tik op ‘Audio extraheren’",
         "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Bewaar of deel het audiobestand",
         "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Pošljite video v aplikacijo",
         "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Obrežite želeni del (neobvezno)",
         "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izvlecite v MP3",
         "text": "Dotaknite se „Extract Audio“ in izberite format MP3. Pretvorba videa v MP3 poteka neposredno v iPhonu.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Shranite ali pošljite datoteko",
         "text": "Končana zvočna datoteka se prikaže v knjižnici. Dotaknite se Deli, da jo shranite v Datoteke, pošljete prek AirDropa ali v katero koli aplikacijo.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Video an die App senden",
         "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Auf 30 Sekunden kürzen",
         "text": "Tippen Sie auf „Video zuschneiden“ und wählen Sie höchstens 30 Sekunden – das Limit für Klingeltöne.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahieren und in Dateien sichern",
         "text": "Tippen Sie auf „Audio extrahieren“ (M4A oder MP3), dann „Teilen“ → „In Dateien sichern“.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Als Klingelton verwenden",
         "text": "Halten Sie die Audiodatei in Dateien gedrückt, tippen Sie auf „Teilen“ → „Als Klingelton verwenden“ (iOS 26). Prüfen unter Einstellungen → Töne & Haptik → Klingelton.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

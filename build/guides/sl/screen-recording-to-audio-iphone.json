@@ -19,22 +19,22 @@
       {
         "name": "Poiščite posnetek v Fotografijah",
         "text": "Posnetki zaslona so v Fotografije → Vrste predstavnosti → Posnetki zaslona.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pošljite v „Extract Audio“",
         "text": "Odprite posnetek, se dotaknite Deli in izberite „Extract Audio“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Obrežite želeni del (neobvezno)",
         "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izvlecite in shranite",
         "text": "Dotaknite se „Extract Audio“ in shranite MP3 ali M4A v Datoteke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

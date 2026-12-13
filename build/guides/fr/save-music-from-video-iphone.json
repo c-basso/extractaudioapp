@@ -19,22 +19,22 @@
       {
         "name": "Envoyez la vidéo à l’app",
         "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Coupez autour de la chanson",
         "text": "Touchez « Couper la vidéo » et faites glisser les repères jaunes pour ne garder que la chanson. Écoutez le début et la fin.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Touchez « Extraire l’audio »",
         "text": "Touchez « Extraire l’audio ». La piste son est convertie sur votre iPhone en quelques secondes — rien n’est envoyé en ligne.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Enregistrez ou partagez le fichier",
         "text": "Le nouveau fichier audio apparaît dans la bibliothèque. Touchez Partager pour l’enregistrer dans Fichiers, l’envoyer par AirDrop ou vers n’importe quelle app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

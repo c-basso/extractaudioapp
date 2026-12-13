@@ -19,22 +19,22 @@
       {
         "name": "找到MP4文件",
         "text": "打开“文件”（下载项、iCloud云盘或“我的iPhone”）或“照片”，找到MP4。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "发送到“提取音频”",
         "text": "长按文件，选择共享 →“提取音频”。MP4会在应用中打开。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "裁剪需要的片段（可选）",
         "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "存储为MP3",
         "text": "轻点“提取音频”，选择MP3，然后共享 → 存储到“文件”，把MP3放在原来的MP4旁边。",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

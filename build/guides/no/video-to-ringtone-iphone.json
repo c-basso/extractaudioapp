@@ -19,22 +19,22 @@
       {
         "name": "Send videoen til appen",
         "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Klipp til 30 sekunder",
         "text": "Trykk på «Klipp video» og velg maks 30 sekunder – det er grensen for en ringetone.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Trekk ut og arkiver i Filer",
         "text": "Trykk på «Trekk ut lyd» (M4A eller MP3), og deretter Del → Arkiver i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Bruk som ringetone",
         "text": "Hold fingeren på lydfilen i Filer og trykk på Del → «Bruk som ringetone» (iOS 26). Sjekk i Innstillinger → Lyder og haptikk → Ringetone.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

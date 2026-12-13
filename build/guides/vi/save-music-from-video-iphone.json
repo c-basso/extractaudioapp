@@ -19,22 +19,22 @@
       {
         "name": "Gửi video vào ứng dụng",
         "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Chọn đoạn bài hát",
         "text": "Chạm “Cắt video” và kéo các điểm đánh dấu màu vàng để chỉ còn lại bài hát. Nghe thử phần đầu và phần cuối.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Chạm “Tách âm thanh”",
         "text": "Chạm “Tách âm thanh” — rãnh âm thanh được chuyển đổi ngay trên iPhone trong vài giây, không có gì bị tải lên internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lưu hoặc gửi tệp",
         "text": "Tệp âm thanh xuất hiện trong thư viện. Chạm Chia sẻ để lưu vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

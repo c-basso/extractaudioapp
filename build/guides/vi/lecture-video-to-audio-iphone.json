@@ -19,22 +19,22 @@
       {
         "name": "Gửi video vào ứng dụng",
         "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Bỏ phần mở đầu và giờ nghỉ (tùy chọn)",
         "text": "Chạm “Cắt video” để bỏ phần chờ trước khi bắt đầu và phần hỏi đáp không cần thiết.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Chạm “Tách âm thanh”",
         "text": "Chạm “Tách âm thanh” — rãnh âm thanh được chuyển đổi ngay trên iPhone trong vài giây, không có gì bị tải lên internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lưu vào thư mục “Bài giảng”",
         "text": "Chạm Chia sẻ → Lưu vào Tệp và tạo một thư mục cho mỗi môn để tìm lại nhanh.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

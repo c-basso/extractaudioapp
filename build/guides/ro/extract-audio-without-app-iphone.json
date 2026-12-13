@@ -19,22 +19,22 @@
       {
         "name": "Creează o scurtătură nouă",
         "text": "Deschide Scurtături, atinge + și numește-o „Sunet din video”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Adaugă „Codifică media”",
         "text": "Atinge „Adaugă o acțiune”, caută „Codifică media”, adaug-o, extinde opțiunile și activează „Doar audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Adaugă „Salvează fișierul”",
         "text": "Adaugă acțiunea „Salvează fișierul” ca rezultatul să ajungă în Fișiere.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Afișeaz-o în Partajează",
         "text": "Deschide setările scurtăturii (pictograma i), activează „Afișează în foaia de partajare” și permite „Media”. Acum partajează un video din Poze și alege scurtătura.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

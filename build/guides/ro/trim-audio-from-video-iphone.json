@@ -19,22 +19,22 @@
       {
         "name": "Deschide aplicația și alege un video",
         "text": "Pornește Extract Audio from Video⁺ și alege un video din Poze sau Fișiere. Mai rapid: în Poze, atinge Partajează la videoclip și alege aplicația.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Atinge „Decupează video”",
         "text": "Pe ecranul de extragere, atinge „Decupează video” ca să deschizi cronologia.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trage marcajele",
         "text": "Mută marcajul galben din stânga la început și pe cel din dreapta la sfârșit. Timpii afișați arată selecția exactă. Ascultă și atinge „Salvează”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrage și salvează fragmentul",
         "text": "Atinge „Extrage audio”. Se exportă doar partea decupată — partajeaz-o sau salveaz-o în Fișiere.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

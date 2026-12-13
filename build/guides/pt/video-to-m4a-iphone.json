@@ -19,22 +19,22 @@
       {
         "name": "Envie o vídeo para o app",
         "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Corte o trecho que você precisa (opcional)",
         "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraia em M4A",
         "text": "Toque em «Extrair áudio» e escolha M4A.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Salve ou compartilhe o áudio",
         "text": "O novo arquivo de áudio aparece na biblioteca. Toque em Compartilhar para salvar em Arquivos, enviar por AirDrop ou para qualquer app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

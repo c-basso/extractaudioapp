@@ -19,22 +19,22 @@
       {
         "name": "Skapa en ny genväg",
         "text": "Öppna Genvägar, tryck på + och döp genvägen till ”Ljud från video”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lägg till ”Koda media”",
         "text": "Tryck på ”Lägg till åtgärd”, sök efter ”Koda media”, lägg till den, fäll ut alternativen med pilen och slå på ”Endast ljud”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lägg till ”Spara fil”",
         "text": "Lägg till åtgärden ”Spara fil” så att resultatet hamnar i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Visa i Dela-menyn",
         "text": "Öppna genvägens detaljer (i-ikonen), slå på ”Visa i delningsbladet” och tillåt typen ”Media”. Skicka nu en video från Bilder och välj genvägen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

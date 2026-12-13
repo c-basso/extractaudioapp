@@ -19,22 +19,22 @@
       {
         "name": "Crea una drecera nova",
         "text": "Obre Dreceres, toca + i posa-li el nom «Àudio del vídeo».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Afegeix «Codificar multimèdia»",
         "text": "Toca «Afegir una acció», busca «Codificar multimèdia», afegeix-la, obre les opcions amb la fletxa i activa «Només àudio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Afegeix «Desar l’arxiu»",
         "text": "Afegeix l’acció «Desar l’arxiu» perquè el resultat vagi a Arxius.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Mostra-la al menú Compartir",
         "text": "Obre els detalls de la drecera (icona i), activa «Mostrar al full de compartir» i permet el tipus «Multimèdia». Ara envia un vídeo des de Fotos i tria la drecera.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

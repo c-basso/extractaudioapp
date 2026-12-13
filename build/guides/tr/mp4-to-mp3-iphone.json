@@ -19,22 +19,22 @@
       {
         "name": "MP4 dosyasını bul",
         "text": "Dosyalar’ı (İndirilenler, iCloud Drive veya “iPhone’umda”) ya da Fotoğraflar’ı aç ve MP4’ü bul.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uygulamaya gönder",
         "text": "Dosyaya basılı tut, Paylaş’a dokun ve uygulamayı seç. MP4 uygulamada açılır.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "İstediğin kısmı kırp (isteğe bağlı)",
         "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "MP3 olarak kaydet",
         "text": "“Sesi Çıkar”a dokun, MP3’ü seç, sonra Paylaş → Dosyalar’a Kaydet ile MP3’ü orijinal MP4’ün yanına koy.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

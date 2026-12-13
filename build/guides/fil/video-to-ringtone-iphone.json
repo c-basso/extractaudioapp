@@ -19,22 +19,22 @@
       {
         "name": "Ipadala ang video sa app",
         "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-trim sa 30 segundo",
         "text": "I-tap ang “Trim Video” at pumili ng hanggang 30 segundo – iyon ang limit para sa ringtone.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "I-extract at i-save sa Files",
         "text": "I-tap ang “Extract Audio” (M4A o MP3), tapos Share → Save to Files.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Use as Ringtone",
         "text": "Sa Files, i-long press ang audio file at i-tap ang Share → “Use as Ringtone” (iOS 26). Tingnan sa Settings → Sounds & Haptics → Ringtone.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

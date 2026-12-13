@@ -19,22 +19,22 @@
       {
         "name": "Share the video to the app",
         "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trim around the song",
         "text": "Tap Trim Video and drag the yellow handles so only the song is selected. Play it to check the start and end.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tap Extract Audio",
         "text": "Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Save or share the audio file",
         "text": "The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

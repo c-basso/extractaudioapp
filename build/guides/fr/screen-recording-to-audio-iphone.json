@@ -19,22 +19,22 @@
       {
         "name": "Trouvez l’enregistrement dans Photos",
         "text": "Les enregistrements d’écran se trouvent dans Photos → « Types de médias » → « Enregistrements de l’écran ».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Envoyez-le à l’app",
         "text": "Ouvrez l’enregistrement, touchez Partager et choisissez l’app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Coupez le passage voulu (facultatif)",
         "text": "Touchez « Couper la vidéo », faites glisser les repères jaunes au début et à la fin du passage souhaité, écoutez et touchez « Enregistrer ».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrayez et enregistrez",
         "text": "Touchez « Extraire l’audio » et enregistrez le MP3 ou M4A dans Fichiers.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

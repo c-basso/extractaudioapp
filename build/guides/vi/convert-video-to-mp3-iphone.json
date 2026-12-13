@@ -19,22 +19,22 @@
       {
         "name": "Gửi video vào ứng dụng",
         "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Cắt đoạn cần lấy (tùy chọn)",
         "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tách sang MP3",
         "text": "Chạm “Tách âm thanh” và chọn định dạng MP3. Việc chuyển video sang MP3 diễn ra ngay trên iPhone.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Lưu hoặc gửi tệp",
         "text": "Tệp âm thanh xuất hiện trong thư viện. Chạm Chia sẻ để lưu vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

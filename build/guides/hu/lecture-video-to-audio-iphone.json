@@ -19,22 +19,22 @@
       {
         "name": "Küldje a videót az alkalmazásba",
         "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vágja le a bevezetőt és a szüneteket (nem kötelező)",
         "text": "Koppintson a „Videó vágása” gombra, hogy eltávolítsa a kezdés előtti várakozást és a felesleges kérdés-válasz részt.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Koppintson a „Hang kinyerése” gombra",
         "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Mentse az „Előadások” mappába",
         "text": "Koppintson a Megosztás → Mentés a Fájlokba lehetőségre, és hozzon létre mappát minden tárgyhoz, hogy gyorsan megtalálja a felvételeket.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

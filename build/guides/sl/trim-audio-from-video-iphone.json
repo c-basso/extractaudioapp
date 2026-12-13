@@ -19,22 +19,22 @@
       {
         "name": "Odprite aplikacijo in izberite video",
         "text": "Odprite Extract Audio from Video⁺ in izberite video iz Fotografij ali Datotek. Hitreje: v Fotografijah se pri videu dotaknite Deli in izberite „Extract Audio“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dotaknite se „Trim Video“",
         "text": "Na zaslonu za izvlečenje se dotaknite „Trim Video“, da odprete časovnico.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Povlecite oznaki",
         "text": "Povlecite rumeni oznaki na začetek in konec želenega dela. Čas izbire je prikazan poleg njiju. Poslušajte in se dotaknite „Save“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izvlecite in shranite",
         "text": "Dotaknite se „Extract Audio“ – izvozi se samo obrezani del. Pošljite ga ali shranite v Datoteke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

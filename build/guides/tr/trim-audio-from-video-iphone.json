@@ -19,22 +19,22 @@
       {
         "name": "Uygulamayı aç ve bir video seç",
         "text": "Extract Audio from Video⁺ uygulamasını aç ve Fotoğraflar’dan ya da Dosyalar’dan bir video seç. Daha hızlısı: Fotoğraflar’da videoda Paylaş’a dokunup uygulamayı seç.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "“Videoyu Kırp”a dokun",
         "text": "Ses çıkarma ekranında zaman çizelgesini açmak için “Videoyu Kırp”a dokun.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "İşaretleri sürükle",
         "text": "Soldaki sarı işareti başlangıca, sağdakini sona sürükle. Süreler tam seçimi gösterir. Dinle ve “Kaydet”e dokun.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Parçayı çıkar ve kaydet",
         "text": "“Sesi Çıkar”a dokun. Yalnızca kırpılan kısım dışa aktarılır — paylaş veya Dosyalar’a kaydet.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Kirim video ke aplikasi",
         "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Potong bagian yang diinginkan (opsional)",
         "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ekstrak ke MP3",
         "text": "Ketuk “Ekstrak Audio” lalu pilih format MP3. Konversi video ke MP3 berlangsung langsung di iPhone.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Simpan atau kirim file",
         "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

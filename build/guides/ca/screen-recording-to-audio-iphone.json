@@ -19,22 +19,22 @@
       {
         "name": "Troba la gravació a Fotos",
         "text": "Les gravacions de pantalla són a Fotos → Tipus de multimèdia → Gravacions de pantalla.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Envia-la a «Extract Audio»",
         "text": "Obre la gravació, toca Compartir i tria «Extract Audio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Retalla la part que vols (opcional)",
         "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extreu i desa",
         "text": "Toca «Extract Audio» i desa l’MP3 o l’M4A a Arxius.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

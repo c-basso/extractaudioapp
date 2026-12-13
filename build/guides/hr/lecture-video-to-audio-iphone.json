@@ -19,22 +19,22 @@
       {
         "name": "Pošaljite video u aplikaciju",
         "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uklonite uvod i pauze (nije obavezno)",
         "text": "Dodirnite „Skrati video” da uklonite čekanje prije početka i nepotreban dio s pitanjima.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Dodirnite „Izdvoji zvuk”",
         "text": "Dodirnite „Izdvoji zvuk” – zvučni zapis pretvara se izravno na iPhoneu za nekoliko sekundi i ništa se ne šalje na internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Spremite u mapu „Predavanja”",
         "text": "Dodirnite Dijeli → Spremi u Datoteke i napravite mapu za svaki kolegij kako biste brzo pronašli snimke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

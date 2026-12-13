@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extrair Áudio de Vídeo⁺"
   },
-  "app_info": {
-    "name": "Extrair Áudio de Vídeo⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "BRL"
-  },
   "nav": {
     "how": "Como funciona",
     "guides": "Guias",
@@ -45,15 +38,7 @@
     "ratings": "avaliações",
     "trim_alt": "Cortar o som do vídeo antes de extrair o áudio",
     "screenshots_label": "Capturas de tela do app",
-    "step": "Passo",
-    "iphone_app": "app para iPhone",
-    "features": [
-      "Extrair áudio de vídeo em MP3 ou M4A",
-      "Cortar o vídeo antes de extrair o áudio",
-      "Extensão de compartilhamento para Fotos e Arquivos",
-      "Conversão no aparelho, sem upload",
-      "Biblioteca de áudios extraídos"
-    ]
+    "step": "Passo"
   },
   "hero": {
     "eyebrow": "Extrator de áudio grátis para iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Como funciona",
-    "title": "Como extrair o áudio de um vídeo no iPhone",
-    "subtitle": "Quatro toques do vídeo ao MP3 ou M4A. Comece no app ou pelo Compartilhar em Fotos."
-  },
-  "howto_steps": {
+    "heading": "Como extrair o áudio de um vídeo no iPhone",
+    "intro": "Quatro toques do vídeo ao MP3 ou M4A. Comece no app ou pelo Compartilhar em Fotos.",
     "items": [
       {
         "name": "Escolha um vídeo",
@@ -203,70 +186,88 @@
       "description": "Guias passo a passo para iPhone: extrair áudio de vídeo, converter MP4 e MOV em MP3 ou M4A, cortar áudio, salvar músicas e criar toques. Grátis, sem nuvem."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Perguntas",
     "title": "Perguntas frequentes sobre áudio de vídeo",
-    "learn_more": "Saiba mais",
-    "items": [
+    "learn_more_label": "Saiba mais"
+  },
+  "seo": {
+    "breadcrumb_home": "Extrair Áudio de Vídeo⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "BRL"
+        },
+        "featureList": [
+          "Extrair áudio de vídeo em MP3 ou M4A",
+          "Cortar o vídeo antes de extrair o áudio",
+          "Extensão de compartilhamento para Fotos e Arquivos",
+          "Conversão no aparelho, sem upload",
+          "Biblioteca de áudios extraídos"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Como extrair o áudio de um vídeo no iPhone?",
         "answer": "Abra o Extrair Áudio de Vídeo⁺, escolha o vídeo, corte se precisar e toque em «Extrair áudio». A faixa de som é salva em MP3 ou M4A no seu iPhone. Você também pode começar pelo Compartilhar em Fotos.",
-        "url": "/pt/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Como converter um vídeo em MP3 no iPhone?",
         "answer": "Envie o vídeo para o app pelo Compartilhar, toque em «Extrair áudio» e escolha MP3. O arquivo fica no aparelho e pode ser salvo em Arquivos, enviado por AirDrop ou para qualquer app.",
-        "url": "/pt/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Dá para extrair o áudio de um vídeo MP4 de graça no iPhone?",
         "answer": "Sim. Abra o MP4 em Arquivos ou Fotos, envie para o app e exporte em MP3. A conversão básica é grátis.",
-        "url": "/pt/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Como transformar um vídeo MOV do iPhone em áudio?",
         "answer": "A câmera do iPhone grava em MOV. Envie o clipe de Fotos para o app e exporte o som em MP3 ou M4A.",
-        "url": "/pt/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Posso salvar o áudio de um vídeo em M4A?",
         "answer": "Sim, escolha M4A ao extrair. É o formato da Apple: mais leve que o MP3 e ideal para toques e GarageBand.",
-        "url": "/pt/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Dá para extrair o áudio de um vídeo no iPhone sem app?",
         "answer": "Sim, com um atalho que usa «Codificar Mídia» com «Somente Áudio». Mas ele só exporta M4A e não corta; para MP3 ou trechos curtos, o app é mais rápido.",
-        "url": "/pt/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "É seguro extrair áudio de vídeo online?",
         "answer": "Os sites online exigem enviar o vídeo para um servidor de terceiros. O Extrair Áudio de Vídeo⁺ converte no seu iPhone, então seus vídeos não saem do aparelho.",
-        "url": "/pt/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Como tirar a música de um vídeo no iPhone?",
         "answer": "Envie o vídeo para o app, corte em volta da música e toque em «Extrair áudio». Salve música só dos seus vídeos ou daqueles sobre os quais você tem direitos.",
-        "url": "/pt/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Posso extrair só uma parte do áudio de um vídeo?",
         "answer": "Sim. Toque em «Cortar vídeo», marque o trecho que você precisa e extraia: só essa parte é salva.",
-        "url": "/pt/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Como tirar o áudio de uma gravação de tela?",
         "answer": "As gravações de tela são vídeos em Fotos. Envie uma para o app e extraia o som. Se sair mudo, o microfone estava desligado na gravação.",
-        "url": "/pt/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Como ouvir uma videoaula só como áudio?",
         "answer": "Converta o vídeo da aula em MP3 e salve em Arquivos. Você ouve offline, com a tela desligada e ocupando bem menos espaço.",
-        "url": "/pt/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Dá para fazer um toque com um vídeo no iPhone?",
         "answer": "Sim. Corte o áudio para 30 segundos, salve em Arquivos e, no iOS 26, toque em Compartilhar → «Usar como Toque». Em versões anteriores, use o GarageBand.",
-        "url": "/pt/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

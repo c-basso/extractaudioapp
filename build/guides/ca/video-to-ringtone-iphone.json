@@ -19,22 +19,22 @@
       {
         "name": "Envia el vídeo a l’app",
         "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Retalla a 30 segons",
         "text": "Toca «Trim Video» i tria 30 segons com a màxim – és el límit per a un to de trucada.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extreu i desa a Arxius",
         "text": "Toca «Extract Audio» (M4A o MP3) i després Compartir → Desar a Arxius.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Utilitzar com a to de trucada",
         "text": "A Arxius, mantén premut l’arxiu d’àudio i toca Compartir → «Utilitzar com a to de trucada» (iOS 26). Comprova-ho a Configuració → Sons i vibracions → To de trucada.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

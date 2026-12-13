@@ -19,22 +19,22 @@
       {
         "name": "Kirim video ke aplikasi",
         "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Buang pembukaan dan jeda (opsional)",
         "text": "Ketuk “Potong Video” untuk membuang waktu tunggu sebelum mulai dan sesi tanya jawab yang tidak dibutuhkan.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ketuk “Ekstrak Audio”",
         "text": "Ketuk “Ekstrak Audio” – trek audio dikonversi langsung di iPhone dalam hitungan detik, tanpa ada yang diunggah ke internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Simpan ke folder “Kuliah”",
         "text": "Ketuk Bagikan → Simpan ke File dan buat folder untuk setiap mata kuliah agar rekaman mudah ditemukan.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

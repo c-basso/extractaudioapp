@@ -19,22 +19,22 @@
       {
         "name": "Obre l’app i tria un vídeo",
         "text": "Obre Extract Audio from Video⁺ i tria un vídeo de Fotos o Arxius. Més ràpid: a Fotos, toca Compartir en un vídeo i tria «Extract Audio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Retalla la part que vols (opcional)",
         "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Toca «Extract Audio»",
         "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Desa o comparteix l’arxiu",
         "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

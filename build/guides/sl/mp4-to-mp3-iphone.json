@@ -19,22 +19,22 @@
       {
         "name": "Poiščite datoteko MP4",
         "text": "Odprite Datoteke (Prenosi, iCloud Drive ali „V mojem iPhonu“) ali Fotografije in poiščite MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pošljite v „Extract Audio“",
         "text": "Pridržite datoteko in izberite Deli → „Extract Audio“. MP4 se odpre v aplikaciji.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Obrežite želeni del (neobvezno)",
         "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Shranite kot MP3",
         "text": "Dotaknite se „Extract Audio“, izberite MP3 in nato Deli → Shrani v Datoteke, da bo MP3 ob izvirnem MP4.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

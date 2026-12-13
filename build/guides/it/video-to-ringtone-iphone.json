@@ -19,22 +19,22 @@
       {
         "name": "Invia il video all’app",
         "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Taglia a 30 secondi",
         "text": "Tocca «Taglia video» e seleziona al massimo 30 secondi: è il limite per le suonerie.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Estrai e salva su File",
         "text": "Tocca «Estrai audio» (M4A o MP3), poi Condividi → Salva su File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Usa come suoneria",
         "text": "In File tieni premuto il file audio, tocca Condividi → «Usa come suoneria» (iOS 26). Controlla in Impostazioni → Suoni e feedback aptico → Suoneria.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

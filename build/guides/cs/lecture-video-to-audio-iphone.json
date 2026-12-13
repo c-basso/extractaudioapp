@@ -19,22 +19,22 @@
       {
         "name": "Pošlete video do aplikace",
         "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Odstraňte úvod a přestávky (volitelné)",
         "text": "Klepněte na „Oříznout video“ a odstraňte čekání před začátkem a nepotřebnou část s dotazy.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Klepněte na „Extrahovat zvuk“",
         "text": "Klepněte na „Extrahovat zvuk“ – zvuková stopa se převede přímo na iPhonu během pár sekund, nic se nenahrává na internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uložte do složky „Přednášky“",
         "text": "Klepněte na Sdílet → Uložit do Souborů a pro každý předmět si založte složku, ať záznamy rychle najdete.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

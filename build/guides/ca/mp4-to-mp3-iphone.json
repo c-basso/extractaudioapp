@@ -19,22 +19,22 @@
       {
         "name": "Troba l’arxiu MP4",
         "text": "Obre Arxius (Descàrregues, iCloud Drive o «Al meu iPhone») o Fotos i busca l’MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Envia’l a «Extract Audio»",
         "text": "Mantén premut l’arxiu i tria Compartir → «Extract Audio». L’MP4 s’obre a l’app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Retalla la part que vols (opcional)",
         "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Desa’l com a MP3",
         "text": "Toca «Extract Audio», tria MP3 i després Compartir → Desar a Arxius perquè l’MP3 quedi al costat de l’MP4 original.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

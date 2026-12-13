@@ -19,22 +19,22 @@
       {
         "name": "Cipta pintasan baharu",
         "text": "Buka Pintasan, ketik + dan namakan pintasan “Audio daripada video”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tambah “Kodkan Media”",
         "text": "Ketik “Tambah Tindakan”, cari “Kodkan Media”, tambahkannya, kembangkan pilihan dengan anak panah dan hidupkan “Audio Sahaja”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tambah “Simpan Fail”",
         "text": "Tambah tindakan “Simpan Fail” supaya hasilnya masuk ke Fail.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Papar dalam menu Kongsi",
         "text": "Buka butiran pintasan (ikon i), hidupkan “Tunjukkan dalam Helaian Kongsi” dan benarkan jenis “Media”. Sekarang hantar video dari Foto dan pilih pintasan tersebut.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Pošlite video do aplikácie",
         "text": "Otvorte video vo Fotkách alebo Súboroch, ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“. Aplikácia sa otvorí s už načítaným videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Orežte na 30 sekúnd",
         "text": "Ťuknite na „Orezať video“ a vyberte najviac 30 sekúnd – to je limit pre zvonenie.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahujte a uložte do Súborov",
         "text": "Ťuknite na „Extrahovať zvuk“ (M4A alebo MP3) a potom Zdieľať → Uložiť do Súborov.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Použiť ako zvonenie",
         "text": "V Súboroch podržte zvukový súbor a ťuknite na Zdieľať → „Použiť ako zvonenie“ (iOS 26). Skontrolujte v Nastaveniach → Zvuky a haptika → Zvonenie.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

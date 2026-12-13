@@ -19,22 +19,22 @@
       {
         "name": "Video an die App senden",
         "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vorlauf und Pausen wegschneiden (optional)",
         "text": "Tippen Sie auf „Video zuschneiden“, um Wartezeit vor Beginn und nicht benötigte Fragerunden zu entfernen.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Auf „Audio extrahieren“ tippen",
         "text": "Tippen Sie auf „Audio extrahieren“. Die Tonspur wird in Sekunden direkt auf dem iPhone umgewandelt – nichts wird hochgeladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "In einem Vorlesungs-Ordner sichern",
         "text": "Tippen Sie auf „Teilen“ → „In Dateien sichern“ und legen Sie pro Kurs einen Ordner an.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

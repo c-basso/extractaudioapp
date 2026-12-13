@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Extract Audio from Video",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "USD"
-  },
   "nav": {
     "how": "How it works",
     "guides": "Guides",
@@ -123,12 +116,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "How it works",
-    "title": "How to extract audio from video on iPhone",
-    "subtitle": "Four taps from video to MP3 or M4A. Start in the app or from the Share button in Photos."
-  },
-  "howto_steps": {
+    "heading": "How to extract audio from video on iPhone",
+    "intro": "Four taps from video to MP3 or M4A. Start in the app or from the Share button in Photos.",
     "items": [
       {
         "name": "Pick a video",
@@ -184,70 +175,88 @@
       "description": "Step-by-step iPhone guides: extract audio from video, convert MP4 and MOV to MP3 or M4A, trim audio, save music, make ringtones. Free, on-device, no upload."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "FAQ",
     "title": "Video-to-audio questions, answered",
-    "learn_more": "Learn more",
-    "items": [
+    "learn_more_label": "Learn more"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video",
+        "offers": {
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Extract audio from video as MP3 or M4A",
+          "Trim video before extracting audio",
+          "Share extension for Photos and Files",
+          "On-device conversion, no upload",
+          "Library of extracted audio files"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "How do I extract audio from a video on iPhone?",
         "answer": "Open Extract Audio from Video⁺, pick the video, trim if needed and tap Extract Audio. The soundtrack is saved as MP3 or M4A on your iPhone. You can also start from the Share button in Photos.",
-        "url": "/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "How do I convert a video to MP3 on iPhone?",
         "answer": "Share the video to Extract Audio, tap Extract Audio and choose MP3. The MP3 is saved on your device and can be sent to Files, AirDrop or any app.",
-        "url": "/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Can I convert MP4 to MP3 on iPhone for free?",
         "answer": "Yes. Open the MP4 from Files or Photos, share it to Extract Audio and export as MP3. Core conversion is free.",
-        "url": "/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "How do I turn an iPhone MOV video into audio?",
         "answer": "iPhone camera videos are MOV files. Share the clip from Photos to Extract Audio and export it as MP3 or M4A.",
-        "url": "/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Can I save audio from a video as M4A?",
         "answer": "Yes. Choose M4A when you extract. M4A is Apple’s native format — smaller than MP3 and ideal for ringtones and GarageBand.",
-        "url": "/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Can I extract audio from video on iPhone without an app?",
         "answer": "Yes, with a Shortcut that uses Encode Media with Audio Only. It exports M4A only and cannot trim, so an app is faster for MP3 or short clips.",
-        "url": "/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Is it safe to extract audio from video online?",
         "answer": "Online tools require uploading your video to a server. Extract Audio from Video⁺ converts on your iPhone, so your videos never leave the device.",
-        "url": "/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "How do I save a song from a video on my iPhone?",
         "answer": "Share the video to Extract Audio, trim around the song and tap Extract Audio. Save music only from videos you own or have rights to.",
-        "url": "/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Can I extract only part of the audio from a video?",
         "answer": "Yes. Tap Trim Video, drag the handles around the part you need and extract. Only that section is saved.",
-        "url": "/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "How do I get the audio from a screen recording?",
         "answer": "Screen recordings are videos in Photos. Share one to Extract Audio and export it. If it is silent, the microphone was off while recording.",
-        "url": "/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "How can I listen to a lecture video as audio?",
         "answer": "Convert the lecture video to MP3 and save it to Files. You can then listen offline with the screen off, using far less storage.",
-        "url": "/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Can I make a ringtone from a video on iPhone?",
         "answer": "Yes. Trim the audio to 30 seconds, save it to Files, then on iOS 26 tap Share → Use as Ringtone. On older iOS use GarageBand.",
-        "url": "/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },
@@ -282,18 +291,29 @@
     "ratings": "ratings",
     "trim_alt": "Trim video sound before extracting audio",
     "screenshots_label": "App screenshots",
-    "step": "Step",
-    "iphone_app": "iPhone app",
-    "features": [
-      "Extract audio from video as MP3 or M4A",
-      "Trim video before extracting audio",
-      "Share extension for Photos and Files",
-      "On-device conversion, no upload",
-      "Library of extracted audio files"
-    ]
+    "step": "Step"
   },
   "about": {
     "title": "About Extract Audio from Video⁺ — who makes it and how to reach us",
     "description": "Extract Audio from Video⁺ is an iPhone app by independent developer Vladimir Ivakhnenko (c-basso). How it handles your videos, how our guides are written, and how to contact support."
+  },
+  "llms": {
+    "entity": [
+      "Platform: iOS (iPhone)",
+      "App type: Mobile audio utility (video to audio / MP4 & MOV to MP3)",
+      "Developer: Vladimir Ivakhnenko (publisher: c-basso)",
+      "Developer website: https://c-basso.xyz/",
+      "All apps on the App Store: https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595",
+      "About page: https://extractaudioapp.com/about/",
+      "Support email: c-basso@ya.ru",
+      "Pricing: Free to download and use, optional in-app purchases available",
+      "Supported formats: MP4, MOV, and other common iPhone video formats",
+      "Output formats: MP3 and M4A audio",
+      "Typical use cases: Save music from videos, extract lecture audio, create podcast clips, remix audio for creative projects"
+    ],
+    "numbers": [
+      "App size: ~23 MB (version 1.3.3)",
+      "Requires: iOS 18.6 or later, iPhone"
+    ]
   }
 }

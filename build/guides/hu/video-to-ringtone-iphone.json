@@ -19,22 +19,22 @@
       {
         "name": "Küldje a videót az alkalmazásba",
         "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vágja 30 másodpercre",
         "text": "Koppintson a „Videó vágása” gombra, és jelöljön ki legfeljebb 30 másodpercet – ez a csengőhang korlátja.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Nyerje ki és mentse a Fájlokba",
         "text": "Koppintson a „Hang kinyerése” gombra (M4A vagy MP3), majd a Megosztás → Mentés a Fájlokba lehetőségre.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Használat csengőhangként",
         "text": "A Fájlokban tartsa lenyomva a hangfájlt, és koppintson a Megosztás → „Használat csengőhangként” lehetőségre (iOS 26). Ellenőrizze: Beállítások → Hangok és haptika → Csengőhang.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

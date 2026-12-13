@@ -19,22 +19,22 @@
       {
         "name": "Stuur de video naar de app",
         "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Snijd bij rond het nummer",
         "text": "Tik op ‘Video bijsnijden’ en sleep de gele markeringen zodat alleen het nummer overblijft. Luister even naar begin en einde.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tik op ‘Audio extraheren’",
         "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Bewaar of deel het audiobestand",
         "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

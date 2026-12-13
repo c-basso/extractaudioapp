@@ -19,22 +19,22 @@
       {
         "name": "Finn MP4-filen",
         "text": "Åpne Filer (Nedlastinger, iCloud Drive eller «På min iPhone») eller Bilder og finn MP4-filen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Send til «Trekk ut lyd»",
         "text": "Hold fingeren på filen og velg Del → «Trekk ut lyd». MP4-filen åpnes i appen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Klipp ut ønsket del (valgfritt)",
         "text": "Trykk på «Klipp video», dra de gule markørene til start og slutt på delen du vil ha, lytt og trykk på «Lagre».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Lagre som MP3",
         "text": "Trykk på «Trekk ut lyd», velg MP3 og deretter Del → Arkiver i Filer, slik at MP3-filen ligger ved siden av den opprinnelige MP4-filen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

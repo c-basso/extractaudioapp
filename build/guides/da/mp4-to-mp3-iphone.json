@@ -19,22 +19,22 @@
       {
         "name": "Find MP4-filen",
         "text": "Åbn Filer (Overførsler, iCloud Drive eller »På min iPhone«) eller Fotos, og find MP4-filen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Send til »Udtræk lyd«",
         "text": "Hold fingeren på filen, og vælg Del → »Udtræk lyd«. MP4-filen åbner i appen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Beskær det ønskede stykke (valgfrit)",
         "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Gem som MP3",
         "text": "Tryk på »Udtræk lyd«, vælg MP3, og derefter Del → Gem i Filer, så MP3-filen ligger ved siden af den oprindelige MP4.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

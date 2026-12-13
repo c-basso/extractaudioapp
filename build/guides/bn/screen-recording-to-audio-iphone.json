@@ -19,22 +19,22 @@
       {
         "name": "ফটো-তে রেকর্ডিং খুঁজুন",
         "text": "স্ক্রিন রেকর্ডিং থাকে ফটো → মিডিয়ার ধরন → স্ক্রিন রেকর্ডিং-এ।",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "“Extract Audio”-তে পাঠান",
         "text": "রেকর্ডিং খুলুন, শেয়ার করুন ট্যাপ করে “Extract Audio” বেছে নিন।",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "দরকারি অংশ ট্রিম করুন (ঐচ্ছিক)",
         "text": "“Trim Video” ট্যাপ করুন, হলুদ মার্কার দুটি পছন্দের অংশের শুরু ও শেষে টানুন, শুনে দেখুন এবং “Save” ট্যাপ করুন।",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "বের করে সেভ করুন",
         "text": "“Extract Audio” ট্যাপ করে MP3 বা M4A ফাইল-এ সেভ করুন।",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

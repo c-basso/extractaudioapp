@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Извличане на звук от видео",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "EUR"
-  },
   "nav": {
     "how": "Как работи",
     "guides": "Ръководства",
@@ -45,15 +38,7 @@
     "ratings": "оценки",
     "trim_alt": "Изрязване на звука на видеото преди извличане",
     "screenshots_label": "Екранни снимки на приложението",
-    "step": "Стъпка",
-    "iphone_app": "приложение за iPhone",
-    "features": [
-      "Извличане на звук от видео в MP3 или M4A",
-      "Изрязване на видеото преди извличане на звука",
-      "Разширение „Споделяне“ за Снимки и Файлове",
-      "Конвертиране на устройството, без качване",
-      "Библиотека с извлечените аудиофайлове"
-    ]
+    "step": "Стъпка"
   },
   "hero": {
     "eyebrow": "Безплатно извличане на звук за iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Как работи",
-    "title": "Как да извадите звука от видео на iPhone",
-    "subtitle": "Четири докосвания и имате MP3 или M4A. Започнете в приложението или от „Споделяне“ в Снимки."
-  },
-  "howto_steps": {
+    "heading": "Как да извадите звука от видео на iPhone",
+    "intro": "Четири докосвания и имате MP3 или M4A. Започнете в приложението или от „Споделяне“ в Снимки.",
     "items": [
       {
         "name": "Изберете видео",
@@ -203,70 +186,88 @@
       "description": "Ръководства стъпка по стъпка за iPhone: звук от видео, MP4 и MOV в MP3 или M4A, изрязване на звук, музика от видео, мелодии. Безплатно и без облак."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Въпроси",
     "title": "Често задавани въпроси за звука от видео",
-    "learn_more": "Научете повече",
-    "items": [
+    "learn_more_label": "Научете повече"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Извличане на звук от видео",
+        "offers": {
+          "priceCurrency": "EUR"
+        },
+        "featureList": [
+          "Извличане на звук от видео в MP3 или M4A",
+          "Изрязване на видеото преди извличане на звука",
+          "Разширение „Споделяне“ за Снимки и Файлове",
+          "Конвертиране на устройството, без качване",
+          "Библиотека с извлечените аудиофайлове"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Как да извадя звука от видео на iPhone?",
         "answer": "Отворете Extract Audio from Video⁺, изберете видеото, изрежете при нужда и докоснете „Extract Audio“. Звукът се записва като MP3 или M4A на iPhone. Можете да започнете и от бутона „Споделяне“ в Снимки.",
-        "url": "/bg/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Как да конвертирам видео в MP3 на iPhone?",
         "answer": "Изпратете видеото в приложението чрез „Споделяне“, докоснете „Extract Audio“ и изберете MP3. Файлът се записва на устройството и може да бъде изпратен във Файлове, с AirDrop или в което и да е приложение.",
-        "url": "/bg/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Може ли MP4 да се конвертира в MP3 безплатно на iPhone?",
         "answer": "Да. Отворете MP4 във Файлове или Снимки, изпратете го в приложението и го запишете като MP3. Основното конвертиране е безплатно.",
-        "url": "/bg/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Как да извадя звука от MOV видео, заснето с iPhone?",
         "answer": "Камерата на iPhone записва във формат MOV. Изпратете видеото от Снимки в приложението и запишете звука като MP3 или M4A.",
-        "url": "/bg/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Може ли звукът от видео да се запише като M4A?",
         "answer": "Да, изберете M4A при извличането. Това е собственият формат на Apple – по-малък от MP3 и подходящ за мелодии и GarageBand.",
-        "url": "/bg/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Може ли да се извади звукът от видео на iPhone без приложение?",
         "answer": "Да, чрез Бързи команди с действието „Кодиране на медия“ и опцията „Само аудио“. Но резултатът е само M4A и без изрязване – приложението е по-бързо за MP3 и кратки откъси.",
-        "url": "/bg/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Безопасно ли е да извличам звук от видео онлайн?",
         "answer": "Онлайн услугите изискват да качите видеото на чужд сървър. Extract Audio from Video⁺ конвертира на iPhone, така че видеото никога не напуска устройството.",
-        "url": "/bg/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Как да извадя музика от видео на iPhone?",
         "answer": "Изпратете видеото в приложението, изрежете около песента и докоснете „Extract Audio“. Записвайте музика само от свои видеа или от такива, за които имате права.",
-        "url": "/bg/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Може ли да се изреже само част от звука на видео?",
         "answer": "Да. Докоснете „Trim Video“, маркирайте нужния откъс с маркерите и извлечете – записва се само той.",
-        "url": "/bg/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Как да извадя звука от запис на екрана?",
         "answer": "Записите на екрана се съхраняват в Снимки като обикновени видеа. Изпратете записа в приложението и извлечете звука. Ако файлът няма звук, микрофонът е бил изключен по време на записа.",
-        "url": "/bg/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Как да слушам видеолекция като аудио?",
         "answer": "Конвертирайте видеото на лекцията в MP3 и го запишете във Файлове. Слушайте офлайн с изключен екран – файлът заема много по-малко място.",
-        "url": "/bg/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Може ли да се направи мелодия от видео на iPhone?",
         "answer": "Да. Изрежете звука до 30 секунди, запишете във Файлове и в iOS 26 докоснете „Споделяне“ → „Използване като мелодия“. При по-стари версии на iOS – чрез GarageBand.",
-        "url": "/bg/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

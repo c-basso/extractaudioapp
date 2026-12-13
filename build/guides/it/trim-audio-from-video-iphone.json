@@ -19,22 +19,22 @@
       {
         "name": "Apri l’app e scegli un video",
         "text": "Avvia Estrarre Audio da Video⁺ e scegli un video da Foto o da File. Più veloce: in Foto tocca Condividi sul video e scegli l’app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tocca «Taglia video»",
         "text": "Nella schermata di estrazione tocca «Taglia video» per aprire la timeline.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trascina i marcatori",
         "text": "Porta il marcatore giallo di sinistra all’inizio e quello di destra alla fine. I tempi mostrano la selezione esatta. Ascolta e tocca «Salva».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Estrai e salva il frammento",
         "text": "Tocca «Estrai audio». Viene esportata solo la parte tagliata: condividila o salvala su File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Abra o app e escolha um vídeo",
         "text": "Abra o Extrair Áudio de Vídeo⁺ e escolha um vídeo de Fotos ou de Arquivos. Mais rápido: em Fotos, toque em Compartilhar no vídeo e escolha o app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Toque em «Cortar vídeo»",
         "text": "Na tela de extração, toque em «Cortar vídeo» para abrir a linha do tempo.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Arraste os marcadores",
         "text": "Leve o marcador amarelo da esquerda até o início e o da direita até o fim. Os tempos mostram a seleção exata. Ouça e toque em «Salvar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraia e salve o trecho",
         "text": "Toque em «Extrair áudio». Só a parte cortada é exportada — compartilhe ou salve em Arquivos.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

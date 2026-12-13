@@ -19,22 +19,22 @@
       {
         "name": "Otwórz aplikację i wybierz film",
         "text": "Uruchom Extract Audio from Video⁺ i wybierz film ze Zdjęć lub Plików. Szybciej: w Zdjęciach stuknij Udostępnij przy filmie i wybierz aplikację.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Przytnij potrzebny fragment (opcjonalnie)",
         "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Stuknij „Wyodrębnij audio”",
         "text": "Stuknij „Wyodrębnij audio”. Ścieżka dźwiękowa zostanie przekonwertowana na iPhonie w kilka sekund — nic nie jest wysyłane do sieci.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Zachowaj lub udostępnij plik audio",
         "text": "Nowy plik audio pojawi się w bibliotece. Stuknij Udostępnij, aby zachować go w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

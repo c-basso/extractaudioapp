@@ -19,22 +19,22 @@
       {
         "name": "把视频发送到应用",
         "text": "在“照片”或“文件”中打开视频，轻点共享按钮并选择“提取音频”。应用会打开，视频已自动载入。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "裁剪需要的片段（可选）",
         "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "提取为MP3",
         "text": "轻点“提取音频”并选择MP3格式。视频转MP3直接在iPhone上完成。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "存储或分享文件",
         "text": "完成的音频文件会出现在资料库中。轻点共享按钮，即可存储到“文件”、通过隔空投送发送，或分享到任意应用。",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

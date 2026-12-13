@@ -19,22 +19,22 @@
       {
         "name": "Envía el vídeo a la app",
         "text": "Abre el vídeo en Fotos o Archivos, toca «Compartir» y elige la app. Se abrirá con el vídeo ya cargado.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Recorta la parte que necesitas (opcional)",
         "text": "Toca «Recortar vídeo», arrastra los marcadores amarillos al inicio y al final de la parte que quieres, escúchala y toca «Guardar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Toca «Extraer audio»",
         "text": "Toca «Extraer audio». La pista de sonido se convierte en tu iPhone en segundos; no se sube nada.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Guarda o comparte el audio",
         "text": "El nuevo archivo de audio aparece en tu biblioteca. Toca «Compartir» para guardarlo en Archivos, enviarlo por AirDrop o a cualquier app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

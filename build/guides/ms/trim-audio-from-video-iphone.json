@@ -19,22 +19,22 @@
       {
         "name": "Buka apl dan pilih video",
         "text": "Buka Ekstrak Audio daripada Video⁺ dan pilih video dari Foto atau Fail. Lebih pantas: dalam Foto, ketik Kongsi pada video dan pilih “Ekstrak Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ketik “Potong Video”",
         "text": "Pada skrin ekstrak, ketik “Potong Video” untuk membuka garis masa.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Seret penanda",
         "text": "Seret penanda kuning kiri ke titik mula dan kanan ke titik akhir. Masa pilihan dipaparkan di sebelahnya. Dengar, kemudian ketik “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ekstrak dan simpan",
         "text": "Ketik “Ekstrak Audio” – hanya bahagian yang dipotong dieksport. Hantar atau simpan ke Fail.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

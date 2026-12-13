@@ -19,22 +19,22 @@
       {
         "name": "Find the MP4 file",
         "text": "Open the Files app (Downloads, iCloud Drive or On My iPhone) or Photos and locate the MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Share it to Extract Audio",
         "text": "Long-press the file, tap Share and choose Extract Audio. The MP4 opens in the app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trim to the part you need (optional)",
         "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Export as MP3 and save",
         "text": "Tap Extract Audio, choose MP3, then Share → Save to Files to keep the MP3 next to the original MP4.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

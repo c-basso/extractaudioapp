@@ -1,2672 +1,2672 @@
 {
   "pages": {
     "guide:bg:convert-video-to-mp3-iphone": {
-      "hash": "8114750d56ac4e1cd162a81daa39cd4c5fa2546c",
+      "hash": "943ba3edabfa733872d29a46333c8c36b2b983c2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:extract-audio-from-video-iphone": {
-      "hash": "647360465c41da2bf0a8f6750d8dfbbb66e1a019",
+      "hash": "be012282e68477a7f2308711c7bd07b5bd9b3205",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:extract-audio-online-vs-app": {
-      "hash": "ddba9cdfbab1af29852cd9742a563b540870ef10",
+      "hash": "fcc0648f8f7f9be3af76d1ea06c36a8e77ace10c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:extract-audio-without-app-iphone": {
-      "hash": "7bfb727bd7addbcaec5a8ded1d7975954341d8ef",
+      "hash": "41057b25e358cec5308dc49ea09a143a41cfc425",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:lecture-video-to-audio-iphone": {
-      "hash": "18a822d7f28205cd41f1ba5cc84a7c872d03822a",
+      "hash": "b5330b177e592f511ad78abc6b08ff5fef13125a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:mov-to-mp3-iphone": {
-      "hash": "c6a33ddc6f5abe2b1d696b571b231970462fccc8",
+      "hash": "ca089f7f6fad59ad69cb9a35aedcdd50f925ce5e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:mp4-to-mp3-iphone": {
-      "hash": "ea98a3d7c54992948805bc96dc2a80aa6d3520ef",
+      "hash": "448338eb7db728d8819a3ba318f5091e785bc505",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:save-music-from-video-iphone": {
-      "hash": "c3881a65bb979780637bc814403d219ffa33dab7",
+      "hash": "f2f8a737de8e8c308be7bd191d054d4b5d64cab7",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:screen-recording-to-audio-iphone": {
-      "hash": "e5224a7f320ad098b109ffcea1e1ca25b0461cfa",
+      "hash": "546b0c8956188a12ced95cbcee2bbf1e2aedd1dc",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:trim-audio-from-video-iphone": {
-      "hash": "8bcfaea23b681410c2360c6282390917ec9f961e",
+      "hash": "869f665ec82d46300152f3dd20ec12a395ab8208",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:video-to-m4a-iphone": {
-      "hash": "e5eb6087d3da884f10e4e31f5f3204d327676bc3",
+      "hash": "0fd9d29499fe84a0ea66b7cbe4caac24d89935d0",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bg:video-to-ringtone-iphone": {
-      "hash": "6dc3afc8add8d730e42bde25588175a5b89274c1",
+      "hash": "8cce1467cef9cd5f074b47f1e398828bcb455e6f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:convert-video-to-mp3-iphone": {
-      "hash": "c95cac2f17b08c07465892a7e002643e3512739c",
+      "hash": "9977985dfaef64ce34646b79db15e8e672ce0bb7",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:extract-audio-from-video-iphone": {
-      "hash": "de0f1f95291e983ac4b8481e55ce23093dd8361d",
+      "hash": "1aecf26daf36d188e776f26450a2e87f221bff80",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:extract-audio-online-vs-app": {
-      "hash": "9ae83e2f2ec97ace26f72af53d41f856a63d16b8",
+      "hash": "a27ce7bb170e706ac4b9c9dfe3c1d665f96d9568",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:extract-audio-without-app-iphone": {
-      "hash": "210ba32bf28b5de8146ca6e8ca9e823ac29e03e3",
+      "hash": "1234c71fa47551c2166357391d31a7054f759064",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:lecture-video-to-audio-iphone": {
-      "hash": "e11446367e73774ab1e87ea32e41c7ea280d4a4a",
+      "hash": "4125a21976b389897972d4f95f6fdcd93a28319f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:mov-to-mp3-iphone": {
-      "hash": "7f2345ac73b6efc8cb97f3844498bc6efb092ea2",
+      "hash": "59e8ecf0e79bb1ff7e03682d077e03d8162314a8",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:mp4-to-mp3-iphone": {
-      "hash": "4dbcb429c3e5ea8ae54ab98a510a705b1e8c605b",
+      "hash": "e2efe1dd3304ecdf89fde3fa01ea36172704da60",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:save-music-from-video-iphone": {
-      "hash": "312e74e900938159b470c362c665aa396c6149d4",
+      "hash": "90b10fcb22f904fdfdf2090f1ac86b66a7de4e4d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:screen-recording-to-audio-iphone": {
-      "hash": "3b311fde2041f077c17412828b11861a5273bc66",
+      "hash": "ab94aa1ee8fb5be5940c64091c5eb88f962dbf98",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:trim-audio-from-video-iphone": {
-      "hash": "9ee84f1ee42aec2bcdc5cae86af464fad294499c",
+      "hash": "c2a575d749008cc471ea056935940aa31cd29764",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:video-to-m4a-iphone": {
-      "hash": "159fb7d533b12904fd6875a4b023047b6f677e85",
+      "hash": "812ccab5aed7df898fe952e5dc6682a1be77ddc5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:bn:video-to-ringtone-iphone": {
-      "hash": "1f0d8370848d63f98cf133cee8a1c37e938c61be",
+      "hash": "94b460e59d12de5ea19b3274b8d8d57883fa3c99",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:convert-video-to-mp3-iphone": {
-      "hash": "a8bd8abdd1c52eb3bd66994f8608f4d02a02ae51",
+      "hash": "67ed4bdde0510b92538f068d6681ec4244bba21c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:extract-audio-from-video-iphone": {
-      "hash": "74dbe7e0b9843e1a173060ecdbff0bc0a29148bb",
+      "hash": "0c6d0fac3963928da2010b15955ad7820dd8560c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:extract-audio-online-vs-app": {
-      "hash": "ee3f96702f0128c5f3ce7cdb4ce0b0930f16f443",
+      "hash": "987c5f7c2836021d3b7041cbf7112231a351ded5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:extract-audio-without-app-iphone": {
-      "hash": "3297381f17ba7cc729ba9eb71fea05a0f4d26cdf",
+      "hash": "fe37326f447323596a20da287c6d34591a018e63",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:lecture-video-to-audio-iphone": {
-      "hash": "b942318c778a8161eace99bf4fb83f0fc331ca3f",
+      "hash": "ea715439016be24c1ec6afe3d960266ab6cfbc10",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:mov-to-mp3-iphone": {
-      "hash": "09968bcd91e512c33c39452eddae1759c3a8f412",
+      "hash": "f7cf58e26016c5ab04f141b81f8d26ab5c6c2e5e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:mp4-to-mp3-iphone": {
-      "hash": "4f211bfcd9da371aaef9e3a347d2f1b5abf85dbf",
+      "hash": "9f159fe7c6ef9faeaaf1c30e63799065f14e270e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:save-music-from-video-iphone": {
-      "hash": "6e1b46e02ab2ce44c353bb438f43644a5469aeb4",
+      "hash": "940b5402c2b04d5439032ba1f769d213e3a5f761",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:screen-recording-to-audio-iphone": {
-      "hash": "b0c2eeb67a64cdd16dda920368784668ae647cd1",
+      "hash": "ecf72b2397fdd9f09cb5dfa9b96d9ddc410788c2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:trim-audio-from-video-iphone": {
-      "hash": "ad8bd8501d736a2bcd702b3b3eda7345578f58ff",
+      "hash": "d200d5f0c864a6725b1e18f83d4c8468ddae3c2f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:video-to-m4a-iphone": {
-      "hash": "a6afe3977a562d97c3678b4da8ec2a4bb14aa344",
+      "hash": "b45470b6650d44d2e2b89a8e9ff015b630ac3c24",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ca:video-to-ringtone-iphone": {
-      "hash": "6565a04cf6fcde078906bb3f2898ea97da260bf1",
+      "hash": "36beaa24c5170406463663b58518f57cff32f2e9",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:cs:convert-video-to-mp3-iphone": {
-      "hash": "c29d618962464e81b3e89c45a1773664a28c6615",
+      "hash": "80fda272cc4e3b15089864d5fbde08ea66b002ba",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:extract-audio-from-video-iphone": {
-      "hash": "caf038c493fdcd734badcf5c2810f05e8588f7db",
+      "hash": "d7c13b21323e8d457d87951af518227990a3aec3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:extract-audio-online-vs-app": {
-      "hash": "37d175083774de452008de1f4b0e7f62c7dce1a7",
+      "hash": "64071afb755c15d1f3a35e4a46cf95149a32caf3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:extract-audio-without-app-iphone": {
-      "hash": "0d05f8385f27f1aa69a4a1fde7d3169058d4a722",
+      "hash": "86d4b33c3604a88b0576ceb261e994fe60513a12",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:lecture-video-to-audio-iphone": {
-      "hash": "70e51af3b702bddf14ff0ba62c19586f8ec4c8da",
+      "hash": "bb7f9897ca797d6d44842e1ea3bbf8a273f09659",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:mov-to-mp3-iphone": {
-      "hash": "d3e73820751b764311e40d82cb50d8ece4d7cbc4",
+      "hash": "cf3e912c5909cb96e771cb5569ec2c28bc4c8d5a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:mp4-to-mp3-iphone": {
-      "hash": "663a1bb107a15f309b7c6de573ee000f1fa6f88a",
+      "hash": "90625689e6bb55d562f06453f5195e6ab83cb2d2",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:save-music-from-video-iphone": {
-      "hash": "8d301a90ffd300f484cadefa70ca64a33ea35a3f",
+      "hash": "d4c01a1cc2a4634c2ed7486a0061731628a18006",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:screen-recording-to-audio-iphone": {
-      "hash": "eb36d274da6708df4e6e93c94f347009d07b645d",
+      "hash": "abc003d7e173bdc771765106a5ed58b0e5fd495c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:trim-audio-from-video-iphone": {
-      "hash": "0ff2b91335b2830823a64e381fb0a21e77829bd8",
+      "hash": "985835c8e702a41ef5f3cac2733e1eac754bfe4e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:video-to-m4a-iphone": {
-      "hash": "cffec7f622ffdf49f6f4abc94996c4017d2afdcf",
+      "hash": "f89d470037f3ea761fcbf39dfe6d7ab65c9fb306",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:cs:video-to-ringtone-iphone": {
-      "hash": "f7a9189fe6c83f4d05c5a0bc8a664f09ca3eb4a5",
+      "hash": "ad8e333a34c0893933646536ab3de3015f2c6384",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:da:convert-video-to-mp3-iphone": {
-      "hash": "6ff8ea0200c2a283ffa8c97d266fcf617dd6ceee",
+      "hash": "b3fefb80f48001f564b2d956ef85e7f0c07fdf68",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:extract-audio-from-video-iphone": {
-      "hash": "c53da3f23042d3f5f6c9b58b67f2a5c07a81a3cd",
+      "hash": "24e90f0623c71e46189ac89c798137266d7acc94",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:extract-audio-online-vs-app": {
-      "hash": "4709950b1cfa1c3d91b1bc40ba2f60504b71fc69",
+      "hash": "1fc092b2b85a221923326ecb6d0b69f938e2d4fc",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:extract-audio-without-app-iphone": {
-      "hash": "e82ffaa192553d0dc43d9a88df531e0dfcddfa36",
+      "hash": "fd302ee9bdf4a6f6ac4d94ed9460cc37b35a8eb8",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:lecture-video-to-audio-iphone": {
-      "hash": "56ba73fcacf69c5a206190e86e61c3e5b1baa222",
+      "hash": "7fd029861fef3da8bc3aa446ae944631af36b53f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:mov-to-mp3-iphone": {
-      "hash": "1fed2fc28eff9cae92bfbe83b129eb6b9cd1f245",
+      "hash": "a465422d6aca5ccb7d45a424262854e6e5f933da",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:mp4-to-mp3-iphone": {
-      "hash": "35549f7b4452cfc88b44b03ee6b504f1de028b4b",
+      "hash": "013e7120dcf31d924cfe8178b13eb5372409236a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:save-music-from-video-iphone": {
-      "hash": "bb03880e06ee9644830efce97f3cfe215fe2ccad",
+      "hash": "b108f728b28a1962d3ed199914459ea9ded7bb4e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:screen-recording-to-audio-iphone": {
-      "hash": "37291342ac23cd40b421f329aaf486b59d864982",
+      "hash": "4cfc2dad7ed79d65a96f9b13768e7bcceb1f1664",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:trim-audio-from-video-iphone": {
-      "hash": "6ad22755f94ffad48b6ddc12960e474fd013c152",
+      "hash": "d62c235b50299fda75ac9373006d2c89b532ca5f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:video-to-m4a-iphone": {
-      "hash": "3f8ec4ad5125b91dd1fb1803235e94c410963319",
+      "hash": "7d9e6a2d2e574186539198bee6d2a2fbd6e9ba1b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:da:video-to-ringtone-iphone": {
-      "hash": "9d0ae54a81a366cc81a1c9552c5091411dcf588b",
+      "hash": "744c3a891be9a7e2d76e4606536b8b22b3d8c23d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:de:convert-video-to-mp3-iphone": {
-      "hash": "0f957532e362fd86735d532764e3a246489adb6b",
+      "hash": "58c6446617489c7befeaec53ae5acef3b097a365",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:extract-audio-from-video-iphone": {
-      "hash": "b6a525146f9b478d02420039e2622cf8949bbbe5",
+      "hash": "31ef2ea6141fe9f03aa0c7d81d8f3e2628b878e4",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:extract-audio-online-vs-app": {
-      "hash": "02ed7b4afc83ca032663b650044aadde49d18045",
+      "hash": "aa00b87b24d119bf9509f1d84642691fdb874063",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:extract-audio-without-app-iphone": {
-      "hash": "9b217085e0bedaec0788cea634a747955637452f",
+      "hash": "b9d5ef076daf35cecec19cfe69ba4e95c54f858c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:lecture-video-to-audio-iphone": {
-      "hash": "42b03d32b4361dfa2df770074e5842d6443e2096",
+      "hash": "cd6dfe37ab05a7fc00285512c5e56e9661ae7523",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:mov-to-mp3-iphone": {
-      "hash": "23e5d6274b1fd8ca65d6a158aafdbffff59d4838",
+      "hash": "4176104d8a6049e28597fd5358bdcd23aa0f25ae",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:mp4-to-mp3-iphone": {
-      "hash": "3332aeeb673f81c5e0bba36b5d40ea9cda0d4e08",
+      "hash": "935ea5644242b727f9f9944856130ad37a7abc1e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:save-music-from-video-iphone": {
-      "hash": "6c3fcf8c10d116f74a806e8aaed3b2b16973b596",
+      "hash": "c47470c013d647e22251e7d60a5478045e935c6a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:screen-recording-to-audio-iphone": {
-      "hash": "c51d3ad0fc884c73dbf023d4cc193f8111cc19ca",
+      "hash": "5b821d1c8726f6bc5ed559b1a0ccb3df7703f2d5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:trim-audio-from-video-iphone": {
-      "hash": "d6d051ef893ded862cf9807a19276ba0462d8914",
+      "hash": "f1df557c2c01b5660b9a600996bb3c58c5c0e100",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:video-to-m4a-iphone": {
-      "hash": "e68f7b24958a5d3e72d7eeddc4ac96bcd253a021",
+      "hash": "781ede7be8010550b18fa831b00f64a7c466362b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:de:video-to-ringtone-iphone": {
-      "hash": "991e99691d85dd8ddab06dab44ece4a4f5a45137",
+      "hash": "923846959933beb018445a522b60abb1a623f370",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:el:convert-video-to-mp3-iphone": {
-      "hash": "c3779edbe88420b9a6fff6218e53eed34809041c",
+      "hash": "75920897831b3a97a20f1c52d8b0cb265bf7e2ae",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:extract-audio-from-video-iphone": {
-      "hash": "647883b8e55492a1abb6b7de6c87b720bab2de57",
+      "hash": "3623b63c6994ba0d505ee788c2594da8fc079b0b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:extract-audio-online-vs-app": {
-      "hash": "1ea59493c6a12584df727fb82626fb80c47ebcb4",
+      "hash": "a1cc87b317ec08ea189bdf57d8eba1f9f3fa76ce",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:extract-audio-without-app-iphone": {
-      "hash": "e6e9029fdcbc6d4c70e5418117ef3f33f844578d",
+      "hash": "5c1def4769eddf6a2308b5445f8202c095eb57f4",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:lecture-video-to-audio-iphone": {
-      "hash": "3d827a88aa53185a19e3284d12e43f8f0e95274f",
+      "hash": "72143af3c016da7991e239eedfd6c1096a4e7706",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:mov-to-mp3-iphone": {
-      "hash": "f5ed022b5ea3b6317b5b80abcbb12ffa71d1f318",
+      "hash": "ea6ac4034374c9535130764638221a0fa797af0d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:mp4-to-mp3-iphone": {
-      "hash": "1a4f6e56af679d24bbf7f731f970645ad9d7ebb0",
+      "hash": "435a148b6eff45f38f52c1f9c631127d38337067",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:save-music-from-video-iphone": {
-      "hash": "8740ae87f00a1c9106c79e6018f2f371729bc49f",
+      "hash": "8555c0a8d67bc2a720349bbc845f713bef71b5d4",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:screen-recording-to-audio-iphone": {
-      "hash": "f26e10da15e384fbbc15bad7d244b537b7328413",
+      "hash": "3dc14691b263e542cafde0e97e90d5a680a24a93",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:trim-audio-from-video-iphone": {
-      "hash": "4873c1f492e66c045d7cbf51c9ab39c9f7dcfda4",
+      "hash": "249a623e1f60b8007295a621e49fd26eea9c1b45",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:video-to-m4a-iphone": {
-      "hash": "b20b58e05f14941edc3b29bbe088f055425df5f3",
+      "hash": "1d624562aabaa57f087f6f0ec989efd117b55011",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:el:video-to-ringtone-iphone": {
-      "hash": "0a9aa2e7290a0829542be644d6abe14448a13f37",
+      "hash": "167128a1d522a29cec4601a4d4241d30ea25b253",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:en:best-free-apps-extract-audio-from-video-iphone": {
-      "hash": "6f96bd157241cf07da74bd17554cf7b489990808",
+      "hash": "c054cc9169ec33ae7b5444cd4f3dfbb388aafae9",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:convert-video-to-mp3-iphone": {
-      "hash": "534714a4ef04c4c11cc03e0863ba8c3ba96bff62",
+      "hash": "c1e9fbc2261e074db478fc293779318ac93432a3",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:extract-audio-from-video-iphone": {
-      "hash": "d1281610c5c6e8e2de912b90cf7e21b76a5d9a6d",
+      "hash": "aebcf9d8a96c97f52f949cef50d2dc0f64f18cd7",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:extract-audio-online-vs-app": {
-      "hash": "bbb406c85e519056b4bcfafc828d5e58e5cecb96",
+      "hash": "e67c79ee8c3097803e4eca793a3c1483a75581c4",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:extract-audio-without-app-iphone": {
-      "hash": "15baa81d15a9e5a358d2df051f84cb92a022d3f9",
+      "hash": "070d13e91924ec84943f6816e544ae6c975a3e35",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:lecture-video-to-audio-iphone": {
-      "hash": "2265819c6b6bdf96e309b595eaac75d22c3fa7b6",
+      "hash": "e11257bc0ef599350656f0c85d9fe408ae031114",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:mov-to-mp3-iphone": {
-      "hash": "d4270794418f85d902ba96145d8101ed45ea29ae",
+      "hash": "b301dac3dcc339e71aaa5709d56041d1e2133579",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:mp4-to-mp3-iphone": {
-      "hash": "4a932bf7fc13855fc8e02d2cf8a47f28feee6694",
+      "hash": "986af0bd52fad9bb4da14002a8e48d5c838cdd85",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:save-music-from-video-iphone": {
-      "hash": "4c6835a5930f7daaf0fa33f4b0d95c794157656e",
+      "hash": "09e975850f1cde6d4b18773ee78d61526a4070f9",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:screen-recording-to-audio-iphone": {
-      "hash": "b2477399b59da64739013985b5faa707ba50f2b8",
+      "hash": "0d001f8ac4a786f6e08ad16706905fe5786f495f",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:trim-audio-from-video-iphone": {
-      "hash": "f6bba9ea48bb73a1e352584d0a402e9e9069669a",
+      "hash": "b6602da3f0722f41af9a9127f87e51926398b5c3",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:video-to-m4a-iphone": {
-      "hash": "af50fe1d534a9b875964e8fea1733e62a91ff98d",
+      "hash": "d2374f7a82eaa8fd0244446f26d2e4571ce7c02d",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:en:video-to-ringtone-iphone": {
-      "hash": "99ee4ba83c0b61975fa92f305e26fe01c40e3211",
+      "hash": "298caaebc317531301348c8973596bf9945dcc14",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:es:convert-video-to-mp3-iphone": {
-      "hash": "d7dd119cc24caa6d23c44dca6f50ccae1b13274c",
+      "hash": "ef754e0f0f5c21a99fbe42ff889b5e692d8fa32d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:extract-audio-from-video-iphone": {
-      "hash": "c903867afc918737e51662ea9af3b180504e2310",
+      "hash": "d3245ce43db3f7b93e042c22f1e0d9a3be9ddb27",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:extract-audio-online-vs-app": {
-      "hash": "b8e4361471d1434977541acbcda9e3a45853042a",
+      "hash": "d89f7892979b52186ace32d60028ed3cedcdd18e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:extract-audio-without-app-iphone": {
-      "hash": "a1751d775d36ce825b06429b8716f7cac7bd25ab",
+      "hash": "7fa437a941395b1cddc730960b8fccca39ed82bb",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:lecture-video-to-audio-iphone": {
-      "hash": "ab491c5d3e93065ddac99b7ea552560d1933ffa6",
+      "hash": "fbcb547c9d18bd95e07afb895846f0819496cbb0",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:mov-to-mp3-iphone": {
-      "hash": "70c376ad1a40e021350bc33cf24316ae3a536ed5",
+      "hash": "fdefff5c49a43da8fe5a1e6fb4090bd771c98951",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:mp4-to-mp3-iphone": {
-      "hash": "b52e5653eb58c1b7403507356fac9b6d631e5a0f",
+      "hash": "e75285d1c6b432c4bc72707318bd47ebc7ec4898",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:save-music-from-video-iphone": {
-      "hash": "65c238844cc3980be0ea01c61ea07b817cc58c90",
+      "hash": "e35e33e0214173206d0215af4c4d1eeb3aef8441",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:screen-recording-to-audio-iphone": {
-      "hash": "7431a04379cf38f39e84a2049b56a32bfd00058e",
+      "hash": "783cfbe3d673e5d833531028386bdc48af5007ce",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:trim-audio-from-video-iphone": {
-      "hash": "3feb32f116146cf766d2bb35b700052f7f3e0fb6",
+      "hash": "b7ce766d5e373d43eaebf7dd6d474bf21fb6d512",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:video-to-m4a-iphone": {
-      "hash": "d866d1d25300d4266faad12dcf06c04d44525c6e",
+      "hash": "1467edfdd0c8d0b10547d1d7d37ba3bd11bd312c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:es:video-to-ringtone-iphone": {
-      "hash": "a2aecfa52c0f42dd6e8dbfb3f854f2b072fc172c",
+      "hash": "05f8026d398e96816b1d4cb612e78b157a232a80",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fi:convert-video-to-mp3-iphone": {
-      "hash": "425bad5a17c42e83fe9f8a7066a82ca09a27e10f",
+      "hash": "8d70ee518ede43a663880b6d61189cada3af2a29",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:extract-audio-from-video-iphone": {
-      "hash": "8ad80577079a4b9d7918a2a9bbdc7ce85bd31b8e",
+      "hash": "386b649a2f31631ed6d68c162dc5bb4189c801fe",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:extract-audio-online-vs-app": {
-      "hash": "d17c7fbd45ef2728c5961e4bb79898683f68bda6",
+      "hash": "ff94b51d32aee437d771a70e2a0dbd7d6ac64508",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:extract-audio-without-app-iphone": {
-      "hash": "4ce52a196a848f446404ac40ead5370087e5061b",
+      "hash": "7bedae1dcd5cfac51585143dbb0d53e638e07b21",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:lecture-video-to-audio-iphone": {
-      "hash": "f01b6f900d175987ac6ab37f1f71796fbdb3a0fb",
+      "hash": "7e5252ed6f888798a75009b3eddb2dd586df08f1",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:mov-to-mp3-iphone": {
-      "hash": "1357106a684dd83176665536e3106a8057fa8538",
+      "hash": "de482b9a3d0be63dcfdf714e13fa14ac6f1845ac",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:mp4-to-mp3-iphone": {
-      "hash": "aa2c7057e3adbcf38c39c06120f78e2b92d36dee",
+      "hash": "a4d2b080009c18ae31b7d381c2b998c61b704e4b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:save-music-from-video-iphone": {
-      "hash": "37decd81c660cf935fd17e64ad6d3c8cbc991034",
+      "hash": "248bcd5318e2c7d44ca358a5f35d6eff3cfabfab",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:screen-recording-to-audio-iphone": {
-      "hash": "04ae3ce0ecf72973faeaa2249f900a697344b3dd",
+      "hash": "f34861b55269af534fa4ee04ed365976a5a6d737",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:trim-audio-from-video-iphone": {
-      "hash": "fbd8b7d687a7ad59ac62d11a61e3eedc87931adb",
+      "hash": "deacc4c9c8833e62b9674ad45959aaca105f403a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:video-to-m4a-iphone": {
-      "hash": "e8d945b56662f43c8b2be134abb1ca10dc53e94c",
+      "hash": "4a4cdf14f4a7a672e5e6867bd206dc357bcf3095",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fi:video-to-ringtone-iphone": {
-      "hash": "9803ee53106a9a3153f05c05d514b1c46d1274e7",
+      "hash": "6a8e1ea303d2e4889780703474dddc6815b54206",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:convert-video-to-mp3-iphone": {
-      "hash": "065d8ec4963b123a88eb792b30d942e88ceefc7e",
+      "hash": "815a19ce96a8988f3134e86c7662820a04e97608",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:extract-audio-from-video-iphone": {
-      "hash": "32b22a5be5c7e9be033455c76d8e884aef1204ad",
+      "hash": "df7ec0332d35df2a4b6f8d93e38156ce23b94549",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:extract-audio-online-vs-app": {
-      "hash": "cd5cf8a0db23a044d56367e9c6fb0ca3721550ae",
+      "hash": "7fb7cbe96f1e8e38f2d3ec4e311d95543ed5d24a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:extract-audio-without-app-iphone": {
-      "hash": "f3ae7be4707905c13c29835577f5695a02ecaba6",
+      "hash": "4864ba9e3bd6ea18c2ff57231259f8021aa387e7",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:lecture-video-to-audio-iphone": {
-      "hash": "a9e4e7a0dcfcfc3d6e1c4bc611a4d08cbcfbafab",
+      "hash": "ed153340e9dc02bdf0680b33fdafdb7f44020862",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:mov-to-mp3-iphone": {
-      "hash": "c45abc0c444e0bbe7c0de6c9b7f2074e812eae86",
+      "hash": "5a237b307053f84d38a98191cfe4994119c28673",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:mp4-to-mp3-iphone": {
-      "hash": "844f555334482db86d14d6199e8c7c803dc103b5",
+      "hash": "c368d299452a0afa0754430fe99e417ffdced7cd",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:save-music-from-video-iphone": {
-      "hash": "6d3b3c138762ae6416f2f4757037dc54511da58d",
+      "hash": "927950ddb94c50adcc756851b7ca27e845cce548",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:screen-recording-to-audio-iphone": {
-      "hash": "3d5123de12b9c225fed98a7b190c0299fcc417cc",
+      "hash": "e83ea18b3656ced5fdf893c306dfe9ddaae95b53",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:trim-audio-from-video-iphone": {
-      "hash": "cade19621e0998183d7489c3a924ab328b1683a3",
+      "hash": "f8b446d46e4b6393bfc58155d9e0fd59e244d624",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:video-to-m4a-iphone": {
-      "hash": "987cbf7d229ea269af593c875f0b77d74f5b34e3",
+      "hash": "84f84ba08004d960e471f87ca47ea4e0bc10c614",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fil:video-to-ringtone-iphone": {
-      "hash": "275f11563ba933ae9b556d9105de9cf26c549e6d",
+      "hash": "c90c89127ba85b7a73f31187603afc6db0ebe766",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:fr:convert-video-to-mp3-iphone": {
-      "hash": "622919918fe442dd972170bdfbb1268af13deec1",
+      "hash": "67412cc0bb1f74facd58df1c0a9f57e7b1cb3aad",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:extract-audio-from-video-iphone": {
-      "hash": "0a832ff93c52c11a52339758c237d53842759973",
+      "hash": "7c641c6adf8ac3292a27cabfc017d5acd34c8f96",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:extract-audio-online-vs-app": {
-      "hash": "0911693dccdb8ad5309b515b43f668b24fc636fe",
+      "hash": "58d258b24cb3b4ef905874002d5b57883cf5ac71",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:extract-audio-without-app-iphone": {
-      "hash": "09d847c966c8447455b5f553670d8b47b26872e2",
+      "hash": "f3f42136e7c60ed7fd1417fc074f4e5f016b5628",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:lecture-video-to-audio-iphone": {
-      "hash": "b695326f564fc73baa6b35392d39e33db9a221a4",
+      "hash": "1670b91f4ac5f2b19c1cb66f80cea01382284e87",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:mov-to-mp3-iphone": {
-      "hash": "87ea209168f560fe3cfd580885b266ec0af59d2f",
+      "hash": "22c3c238be24e4b2d8344093a545182c331dc7f3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:mp4-to-mp3-iphone": {
-      "hash": "f2dd61d15977eeb71c3038e5d0cdbdd8e782bf47",
+      "hash": "4358638fe59399d307ac6c29c5966ea68cac53e6",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:save-music-from-video-iphone": {
-      "hash": "b23581451cdc7d6fb51bbc31cad7da05f518cb06",
+      "hash": "2889419009e3b424e985e269e13d98ed0fbb16b6",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:screen-recording-to-audio-iphone": {
-      "hash": "f0468149ddaac16ea82f3f495b5e1e1780eaa03d",
+      "hash": "c67341579f4164a633f0d8aa006c77be8d8769a0",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:trim-audio-from-video-iphone": {
-      "hash": "b065c9f530daddddb1db1080139005b0afd30a4d",
+      "hash": "35029c8d017e239df6e322df7a73579fd0cddf6b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:video-to-m4a-iphone": {
-      "hash": "d4a82851ec3b917ffc163db8e2646746880a2bb1",
+      "hash": "39a470b430ca27c07644d38ce04e57a5a5cf91bf",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:fr:video-to-ringtone-iphone": {
-      "hash": "a445f424dd9f261d9dea1008ecb91c827c53922d",
+      "hash": "c4706974ff6030af32e76168f81c9a6da4f8e864",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:he:convert-video-to-mp3-iphone": {
-      "hash": "0a5764608ef73e35c6609fac7c36ace873a39e5b",
+      "hash": "9d54ec37bfb65e8e3df8204718a85b3015d4df2c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:extract-audio-from-video-iphone": {
-      "hash": "47ab3c91fb3c8608805a5d83ab3711e16fc70887",
+      "hash": "df7f7cae780282479290504ebe16397ac51cc3a6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:extract-audio-online-vs-app": {
-      "hash": "d54f0a357043f4cd521eaefa84d8ca6c872b5e80",
+      "hash": "4f17910e3f0931a10c1adfcbf45d574907686adc",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:extract-audio-without-app-iphone": {
-      "hash": "898ad0e38f644e63efa802256f2b76ed493ed2a5",
+      "hash": "4f16beebce078f9636e97fe25b0f66cd62dc4e01",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:lecture-video-to-audio-iphone": {
-      "hash": "65151f4ae3e4a0f50d8682fb2ed89e2cd106dce9",
+      "hash": "9d0a021be1e1f34d0b89345cefcb079366c5dc73",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:mov-to-mp3-iphone": {
-      "hash": "c50e16b2d206d6ad725fafc6c8a7540514f1ab83",
+      "hash": "a40ea0c0dee9dd0bed9f4e70a8336d867dd01aa3",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:mp4-to-mp3-iphone": {
-      "hash": "44307317050389903dc0ebf1f42646022f616649",
+      "hash": "030ebe391773f71e4840a82873960087da578ab9",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:save-music-from-video-iphone": {
-      "hash": "2437fa92152adb3ac906434ca0cf83103a90497d",
+      "hash": "345249e7738b9bd5b722df5ea93b0eb19a860e49",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:screen-recording-to-audio-iphone": {
-      "hash": "3b8c67e8086116f46874d2207df42ef9e5d7b29b",
+      "hash": "e65aa816e19ed77bb000d2f509f68581dc9abd3f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:trim-audio-from-video-iphone": {
-      "hash": "fa2354bb4bc56af38971f77477d999673c82860f",
+      "hash": "2124ef4b3edfd3f927346b4209734fcd8e95271a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:video-to-m4a-iphone": {
-      "hash": "fd8eeeb959aa67959e32deae954dadf8106d2e59",
+      "hash": "00afca2f6f01a1aa940b0cba8dc5c1f6b02363c2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:he:video-to-ringtone-iphone": {
-      "hash": "30b33be39519b0b5de2dd5b6db20687260ad793e",
+      "hash": "8382086224bd05e3d2659b041938c9422aec835f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:convert-video-to-mp3-iphone": {
-      "hash": "5af4839ae737dfd701cc2ae8b38ab9ac7eb51549",
+      "hash": "673880ecb393c9fdd2eb5d41fa63778dc24d5393",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:extract-audio-from-video-iphone": {
-      "hash": "afabcadf80b0758b4c0df3615e589795e003b1fd",
+      "hash": "91764c6cf460068ba6a67cbd60f1259e605034cb",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:extract-audio-online-vs-app": {
-      "hash": "73d3cb4d2954437d12e8b5628e1120f1e504cd69",
+      "hash": "a56faf32b9a7efa3d359043b04fc2b31c30a250f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:extract-audio-without-app-iphone": {
-      "hash": "2b88ff191976d9f406ca89db8f2a9f9110bf0855",
+      "hash": "f99c91ef04cc62035edc77d700d7eb2393332959",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:lecture-video-to-audio-iphone": {
-      "hash": "dea11191ede28b77fde5e388bbdfd35626b5e83a",
+      "hash": "7fdca7baac18b1329ee17dfa9af7ae9e95ec9387",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:mov-to-mp3-iphone": {
-      "hash": "1bd09ba7648a0ee202c89e80ff53a71fa4f855e5",
+      "hash": "b89748994361254cd31aaea4ff80da33c0eaf134",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:mp4-to-mp3-iphone": {
-      "hash": "c45a1f13b24ca80588048d42d33245e14f7cfe6f",
+      "hash": "324b02d91419d6977214ae0323c8947439872b06",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:save-music-from-video-iphone": {
-      "hash": "c755016c73ebd2f6d6449f055bfd3d966bfcb105",
+      "hash": "4383454f77aabbd6185f9f5270247000ae548502",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:screen-recording-to-audio-iphone": {
-      "hash": "4e97ecd640843c9bfe5b8b734e3b95065e36f695",
+      "hash": "1314c82b956ef25548ccf77f9c82bbbceb5de6a2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:trim-audio-from-video-iphone": {
-      "hash": "aa82e74c022cd69fa07f29875c184e1a9634107b",
+      "hash": "d2f4b5dab9256e9816afd7efad3468c01d9d1a68",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:video-to-m4a-iphone": {
-      "hash": "4588cea3d0055e3c6cdfff4378c6e74da33697c5",
+      "hash": "7cc242104a5183847bc12ed89f98c2b0adce3c07",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hi:video-to-ringtone-iphone": {
-      "hash": "bdd6dd3bf2beb34a2523cce496c9a7ccebd36dde",
+      "hash": "3e22ac8489337e1de0a3f61694a68d860a550287",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:convert-video-to-mp3-iphone": {
-      "hash": "75cba1bad2e5adfc24af165e6f94601846b4d4f2",
+      "hash": "17384356da8b77b22aeb3970c4582df4f635354e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:extract-audio-from-video-iphone": {
-      "hash": "48dd57fac5eb1cf8c0fc670f9969e8fffc454d3b",
+      "hash": "cecd4a9329ca8d950cee88211603dbe3c9d6e2d2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:extract-audio-online-vs-app": {
-      "hash": "6f186f3c0880edbaefaae73969d156916a8cb1f0",
+      "hash": "20513c76d0939bfb3daa5a9739b922b5f3fce500",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:extract-audio-without-app-iphone": {
-      "hash": "fd006db37b68b0660681911d71430f2cabd2d7a6",
+      "hash": "fd8e6c8ed009cc17d96c9d03d9e8b8bbacd82aca",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:lecture-video-to-audio-iphone": {
-      "hash": "b6fadda782d2acaf832b81448525c1304c8f0433",
+      "hash": "e9a5e54431b350c1c06bd3f20c0ad6948b143992",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:mov-to-mp3-iphone": {
-      "hash": "1522b1926bc1f65ed95edaa207fbea50b28eba5c",
+      "hash": "782884bce98da5b913a8fb19c175c0926507aba2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:mp4-to-mp3-iphone": {
-      "hash": "f4ad6fc3c0104bd35c65c5ecf6fb0f25bd175163",
+      "hash": "3fcbc80138307db94aef499244c841a1ab2c049f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:save-music-from-video-iphone": {
-      "hash": "46f5c8e28bb7cea3ff98bf270831ad1e0ec7a14e",
+      "hash": "46fe0c5fac94e08ee76443fedfdb99f450295133",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:screen-recording-to-audio-iphone": {
-      "hash": "bd8ca7817bab4a15c2c26a3f0447ec9d9eb57768",
+      "hash": "d6c52ce2954c96a494eb4d601ad0ad82aa5cde8d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:trim-audio-from-video-iphone": {
-      "hash": "7da73e4b3b53e6281832e438b63946576f3d0f99",
+      "hash": "cd24c8601e3a7a358eb5c36c91fc67add4d7f599",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:video-to-m4a-iphone": {
-      "hash": "51d269547498d3b1583aebd784b33cf8ee649bb6",
+      "hash": "a3bef145ff2330d2c0594b08f8ddcc9399e912d1",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hr:video-to-ringtone-iphone": {
-      "hash": "303aab9081f67a39f1f76844bc0985f5f959ea21",
+      "hash": "aeb4cb45d2c0478afe1b3f3943dcbe437e6fa3e3",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:convert-video-to-mp3-iphone": {
-      "hash": "f5da176b2fc70bf988850847f4a2581ce4fd1a1a",
+      "hash": "e997b9e1de1c8bd5cea90c16d84cc211e4eb6c9b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:extract-audio-from-video-iphone": {
-      "hash": "829cd01b02e0e4ee3f5754947c336e419bdb6245",
+      "hash": "8e70c3ce5d226b592e3b9dfd85bf4b16ce994168",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:extract-audio-online-vs-app": {
-      "hash": "597581fef72c394df17f10400cce6809dfcbab36",
+      "hash": "62c6046b005a1294d516a0d12af9f4b8cd3c23a5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:extract-audio-without-app-iphone": {
-      "hash": "85d6b606e9062130775351c1be96fb176a15430e",
+      "hash": "69c9dc8f3c5f9a1715dac1626e1a65f752dfa2ff",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:lecture-video-to-audio-iphone": {
-      "hash": "e971c0101417aee7a642019de4df2420e74c7e95",
+      "hash": "9ca7906fb15983699cbf672a3b0c0c65b4409d83",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:mov-to-mp3-iphone": {
-      "hash": "3837ce050acfeb5033d5b657b2fa99063b2c23d9",
+      "hash": "c8314db6205ad6e4b9a1b14d740633272960fd26",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:mp4-to-mp3-iphone": {
-      "hash": "cf924c8be373faa9aaebc0ebf581227fa4ab8a16",
+      "hash": "faf392a478adcc91228da22e3b43958e7d55abe2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:save-music-from-video-iphone": {
-      "hash": "74f854a740da4c7821a1cb513af871065cc4ea86",
+      "hash": "a7058e3ebf52d9c6f66086926d078567071c8855",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:screen-recording-to-audio-iphone": {
-      "hash": "7db6910208b59ee7ccce568a1f9afdab1414e5d4",
+      "hash": "2c59029f66e5cdded5a9c4e6d1134b0219ca9c1d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:trim-audio-from-video-iphone": {
-      "hash": "7c7d98a781ddc05c0b29540095247ea7c062612e",
+      "hash": "b669b7cf3abea7107d78f63fb2f7e58b82a4c886",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:video-to-m4a-iphone": {
-      "hash": "e2cfe0ac6650009df80739202093c64ae26da0de",
+      "hash": "f6bf1c095cfeebda1868dfc3a36bbbe009229e7f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:hu:video-to-ringtone-iphone": {
-      "hash": "9d1a9eb26943daad5ed55d6c6bdec3a07f270453",
+      "hash": "58ed1071083caf7aeba146b123796de4d473bc04",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:convert-video-to-mp3-iphone": {
-      "hash": "bbae6f0a44081d21ea4d01961939ce1357039ab1",
+      "hash": "d590f336fdc5dc412ff5ae25d0c01029c015a095",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:extract-audio-from-video-iphone": {
-      "hash": "d8a4950620ee5e8608608064c55ec0b9ee4126fb",
+      "hash": "c4c49cfda46db569d29ec7e671b73e0d1f13795a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:extract-audio-online-vs-app": {
-      "hash": "b2ce009fe1a0e5aeaa2fb16f49141df4ef7f0a6d",
+      "hash": "3b78bddc7c8b8d92929cad3c8a9fe313f707f4d3",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:extract-audio-without-app-iphone": {
-      "hash": "8884c4ca1764d77a0acc2149f63e85ffb4456f21",
+      "hash": "cf7bc237b0fd33016cb9b25310a46ebee16645a5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:lecture-video-to-audio-iphone": {
-      "hash": "d10caac0e0fbda7bc2a6e9f3691aefd9ebec94a2",
+      "hash": "750cede72aea773139bae7a78f198ea834b9899d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:mov-to-mp3-iphone": {
-      "hash": "e264ddcc3c4c228cb8b4e64ba9bf145b1f553236",
+      "hash": "ef9e0faacdace3b00bce3547659aa44b5199d85d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:mp4-to-mp3-iphone": {
-      "hash": "073985de3fe8c4a2e5777995e0c48dd56ebfa6ec",
+      "hash": "907d93b8d3d9df6d4829426a1619d2483f844f60",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:save-music-from-video-iphone": {
-      "hash": "55ea297a5645345231c431def4933220ab4f54ea",
+      "hash": "96a16047f0830397c54f4ba93343f9977591fa3a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:screen-recording-to-audio-iphone": {
-      "hash": "f93e2f5741c3946bbbcf850a1d8ec97eb7c4c80c",
+      "hash": "40ead31992c0159c32bebc735443e6c2fadefbdf",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:trim-audio-from-video-iphone": {
-      "hash": "7b0ca811703cb1e0018381fa01db02925f75d1ab",
+      "hash": "6d3cbe18c1be177deb1b829bb62d08603a165541",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:video-to-m4a-iphone": {
-      "hash": "d8c397acc094952a24c69d347e8e75e52beb9b25",
+      "hash": "54a32464be91f353c1f90097c50813de3b469812",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:id:video-to-ringtone-iphone": {
-      "hash": "189a9c46d4d2981fa0758fd66f42403e2f50bf53",
+      "hash": "e66b7cd0e1b2c2110d9b0d81eebc45a9bf8dc891",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:it:convert-video-to-mp3-iphone": {
-      "hash": "c0711be03d5dd265d65815b99d56c14342768591",
+      "hash": "12848a9cb750dc94fe4cd5f11217e692f04edf98",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:extract-audio-from-video-iphone": {
-      "hash": "f8600104a1d4cb965532e1c391490b054092a0d0",
+      "hash": "2c7cbaf8fffaeb5a8914d26154c32093b6844e63",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:extract-audio-online-vs-app": {
-      "hash": "d3bde745661d90b59d2afc5bbc88e20f7e4c080e",
+      "hash": "4abb5fe8ed625ac5a4c73d692ea71dd0f0c9d6b7",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:extract-audio-without-app-iphone": {
-      "hash": "98d6da94da4e656b8ff8103d0c120957e5824dd6",
+      "hash": "b78d9a889418e4885f13da174ffa999279ba8bd0",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:lecture-video-to-audio-iphone": {
-      "hash": "dada21cf8d7a90442172643efaa6322efd9b8197",
+      "hash": "30a97265e144882e4c3647c83003132aebfce00e",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:mov-to-mp3-iphone": {
-      "hash": "14993fff9689175bb189eae7325d5d894946da26",
+      "hash": "6a11e84a8ce49d6fe8103ac1b9aea390a23053b4",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:mp4-to-mp3-iphone": {
-      "hash": "737d0a3115b873e54c177f01525bc301beee7689",
+      "hash": "e441b78f8e24b7283ef90ac0720daa1043f64470",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:save-music-from-video-iphone": {
-      "hash": "758ef169d5d71ffe34f84cc31646feb896cd4a70",
+      "hash": "ec685e05699d703af5c343793b99df3f223204b3",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:screen-recording-to-audio-iphone": {
-      "hash": "010c49f197089ba7756e2d1d1195cd867c10ba57",
+      "hash": "6d7d3e53bac4f74728428e0f473b83700137130e",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:trim-audio-from-video-iphone": {
-      "hash": "27404a578c5940fd46d3162ec4e4dcb9a19bff88",
+      "hash": "893bf85a5805fd7616c0c19fac53cfc8272e26b7",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:video-to-m4a-iphone": {
-      "hash": "19b27ec625e9a40a7d26765db9875994636fb2e1",
+      "hash": "4f88989a1c8420015c9c6448f2a5600af91f1845",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:it:video-to-ringtone-iphone": {
-      "hash": "afc0e1bb0ecb8a72c0b41a3f6636ce6556c6943a",
+      "hash": "c15748575c2d6242b09d3d65673a5d9f70192193",
       "date": "2026-10-04",
       "published": "2026-09-27"
     },
     "guide:ja:convert-video-to-mp3-iphone": {
-      "hash": "cf64c29ce63f76b2d1ff1057b843735d29a9e665",
+      "hash": "6da40a9c0f2d8554e075a99758e222af415ae6da",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:extract-audio-from-video-iphone": {
-      "hash": "61e4a8c5cbbd81f3656a3796857364cc41071545",
+      "hash": "ccb3cb328eb594c6cac9de218c19c34b7ce9245d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:extract-audio-online-vs-app": {
-      "hash": "aa340079eaadfcc75494b903e955358d5d2acfa5",
+      "hash": "0d389c8c314d2a60a91eb06c9e030f1c4d4e41f5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:extract-audio-without-app-iphone": {
-      "hash": "bcf1cd7c2084250a2b1a10c0b3c5f4996a391496",
+      "hash": "230e493ea2e7dbf1684f44716753d5330b30d276",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:lecture-video-to-audio-iphone": {
-      "hash": "9870ec2a583c1070574681c98fc6c4d750b1343d",
+      "hash": "aceb60dc834a01af50c7085ae42de83ad26e68f2",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:mov-to-mp3-iphone": {
-      "hash": "d0b2c6f4f95613a81b6a2401479f45bea7098cab",
+      "hash": "7c643f133e756580099b4271dd686ed51fc41f7d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:mp4-to-mp3-iphone": {
-      "hash": "d08d547d2b83b38812ba1fc52b5eca46025f375b",
+      "hash": "99c2ba4f3159eb45c4d7caea7db60201ecd93ecf",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:save-music-from-video-iphone": {
-      "hash": "736b73044338c0cd9eb4b792235e337d9aeee625",
+      "hash": "291a406231e2ce31e440c6d6b90b7707ef29d978",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:screen-recording-to-audio-iphone": {
-      "hash": "0cf54470790b7042df0aad957725eeb2ef9e6ab6",
+      "hash": "365a8cfdd3d8ca16361bddb503df1d699dde4c8c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:trim-audio-from-video-iphone": {
-      "hash": "3befcafc5d2ef92e398eaca7efa9b1a5ae5ef06e",
+      "hash": "24c3a66ea5b9961b052a6f94cbfec194fd9f4ed3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:video-to-m4a-iphone": {
-      "hash": "419ce9b3e42a6f0d7da941f818304cdfe016468e",
+      "hash": "f66932752e969885c78a24ab2ba575c6ce28e76d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ja:video-to-ringtone-iphone": {
-      "hash": "0c318aaa2726a02ee5cb3227ff87bbff9372e692",
+      "hash": "36e58429f69a31814555fabf2c3193d42d7b8697",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:convert-video-to-mp3-iphone": {
-      "hash": "05ef21825fd2666961f96bacf8ca9110ea9f8d14",
+      "hash": "dc78cf66144087d1a537afb75822c35f67c3be4f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:extract-audio-from-video-iphone": {
-      "hash": "3b52a324778970bc65eecc3f57789bb9c2d1091a",
+      "hash": "6cb6fcb56148808450d04e6bbedaeaedd3cac842",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:extract-audio-online-vs-app": {
-      "hash": "86bf92d0a86c15356b8e557d887fa1781acf8036",
+      "hash": "cd6d0a401df1fc97665ec6d8efb09562f0aa2e08",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:extract-audio-without-app-iphone": {
-      "hash": "d655e22f3d928d92ac3c70268f199c1fdf174189",
+      "hash": "8bbe0ae59e112ed9a85a24583c2536c70783e09c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:lecture-video-to-audio-iphone": {
-      "hash": "70cdd338c85afd68ecee96f1af04887289776570",
+      "hash": "c400a8932c8f231467ba4b2d59fd8117ca8bfe2a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:mov-to-mp3-iphone": {
-      "hash": "254eeb8481a26d0985c45c5e457c06bdb9e79781",
+      "hash": "d5ba71b14e30fb3f66913e9163b1f1ade3a24f8e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:mp4-to-mp3-iphone": {
-      "hash": "ca188549828375106d548121c5ae2fb791f234bb",
+      "hash": "1826163055e6bd6241082a514d99e319cb7f83b7",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:save-music-from-video-iphone": {
-      "hash": "d57aa4e087d673eceb82ba68d63c294c82a521cc",
+      "hash": "fe0feb9852706725e621ecadb827781396157b49",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:screen-recording-to-audio-iphone": {
-      "hash": "97be13a9b7cfa60253857d6db0788403c24d1248",
+      "hash": "822bcae795b6ddf4cdb7245f7271f45f412b8d6c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:trim-audio-from-video-iphone": {
-      "hash": "6da6162a93cfa75fac5da59c351d21ed0b3d20ce",
+      "hash": "c7dc8b1021d872bb358c02f9846fe93d798548bb",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:video-to-m4a-iphone": {
-      "hash": "85cd621cfda6324092c9869af6e5f3fd05e9e8a3",
+      "hash": "9b9a77b63a7632d84304d9f61d44b54e0d88af0f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ko:video-to-ringtone-iphone": {
-      "hash": "f12d5fbbc8f097ccd67c242e765132758d851a40",
+      "hash": "cf1c78cc447c8cfa089468918d617e0085a4900f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ml:convert-video-to-mp3-iphone": {
-      "hash": "7bf3b2e57ad2efc8abe5c2d704c99b95078ab8b9",
+      "hash": "8d203b90b58cfd58f82ba5c6f292a04ee5bf68bd",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:extract-audio-from-video-iphone": {
-      "hash": "ec1ed8250033d4084f69b6bc7f29b5edda5a0955",
+      "hash": "4d465ac5f25010ed269e0c0ae264d572f17d5e28",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:extract-audio-online-vs-app": {
-      "hash": "1a08d3217feede6307580b072fc09dc68d05371f",
+      "hash": "028d3cec21593c9b8f2da2478bb059962fd36905",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:extract-audio-without-app-iphone": {
-      "hash": "82b31d453f90a2b890a78cafda51bd96972cbc44",
+      "hash": "85870edcc670b1df454c6b1bf6710cb3672ba29e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:lecture-video-to-audio-iphone": {
-      "hash": "b9901b614f06409e915d98f825f64c5d1f487876",
+      "hash": "70c4b1a66478a67fcdde7447837f4a3327b5358c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:mov-to-mp3-iphone": {
-      "hash": "e7c5309038c2aa292a042485b800360c4add0dbd",
+      "hash": "7646ed22145f9bc4d5dbe673e4e11ff5eb774cff",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:mp4-to-mp3-iphone": {
-      "hash": "b6728f1b2667cb4d4735b4d5de87164c40e6c121",
+      "hash": "00f8f977d91391f7ed013f820c733696e1ce615b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:save-music-from-video-iphone": {
-      "hash": "e211810bce6804d5ce86d370304e28a3658d41eb",
+      "hash": "6a4ac3e407744b9de3580d29a3cba37b33558ad6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:screen-recording-to-audio-iphone": {
-      "hash": "e389cda2d66b74d3950718104d6e52524197c131",
+      "hash": "4ad33f92532999f33b120341c44604bb065e79e8",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:trim-audio-from-video-iphone": {
-      "hash": "d60ec9ee8e9d86f10c2c0674c5607fe74ced91d0",
+      "hash": "3be415c42e74e2c499e52fd2e52d27ab1e5f59d9",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:video-to-m4a-iphone": {
-      "hash": "2af0cdef7bb611f4b57e2c05a0ea5d968187f33d",
+      "hash": "51e3c27f55d7150c7d7da6a97a9a782fed31cd67",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ml:video-to-ringtone-iphone": {
-      "hash": "ea4017e79fa910198072308575a93e11b7a29cb6",
+      "hash": "c60cde6989fe8b1b9089a87f5505eaf4989db25f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:convert-video-to-mp3-iphone": {
-      "hash": "221a6c7e4062bba306e70347bd0330933fe76015",
+      "hash": "227c9a487dbd8f03033e951061fb77e4630d150b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:extract-audio-from-video-iphone": {
-      "hash": "d3cbe60b0d051c415885049e1272c5ebedfe78df",
+      "hash": "45aa699e9e7cc64683c421ac5bb6fa85306c7d61",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:extract-audio-online-vs-app": {
-      "hash": "eea3ef78cbbdbaf3d0f9689915b0ea590b767ee8",
+      "hash": "cff62a8673087e57f33588125ef064dea8ef0c9c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:extract-audio-without-app-iphone": {
-      "hash": "200590ed4cab4a99cc1e8e951b19f25827b712b5",
+      "hash": "018235e45aab2c695c2ff1cc84ba1367e8901a60",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:lecture-video-to-audio-iphone": {
-      "hash": "bdc0a17717ac4f6a9328d789e756439d07a6c6b8",
+      "hash": "2930732c5bdfac5dbff149eca549d85514b293ab",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:mov-to-mp3-iphone": {
-      "hash": "0800176042652222473fe68dc2f88c1c0ce40f17",
+      "hash": "6277191ab3d527084261963588accf2ea91f6d69",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:mp4-to-mp3-iphone": {
-      "hash": "29bc7563db4ff665c93a13f04ab5901c31fbad4d",
+      "hash": "fa8ecd1332c9c8d659932b9501c0e3cd443c1ecb",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:save-music-from-video-iphone": {
-      "hash": "eb1f60ae05f622efe6a33ee6feee5a8b1d31be7d",
+      "hash": "2f46cc2818d10e3566b80439ada4ae6252cb00db",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:screen-recording-to-audio-iphone": {
-      "hash": "c6b4adf76bf7aa069185bddfa4b6ae560684ab4b",
+      "hash": "c671c7cc682933e96eacbebb4d1964693e8f4708",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:trim-audio-from-video-iphone": {
-      "hash": "b0f958656d2df069467acb2717207f41505a1e2b",
+      "hash": "3c41f54cea7471eb7631f8900446787ccf014a12",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:video-to-m4a-iphone": {
-      "hash": "68fa82db10a90fc6beccc1dac652d5aae11d28d4",
+      "hash": "894ecd8c4929a05c27d50456072ae10040f8a0d2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ms:video-to-ringtone-iphone": {
-      "hash": "e1ca0f846b6bfec92c7bdc431faa8e0fcc1ccb5a",
+      "hash": "c166be2e1bb34b19d79386bf2251727ed2ace91a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:nl:convert-video-to-mp3-iphone": {
-      "hash": "9ddccf59926df73e5e531ba8d03671f4c9c7a562",
+      "hash": "464e09a2dd6c4632ad6e635f8d8d339870fe4c62",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:extract-audio-from-video-iphone": {
-      "hash": "882770abb272d49d05501b20a403a6796264563b",
+      "hash": "bfe607f8729abfc1c3ba23869210933c16102a4e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:extract-audio-online-vs-app": {
-      "hash": "c06d08149a758b8f475d29410979156bdbc52d81",
+      "hash": "95378cc135451ada65e54261459c7115aa9c937b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:extract-audio-without-app-iphone": {
-      "hash": "0a62b4bd2fca5c774e6ed4d6e3c5df77c4ceab64",
+      "hash": "fb70b1d310bc359611802fc78079f7d0c1c46d47",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:lecture-video-to-audio-iphone": {
-      "hash": "51150b238b41114dd0be745bb7f983df1971bc08",
+      "hash": "887ef184748daba14f75a25e38ae3c262b106c9d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:mov-to-mp3-iphone": {
-      "hash": "cd67236abe9c6d5f9cca2cfde6c77d19b041f9e3",
+      "hash": "26f511becaca6b49e84ee2d9ece6948d997cff9b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:mp4-to-mp3-iphone": {
-      "hash": "988a6b3bcb56643727d4038cc3e4a72544a16b58",
+      "hash": "459b29c7a36f23ed96947dc02e2de8d28e6bc555",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:save-music-from-video-iphone": {
-      "hash": "a528305d0deaecfecaf97eee59c94cd64740c021",
+      "hash": "d1b0bd5b84f695398d455108ba36921509dd31c2",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:screen-recording-to-audio-iphone": {
-      "hash": "631972ab729174f75e784c0be119eb58d83b2c9a",
+      "hash": "6f893abd7dace167f26d817c3dd91714c536e5fd",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:trim-audio-from-video-iphone": {
-      "hash": "ce204adf6603f58ca5fa8d014726b51c2c76c089",
+      "hash": "d47587d71619a86cf2127fea57e9ed9b2e2c0888",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:video-to-m4a-iphone": {
-      "hash": "67e364dedd05320709652039dd4a9e8118b1a91e",
+      "hash": "f702d2dae4f662fd3b3afe9b9cf69a87891e575d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:nl:video-to-ringtone-iphone": {
-      "hash": "d3bf556e59cee3a267686106a212f74dd0f44b3a",
+      "hash": "d1c2744e2a3b5839d8149f4980865215517102e2",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:no:convert-video-to-mp3-iphone": {
-      "hash": "0314e39b6ea09f7b75e3f3d8f252129311af9a47",
+      "hash": "a80fb5af9348e46e1f4c3dbd9b5553a5cf1340c6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:extract-audio-from-video-iphone": {
-      "hash": "6ac54f2a0366d160e4dea323ff0f5f9949224bc1",
+      "hash": "b63b6783d628b406bf51a06249fc50e77388ab1c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:extract-audio-online-vs-app": {
-      "hash": "6ad92cd132e2dde650dc84b198f26ba470c4f04b",
+      "hash": "4afa798d947dcfe86081f67d3d046f616f03d133",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:extract-audio-without-app-iphone": {
-      "hash": "5d2dff2c6c965214c6f429b1338a4127a6615f2d",
+      "hash": "a14348f4f4bdc553a1aae5c59f5c4c0cf38d27cf",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:lecture-video-to-audio-iphone": {
-      "hash": "6b403b9cfe10ae6afe7c452c1f52a5ee7791f552",
+      "hash": "1700e856c056b15cc6fdb7e68efdbf2b9bf79d4e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:mov-to-mp3-iphone": {
-      "hash": "3785b7187646d83899312ec00e17b357e55dd866",
+      "hash": "690c50aaa6b68bf2d76940be43fa16e99d0273bd",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:mp4-to-mp3-iphone": {
-      "hash": "f724dd90629b2075ff3253b4325e147288d2212c",
+      "hash": "4f9b5f589b5cfb1fb38b00ad7d7696d673d5d5fe",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:save-music-from-video-iphone": {
-      "hash": "82052f76f282f8a1ed569adf0f29b88e6e6cc16d",
+      "hash": "1e989b32c40a392d58f356bf4334d1c91573aabf",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:screen-recording-to-audio-iphone": {
-      "hash": "3bb115a304560344a7e7d745ccab9946010fbf16",
+      "hash": "5e296a8f5a056e8269a587d8c3678fc87ac2ac2d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:trim-audio-from-video-iphone": {
-      "hash": "f9662b86bb7e718a4e62b5af445c4902c8f09747",
+      "hash": "d44cf0a475a083d91e02ef84ff48433da1fb5805",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:video-to-m4a-iphone": {
-      "hash": "49b73471f81e2819925ff13dee0b4bd2b5b1187a",
+      "hash": "92bcf7e753260c39794f17e029429cf59a7e2bf6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:no:video-to-ringtone-iphone": {
-      "hash": "4c52252b24388d7b888f8cba6d1d1bccbc9207ba",
+      "hash": "481319b7bb66cc86ee6bf467a258b05a0c66e4ab",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:pl:convert-video-to-mp3-iphone": {
-      "hash": "217e1cc14f44fdae4318e1624d976264c178ec34",
+      "hash": "2371a8f513e59ae66c160650045643a119d7b17a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:extract-audio-from-video-iphone": {
-      "hash": "55e24084c1c02e931ef7ff884bf861769338fb9c",
+      "hash": "1ec6eeb5da6464a63b4d3cb990ac332141a03003",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:extract-audio-online-vs-app": {
-      "hash": "27ea763670aea941c485234092294aea310e4129",
+      "hash": "15b3a5a65fc4890746d3699c540782eaff6dae01",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:extract-audio-without-app-iphone": {
-      "hash": "f000f1edc8fd38a1869d8d236c87e4746496d137",
+      "hash": "4a5ea4a71a7c507e30646e0605f40d7fcf775e5a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:lecture-video-to-audio-iphone": {
-      "hash": "78604e074e1c084dfba6978b588b8d18861e11ee",
+      "hash": "4f4775a2e79e4a182aa6a7d8cc20227c7804dbed",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:mov-to-mp3-iphone": {
-      "hash": "be3050b4933c041ead5dbdc9b24122ae8819d52b",
+      "hash": "7701d72a3a96b9f428f3f97e6d40bd741165ddbd",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:mp4-to-mp3-iphone": {
-      "hash": "d33be8cc4659766cf06c8fe283becf119df22927",
+      "hash": "b6ebf2786d2c3e810310d2755b686731f26d392a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:save-music-from-video-iphone": {
-      "hash": "14b4b0aec3cce99898c7f598f2b002ad9fca7852",
+      "hash": "b25f09b56d535a3958f2b88ebfb080cfdfa7b2ef",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:screen-recording-to-audio-iphone": {
-      "hash": "c09331d0803f13bbc24b07c8226b1db4583062d9",
+      "hash": "869831f557c7b27c3ba28ae62752a0a46535a175",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:trim-audio-from-video-iphone": {
-      "hash": "ba8a6ebf9818cf347b55672b056372b7be60ec46",
+      "hash": "84184746c0ca0a3af1e29e8402e974b9c2f549ff",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:video-to-m4a-iphone": {
-      "hash": "cfdc2ef7c5367d434e343456f099ce46196cb042",
+      "hash": "04f33fae76a0585c49da89eb5ac57c026b699075",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pl:video-to-ringtone-iphone": {
-      "hash": "fdc2bfde74d57b82c7e434b60027a3b75c8a4e96",
+      "hash": "9bd0f0c4c9c9a9f17b91287a67329496a342c0cf",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:convert-video-to-mp3-iphone": {
-      "hash": "0b09b69b0503699f2a1053f32563928e548dfbb4",
+      "hash": "022177594d716a32aa7d48b017ee7e7c20cb963b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:extract-audio-from-video-iphone": {
-      "hash": "89d08845c0431931adce2e4ec26f7b8b7c6bc854",
+      "hash": "fe1f7e4a1ccd5b1243b333b45585b6e460830fc5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:extract-audio-online-vs-app": {
-      "hash": "e62f77782e7f769471bfa39a04be27ca508d06fe",
+      "hash": "77843af045aefeb96b83a08fe1a0e0f1324f84a5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:extract-audio-without-app-iphone": {
-      "hash": "f32659fcec23a9f79c730b027bbf880e406a95b4",
+      "hash": "8c5d7d8e9b01a78d41663f6c0c4694ce718bd4cf",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:lecture-video-to-audio-iphone": {
-      "hash": "7ade875b2e9812ee706b86acfd919812e77d46e7",
+      "hash": "d0fb0376c1f87a4ca5fc70d0fba4960721d2200e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:mov-to-mp3-iphone": {
-      "hash": "f97739a9ff46d7446fb8f66d01586a44f9592640",
+      "hash": "a41e54549334ea6fe4fada96b736ea0e8cd2adc8",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:mp4-to-mp3-iphone": {
-      "hash": "231692289f9cee340836cf78c3319dcd150cae14",
+      "hash": "c482614f79718f012bef2c12b2ffaf4956f583a7",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:save-music-from-video-iphone": {
-      "hash": "d43c92f7cc707d4aa3293c373b2a0e669e76b765",
+      "hash": "8442c7699a2482206b0beefb2774da6254e1ccd1",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:screen-recording-to-audio-iphone": {
-      "hash": "7156749e74189287e295531adb85fca76cfd411d",
+      "hash": "e0f96633651b7ec3f298d9ddaf0f9333bae63ebd",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:trim-audio-from-video-iphone": {
-      "hash": "53d542853a2b70c24a10c48e24d994bd214cd7ee",
+      "hash": "b591e6eba73c96c4d03defeaa939627ed5d46031",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:video-to-m4a-iphone": {
-      "hash": "12d8eec19da31c652c62449f873f8f6918130f7c",
+      "hash": "c9c0afb676840b971ebdd70ffbf6a3bd16481fd7",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:pt:video-to-ringtone-iphone": {
-      "hash": "3b7e6ad010b160bb27ed289dc4c5c4dcfb687db9",
+      "hash": "f2ab0d1547a4761ccbcf231ce2cc0f23f7c8aa27",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:convert-video-to-mp3-iphone": {
-      "hash": "af954ae5a9db4a99a420da1b890860ee7156647b",
+      "hash": "a42185ddb7a9ac6e122ac203e41e55c4b6783dfa",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:extract-audio-from-video-iphone": {
-      "hash": "b809bd08b7d2e7d99d2ad8e030d5b4ce5cba0764",
+      "hash": "547adcec00b9940d4ec9165a0eab12f529fd7223",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:extract-audio-online-vs-app": {
-      "hash": "837701254527e20bbe3afc914cc20946c5a465af",
+      "hash": "534c045faccc4deaca405e374a50cbca2d02c086",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:extract-audio-without-app-iphone": {
-      "hash": "dd81960d8703be1a0f0cfc9e2559c4e2f60a665f",
+      "hash": "bb3e950352b252a1b4b5025bfba69acb580f4a43",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:lecture-video-to-audio-iphone": {
-      "hash": "5d48078a64774bd103b9dfea9856cbb469757ef8",
+      "hash": "d5157c497951baad782cae9be0652354dc39fc23",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:mov-to-mp3-iphone": {
-      "hash": "f9e293548524f231ef118ab902b9771cf5ccf9db",
+      "hash": "f4b67ef1177abf5008fffcf6d4c2cac37362f105",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:mp4-to-mp3-iphone": {
-      "hash": "da376db41c13d8ee1c5008465ad20d4086bd0acc",
+      "hash": "09cde747eb38c91a16bb95f25ccb9b04b43cb1de",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:save-music-from-video-iphone": {
-      "hash": "74ade39b2b0d0fa441e9f5abb22cc57865634a51",
+      "hash": "b474a623eac6185013e64955b99b40ea726f77a0",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:screen-recording-to-audio-iphone": {
-      "hash": "c029675306853c5e4735bb27df87cd8fc5e9bf3b",
+      "hash": "49f04fa6d1cd49cd66d455981997e376dbbbd295",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:trim-audio-from-video-iphone": {
-      "hash": "ebffb79844c0cc17f954c29e8f00e2769ca108f7",
+      "hash": "33b2aa759ecf8c9909b64645cb1ee3d84499877d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:video-to-m4a-iphone": {
-      "hash": "ddc5ed638327b06c3f19da0f70489611de117e2d",
+      "hash": "840448ca4b3a422abae86d648ddae2ca18141a46",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ro:video-to-ringtone-iphone": {
-      "hash": "68863a5b52768fc964df6de3a78d0c84b1f80a0d",
+      "hash": "9094afb5aaaa9dd9598aaa8dc3cac312c4dcf3ea",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:convert-video-to-mp3-iphone": {
-      "hash": "b101f8e84877f09a26d27a2e72a49c8730abfced",
+      "hash": "c5318fe36afaaedf95a83646901ed57f47e0c320",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:extract-audio-from-video-iphone": {
-      "hash": "15f058142844dff1187357dd585b0c8e73ff35a1",
+      "hash": "88055080d571acd58280915b3311b83d5a67ea27",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:extract-audio-online-vs-app": {
-      "hash": "a315e14fba0d1881e22613f0f58ef7a9a63ea799",
+      "hash": "c39cde353e22ff2a5459c46c8727bb417ffc4c0c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:extract-audio-without-app-iphone": {
-      "hash": "6441c6239701a54d6fc63dea864e069e5454f6f6",
+      "hash": "d60792684165aa42d177d1609ce5241da30743c7",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:lecture-video-to-audio-iphone": {
-      "hash": "63c6a7fd36ba180af735181732946a750a17d910",
+      "hash": "de4cd467391e5fcaaaa6c4dd09b3cf050e8a8c6e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:mov-to-mp3-iphone": {
-      "hash": "6ef38665929ed6a102f73209cef9d4ba5e68a500",
+      "hash": "6229aaa2d91e9c805a17c3b07c455da16c5905c3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:mp4-to-mp3-iphone": {
-      "hash": "5fb096dfee1ea28909e47371c08060a45fc1a80a",
+      "hash": "e12afee04c40e6932d825f8b17d3278a1703097b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:save-music-from-video-iphone": {
-      "hash": "cb7e5e7a634d79932a6bd3d7290ef5936bbf42f1",
+      "hash": "d03c2232ce1271437f9515e2410211b5a16c595c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:screen-recording-to-audio-iphone": {
-      "hash": "b2a56e1b4e5a81d1835acef74b30f1f7095f6c2d",
+      "hash": "0aa3062826900bd54efd00161bdcd189d76df18a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:trim-audio-from-video-iphone": {
-      "hash": "d2dc2201e1fdff458210dec504bfb4610cc97ed6",
+      "hash": "52dc044e4f110e358a5f4421798021db8581f0bd",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:video-to-m4a-iphone": {
-      "hash": "10f60ebc92b990d5bfa197f0737bbc7e21d7f62a",
+      "hash": "14201dcfd3ebf0b4bc0642873d68d44575bb3442",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:ru:video-to-ringtone-iphone": {
-      "hash": "2c8d6496f756fe49ce90e8c9d67c9e95534d11da",
+      "hash": "fbc94a80b2bcf22a976ec79509a4b67f0816c1c9",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:sk:convert-video-to-mp3-iphone": {
-      "hash": "2b6dfe62f9abdb48b3f7ef649eda0cd66bc2b9c2",
+      "hash": "d51cbc58a429280bcda4814af20dd4f3782a44df",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:extract-audio-from-video-iphone": {
-      "hash": "18aa984ab436ef32bab2a8371ff2246209b40517",
+      "hash": "40b52f97c61fc8443edd7ad53fb8321a08c727fb",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:extract-audio-online-vs-app": {
-      "hash": "e3dec628d333a941f78b13ac852a30403e7ab4c5",
+      "hash": "6863297beb100c434050e1fb186663fd56341419",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:extract-audio-without-app-iphone": {
-      "hash": "19fd65e293fd962e7e6f519070a7999a67ca7b03",
+      "hash": "d793c2ca861d94c989c4b3c773c4e443adf3aff5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:lecture-video-to-audio-iphone": {
-      "hash": "55b7200ddfbaba8a05513da3f2592c2169108016",
+      "hash": "ec5b350c8801b4a3fa6c007bcc868dba70951c40",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:mov-to-mp3-iphone": {
-      "hash": "1f1a15c8a72507113ba5949385c4761e9d0917b7",
+      "hash": "86359ccda870d607c5b30e4b76d474bf9589d8bb",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:mp4-to-mp3-iphone": {
-      "hash": "55e398c0ebfce065bfb2e8baf8fecce01e6d8bbf",
+      "hash": "0fea5ac6a724113b535739efa7d09a7b6c8d1531",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:save-music-from-video-iphone": {
-      "hash": "a50f60c746fb1a35661e071addb1c19e9e4929e9",
+      "hash": "f22f35720ee2f36a3abcf3ba99b59937e251a97f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:screen-recording-to-audio-iphone": {
-      "hash": "4cc1e4ca41356f653082f84593ae72289c05e5f4",
+      "hash": "da911dbe640d78c3d44b30f56e8962f86416276f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:trim-audio-from-video-iphone": {
-      "hash": "7dfc2df350ff8eda1882753dd39586443c90e3dd",
+      "hash": "6885afd510ce7ce295d5fff30f413005bd6f9c03",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:video-to-m4a-iphone": {
-      "hash": "3c8fd45ec9502d95cd5094bd7241d2e3398e76a5",
+      "hash": "809ae786d6db770a2dbda3b7bf262c6d6c41f8fc",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sk:video-to-ringtone-iphone": {
-      "hash": "07b30ef1de0f0a7064ff27398fa0a8e6ec6585be",
+      "hash": "e054e726a134d7a4c39b1354763878ee1cd04eaf",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:convert-video-to-mp3-iphone": {
-      "hash": "0bbcd052036e495090343cab9320fc226cac1cb8",
+      "hash": "dab7fd2b125c4d4e8a957cd24bd57b0ccd4ddf65",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:extract-audio-from-video-iphone": {
-      "hash": "ac5ba6cc447c9f8d625c240d46db28e55ed15f36",
+      "hash": "e51bb0aabcf1a5d132560a240a2b67413d5bb5f0",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:extract-audio-online-vs-app": {
-      "hash": "52f38cc8f57acd92173c96f4fd4884fd1b64d5c5",
+      "hash": "5ac31c7cac4e50cd888a1b17408f2c4000a59abd",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:extract-audio-without-app-iphone": {
-      "hash": "1fda161d7f36f3034266a8a9390e67668a89a3c0",
+      "hash": "e99b7e59d5eb2a643f04c31a1b2ca3d5b49ee3b6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:lecture-video-to-audio-iphone": {
-      "hash": "d7126396e7da476216c2699f17eabee121bf7a16",
+      "hash": "2f128091a1125ea6a699cf10f31af422e6dc631c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:mov-to-mp3-iphone": {
-      "hash": "d33476d173602d3a31566f43fa87f385fffe99d5",
+      "hash": "a39937f75d32b5d36065353415f716081af2c085",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:mp4-to-mp3-iphone": {
-      "hash": "e0a746fa9a889f27d15f250012592951ce96f9bb",
+      "hash": "a33aff50290a257a4f4d0ec8d12b2a8586ca682a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:save-music-from-video-iphone": {
-      "hash": "6487da5103c0ef71a67341166305393d1817951f",
+      "hash": "b284bc061951c09331da1ddeb78ca63b2c6292d6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:screen-recording-to-audio-iphone": {
-      "hash": "1dfa4d1886f7a5cba78ecf04eac9517af62ea499",
+      "hash": "62ce9c7a82c55834ed23e85b6d65f746e22aeda2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:trim-audio-from-video-iphone": {
-      "hash": "cb5810694a35bcd0d0a6334f431cb576c0d456f5",
+      "hash": "7f9cb4b564e460a1801bc275dff7e264cbb842cb",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:video-to-m4a-iphone": {
-      "hash": "daf72b323306674bfb1b381568a0217ff979d962",
+      "hash": "b9833b13ef80f6d3424b705ff0136e843ca14c4b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sl:video-to-ringtone-iphone": {
-      "hash": "45845c8fe54f6b77cc6cb29b7e764e573b1bb7e0",
+      "hash": "186a4c39b5d65420c8c5d677bf160288a62969b5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:convert-video-to-mp3-iphone": {
-      "hash": "fe3b5e24c088cb6b6f452fe6550c63e78e1db42b",
+      "hash": "4920f0c651b56a3c45f172ee413f5e2d0208163d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:extract-audio-from-video-iphone": {
-      "hash": "af9607c68ea2a93b4d9595cc20a46f8d3fe3c9a4",
+      "hash": "1223ff4c7be53965c27ca050dcf3af3a26825a6e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:extract-audio-online-vs-app": {
-      "hash": "b9b4b9474e7326e60cdccb647e0569a4c724c3b1",
+      "hash": "15715267a2c89bad94611e18e3df3e7cd5b9a5f4",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:extract-audio-without-app-iphone": {
-      "hash": "02b5647f3469bc6ad7a1f52542a143ecf475d605",
+      "hash": "b9e5a8fe0ff43ae2d01c968580f55588822b8229",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:lecture-video-to-audio-iphone": {
-      "hash": "724f6e1941f7dd886b94e2abc88bcd6f599a942e",
+      "hash": "39fe7dd99345513b030ffbee4f29ade4e52c66d2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:mov-to-mp3-iphone": {
-      "hash": "fbe04de06198b26d5c38e0744a63a803730074b8",
+      "hash": "cb9611a14833c411f62b008e328de79546491111",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:mp4-to-mp3-iphone": {
-      "hash": "3ce43b3c0608369c074f2b61d2cdee2503ead459",
+      "hash": "5318aa28da33dccce198df9a7728d641d9d8c8ca",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:save-music-from-video-iphone": {
-      "hash": "c6c1b26736b953f0547c1f1415b1c637aeb3ac39",
+      "hash": "a505c5b27c42b287c5fcd3fe0bedd27fb8ebe7b7",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:screen-recording-to-audio-iphone": {
-      "hash": "ca3af2f662eca8af3b75b685b4d2cabbe5e9e5c9",
+      "hash": "bfeffb84ac36f28596bf2ef9abd6c0dc8003d998",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:trim-audio-from-video-iphone": {
-      "hash": "4a631b01b261f48f3aede50093a6ace9d912f419",
+      "hash": "6895a0ac5d118128b9f55d0fe0bf3a7d6c7c713a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:video-to-m4a-iphone": {
-      "hash": "6facfa3fb177bdc5e35a5ea1c8b2a8460b236eef",
+      "hash": "bfd8acc3865725c8bf08558c8c9b53c25314f95b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:sv:video-to-ringtone-iphone": {
-      "hash": "1162240c0e95f9d6551e7b2ff3a04b540c163419",
+      "hash": "5da18abd5bf0019613d6ebd4081c063f98c814a8",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:convert-video-to-mp3-iphone": {
-      "hash": "9e0849c02af74eba8b8ae2f90825686f623b045b",
+      "hash": "8bcafdfca56ae4f4b9ef5b0cc3af739737076b7e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:extract-audio-from-video-iphone": {
-      "hash": "ffa4a224795800c675afd191ec551fa7bf7e8cc4",
+      "hash": "9211f223c01d366bd478d75bad9d796d16de1231",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:extract-audio-online-vs-app": {
-      "hash": "12a10cdce72e723deb052e3ad0fbfdd76f4d1acf",
+      "hash": "0062a888956f7f81f4f95e73d899654de66548fa",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:extract-audio-without-app-iphone": {
-      "hash": "150512254d26e23150973429367740a024b97c12",
+      "hash": "a754cc4a13dad550878ae74b1abc3f64e20ed3c5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:lecture-video-to-audio-iphone": {
-      "hash": "5bc386d939cbf3acd765981755ba95f7a06f347c",
+      "hash": "ed5a4755e93b861be26da7e68502f0fab115d968",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:mov-to-mp3-iphone": {
-      "hash": "708ad09ba06af63f55f083cc4503dbf4a04e44a1",
+      "hash": "a936aeadb08871cb63d1eb805fd27eca1a107f43",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:mp4-to-mp3-iphone": {
-      "hash": "5f490d815915deb6ccee880712b5a487f2d4240f",
+      "hash": "233390cb1100343c6be55fa0cd18dc0af6a97ff0",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:save-music-from-video-iphone": {
-      "hash": "f331c45171a89f4230bd432fe86b3560606e1106",
+      "hash": "8482ae13dcedbb2fedd2ec98b2e92a365e504221",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:screen-recording-to-audio-iphone": {
-      "hash": "a4ff3176ddb59c16957028f06218a17c36a49c72",
+      "hash": "40fc1fec114e6edc63255a226697e41dad19acd5",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:trim-audio-from-video-iphone": {
-      "hash": "0256876e68989b5ed73a66748030c2ab960ae44e",
+      "hash": "a868f3652a39901a6ce9d39896c2caa7fd35d742",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:video-to-m4a-iphone": {
-      "hash": "2e94e9b3efc5a5637d45fb9909a7224d3d5a0f21",
+      "hash": "2b0b761aadb3285af8188a2107235a9b0f80f3bd",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:ta:video-to-ringtone-iphone": {
-      "hash": "caeb1237ef6a90f37a862d7de9c8bba981bcaa9e",
+      "hash": "87e62028464916973ead8dc86293d0cfaddacd6d",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:convert-video-to-mp3-iphone": {
-      "hash": "8e2f7985576589ee7e04f82090c2e8de569f7394",
+      "hash": "946e1b3dbefc7ea9feb32273bafc6a5045555a60",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:extract-audio-from-video-iphone": {
-      "hash": "b420632ed1d09faa653fbdfa12feb1df73c839c9",
+      "hash": "d04891aeb3e4505f50ca5a34f3209624e5e69cba",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:extract-audio-online-vs-app": {
-      "hash": "7c3d22e1753e876072d0b8a5c4077f11ae9577f3",
+      "hash": "15013b2693f1197073f4428a119866b7066c6ff7",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:extract-audio-without-app-iphone": {
-      "hash": "e428ffa48ef991f7f41c3e71e81fa930b91602ea",
+      "hash": "3333f7dfa52e8493c818dbcf8409d4bdcda430e8",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:lecture-video-to-audio-iphone": {
-      "hash": "6c030b1f286fdcdc9ec73dcd44ae17d2cf758e4e",
+      "hash": "c0efef32965423d5e358b398d512e3dfe3bbf005",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:mov-to-mp3-iphone": {
-      "hash": "2fc522abfd2da0273b957be86a1f47ab6611ab88",
+      "hash": "6c3846146c28d3dda8f5046658967426aaa97481",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:mp4-to-mp3-iphone": {
-      "hash": "3466712731b9b3a6bfdb51effe3da9d55aa10c3b",
+      "hash": "b98e5ae381bc4cd3f6acba98b5ae18b9bfbb8d5e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:save-music-from-video-iphone": {
-      "hash": "2ba79ef12b65ad415818bb832c31fe70bcaf4ce0",
+      "hash": "f38f3c1a58c5990a60ae1a9103d0be394021b7c3",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:screen-recording-to-audio-iphone": {
-      "hash": "1d37418c5f785a6ecda58b1512982b16fb6ffd82",
+      "hash": "ef41e93f6a14312980c779ba5f6630d1fd94d516",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:trim-audio-from-video-iphone": {
-      "hash": "3293a7e36ba7cdd201f48a071a957915669d93dd",
+      "hash": "f56188412c0373bb93b50e75296192dd4a5c2157",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:video-to-m4a-iphone": {
-      "hash": "d98adde0e68f7bc6f03faab8c6f647b6f88c5374",
+      "hash": "9d52be1920bfbd3fa398c49b074563cff270a3bf",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:te:video-to-ringtone-iphone": {
-      "hash": "64f1372d0cbdd670b1b54edf144fc2b0ff6f334d",
+      "hash": "ff7ea67fa3aece4b1d669f360ee21cf36711c9e3",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "guide:th:convert-video-to-mp3-iphone": {
-      "hash": "9a6580012f140805a7b56f1adf39b2f811ce615c",
+      "hash": "4af54a051bd03afbc54a5dd756f43ee610d9bc9b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:extract-audio-from-video-iphone": {
-      "hash": "37066ea73f0484a482cba8c10dd2cbe0fdd7c731",
+      "hash": "b1a2df485e6c583d6fce325b007b7561d2a8608f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:extract-audio-online-vs-app": {
-      "hash": "d0f9b354bb5c561d207ca4e971553f7473baf774",
+      "hash": "e2f3800ef8ef1a933f5a336657cfc5302cb8cb4c",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:extract-audio-without-app-iphone": {
-      "hash": "64cf4259653049f2d2761ef27a61682ac53ad68f",
+      "hash": "3bc605b6bc94d1378f6c46230c169df25ba744f2",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:lecture-video-to-audio-iphone": {
-      "hash": "2c43c4e99eea45e520c0648825e3b837d69bc1a6",
+      "hash": "63bab10cb79f532fd3b30b3f0e3a28b4f62e4f78",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:mov-to-mp3-iphone": {
-      "hash": "5f41382c45c74adb69a828b8acadf9fa7a3c4b49",
+      "hash": "7aa8e812b3429a8bde66433a987e9f32cdfb6f32",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:mp4-to-mp3-iphone": {
-      "hash": "d3d11c562a9732c953dc4fc9bbf2ca99d7b25029",
+      "hash": "4d16b11fb31e92bca04f550b5ea29f97468953bc",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:save-music-from-video-iphone": {
-      "hash": "4d0ae9f9a7abde45f176304a5a3fac0b5ef4afbd",
+      "hash": "f2ea5b6d9b073f4b27a4db83553dbf56285095b1",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:screen-recording-to-audio-iphone": {
-      "hash": "c5ec591a2aaf2dcc9c30272b2056543195314a53",
+      "hash": "2fd3fc64d9e328fb1e76d422f8b0f95b61ef81d4",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:trim-audio-from-video-iphone": {
-      "hash": "052c18b8203d1d44826eaf5c4eae394fe8fbe123",
+      "hash": "4e82a54074afeb034062cfe28255632da383afe4",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:video-to-m4a-iphone": {
-      "hash": "5e30bd0e9339c83fd2886719fd259180401dd3f7",
+      "hash": "556a85760944ca9a14ee2771e69025d410cfde73",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:th:video-to-ringtone-iphone": {
-      "hash": "1cae34dcc401cfdb32d80a32e1874fb5162fb149",
+      "hash": "7573ff86bf9005fae03520ff58a20689e88d7cc5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:convert-video-to-mp3-iphone": {
-      "hash": "2bdffa27f6ecb893e183e964322d4ee0c6788a7e",
+      "hash": "6bc10b24a4b53836897c8a47a90030cf6fd280b5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:extract-audio-from-video-iphone": {
-      "hash": "51582730c55154662a5fc756b3e3761fab3cc1a6",
+      "hash": "b190f004cdb10227a60abcd6cc32c18cd93e4397",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:extract-audio-online-vs-app": {
-      "hash": "9a99f95b7439879d0030624a882fe927bc0766c7",
+      "hash": "a3c650cd935b9a25aeff5abeed2aa5fc4dfb6746",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:extract-audio-without-app-iphone": {
-      "hash": "f06eb2723ae00dc45d3c5df9b3cbf123faf1639a",
+      "hash": "b4e9617d2c529ce1af5f639ab92110cd5e61fb8d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:lecture-video-to-audio-iphone": {
-      "hash": "3ce1ab0592383d0c409d24c474e99958f0117dc1",
+      "hash": "c60076c4a047bc8828533c87963f40190325f03d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:mov-to-mp3-iphone": {
-      "hash": "5d61a368bf4d48b4c3572b490ecac61ace9cd8df",
+      "hash": "05ecedba535de05c39c9df7ed29fb252cc7a13b0",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:mp4-to-mp3-iphone": {
-      "hash": "afa68cf172aa285281e16779497feceb6ab05120",
+      "hash": "14e7462229d8a8a0477cc90f459b76b3fe465d97",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:save-music-from-video-iphone": {
-      "hash": "17427a1652fbff7e463713e08b246e7f9690ba45",
+      "hash": "05e531a3e72d07c6871877eea662f3aa1531dea7",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:screen-recording-to-audio-iphone": {
-      "hash": "906c0331a14fab89e69774918d8313afe16454e5",
+      "hash": "90a1a4db50ef1f6080fb7060d82256c66fef265a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:trim-audio-from-video-iphone": {
-      "hash": "fb825763b61b2076dabc16879622d6f0da4083cf",
+      "hash": "3a2a23c46cd5fb7dfe3cef8866482021f5218ac2",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:video-to-m4a-iphone": {
-      "hash": "a1246a02fa7f3beb916f2ad8b0487c46ab2cf6fc",
+      "hash": "79ae77097013f808e391dffae3195fa6ca485cd8",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:tr:video-to-ringtone-iphone": {
-      "hash": "483435711dbb4db87fae89474da0669bdb934896",
+      "hash": "e15ff2eb3c8852305370eacfe1ff8d02f08e8755",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:convert-video-to-mp3-iphone": {
-      "hash": "bd4e10eeb0bbc96d09514084bc790168e8ecf7ff",
+      "hash": "dfdd7405cf74dec298f6e499d08185741d9f4635",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:extract-audio-from-video-iphone": {
-      "hash": "2191988732ccafd8f9c92ba5fb14ed6156500f36",
+      "hash": "7bcb7ca0314c528e1f94acb22f90e778b2b74fc9",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:extract-audio-online-vs-app": {
-      "hash": "5c4b5719a617a28bfba40aed01632fba9e770afe",
+      "hash": "1776d6c4c47bc670aa91617f36cf7523415ac2f6",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:extract-audio-without-app-iphone": {
-      "hash": "7fd350cd9ee2d850e986d9adf87617a3c091e99d",
+      "hash": "0d50b60f7ea2951a2d97e6b574465c8e3e3c1beb",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:lecture-video-to-audio-iphone": {
-      "hash": "da75c2ddf88e6453b36765d7dc20e4641c6d07c6",
+      "hash": "ddb62901a4d98d409e5de6494a109138ba3cdbeb",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:mov-to-mp3-iphone": {
-      "hash": "e3011f8d62af48f992f4b010aaf4c0a0f01e5149",
+      "hash": "adb032b37ddf40733b5028ed5a365d651747bff9",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:mp4-to-mp3-iphone": {
-      "hash": "e29cc22dd4a63c860c665a40c9cf5150245da07e",
+      "hash": "a1c29883bda4ae5647f3a82311894bfca6d00f0e",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:save-music-from-video-iphone": {
-      "hash": "10fdfe19773927153ec26cc01966bda958cc0315",
+      "hash": "590f7447400e5dc2a2cb3d323326f21ac023aa3f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:screen-recording-to-audio-iphone": {
-      "hash": "2e6e155f75a901ba81ef5e1158311e8680f7fb93",
+      "hash": "fdb74949e7a9d5dab3235b558123773e1769cdaa",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:trim-audio-from-video-iphone": {
-      "hash": "5bdbeb1df27df5c26f21ba1d19928ffe93e0a3e7",
+      "hash": "ba09496da83cb9ad256046b694c147da4ff7112a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:video-to-m4a-iphone": {
-      "hash": "e0f533f6d56e97ca370a94290a43478ee54f2c70",
+      "hash": "a63992b8190f81c08aa23d567729a4b073b265aa",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:uk:video-to-ringtone-iphone": {
-      "hash": "eefcecb50f5724c640cbe57bd662a0c2b8d3192b",
+      "hash": "a227186cf0150c90318ded4df97edc6be47fa372",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:convert-video-to-mp3-iphone": {
-      "hash": "aa891c222f607a5ec692ebe47861697b71d4a57e",
+      "hash": "2f7e5895b5de148d93c4743e2ddde38dd68cbec4",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:extract-audio-from-video-iphone": {
-      "hash": "fb521afdc109addddbb1f6d6610e69427c9b3b5c",
+      "hash": "e4a6d183997afd8b08eddbb2bd628f77eb47bc76",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:extract-audio-online-vs-app": {
-      "hash": "76e421c5e6e9a7461976addf18e6124562e7bcc0",
+      "hash": "f1d2f4d4ec85f1cff2c6df786442c8fcff78dece",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:extract-audio-without-app-iphone": {
-      "hash": "d424e6915dffac738ba00ce40b9faa707d1f1aca",
+      "hash": "0b2d79f2119bf1bff793f2fa6595d12182f2e1ee",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:lecture-video-to-audio-iphone": {
-      "hash": "1ca9ae0ad6c3538bf3878ac9910219eace9b6efc",
+      "hash": "34e9070f9be826cc668629098ed6d60f08b847d9",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:mov-to-mp3-iphone": {
-      "hash": "697e5e48e7bbb158262a91f8eed77c2e0335c22a",
+      "hash": "263f802064216f8ebd2e60735c51f6033c613767",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:mp4-to-mp3-iphone": {
-      "hash": "12a790630c3e88f9c4c75620f3fa8e930a4d8853",
+      "hash": "f523bc37477226d218a06e60749715090f430084",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:save-music-from-video-iphone": {
-      "hash": "0dd33578e26dce0b4a6a05818d44637c0ace51c6",
+      "hash": "940876783f8e8f710f9a0430ff5443fe1fe0df76",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:screen-recording-to-audio-iphone": {
-      "hash": "2dfb23811f7fc575efe7e0f34b08155c00e4c69a",
+      "hash": "d9e03051d27004b1cc3a01dd1e1d7714aee3c4a3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:trim-audio-from-video-iphone": {
-      "hash": "74b8e17f1ffd907c7fb37601af05aeee918a7056",
+      "hash": "fa1eaf3f4ddcd4bb8b9a984f6c4246e864c296e5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:video-to-m4a-iphone": {
-      "hash": "b254da8af1f36a5a4dac5f9a93ac20d4324667fd",
+      "hash": "511a794d066ba61a38e76744a7b531c6fd281264",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:vi:video-to-ringtone-iphone": {
-      "hash": "c529e2e569c6812247be282630d0727f7ce03d72",
+      "hash": "0dad2c7ced6dcbb654f4e10e7f17a95e7eaba16a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "guide:zh:convert-video-to-mp3-iphone": {
-      "hash": "cb1f42ed6f5b32b79141900303409b613b2149ce",
+      "hash": "18c735901b13642d4e13ab9a449318a82abfef74",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:extract-audio-from-video-iphone": {
-      "hash": "f4e9c82b0cdbb28c73cf3d66187080425f3398a0",
+      "hash": "81f833dfbc69a1bbca6f806ace75a5a9b20e50c5",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:extract-audio-online-vs-app": {
-      "hash": "131b5aa62959519aa095de76edf00488bcff6698",
+      "hash": "f25baa805d098991bd17369372adf0d720ba671a",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:extract-audio-without-app-iphone": {
-      "hash": "48989496dc44cee121f7c4a98a3615bdac87e49c",
+      "hash": "15d240c17f640e2a30a83da1455e182a1fd98c9a",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:lecture-video-to-audio-iphone": {
-      "hash": "5d4276baf346f24b36f721faa701536c239013d0",
+      "hash": "c671c0ec65abceee75dd1ff3d225384918f5f2cc",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:mov-to-mp3-iphone": {
-      "hash": "7fdc74f2dcb7ea9e178b4ca51f6acdf8bda47b3e",
+      "hash": "30a002ec2a5374c53e1531e8aceff7f62906086b",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:mp4-to-mp3-iphone": {
-      "hash": "a43b59c70039c4b070c9b822caf30e2356ab0601",
+      "hash": "7872382c8224325daa9b57245a34608aca6100d7",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:save-music-from-video-iphone": {
-      "hash": "3081f3bdc3c9642968c927dfa0348d86a04d09e0",
+      "hash": "439f2cc01e95154384ecc2cc70f940864ec57e2f",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:screen-recording-to-audio-iphone": {
-      "hash": "af83753d3d5ede7c44626ce643f89943443056fa",
+      "hash": "ec3f32abfc0176e3f01ce50bb80615ff9d5fbe06",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:trim-audio-from-video-iphone": {
-      "hash": "34230fdcc9dc3a89ced88f38ef3654a0c6d7b89a",
+      "hash": "8a5f9ffbd86f9de90b78f9769b47e39f9a1beef4",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:video-to-m4a-iphone": {
-      "hash": "5db747ffae1cfaa95f97bbf91add700fe026a7fa",
+      "hash": "c2aa3293caed778747113611816d4eb8a07efd4a",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "guide:zh:video-to-ringtone-iphone": {
-      "hash": "00c299f57702c0603d85e7daabcfc050b446ccfa",
+      "hash": "c2baa8e79319e77ac4b6ab2fb62b7fae82e9d5d2",
       "date": "2026-09-28",
       "published": "2026-09-27"
     },
     "home:bg": {
-      "hash": "7511f22c62048f46989d4f24a7a9a6e771d225ba",
+      "hash": "5b32e65706f90a1b23703fc5f5e469734c4adda4",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:bn": {
-      "hash": "8ce3bc535338a9d6d72519232565722aafc61f2a",
+      "hash": "89d6bb37b604953bec4ad33c0fa18daf2c3bdb8a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:ca": {
-      "hash": "8168d62eeae72dd7c0a4a1c39ccbfa498dd0d6a1",
+      "hash": "eb1bee0d02040f80bf9a0129c588da318b953478",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:cs": {
-      "hash": "107faa2fee231b2a0bfe9b839485e212d66c71a5",
+      "hash": "b94c12a37bcbabf4768188d3bc0c0b6940c9d8b5",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:da": {
-      "hash": "b62ed6ee9b1fb2c3d6e2cdfd6b54607c952729d3",
+      "hash": "51857153763b5c3b4662b50b114387dad6bf1621",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:de": {
-      "hash": "a1b18f75a8d34e5c730b1c2933ad1e5872a01362",
+      "hash": "474f29fbf0c4ddadc6aa400dd7791c8a52c995c6",
       "date": "2026-10-04",
       "published": "2026-10-04"
     },
     "home:el": {
-      "hash": "ba04319028b0fab4a0181179fc22a73bb6d869e5",
+      "hash": "0d85d6425d1c11a2da2656283fb93a936d5616f9",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:en": {
-      "hash": "ab0c41f3eb6ba7ba23566d899afaca513c9a6a0a",
+      "hash": "7f0aac9530a23a196ef1328a3bd0c8c1ffef1fb3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:es": {
-      "hash": "5085db6cf3cde7d72ab1e1ee86d613e29c51ebc7",
+      "hash": "5e16ce0dc1121e6e88f65d91a20e413b3daaa0a6",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:fi": {
-      "hash": "acfa31c40d59dfd77d8d382e68f38342fe99ce0d",
+      "hash": "5511fc6566cd860cff25624185a3194ea52aee38",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:fil": {
-      "hash": "f0b415f2d17d67ae7a60cb6863fee8fb5a7633dc",
+      "hash": "df86c42272cfb314a6f6fc143ecbb3140a550e2c",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:fr": {
-      "hash": "58a5ff4f0834430cc354d06c4c9fa50311bc5436",
+      "hash": "4414cc09b94a82d21f7e3f04f9f28a5452cfb15f",
       "date": "2026-10-04",
       "published": "2026-10-04"
     },
     "home:he": {
-      "hash": "4479039c993fd25d6d393846201dfed0fb6e9d0f",
+      "hash": "3c917c60453289019c4c1cae2629ee32db5bb8f9",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:hi": {
-      "hash": "f47e6d86b176874c526d8bed35339d06c756ab95",
+      "hash": "d967597260522924a1f474c39b2533f59d29fcf4",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:hr": {
-      "hash": "648cc5dbb27a4ed41001b39060619a111667a431",
+      "hash": "5fd53fb82af2e3389a9725df8097e84fae3aa9af",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:hu": {
-      "hash": "4e0969599a5d9fbaec91165f3a747a95aea26c5a",
+      "hash": "7b80417734a47e8360c7bffd4866c45ccc0eb8fc",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:id": {
-      "hash": "32612e0cd9f509f3242c675e0cc73a04cb8a6d91",
+      "hash": "0c5ed095cb2d15d6dd39868245d6d8dc7b6ae9bb",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:it": {
-      "hash": "f9111bcbaeec98aa6fc71cdc8d4c9bd076b35cac",
+      "hash": "9ca8087a7af7866743a434ee50195ae1d309a2ae",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:ja": {
-      "hash": "92ac90996663ed0dc1caa6bbfee014d7893399c0",
+      "hash": "5abdc7d894cf2cc47a265fcf5a66a7f12f26695d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:ko": {
-      "hash": "b021446f407245a9ccc65b8199b500abc8c55850",
+      "hash": "71d36c52070da7a4f7d1d5cf70314f6e1fcfb14d",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:ml": {
-      "hash": "60c771b8ff429cddec714ba0032e43ab51ee6296",
+      "hash": "b3c95b3e37191f5e0134439fdce701515a96c775",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:ms": {
-      "hash": "e222bd46e8061399a4b5c6eab8edb5f397fb3e76",
+      "hash": "e207937424a39ba16a1a9757177f08253b3bb1f6",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:nl": {
-      "hash": "7d6f67d17419475eef1cb84e25d12b1b66b4bece",
+      "hash": "02c570ccf6f7c67444e3b05de536ad747da791e0",
       "date": "2026-10-04",
       "published": "2026-10-04"
     },
     "home:no": {
-      "hash": "46dc541fb47dc55746c898f73686d13e999207db",
+      "hash": "52a6787de3593d6332c2c51cdd3d59947fe3f8f2",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:pl": {
-      "hash": "ae6eb02e691af206768d160834f4d76a12bc7be3",
+      "hash": "ca36b9c5de3b5cbdd190da878f16ec2fcd667adb",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:pt": {
-      "hash": "53c18f7198baa3dcdecd6c20eb12f8e4be556f17",
+      "hash": "934021a30c2030f7c406bbaa94f4db0e47ff681e",
       "date": "2026-12-13",
       "published": "2026-12-13"
     },
     "home:ro": {
-      "hash": "4aebbc9382209dca996f7dbe057e4f9db2e641e4",
+      "hash": "86049fd3e437b5eb448cb61efacc54cfaa6d015f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:ru": {
-      "hash": "abe154fb0e17156f57f6675f90316270e482d043",
+      "hash": "9b1648f793b321b33c891ba502423d1f777b2065",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:sk": {
-      "hash": "3097dbf4eb395da056dfc25848c69ccbba0a9ea5",
+      "hash": "62c3e24def313814adafee76ffac31e123a83d23",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:sl": {
-      "hash": "360e9f7736d2f1148d4fe5668644830970684cfc",
+      "hash": "90444fddd11a61d4c6124c29ed2284e2b3e4839b",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:sv": {
-      "hash": "efdee95f788ec2328be24d3627587ea38f6188b5",
+      "hash": "d9791dfa97a32a9dbca84ed2b8107095903fe9b0",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:ta": {
-      "hash": "74b397e4016dcdfcb0ec9d24cc37402ad0c7e120",
+      "hash": "32fc139f054a75af9ec14241e4574143378f9e35",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:te": {
-      "hash": "17071421fc3370adf430ae410565ae2ec3033337",
+      "hash": "6608b10cfa1fe29635266d044be2cd77554f4496",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "home:th": {
-      "hash": "3149306384a4d0baf85c58bcaaf20cd01a565d77",
+      "hash": "1a801a0b10d72d21cebfaa1ea232216554e3d165",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:tr": {
-      "hash": "90525be1a685b52ab69f2d733ba00ce40642ba77",
+      "hash": "81fc92904242d4efc5a39719476fc8da2199405a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:uk": {
-      "hash": "6a0001aeb4d7943df3617a33c4bc94e3491c3577",
+      "hash": "c8dec1e5c00a065b5e2de8aea288982f2fe7ff50",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "home:vi": {
-      "hash": "8caadbbb94198c786a90061607f4b28d8a89b9d6",
+      "hash": "682de0a8d47faf52b97c7bcd653044fdd8639e4c",
       "date": "2026-10-04",
       "published": "2026-10-04"
     },
     "home:zh": {
-      "hash": "aad15761170578af8c41b4227c77e3c620f73216",
+      "hash": "3a1d7e84506534c0945b0eaed3425d4a10e5e061",
       "date": "2026-12-13",
       "published": "2026-12-13"
     },
     "hub:bg": {
-      "hash": "28638c300da47d0cd9ec816bbe172f84f5223acf",
+      "hash": "b2a562f80c9945ab4f18b306fcd3b23e409c0126",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:bn": {
-      "hash": "1ec8afe1618495a0b88ef160cbe2cb973a745776",
+      "hash": "31fb080ab41355df595ff989901a288d99fa878e",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:ca": {
-      "hash": "4e756fb23fa4bfd690cc6f09289c0f67cc00c5e2",
+      "hash": "da37f9bd010ac1b91a1fcc9d8c5e590aa4190378",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:cs": {
-      "hash": "83424b5916546abea6932a2e9e7280372978de63",
+      "hash": "875db3964a7534c5f5046a4b160691a1b1f74701",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:da": {
-      "hash": "b132e650c1851ae3ce9e18efb81f3bf1a8d0662c",
+      "hash": "01f463d36bb171df123704936f0a6ecbee2f9ddd",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:de": {
-      "hash": "563d95d81742bbde91d2923ea4df6fdad0a35c0c",
+      "hash": "ffff7b4b741f5340f77221686def3dca9dabcaa4",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:el": {
-      "hash": "bdc3004a83c13c74de68ca07f07c49a2357c459d",
+      "hash": "ab21f85470533b00b98e4c8e0b36c9877768d76f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:en": {
-      "hash": "eeb60db04f2d8f4d712794ee6e19bbdc7ae76d9d",
+      "hash": "39c6bec56b3bc7ff6b2b898499b74951f71f5146",
       "date": "2026-10-04",
       "published": "2026-10-04"
     },
     "hub:es": {
-      "hash": "7136c066462143a3482d9799278efe7ef2f7cb74",
+      "hash": "9dfabbe15aa8efa40c9cac784bbd43ae15a7611f",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:fi": {
-      "hash": "6be49711af4a150d4f52716e7f7bd567f6946655",
+      "hash": "bec4939c3dd47dc6c4d7d040d1d34290269e3e49",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:fil": {
-      "hash": "7007f3f009c19a1450b9decc5027c8b245e100c7",
+      "hash": "f8a828f665ce2715835a38de347cf2e30a33f1ac",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:fr": {
-      "hash": "f16c923383e0d5bba6b8bc0879e5528844cf22c8",
+      "hash": "e2fe67bd3c6a95dc6e2de881f30defb837ddfb8b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:he": {
-      "hash": "da8ebbf3d2688c042bc33f458e9276ee4f646173",
+      "hash": "fe3f1b0126a1ff77943ebe8c8d8d82ca53ab30e8",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:hi": {
-      "hash": "74586e1b2764969576e2fb7dcaa31cc8f34961ab",
+      "hash": "878a5edaf6896673c1e29a4ade521f1bc4b8358a",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:hr": {
-      "hash": "35e5fefee3cc03d04e5198f9cee4a9dd642c7c62",
+      "hash": "2ce6b11ee5101a667a56e44aab00217d07176938",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:hu": {
-      "hash": "bba06b3ea710505977a8e9534b3ca82d5f067ca7",
+      "hash": "2ee31963ba43b86bc9b6bce77af0d9ca056624fa",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:id": {
-      "hash": "a73a5a97330f32af17dd2c79d617cbd6b86472a7",
+      "hash": "762e697479c0baad6fb63e386b9ec4a7706dc586",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:it": {
-      "hash": "97cc37c8d2c86958c3af0406b8615b85df01c027",
+      "hash": "1ec2eee499cda0aa01eb615c7c77ed8d29a6b793",
       "date": "2026-10-04",
       "published": "2026-10-04"
     },
     "hub:ja": {
-      "hash": "8f4f7b9d0f8fbf53d1ea28ba645b1c80d63ef8ff",
+      "hash": "e75633b525dd4445652a114d732d59a6119c5d13",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:ko": {
-      "hash": "433e9ea0e33e85117a7a5baeb436630a2941a89c",
+      "hash": "e0daee5e21e0cb046a6ad03a5b96576012bcecd6",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:ml": {
-      "hash": "764b566cda35210e91af824daf1f35e96d1f5256",
+      "hash": "2a0feae9a70ee97b52afabd75cc0d15a09dfa731",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:ms": {
-      "hash": "c39068109e3c1f9c7a2bc476885bdf4461f0a87a",
+      "hash": "e5712cb431b3dca8d9a50680475411e50c5ca597",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:nl": {
-      "hash": "b6a7f20ba13cfafbc844a51fbd04cb134432c34d",
+      "hash": "a5f97f18eccbfec98362b6fd39381b990b415082",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:no": {
-      "hash": "d5d52ea0a9884c12acbc4b360a2fe5e943e9787d",
+      "hash": "e76dde28646df64725081342369cc848ed340a45",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:pl": {
-      "hash": "6c710dc642e7f1f23a2d1c3d3a26c45514c8df9b",
+      "hash": "4fa22804a6d12fa46372919d305487565d4e265a",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:pt": {
-      "hash": "cbbaaca99c6af7b2f573a0a2f43d1a05f4a420d2",
+      "hash": "e9867964092613c5444ad25ef29715d67d5e91d8",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:ro": {
-      "hash": "d592cc5e1c463baa34f979d411805f6c079aa4d7",
+      "hash": "b517aa72f5096256e25de8ff0772ba3fb0e69154",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:ru": {
-      "hash": "55c0cc807d1705abca22464ea1b181166f6e9a54",
+      "hash": "76412e21910cb9063ab2b18f9d3bc14e1f917ef3",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:sk": {
-      "hash": "0dc38663f7bd9027b4a52cd2ed9f80c46b65ee04",
+      "hash": "c2aed60b3db5b72d081dba01bc1a4592846f0543",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:sl": {
-      "hash": "a679b2544b6964523d4b0a22f9dda23b22233657",
+      "hash": "b7e07eacd44cc58b88e2cb07727887f8566c09fe",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:sv": {
-      "hash": "50c7381d9509d7a3b2dea610f6420b771efda663",
+      "hash": "a9cf4c22573261dc705b4d77e4e485873444700f",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:ta": {
-      "hash": "971f1a983dab4676f77b60e9c61e982f9ede6a0b",
+      "hash": "ae87126f8604eefadf0148ee50ee3a90502b0233",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:te": {
-      "hash": "b1ad77c9f53677072752b6328ca65679d1c5ecc2",
+      "hash": "f9b6a2fb8abd9474aab716ae8ae2d28499de9a88",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "hub:th": {
-      "hash": "4beb0b472461f8729f4e12ecdb7e0523a96715d0",
+      "hash": "b4f101b174b1970a185c46a82911af13d16b86fc",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:tr": {
-      "hash": "4b8510a9e6b24964ae4c259cab85a98be1efb996",
+      "hash": "ab856ad5588ee0b5b8035898550c86d2259f9236",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:uk": {
-      "hash": "2445ebb77cf2d63fb24614f6898d378eb3c2ca95",
+      "hash": "65716f2b3f134d899ddf6001a5806bbca5e4887b",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:vi": {
-      "hash": "73bf32e60e87923e713c27ea8fe0e778ee961be6",
+      "hash": "5ec139877c06d4d3ad4c885eba8bd714aa4eb0e0",
       "date": "2026-09-27",
       "published": "2026-09-27"
     },
     "hub:zh": {
-      "hash": "d4caa7b9e87eb7bcf80bfd846111d6221220d66c",
+      "hash": "398d27fa13f4ed9815d5568386537b362c722c29",
       "date": "2026-09-28",
       "published": "2026-09-28"
     },
     "page:about:en": {
-      "hash": "d74f06cba35779b53b5e32703d415f94ceaf93c0",
+      "hash": "69123ebb0f6dc7c08cffa06126b000173e5019b4",
       "date": "2026-12-13",
       "published": "2026-12-13"
     }

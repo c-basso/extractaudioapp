@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extrahovat zvuk z videa⁺"
   },
-  "app_info": {
-    "name": "Extrahovat zvuk z videa⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "CZK"
-  },
   "nav": {
     "how": "Jak to funguje",
     "guides": "Návody",
@@ -45,15 +38,7 @@
     "ratings": "hodnocení",
     "trim_alt": "Oříznutí zvuku videa před extrakcí",
     "screenshots_label": "Snímky obrazovky aplikace",
-    "step": "Krok",
-    "iphone_app": "aplikace pro iPhone",
-    "features": [
-      "Extrakce zvuku z videa do MP3 nebo M4A",
-      "Oříznutí videa před extrakcí zvuku",
-      "Rozšíření Sdílet pro Fotky a Soubory",
-      "Převod v zařízení, bez nahrávání",
-      "Knihovna extrahovaných zvukových souborů"
-    ]
+    "step": "Krok"
   },
   "hero": {
     "eyebrow": "Bezplatný extraktor zvuku pro iPhone",
@@ -78,15 +63,36 @@
     "title": "Bezplatná aplikace pro extrakci zvuku z videa",
     "subtitle": "Stažení je zdarma a základní extrakce zvuku funguje hned. Další funkce přes nákupy v aplikaci – začít můžete bez placení.",
     "facts": [
-      { "value": "Zdarma", "label": "ke stažení" },
-      { "value": "MP3 · M4A", "label": "formáty" },
-      { "value": "23,1 MB", "label": "velikost" },
-      { "value": "iOS 18.6+", "label": "iPhone" }
+      {
+        "value": "Zdarma",
+        "label": "ke stažení"
+      },
+      {
+        "value": "MP3 · M4A",
+        "label": "formáty"
+      },
+      {
+        "value": "23,1 MB",
+        "label": "velikost"
+      },
+      {
+        "value": "iOS 18.6+",
+        "label": "iPhone"
+      }
     ],
     "points": [
-      { "title": "Soukromě", "text": "Video se převádí na vašem iPhonu. Nic se nenahrává na server." },
-      { "title": "Sekundy, ne minuty", "text": "Žádné nahrávání, fronta ani stahování výsledku. Funguje offline." },
-      { "title": "Zabudováno do iOS", "text": "Pošlete jakékoli video z Fotek nebo Souborů přes Sdílet." }
+      {
+        "title": "Soukromě",
+        "text": "Video se převádí na vašem iPhonu. Nic se nenahrává na server."
+      },
+      {
+        "title": "Sekundy, ne minuty",
+        "text": "Žádné nahrávání, fronta ani stahování výsledku. Funguje offline."
+      },
+      {
+        "title": "Zabudováno do iOS",
+        "text": "Pošlete jakékoli video z Fotek nebo Souborů přes Sdílet."
+      }
     ]
   },
   "screenshots": {
@@ -94,24 +100,58 @@
     "title": "Aplikace v akci",
     "subtitle": "Pět obrazovek – jeden úkol: dostat zvuk z videa.",
     "items": [
-      { "src": "/screenshots/1.webp", "alt": "Extrahovat zvuk z videa – extraktor zvuku č. 1 pro iPhone", "caption": "Extrahovat zvuk z videa" },
-      { "src": "/screenshots/2.webp", "alt": "Obrazovka extrakce: převod videa na zvuk na iPhonu", "caption": "Video na zvuk" },
-      { "src": "/screenshots/3.webp", "alt": "Oříznutí zvuku videa značkami začátku a konce před extrakcí", "caption": "Ořez potřebného úseku" },
-      { "src": "/screenshots/4.webp", "alt": "Nabídka Sdílet s hotovým zvukovým souborem", "caption": "Uložit nebo poslat" },
-      { "src": "/screenshots/5.webp", "alt": "Knihovna extrahovaných souborů MP3 v aplikaci", "caption": "Všechny soubory v jedné knihovně" }
+      {
+        "src": "/screenshots/1.webp",
+        "alt": "Extrahovat zvuk z videa – extraktor zvuku č. 1 pro iPhone",
+        "caption": "Extrahovat zvuk z videa"
+      },
+      {
+        "src": "/screenshots/2.webp",
+        "alt": "Obrazovka extrakce: převod videa na zvuk na iPhonu",
+        "caption": "Video na zvuk"
+      },
+      {
+        "src": "/screenshots/3.webp",
+        "alt": "Oříznutí zvuku videa značkami začátku a konce před extrakcí",
+        "caption": "Ořez potřebného úseku"
+      },
+      {
+        "src": "/screenshots/4.webp",
+        "alt": "Nabídka Sdílet s hotovým zvukovým souborem",
+        "caption": "Uložit nebo poslat"
+      },
+      {
+        "src": "/screenshots/5.webp",
+        "alt": "Knihovna extrahovaných souborů MP3 v aplikaci",
+        "caption": "Všechny soubory v jedné knihovně"
+      }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Jak to funguje",
-    "title": "Jak extrahovat zvuk z videa na iPhonu",
-    "subtitle": "Čtyři klepnutí a máte MP3 nebo M4A. Začněte v aplikaci nebo přes Sdílet ve Fotkách."
-  },
-  "howto_steps": {
+    "heading": "Jak extrahovat zvuk z videa na iPhonu",
+    "intro": "Čtyři klepnutí a máte MP3 nebo M4A. Začněte v aplikaci nebo přes Sdílet ve Fotkách.",
     "items": [
-      { "name": "Vyberte video", "text": "Otevřete aplikaci a vyberte video z Fotek nebo Souborů – nebo u libovolného videa klepněte na Sdílet a zvolte „Extrahovat zvuk“.", "image": "/screenshots/2.webp" },
-      { "name": "Podle potřeby ořízněte", "text": "Klepněte na „Oříznout video“ a posuňte žluté značky, aby zůstala jen potřebná část. Nepovinné.", "image": "/screenshots/3.webp" },
-      { "name": "Klepněte na „Extrahovat zvuk“", "text": "Zvuková stopa se převede na MP3 nebo M4A přímo na iPhonu během pár sekund.", "image": "/screenshots/2.webp" },
-      { "name": "Uložte nebo pošlete", "text": "Uložte zvuk do Souborů, pošlete přes AirDrop nebo do libovolné aplikace. Všechny soubory zůstávají v knihovně.", "image": "/screenshots/4.webp" }
+      {
+        "name": "Vyberte video",
+        "text": "Otevřete aplikaci a vyberte video z Fotek nebo Souborů – nebo u libovolného videa klepněte na Sdílet a zvolte „Extrahovat zvuk“.",
+        "image": "/screenshots/2.webp"
+      },
+      {
+        "name": "Podle potřeby ořízněte",
+        "text": "Klepněte na „Oříznout video“ a posuňte žluté značky, aby zůstala jen potřebná část. Nepovinné.",
+        "image": "/screenshots/3.webp"
+      },
+      {
+        "name": "Klepněte na „Extrahovat zvuk“",
+        "text": "Zvuková stopa se převede na MP3 nebo M4A přímo na iPhonu během pár sekund.",
+        "image": "/screenshots/2.webp"
+      },
+      {
+        "name": "Uložte nebo pošlete",
+        "text": "Uložte zvuk do Souborů, pošlete přes AirDrop nebo do libovolné aplikace. Všechny soubory zůstávají v knihovně.",
+        "image": "/screenshots/4.webp"
+      }
     ]
   },
   "guides": {
@@ -146,23 +186,89 @@
       "description": "Návody krok za krokem pro iPhone: zvuk z videa, MP4 a MOV na MP3 nebo M4A, ořez zvuku, uložení hudby, vyzvánění z videa. Zdarma a bez cloudu."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Otázky",
     "title": "Časté otázky o zvuku z videa",
-    "learn_more": "Více informací",
-    "items": [
-      { "question": "Jak extrahovat zvuk z videa na iPhonu?", "answer": "Otevřete Extrahovat zvuk z videa⁺, vyberte video, podle potřeby ořízněte a klepněte na „Extrahovat zvuk“. Zvuk se uloží jako MP3 nebo M4A na iPhonu. Začít můžete i tlačítkem Sdílet ve Fotkách.", "url": "/cs/guides/extract-audio-from-video-iphone/" },
-      { "question": "Jak převést video na MP3 na iPhonu?", "answer": "Pošlete video do aplikace přes Sdílet, klepněte na „Extrahovat zvuk“ a zvolte MP3. Soubor se uloží v zařízení a můžete ho poslat do Souborů, přes AirDrop nebo do libovolné aplikace.", "url": "/cs/guides/convert-video-to-mp3-iphone/" },
-      { "question": "Dá se na iPhonu zdarma převést MP4 na MP3?", "answer": "Ano. Otevřete MP4 v Souborech nebo Fotkách, pošlete do aplikace a uložte jako MP3. Základní převod je zdarma.", "url": "/cs/guides/mp4-to-mp3-iphone/" },
-      { "question": "Jak získat zvuk z videa MOV z fotoaparátu iPhonu?", "answer": "Fotoaparát iPhonu natáčí ve formátu MOV. Pošlete video z Fotek do aplikace a uložte zvuk jako MP3 nebo M4A.", "url": "/cs/guides/mov-to-mp3-iphone/" },
-      { "question": "Dá se zvuk z videa uložit jako M4A?", "answer": "Ano, při extrakci zvolte M4A. Je to nativní formát Applu – menší než MP3 a vhodný pro vyzvánění a GarageBand.", "url": "/cs/guides/video-to-m4a-iphone/" },
-      { "question": "Jde vyjmout zvuk z videa na iPhonu bez aplikace?", "answer": "Ano, přes Zkratky s akcí „Kódovat média“ a volbou „Pouze zvuk“. Výsledek je ale jen M4A a bez ořezu – aplikace je rychlejší pro MP3 a krátké úseky.", "url": "/cs/guides/extract-audio-without-app-iphone/" },
-      { "question": "Je extrakce zvuku z videa online bezpečná?", "answer": "Online služby vyžadují nahrát video na cizí server. Extrahovat zvuk z videa⁺ převádí na iPhonu, takže video zařízení neopustí.", "url": "/cs/guides/extract-audio-online-vs-app/" },
-      { "question": "Jak vyjmout hudbu z videa na iPhonu?", "answer": "Pošlete video do aplikace, ořízněte kolem písně a klepněte na „Extrahovat zvuk“. Ukládejte hudbu jen z vlastních videí nebo z těch, k nimž máte práva.", "url": "/cs/guides/save-music-from-video-iphone/" },
-      { "question": "Dá se vystřihnout jen část zvuku z videa?", "answer": "Ano. Klepněte na „Oříznout video“, označte značkami potřebný úsek a extrahujte – uloží se jen on.", "url": "/cs/guides/trim-audio-from-video-iphone/" },
-      { "question": "Jak získat zvuk ze záznamu obrazovky?", "answer": "Záznamy obrazovky se ukládají do Fotek jako běžná videa. Pošlete záznam do aplikace a extrahujte zvuk. Pokud je soubor bez zvuku, byl při nahrávání vypnutý mikrofon.", "url": "/cs/guides/screen-recording-to-audio-iphone/" },
-      { "question": "Jak poslouchat videopřednášku jako zvuk?", "answer": "Převeďte video přednášky na MP3 a uložte do Souborů. Poslouchejte offline se zhasnutým displejem – soubor zabere mnohem méně místa.", "url": "/cs/guides/lecture-video-to-audio-iphone/" },
-      { "question": "Dá se na iPhonu udělat vyzvánění z videa?", "answer": "Ano. Ořízněte zvuk na 30 sekund, uložte do Souborů a v iOS 26 klepněte na Sdílet → „Použít jako vyzvánění“. Ve starších verzích iOS přes GarageBand.", "url": "/cs/guides/video-to-ringtone-iphone/" }
+    "learn_more_label": "Více informací"
+  },
+  "seo": {
+    "breadcrumb_home": "Extrahovat zvuk z videa⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "CZK"
+        },
+        "featureList": [
+          "Extrakce zvuku z videa do MP3 nebo M4A",
+          "Oříznutí videa před extrakcí zvuku",
+          "Rozšíření Sdílet pro Fotky a Soubory",
+          "Převod v zařízení, bez nahrávání",
+          "Knihovna extrahovaných zvukových souborů"
+        ]
+      }
+    },
+    "faq": [
+      {
+        "question": "Jak extrahovat zvuk z videa na iPhonu?",
+        "answer": "Otevřete Extrahovat zvuk z videa⁺, vyberte video, podle potřeby ořízněte a klepněte na „Extrahovat zvuk“. Zvuk se uloží jako MP3 nebo M4A na iPhonu. Začít můžete i tlačítkem Sdílet ve Fotkách.",
+        "guide": "extract-audio-from-video-iphone"
+      },
+      {
+        "question": "Jak převést video na MP3 na iPhonu?",
+        "answer": "Pošlete video do aplikace přes Sdílet, klepněte na „Extrahovat zvuk“ a zvolte MP3. Soubor se uloží v zařízení a můžete ho poslat do Souborů, přes AirDrop nebo do libovolné aplikace.",
+        "guide": "convert-video-to-mp3-iphone"
+      },
+      {
+        "question": "Dá se na iPhonu zdarma převést MP4 na MP3?",
+        "answer": "Ano. Otevřete MP4 v Souborech nebo Fotkách, pošlete do aplikace a uložte jako MP3. Základní převod je zdarma.",
+        "guide": "mp4-to-mp3-iphone"
+      },
+      {
+        "question": "Jak získat zvuk z videa MOV z fotoaparátu iPhonu?",
+        "answer": "Fotoaparát iPhonu natáčí ve formátu MOV. Pošlete video z Fotek do aplikace a uložte zvuk jako MP3 nebo M4A.",
+        "guide": "mov-to-mp3-iphone"
+      },
+      {
+        "question": "Dá se zvuk z videa uložit jako M4A?",
+        "answer": "Ano, při extrakci zvolte M4A. Je to nativní formát Applu – menší než MP3 a vhodný pro vyzvánění a GarageBand.",
+        "guide": "video-to-m4a-iphone"
+      },
+      {
+        "question": "Jde vyjmout zvuk z videa na iPhonu bez aplikace?",
+        "answer": "Ano, přes Zkratky s akcí „Kódovat média“ a volbou „Pouze zvuk“. Výsledek je ale jen M4A a bez ořezu – aplikace je rychlejší pro MP3 a krátké úseky.",
+        "guide": "extract-audio-without-app-iphone"
+      },
+      {
+        "question": "Je extrakce zvuku z videa online bezpečná?",
+        "answer": "Online služby vyžadují nahrát video na cizí server. Extrahovat zvuk z videa⁺ převádí na iPhonu, takže video zařízení neopustí.",
+        "guide": "extract-audio-online-vs-app"
+      },
+      {
+        "question": "Jak vyjmout hudbu z videa na iPhonu?",
+        "answer": "Pošlete video do aplikace, ořízněte kolem písně a klepněte na „Extrahovat zvuk“. Ukládejte hudbu jen z vlastních videí nebo z těch, k nimž máte práva.",
+        "guide": "save-music-from-video-iphone"
+      },
+      {
+        "question": "Dá se vystřihnout jen část zvuku z videa?",
+        "answer": "Ano. Klepněte na „Oříznout video“, označte značkami potřebný úsek a extrahujte – uloží se jen on.",
+        "guide": "trim-audio-from-video-iphone"
+      },
+      {
+        "question": "Jak získat zvuk ze záznamu obrazovky?",
+        "answer": "Záznamy obrazovky se ukládají do Fotek jako běžná videa. Pošlete záznam do aplikace a extrahujte zvuk. Pokud je soubor bez zvuku, byl při nahrávání vypnutý mikrofon.",
+        "guide": "screen-recording-to-audio-iphone"
+      },
+      {
+        "question": "Jak poslouchat videopřednášku jako zvuk?",
+        "answer": "Převeďte video přednášky na MP3 a uložte do Souborů. Poslouchejte offline se zhasnutým displejem – soubor zabere mnohem méně místa.",
+        "guide": "lecture-video-to-audio-iphone"
+      },
+      {
+        "question": "Dá se na iPhonu udělat vyzvánění z videa?",
+        "answer": "Ano. Ořízněte zvuk na 30 sekund, uložte do Souborů a v iOS 26 klepněte na Sdílet → „Použít jako vyzvánění“. Ve starších verzích iOS přes GarageBand.",
+        "guide": "video-to-ringtone-iphone"
+      }
     ]
   },
   "cta": {

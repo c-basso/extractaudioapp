@@ -19,22 +19,22 @@
       {
         "name": "Nájdite súbor MP4",
         "text": "Otvorte Súbory (Stiahnuté, iCloud Drive alebo „V iPhone“) alebo Fotky a nájdite MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pošlite do „Extrahovať zvuk“",
         "text": "Podržte súbor a zvoľte Zdieľať → „Extrahovať zvuk“. MP4 sa otvorí v aplikácii.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Orežte potrebný úsek (nepovinné)",
         "text": "Ťuknite na „Orezať video“, posuňte žlté značky na začiatok a koniec požadovanej časti, vypočujte si ju a ťuknite na „Uložiť“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Uložte ako MP3",
         "text": "Ťuknite na „Extrahovať zvuk“, zvoľte MP3 a potom Zdieľať → Uložiť do Súborov, aby bolo MP3 vedľa pôvodného MP4.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

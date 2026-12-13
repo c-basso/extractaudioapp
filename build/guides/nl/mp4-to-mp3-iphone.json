@@ -19,22 +19,22 @@
       {
         "name": "Zoek het MP4-bestand",
         "text": "Open Bestanden (Downloads, iCloud Drive of ‘Op mijn iPhone’) of Foto’s en zoek de MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Stuur hem naar de app",
         "text": "Houd het bestand ingedrukt, tik op Deel en kies de app. De MP4 opent in de app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Snijd het gewenste stuk bij (optioneel)",
         "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Bewaar als MP3",
         "text": "Tik op ‘Audio extraheren’, kies MP3 en daarna Deel → Bewaar in Bestanden om de MP3 naast de originele MP4 te zetten.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

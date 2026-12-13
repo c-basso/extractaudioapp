@@ -19,22 +19,22 @@
       {
         "name": "Opret en ny genvej",
         "text": "Åbn Genveje, tryk på +, og kald genvejen »Lyd fra video«.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tilføj »Indkod medie«",
         "text": "Tryk på »Tilføj handling«, søg efter »Indkod medie«, tilføj den, fold indstillingerne ud med pilen, og slå »Kun lyd« til.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tilføj »Gem fil«",
         "text": "Tilføj handlingen »Gem fil«, så resultatet havner i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Vis i Del-menuen",
         "text": "Åbn genvejens detaljer (i-ikonet), slå »Vis på delingsark« til, og tillad typen »Medier«. Send nu en video fra Fotos, og vælg genvejen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

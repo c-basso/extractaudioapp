@@ -19,22 +19,22 @@
       {
         "name": "Намерете MP4 файла",
         "text": "Отворете Файлове (Изтеглени, iCloud Drive или „На моя iPhone“) или Снимки и намерете MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Изпратете в „Extract Audio“",
         "text": "Задръжте файла и изберете „Споделяне“ → „Extract Audio“. MP4 се отваря в приложението.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Изрежете нужния откъс (по желание)",
         "text": "Докоснете „Trim Video“, плъзнете жълтите маркери до началото и края на желаната част, прослушайте и докоснете „Save“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Запишете като MP3",
         "text": "Докоснете „Extract Audio“, изберете MP3, после „Споделяне“ → „Запис във Файлове“, за да е MP3 до оригиналния MP4.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

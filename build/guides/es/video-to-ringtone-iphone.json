@@ -19,22 +19,22 @@
       {
         "name": "Envía el vídeo a la app",
         "text": "Abre el vídeo en Fotos o Archivos, toca «Compartir» y elige la app. Se abrirá con el vídeo ya cargado.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Recorta a 30 segundos",
         "text": "Toca «Recortar vídeo» y selecciona 30 segundos como máximo: es el límite para tonos.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrae y guarda en Archivos",
         "text": "Toca «Extraer audio» (M4A o MP3) y luego «Compartir» → «Guardar en Archivos».",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Usar como tono de llamada",
         "text": "En Archivos, mantén pulsado el audio, toca «Compartir» → «Usar como tono de llamada» (iOS 26). Compruébalo en Ajustes → Sonidos y vibraciones → Tono de llamada.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

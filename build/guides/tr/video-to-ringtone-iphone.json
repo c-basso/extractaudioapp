@@ -19,22 +19,22 @@
       {
         "name": "Videoyu uygulamaya gönder",
         "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "30 saniyeye kırp",
         "text": "“Videoyu Kırp”a dokun ve en fazla 30 saniye seç — zil sesi sınırı budur.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Çıkar ve Dosyalar’a kaydet",
         "text": "“Sesi Çıkar”a (M4A veya MP3) dokun, sonra Paylaş → Dosyalar’a Kaydet.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Zil Sesi Olarak Kullan",
         "text": "Dosyalar’da ses dosyasına basılı tut, Paylaş → “Zil Sesi Olarak Kullan”a dokun (iOS 26). Ayarlar → Sesler ve Dokunuş → Zil Sesi’nden kontrol et.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

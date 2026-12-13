@@ -19,22 +19,22 @@
       {
         "name": "Share the video to the app",
         "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trim the intro and breaks (optional)",
         "text": "Tap Trim Video to cut the waiting time before the lecture starts and any Q&A you don’t need.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tap Extract Audio",
         "text": "Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Save to a Lectures folder",
         "text": "Tap Share → Save to Files and keep a folder per course so every lecture is easy to find.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Send videoen til appen",
         "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Klipp ut ønsket del (valgfritt)",
         "text": "Trykk på «Klipp video», dra de gule markørene til start og slutt på delen du vil ha, lytt og trykk på «Lagre».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Trekk ut som M4A",
         "text": "Trykk på «Trekk ut lyd» og velg formatet M4A.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Arkiver eller send filen",
         "text": "Den ferdige lydfilen vises i biblioteket. Trykk på Del for å arkivere den i Filer, sende den med AirDrop eller til hvilken som helst app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

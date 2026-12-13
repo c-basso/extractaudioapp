@@ -19,22 +19,22 @@
       {
         "name": "Create a new shortcut",
         "text": "Open the Shortcuts app, tap +, and name it Extract Audio.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Add Encode Media with Audio Only",
         "text": "Tap Add Action, search for Encode Media, add it, tap the arrow on the action and switch on Audio Only.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Add Save File",
         "text": "Add the Save File action so the result is saved to the Files app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Show it in the Share Sheet",
         "text": "Open the shortcut settings (the i icon), turn on Show in Share Sheet and accept Media as input. Now share a video from Photos and pick the shortcut.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

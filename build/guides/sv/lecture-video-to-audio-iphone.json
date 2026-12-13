@@ -19,22 +19,22 @@
       {
         "name": "Skicka videon till appen",
         "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ta bort intro och pauser (valfritt)",
         "text": "Tryck på ”Trimma video” för att ta bort väntan före starten och frågestunden du inte behöver.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tryck på ”Extrahera ljud”",
         "text": "Tryck på ”Extrahera ljud” – ljudspåret konverteras direkt på iPhone på några sekunder och inget laddas upp till internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Spara i mappen ”Föreläsningar”",
         "text": "Tryck på Dela → Spara i Filer och skapa en mapp för varje kurs så hittar du inspelningarna snabbt.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

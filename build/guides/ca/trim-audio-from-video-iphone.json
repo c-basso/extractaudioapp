@@ -19,22 +19,22 @@
       {
         "name": "Obre l’app i tria un vídeo",
         "text": "Obre Extract Audio from Video⁺ i tria un vídeo de Fotos o Arxius. Més ràpid: a Fotos, toca Compartir en un vídeo i tria «Extract Audio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Toca «Trim Video»",
         "text": "A la pantalla d’extracció, toca «Trim Video» per obrir la línia de temps.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Arrossega els marcadors",
         "text": "Arrossega els marcadors grocs a l’inici i al final de la part que vols. El temps seleccionat apareix al costat. Escolta-ho i toca «Save».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extreu i desa",
         "text": "Toca «Extract Audio» – només s’exporta la part retallada. Envia-la o desa-la a Arxius.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

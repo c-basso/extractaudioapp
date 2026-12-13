@@ -19,22 +19,22 @@
       {
         "name": "Keresse meg a felvételt a Fotókban",
         "text": "A képernyőfelvételek itt vannak: Fotók → Médiatípusok → Képernyőfelvételek.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Küldje a „Hang kinyerése” alkalmazásba",
         "text": "Nyissa meg a felvételt, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vágja ki a kívánt részt (nem kötelező)",
         "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Nyerje ki és mentse",
         "text": "Koppintson a „Hang kinyerése” gombra, és mentse az MP3-at vagy M4A-t a Fájlokba.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

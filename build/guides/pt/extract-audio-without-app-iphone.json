@@ -19,22 +19,22 @@
       {
         "name": "Crie um novo atalho",
         "text": "Abra o Atalhos, toque em + e dê o nome «Áudio do vídeo».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Adicione «Codificar Mídia»",
         "text": "Toque em «Adicionar Ação», busque «Codificar Mídia», adicione, expanda as opções e ative «Somente Áudio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Adicione «Salvar Arquivo»",
         "text": "Adicione a ação «Salvar Arquivo» para que o resultado vá para o Arquivos.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Mostre no Compartilhar",
         "text": "Abra os ajustes do atalho (ícone i), ative «Mostrar na Folha de Compartilhamento» e permita «Mídia». Agora compartilhe um vídeo de Fotos e escolha o atalho.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Hozzon létre új parancsot",
         "text": "Nyissa meg a Parancsokat, koppintson a + gombra, és nevezze el a parancsot „Hang videóból” néven.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Adja hozzá a „Média kódolása” műveletet",
         "text": "Koppintson a „Művelet hozzáadása” elemre, keressen rá a „Média kódolása” kifejezésre, adja hozzá, nyissa ki a beállításokat a nyíllal, és kapcsolja be a „Csak hang” lehetőséget.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Adja hozzá a „Fájl mentése” műveletet",
         "text": "Adja hozzá a „Fájl mentése” műveletet, hogy az eredmény a Fájlokba kerüljön.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Megjelenítés a Megosztás menüben",
         "text": "Nyissa meg a parancs részleteit (i ikon), kapcsolja be a „Megjelenítés a megosztási lapon” lehetőséget, és engedélyezze a „Média” típust. Most küldjön egy videót a Fotókból, és válassza a parancsot.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

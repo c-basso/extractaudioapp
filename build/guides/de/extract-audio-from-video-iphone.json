@@ -19,22 +19,22 @@
       {
         "name": "App öffnen und Video wählen",
         "text": "Starten Sie Audio aus Video – MP3 & M4A und wählen Sie ein Video aus Fotos oder Dateien. Schneller: In Fotos beim Video auf „Teilen“ tippen und die App wählen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Gewünschten Teil zuschneiden (optional)",
         "text": "Tippen Sie auf „Video zuschneiden“, ziehen Sie die gelben Marker an Anfang und Ende des gewünschten Teils, hören Sie kurz rein und tippen Sie auf „Sichern“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Auf „Audio extrahieren“ tippen",
         "text": "Tippen Sie auf „Audio extrahieren“. Die Tonspur wird in Sekunden direkt auf dem iPhone umgewandelt – nichts wird hochgeladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Audiodatei sichern oder teilen",
         "text": "Die neue Audiodatei erscheint in der Mediathek. Tippen Sie auf „Teilen“, um sie in Dateien zu sichern, per AirDrop zu senden oder an jede App weiterzugeben.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

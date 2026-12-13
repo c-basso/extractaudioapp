@@ -19,22 +19,22 @@
       {
         "name": "Tạo phím tắt mới",
         "text": "Mở Phím tắt, chạm + và đặt tên phím tắt là “Âm thanh từ video”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Thêm “Mã hóa phương tiện”",
         "text": "Chạm “Thêm tác vụ”, tìm “Mã hóa phương tiện”, thêm vào, mở rộng tùy chọn bằng mũi tên và bật “Chỉ âm thanh”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Thêm “Lưu tệp”",
         "text": "Thêm tác vụ “Lưu tệp” để kết quả được lưu vào Tệp.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Bật hiển thị trong Chia sẻ",
         "text": "Mở chi tiết phím tắt (biểu tượng i), bật “Hiển thị trong Bảng chia sẻ” và cho phép loại “Phương tiện”. Giờ hãy gửi video từ Ảnh và chọn phím tắt.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

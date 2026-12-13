@@ -19,22 +19,22 @@
       {
         "name": "Trimite videoclipul în aplicație",
         "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Taie așteptarea și pauzele (opțional)",
         "text": "Atinge „Decupează video” ca să elimini așteptarea de la început și întrebările de care nu ai nevoie.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Atinge „Extrage audio”",
         "text": "Atinge „Extrage audio”. Pista audio este convertită pe iPhone în câteva secunde — nu se încarcă nimic pe internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Salvează într-un dosar Cursuri",
         "text": "Atinge Partajează → Salvează în Fișiere și creează câte un dosar pe materie, ca să găsești totul repede.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

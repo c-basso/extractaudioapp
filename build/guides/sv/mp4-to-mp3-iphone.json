@@ -19,22 +19,22 @@
       {
         "name": "Hitta MP4-filen",
         "text": "Öppna Filer (Hämtade filer, iCloud Drive eller ”På min iPhone”) eller Bilder och leta upp MP4-filen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Skicka till ”Extrahera ljud”",
         "text": "Håll fingret på filen och välj Dela → ”Extrahera ljud”. MP4-filen öppnas i appen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trimma önskad del (valfritt)",
         "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Spara som MP3",
         "text": "Tryck på ”Extrahera ljud”, välj MP3 och sedan Dela → Spara i Filer, så att MP3-filen hamnar bredvid den ursprungliga MP4-filen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

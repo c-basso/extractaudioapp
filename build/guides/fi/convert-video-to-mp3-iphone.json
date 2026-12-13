@@ -19,22 +19,22 @@
       {
         "name": "Lähetä video sovellukseen",
         "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Rajaa haluamasi kohta (valinnainen)",
         "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Irrota MP3:ksi",
         "text": "Napauta ”Irrota ääni” ja valitse MP3-muoto. Videon muunnos MP3:ksi tapahtuu suoraan iPhonella.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tallenna tai lähetä tiedosto",
         "text": "Valmis äänitiedosto näkyy kirjastossa. Napauta Jaa tallentaaksesi sen Tiedostoihin, lähettääksesi AirDropilla tai mihin tahansa sovellukseen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

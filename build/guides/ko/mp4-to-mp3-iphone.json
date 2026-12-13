@@ -19,22 +19,22 @@
       {
         "name": "MP4 파일 찾기",
         "text": "‘파일’(다운로드, iCloud Drive, ‘나의 iPhone’)이나 사진을 열어 MP4를 찾으세요.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "앱으로 보내기",
         "text": "파일을 길게 누르고 ‘공유’를 탭한 뒤 앱을 선택하세요. MP4가 앱에서 열립니다.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "필요한 구간 자르기(선택)",
         "text": "‘영상 자르기’를 탭하고 노란색 마커를 원하는 구간의 시작과 끝으로 드래그한 뒤, 들어 보고 ‘저장’을 탭하세요.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "MP3로 저장",
         "text": "‘오디오 추출’을 탭하고 MP3를 선택한 뒤, ‘공유’ → ‘파일에 저장’으로 원본 MP4 옆에 저장하세요.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Neuen Kurzbefehl anlegen",
         "text": "Öffnen Sie Kurzbefehle, tippen Sie auf + und nennen Sie ihn „Ton aus Video“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "„Medien codieren“ mit „Nur Audio“",
         "text": "Tippen Sie auf „Aktion hinzufügen“, suchen Sie „Medien codieren“, fügen Sie sie hinzu, klappen Sie die Optionen auf und aktivieren Sie „Nur Audio“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "„Datei sichern“ hinzufügen",
         "text": "Ergänzen Sie die Aktion „Datei sichern“, damit das Ergebnis in Dateien landet.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Im Share-Sheet anzeigen",
         "text": "Öffnen Sie die Kurzbefehl-Einstellungen (i-Symbol), aktivieren Sie „Im Share-Sheet anzeigen“ und erlauben Sie „Medien“. Jetzt ein Video aus Fotos teilen und den Kurzbefehl wählen.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

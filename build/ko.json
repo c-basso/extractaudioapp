@@ -23,13 +23,6 @@
   "header": {
     "app_name": "영상 오디오 추출⁺"
   },
-  "app_info": {
-    "name": "영상 오디오 추출⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "KRW"
-  },
   "nav": {
     "how": "사용 방법",
     "guides": "가이드",
@@ -45,15 +38,7 @@
     "ratings": "개 평가",
     "trim_alt": "오디오 추출 전에 영상 자르기",
     "screenshots_label": "앱 스크린샷",
-    "step": "단계",
-    "iphone_app": "아이폰 앱",
-    "features": [
-      "동영상에서 MP3·M4A로 오디오 추출",
-      "추출 전 영상 구간 자르기",
-      "사진·파일용 공유 확장 기능",
-      "기기 내 변환, 업로드 없음",
-      "추출한 오디오 파일 보관함"
-    ]
+    "step": "단계"
   },
   "hero": {
     "eyebrow": "아이폰용 무료 음원 추출 앱",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "사용 방법",
-    "title": "아이폰에서 동영상 음원 추출하는 방법",
-    "subtitle": "네 번의 탭으로 동영상에서 MP3·M4A까지. 앱에서 시작하거나 사진의 ‘공유’에서 시작하세요."
-  },
-  "howto_steps": {
+    "heading": "아이폰에서 동영상 음원 추출하는 방법",
+    "intro": "네 번의 탭으로 동영상에서 MP3·M4A까지. 앱에서 시작하거나 사진의 ‘공유’에서 시작하세요.",
     "items": [
       {
         "name": "동영상 선택",
@@ -203,70 +186,88 @@
       "description": "아이폰 단계별 가이드: 동영상 음원 추출, MP4·MOV를 MP3나 M4A로 변환, 오디오 자르기, 음악 저장, 벨소리 만들기까지. 무료, 기기 안에서 처리."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "자주 묻는 질문",
     "title": "동영상 음원 추출, 자주 묻는 질문",
-    "learn_more": "자세히 보기",
-    "items": [
+    "learn_more_label": "자세히 보기"
+  },
+  "seo": {
+    "breadcrumb_home": "영상 오디오 추출⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "KRW"
+        },
+        "featureList": [
+          "동영상에서 MP3·M4A로 오디오 추출",
+          "추출 전 영상 구간 자르기",
+          "사진·파일용 공유 확장 기능",
+          "기기 내 변환, 업로드 없음",
+          "추출한 오디오 파일 보관함"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "아이폰에서 동영상 음원을 추출하려면?",
         "answer": "영상 오디오 추출⁺을 열고 동영상을 고른 뒤, 필요하면 자르고 ‘오디오 추출’을 탭하세요. 오디오 트랙이 MP3 또는 M4A로 아이폰에 저장됩니다. 사진의 ‘공유’에서 시작할 수도 있어요.",
-        "url": "/ko/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "아이폰에서 동영상을 MP3로 변환하려면?",
         "answer": "‘공유’로 동영상을 앱에 보내고 ‘오디오 추출’을 탭한 뒤 MP3를 선택하세요. 파일은 기기에 남으며 ‘파일’에 저장하거나 AirDrop, 다른 앱으로 보낼 수 있습니다.",
-        "url": "/ko/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "아이폰에서 MP4를 MP3로 무료 변환할 수 있나요?",
         "answer": "네. ‘파일’이나 사진에서 MP4를 열어 앱으로 보내고 MP3로 내보내세요. 기본 변환은 무료입니다.",
-        "url": "/ko/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "아이폰으로 찍은 MOV 영상을 오디오로 바꾸려면?",
         "answer": "아이폰 카메라는 MOV 형식으로 촬영합니다. 사진에서 클립을 앱으로 보내고 MP3 또는 M4A로 소리를 내보내세요.",
-        "url": "/ko/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "동영상 소리를 M4A로 저장할 수 있나요?",
         "answer": "네, 추출할 때 M4A를 선택하세요. Apple 기본 형식이라 MP3보다 가볍고 벨소리나 GarageBand에 딱 맞습니다.",
-        "url": "/ko/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "앱 없이 아이폰 동영상에서 소리를 추출할 수 있나요?",
         "answer": "네, 단축어의 ‘미디어 인코딩’에서 ‘오디오만’을 켜면 됩니다. 다만 M4A만 되고 자르기가 안 되므로, MP3나 짧은 구간은 앱이 더 빠릅니다.",
-        "url": "/ko/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "음원 추출 사이트를 써도 안전한가요?",
         "answer": "온라인 사이트는 동영상을 외부 서버에 업로드해야 합니다. 영상 오디오 추출⁺은 아이폰 안에서 변환하므로 동영상이 기기 밖으로 나가지 않습니다.",
-        "url": "/ko/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "아이폰에서 영상 속 음악만 추출하려면?",
         "answer": "동영상을 앱으로 보내 노래 부분만 자르고 ‘오디오 추출’을 탭하세요. 직접 찍은 영상이나 권리가 있는 영상의 음악만 저장하세요.",
-        "url": "/ko/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "동영상 소리의 일부만 추출할 수 있나요?",
         "answer": "네. ‘영상 자르기’로 필요한 구간을 선택하고 추출하면 그 부분만 저장됩니다.",
-        "url": "/ko/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "화면 기록에서 소리만 추출하려면?",
         "answer": "화면 기록은 사진에 동영상으로 저장됩니다. 앱으로 보내 소리를 추출하세요. 소리가 없다면 기록할 때 마이크가 꺼져 있었던 것입니다.",
-        "url": "/ko/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "강의 영상을 오디오로 들으려면?",
         "answer": "강의 영상을 MP3로 변환해 ‘파일’에 저장하세요. 화면을 끈 채 오프라인으로 들을 수 있고 용량도 훨씬 적게 듭니다.",
-        "url": "/ko/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "아이폰에서 동영상으로 벨소리를 만들 수 있나요?",
         "answer": "네. 소리를 30초 이내로 잘라 ‘파일’에 저장한 뒤, iOS 26에서는 ‘공유’ → ‘벨소리로 사용’을 탭하세요. 이전 iOS에서는 GarageBand를 사용합니다.",
-        "url": "/ko/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

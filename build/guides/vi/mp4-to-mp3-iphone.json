@@ -19,22 +19,22 @@
       {
         "name": "Tìm tệp MP4",
         "text": "Mở Tệp (Tải về, iCloud Drive hoặc “Trên iPhone”) hoặc Ảnh và tìm tệp MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Gửi vào “Tách âm thanh”",
         "text": "Chạm và giữ tệp, chọn Chia sẻ → “Tách âm thanh”. Tệp MP4 mở ra trong ứng dụng.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Cắt đoạn cần lấy (tùy chọn)",
         "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Lưu thành MP3",
         "text": "Chạm “Tách âm thanh”, chọn MP3, rồi Chia sẻ → Lưu vào Tệp để đặt MP3 cạnh tệp MP4 gốc.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

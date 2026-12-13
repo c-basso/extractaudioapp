@@ -19,22 +19,22 @@
       {
         "name": "Gumawa ng bagong shortcut",
         "text": "Buksan ang Shortcuts, i-tap ang + at pangalanan ang shortcut na “Audio mula sa video”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Idagdag ang “Encode Media”",
         "text": "I-tap ang “Add Action”, hanapin ang “Encode Media”, idagdag ito, buksan ang options gamit ang arrow at i-on ang “Audio Only”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Idagdag ang “Save File”",
         "text": "Idagdag ang action na “Save File” para mapunta sa Files ang resulta.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Ipakita sa Share menu",
         "text": "Buksan ang details ng shortcut (i icon), i-on ang “Show in Share Sheet” at payagan ang type na “Media”. Ngayon, ipadala ang video mula sa Photos at piliin ang shortcut.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "MP4ファイルを探す",
         "text": "「ファイル」（ダウンロード、iCloud Drive、「このiPhone内」）または写真を開き、MP4を探します。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "アプリに送る",
         "text": "ファイルを長押しして「共有」をタップし、アプリを選びます。MP4がアプリで開きます。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "必要な部分をトリミング（任意）",
         "text": "「動画をトリミング」をタップし、黄色のマーカーを必要な部分の始まりと終わりにドラッグ。再生して確認し「保存」をタップします。",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "MP3として保存",
         "text": "「音声を抽出」をタップしてMP3を選び、「共有」→「“ファイル”に保存」で元のMP4の隣に保存します。",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

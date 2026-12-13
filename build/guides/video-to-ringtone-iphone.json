@@ -19,22 +19,22 @@
       {
         "name": "Share the video to the app",
         "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trim to 30 seconds or less",
         "text": "Tap Trim Video and select up to 30 seconds — the ringtone limit.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extract and save to Files",
         "text": "Tap Extract Audio (M4A or MP3), then Share → Save to Files.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Use as Ringtone",
         "text": "In the Files app, long-press the audio file, tap Share and choose Use as Ringtone (iOS 26). Confirm in Settings → Sounds & Haptics → Ringtone.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Otvorite aplikaciju i odaberite video",
         "text": "Otvorite Izdvoji zvuk iz videa⁺ i odaberite video iz aplikacije Foto ili Datoteke. Brže: u aplikaciji Foto dodirnite Dijeli na videu i odaberite „Izdvoji zvuk”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodirnite „Skrati video”",
         "text": "Na zaslonu izdvajanja dodirnite „Skrati video” da otvorite vremensku crtu.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Povucite oznake",
         "text": "Povucite lijevu žutu oznaku na početak, a desnu na kraj. Vrijeme odabira prikazano je pokraj njih. Preslušajte i dodirnite „Spremi”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izdvojite i spremite",
         "text": "Dodirnite „Izdvoji zvuk” – izvozi se samo skraćeni dio. Pošaljite ga ili spremite u Datoteke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

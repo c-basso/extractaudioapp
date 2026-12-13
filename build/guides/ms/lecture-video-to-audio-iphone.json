@@ -19,22 +19,22 @@
       {
         "name": "Hantar video ke apl",
         "text": "Buka video dalam Foto atau Fail, ketik Kongsi dan pilih “Ekstrak Audio”. Apl dibuka dengan video yang sudah dimuatkan.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Buang pembukaan dan rehat (pilihan)",
         "text": "Ketik “Potong Video” untuk membuang masa menunggu sebelum bermula dan sesi soal jawab yang tidak diperlukan.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ketik “Ekstrak Audio”",
         "text": "Ketik “Ekstrak Audio” – trek audio ditukar terus di iPhone dalam beberapa saat, dan tiada apa-apa dimuat naik ke internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Simpan ke folder “Kuliah”",
         "text": "Ketik Kongsi → Simpan ke Fail dan cipta folder untuk setiap kursus supaya rakaman mudah dicari.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

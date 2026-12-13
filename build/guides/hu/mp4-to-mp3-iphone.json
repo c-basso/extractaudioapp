@@ -19,22 +19,22 @@
       {
         "name": "Keresse meg az MP4-fájlt",
         "text": "Nyissa meg a Fájlokat (Letöltések, iCloud Drive vagy „iPhone-omon”) vagy a Fotókat, és keresse meg az MP4-et.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Küldje a „Hang kinyerése” alkalmazásba",
         "text": "Tartsa lenyomva a fájlt, és válassza a Megosztás → „Hang kinyerése” lehetőséget. Az MP4 megnyílik az alkalmazásban.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Vágja ki a kívánt részt (nem kötelező)",
         "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Mentse MP3-ként",
         "text": "Koppintson a „Hang kinyerése” gombra, válassza az MP3-at, majd a Megosztás → Mentés a Fájlokba lehetőséget, hogy az MP3 az eredeti MP4 mellé kerüljön.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

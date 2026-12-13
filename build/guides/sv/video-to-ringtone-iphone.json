@@ -19,22 +19,22 @@
       {
         "name": "Skicka videon till appen",
         "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trimma till 30 sekunder",
         "text": "Tryck på ”Trimma video” och välj högst 30 sekunder – det är gränsen för en ringsignal.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahera och spara i Filer",
         "text": "Tryck på ”Extrahera ljud” (M4A eller MP3) och sedan Dela → Spara i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Använd som ringsignal",
         "text": "Håll fingret på ljudfilen i Filer och tryck på Dela → ”Använd som ringsignal” (iOS 26). Kontrollera i Inställningar → Ljud och haptik → Ringsignal.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

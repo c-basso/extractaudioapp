@@ -19,22 +19,22 @@
       {
         "name": "Găsește înregistrarea în Poze",
         "text": "Înregistrările de ecran sunt în Poze → „Tipuri de media” → „Înregistrări ecran”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trimite-o în aplicație",
         "text": "Deschide înregistrarea, atinge Partajează și alege aplicația.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Decupează porțiunea dorită (opțional)",
         "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrage și salvează",
         "text": "Atinge „Extrage audio” și salvează MP3-ul sau M4A-ul în Fișiere.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

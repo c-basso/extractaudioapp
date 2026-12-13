@@ -19,22 +19,22 @@
       {
         "name": "把视频发送到应用",
         "text": "在“照片”或“文件”中打开视频，轻点共享按钮并选择“提取音频”。应用会打开，视频已自动载入。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "去掉开场和休息（可选）",
         "text": "轻点“裁剪视频”，去掉开始前的等待和不需要的问答部分。",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "轻点“提取音频”",
         "text": "轻点“提取音频”，音轨会在iPhone上几秒内完成转换，不会上传到网络。",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "存储到“课程”文件夹",
         "text": "轻点共享 → 存储到“文件”，为每门课建一个文件夹，方便快速找到录音。",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

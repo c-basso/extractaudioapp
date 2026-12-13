@@ -19,22 +19,22 @@
       {
         "name": "Otvorte aplikáciu a vyberte video",
         "text": "Spustite Extrahovať zvuk z videa⁺ a vyberte video z Fotiek alebo Súborov. Rýchlejšie: vo Fotkách pri videu ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ťuknite na „Orezať video“",
         "text": "Na obrazovke extrakcie ťuknite na „Orezať video“ a otvorí sa časová os.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Posuňte značky",
         "text": "Potiahnite ľavú žltú značku na začiatok a pravú na koniec. Čas výberu ukazujú popisky. Vypočujte si výber a ťuknite na „Uložiť“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahujte a uložte",
         "text": "Ťuknite na „Extrahovať zvuk“ – exportuje sa len orezaná časť. Pošlite ju alebo uložte do Súborov.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

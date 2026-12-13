@@ -19,22 +19,22 @@
       {
         "name": "Pošljite video v aplikacijo",
         "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Odstranite uvod in premore (neobvezno)",
         "text": "Dotaknite se „Trim Video“, da odstranite čakanje pred začetkom in nepotreben del z vprašanji.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Dotaknite se „Extract Audio“",
         "text": "Dotaknite se „Extract Audio“ – zvočni posnetek se v nekaj sekundah pretvori neposredno v iPhonu in nič se ne naloži na splet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Shranite v mapo „Predavanja“",
         "text": "Dotaknite se Deli → Shrani v Datoteke in ustvarite mapo za vsak predmet, da posnetke hitro najdete.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

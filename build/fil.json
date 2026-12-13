@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Kunin ang audio mula sa video",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "PHP"
-  },
   "nav": {
     "how": "Paano gumagana",
     "guides": "Mga gabay",
@@ -45,15 +38,7 @@
     "ratings": "ratings",
     "trim_alt": "Pag-trim ng audio ng video bago i-extract",
     "screenshots_label": "Mga screenshot ng app",
-    "step": "Hakbang",
-    "iphone_app": "iPhone app",
-    "features": [
-      "Kunin ang audio sa video bilang MP3 o M4A",
-      "I-trim ang video bago kunin ang audio",
-      "Share extension para sa Photos at Files",
-      "Conversion sa device, walang upload",
-      "Library ng mga na-extract na audio file"
-    ]
+    "step": "Hakbang"
   },
   "hero": {
     "eyebrow": "Libreng audio extractor para sa iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Paano gumagana",
-    "title": "Paano kunin ang audio sa video sa iPhone",
-    "subtitle": "Apat na tap at may MP3 o M4A ka na. Magsimula sa app o sa Share button sa Photos."
-  },
-  "howto_steps": {
+    "heading": "Paano kunin ang audio sa video sa iPhone",
+    "intro": "Apat na tap at may MP3 o M4A ka na. Magsimula sa app o sa Share button sa Photos.",
     "items": [
       {
         "name": "Pumili ng video",
@@ -203,70 +186,88 @@
       "description": "Sunud-sunod na gabay para sa iPhone: audio mula sa video, MP4 at MOV to MP3 o M4A, pag-trim, music mula sa video, ringtone. Libre at walang cloud."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Mga tanong",
     "title": "Mga madalas itanong tungkol sa audio mula sa video",
-    "learn_more": "Alamin pa",
-    "items": [
+    "learn_more_label": "Alamin pa"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Kunin ang audio mula sa video",
+        "offers": {
+          "priceCurrency": "PHP"
+        },
+        "featureList": [
+          "Kunin ang audio sa video bilang MP3 o M4A",
+          "I-trim ang video bago kunin ang audio",
+          "Share extension para sa Photos at Files",
+          "Conversion sa device, walang upload",
+          "Library ng mga na-extract na audio file"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Paano kunin ang audio sa video sa iPhone?",
         "answer": "Buksan ang Extract Audio from Video⁺, piliin ang video, i-trim kung kailangan at i-tap ang “Extract Audio”. Mase-save ang audio bilang MP3 o M4A sa iPhone. Puwede ka ring magsimula sa Share button sa Photos.",
-        "url": "/fil/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Paano gawing MP3 ang video sa iPhone?",
         "answer": "Ipadala ang video sa app gamit ang Share, i-tap ang “Extract Audio” at piliin ang MP3. Mase-save ang file sa device at puwede itong ipadala sa Files, AirDrop o kahit anong app.",
-        "url": "/fil/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Puwede bang i-convert nang libre ang MP4 to MP3 sa iPhone?",
         "answer": "Oo. Buksan ang MP4 sa Files o Photos, ipadala sa app at i-save bilang MP3. Libre ang basic na conversion.",
-        "url": "/fil/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Paano kunin ang audio ng MOV video mula sa camera ng iPhone?",
         "answer": "Sa MOV format nagre-record ang camera ng iPhone. Ipadala ang video mula sa Photos papunta sa app at i-save ang audio bilang MP3 o M4A.",
-        "url": "/fil/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Puwede bang i-save bilang M4A ang audio ng video?",
         "answer": "Oo, piliin ang M4A kapag nag-e-extract. Ito ang sariling format ng Apple – mas maliit sa MP3 at bagay sa ringtone at GarageBand.",
-        "url": "/fil/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Puwede bang kunin ang audio sa video sa iPhone nang walang app?",
         "answer": "Oo, gamit ang Shortcuts na may action na “Encode Media” at option na “Audio Only”. Pero M4A lang ang resulta at walang trim – mas mabilis ang app para sa MP3 at maiikling clip.",
-        "url": "/fil/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Ligtas ba ang pag-extract ng audio sa video online?",
         "answer": "Kailangang i-upload ng mga online service ang video sa server ng iba. Sa iPhone mismo nagko-convert ang Extract Audio from Video⁺, kaya hindi umaalis sa device ang video.",
-        "url": "/fil/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Paano kunin ang music sa video sa iPhone?",
         "answer": "Ipadala ang video sa app, i-trim sa paligid ng kanta at i-tap ang “Extract Audio”. Mag-save lang ng music mula sa sarili mong video o sa mga video na may karapatan ka.",
-        "url": "/fil/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Puwede bang bahagi lang ng audio ang kunin sa video?",
         "answer": "Oo. I-tap ang “Trim Video”, piliin gamit ang mga marker ang gustong bahagi at i-extract – iyon lang ang mase-save.",
-        "url": "/fil/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Paano kunin ang audio ng screen recording?",
         "answer": "Sa Photos nase-save ang screen recording bilang ordinaryong video. Ipadala ang recording sa app at i-extract ang audio. Kung walang tunog ang file, naka-off ang mikropono habang nagre-record.",
-        "url": "/fil/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Paano pakinggan ang video lecture bilang audio?",
         "answer": "Gawing MP3 ang video ng lecture at i-save sa Files. Pakinggan offline kahit naka-off ang screen – mas maliit ang espasyong kinakain ng file.",
-        "url": "/fil/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Puwede bang gumawa ng ringtone mula sa video sa iPhone?",
         "answer": "Oo. I-trim ang audio hanggang 30 segundo, i-save sa Files, tapos sa iOS 26 i-tap ang Share → “Use as Ringtone”. Sa mas lumang iOS, gamitin ang GarageBand.",
-        "url": "/fil/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

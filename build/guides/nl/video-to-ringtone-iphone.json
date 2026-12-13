@@ -19,22 +19,22 @@
       {
         "name": "Stuur de video naar de app",
         "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Snijd bij tot 30 seconden",
         "text": "Tik op ‘Video bijsnijden’ en kies maximaal 30 seconden — de limiet voor beltonen.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraheer en bewaar in Bestanden",
         "text": "Tik op ‘Audio extraheren’ (M4A of MP3) en daarna op Deel → Bewaar in Bestanden.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Gebruik als beltoon",
         "text": "Houd in Bestanden het audiobestand ingedrukt, tik op Deel → ‘Gebruik als beltoon’ (iOS 26). Controleer in Instellingen → Horen en voelen → Beltoon.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Open the app and pick a video",
         "text": "Launch Extract Audio from Video⁺ and choose a video from your Photos library or the Files app. Shortcut: in Photos, tap Share on the video and choose Extract Audio.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tap Trim Video",
         "text": "On the Audio Extraction screen tap Trim Video to open the timeline.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Drag the handles",
         "text": "Drag the yellow left handle to the start and the right handle to the end. The time labels show the exact selection. Tap play to preview, then Save.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extract and save the clip",
         "text": "Tap Extract Audio. Only the trimmed part is exported. Share it or save it to Files.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Envoyez la vidéo à l’app",
         "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Retirez l’attente et les pauses (facultatif)",
         "text": "Touchez « Couper la vidéo » pour enlever l’attente avant le début et les questions dont vous n’avez pas besoin.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Touchez « Extraire l’audio »",
         "text": "Touchez « Extraire l’audio ». La piste son est convertie sur votre iPhone en quelques secondes — rien n’est envoyé en ligne.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Rangez-le dans un dossier Cours",
         "text": "Touchez Partager → Enregistrer dans Fichiers et créez un dossier par matière pour tout retrouver facilement.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

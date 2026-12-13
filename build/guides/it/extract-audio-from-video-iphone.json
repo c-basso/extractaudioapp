@@ -19,22 +19,22 @@
       {
         "name": "Apri l’app e scegli un video",
         "text": "Avvia Estrarre Audio da Video⁺ e scegli un video da Foto o da File. Più veloce: in Foto tocca Condividi sul video e scegli l’app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Taglia la parte che ti serve (facoltativo)",
         "text": "Tocca «Taglia video», trascina i marcatori gialli all’inizio e alla fine della parte che vuoi, ascoltala e tocca «Salva».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tocca «Estrai audio»",
         "text": "Tocca «Estrai audio». La traccia audio viene convertita sul tuo iPhone in pochi secondi: non viene caricato nulla online.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Salva o condividi il file audio",
         "text": "Il nuovo file audio compare nella libreria. Tocca Condividi per salvarlo su File, inviarlo con AirDrop o a qualsiasi app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

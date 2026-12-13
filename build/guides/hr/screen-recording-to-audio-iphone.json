@@ -19,22 +19,22 @@
       {
         "name": "Pronađite snimku u aplikaciji Foto",
         "text": "Snimanja zaslona nalaze se u Foto → Vrste medija → Snimanja zaslona.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pošaljite u „Izdvoji zvuk”",
         "text": "Otvorite snimku, dodirnite Dijeli i odaberite „Izdvoji zvuk”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Skratite željeni dio (nije obavezno)",
         "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izdvojite i spremite",
         "text": "Dodirnite „Izdvoji zvuk” i spremite MP3 ili M4A u Datoteke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

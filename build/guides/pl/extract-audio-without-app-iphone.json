@@ -19,22 +19,22 @@
       {
         "name": "Utwórz nowy skrót",
         "text": "Otwórz Skróty, stuknij + i nazwij skrót „Dźwięk z filmu”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodaj „Koduj multimedia”",
         "text": "Stuknij „Dodaj czynność”, wyszukaj „Koduj multimedia”, dodaj ją, rozwiń opcje i włącz „Tylko audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Dodaj „Zachowaj plik”",
         "text": "Dodaj akcję „Zachowaj plik”, aby wynik trafiał do Plików.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Pokaż w Udostępnij",
         "text": "Otwórz ustawienia skrótu (ikona i), włącz „Pokaż w arkuszu udostępniania” i zezwól na „Multimedia”. Teraz udostępnij film ze Zdjęć i wybierz skrót.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

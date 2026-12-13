@@ -19,22 +19,22 @@
       {
         "name": "Skicka videon till appen",
         "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trimma önskad del (valfritt)",
         "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahera som MP3",
         "text": "Tryck på ”Extrahera ljud” och välj formatet MP3. Konverteringen från video till MP3 sker direkt på iPhone.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Spara eller skicka filen",
         "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Crea un nuovo comando",
         "text": "Apri Comandi, tocca + e chiamalo «Audio dal video».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Aggiungi «Codifica contenuto multimediale»",
         "text": "Tocca «Aggiungi azione», cerca «Codifica contenuto multimediale», aggiungila, espandi le opzioni e attiva «Solo audio».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Aggiungi «Salva file»",
         "text": "Aggiungi l’azione «Salva file» così il risultato finisce in File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Mostralo in Condividi",
         "text": "Apri le impostazioni del comando (icona i), attiva «Mostra nel foglio di condivisione» e consenti «Contenuto multimediale». Ora condividi un video da Foto e scegli il comando.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

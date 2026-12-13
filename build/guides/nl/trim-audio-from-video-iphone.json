@@ -19,22 +19,22 @@
       {
         "name": "Open de app en kies een video",
         "text": "Start Audio uit Video naar MP3⁺ en kies een video uit Foto’s of Bestanden. Sneller: tik in Foto’s bij de video op Deel en kies de app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tik op ‘Video bijsnijden’",
         "text": "Tik in het extractiescherm op ‘Video bijsnijden’ om de tijdlijn te openen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Sleep de markeringen",
         "text": "Sleep de linker gele markering naar het begin en de rechter naar het einde. De tijden tonen de exacte selectie. Luister en tik op ‘Bewaar’.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraheer en bewaar het fragment",
         "text": "Tik op ‘Audio extraheren’. Alleen het bijgesneden deel wordt geëxporteerd — deel het of bewaar het in Bestanden.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

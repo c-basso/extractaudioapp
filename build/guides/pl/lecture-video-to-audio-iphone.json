@@ -19,22 +19,22 @@
       {
         "name": "Wyślij film do aplikacji",
         "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Wytnij czekanie i przerwy (opcjonalnie)",
         "text": "Stuknij „Przytnij wideo”, aby usunąć czekanie przed startem i niepotrzebne pytania.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Stuknij „Wyodrębnij audio”",
         "text": "Stuknij „Wyodrębnij audio”. Ścieżka dźwiękowa zostanie przekonwertowana na iPhonie w kilka sekund — nic nie jest wysyłane do sieci.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Zachowaj w folderze Wykłady",
         "text": "Stuknij Udostępnij → Zachowaj w Plikach i utwórz folder na każdy przedmiot, żeby szybko wszystko znaleźć.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

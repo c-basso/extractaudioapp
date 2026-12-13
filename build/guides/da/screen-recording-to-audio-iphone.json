@@ -19,22 +19,22 @@
       {
         "name": "Find optagelsen i Fotos",
         "text": "Skærmoptagelser findes i Fotos → Medietyper → Skærmoptagelser.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Send til »Udtræk lyd«",
         "text": "Åbn optagelsen, tryk på Del, og vælg »Udtræk lyd«.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Beskær det ønskede stykke (valgfrit)",
         "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Udtræk og gem",
         "text": "Tryk på »Udtræk lyd«, og gem MP3- eller M4A-filen i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

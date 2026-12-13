@@ -19,22 +19,22 @@
       {
         "name": "App öffnen und Video wählen",
         "text": "Starten Sie Audio aus Video – MP3 & M4A und wählen Sie ein Video aus Fotos oder Dateien. Schneller: In Fotos beim Video auf „Teilen“ tippen und die App wählen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "„Video zuschneiden“ tippen",
         "text": "Tippen Sie im Extrahieren-Bildschirm auf „Video zuschneiden“, um die Zeitleiste zu öffnen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Marker ziehen",
         "text": "Ziehen Sie den linken gelben Marker an den Anfang und den rechten an das Ende. Die Zeitangaben zeigen die genaue Auswahl. Anhören, dann „Sichern“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ausschnitt extrahieren und sichern",
         "text": "Tippen Sie auf „Audio extrahieren“. Nur der zugeschnittene Teil wird exportiert – teilen oder in Dateien sichern.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Lag en ny snarvei",
         "text": "Åpne Snarveier, trykk på + og kall snarveien «Lyd fra video».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Legg til «Kod medier»",
         "text": "Trykk på «Legg til handling», søk etter «Kod medier», legg den til, åpne valgene med pilen og slå på «Kun lyd».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Legg til «Arkiver fil»",
         "text": "Legg til handlingen «Arkiver fil», slik at resultatet havner i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Vis i Del-menyen",
         "text": "Åpne detaljene for snarveien (i-ikonet), slå på «Vis i delingsark» og tillat typen «Medier». Send nå en video fra Bilder og velg snarveien.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

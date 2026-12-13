@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Extrage audio din video — MP3 și M4A",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "RON"
-  },
   "nav": {
     "how": "Cum funcționează",
     "guides": "Ghiduri",
@@ -45,15 +38,7 @@
     "ratings": "evaluări",
     "trim_alt": "Decuparea sunetului video înainte de extragere",
     "screenshots_label": "Capturi de ecran ale aplicației",
-    "step": "Pasul",
-    "iphone_app": "aplicație pentru iPhone",
-    "features": [
-      "Extrage audio din video în MP3 sau M4A",
-      "Decupează videoclipul înainte de extragere",
-      "Extensie de partajare pentru Poze și Fișiere",
-      "Conversie pe dispozitiv, fără upload",
-      "Bibliotecă cu fișierele audio extrase"
-    ]
+    "step": "Pasul"
   },
   "hero": {
     "eyebrow": "Extractor audio gratuit pentru iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Cum funcționează",
-    "title": "Cum extragi audio din video pe iPhone",
-    "subtitle": "Patru atingeri de la video la MP3 sau M4A. Începe în aplicație sau din Partajează în Poze."
-  },
-  "howto_steps": {
+    "heading": "Cum extragi audio din video pe iPhone",
+    "intro": "Patru atingeri de la video la MP3 sau M4A. Începe în aplicație sau din Partajează în Poze.",
     "items": [
       {
         "name": "Alege un video",
@@ -203,70 +186,88 @@
       "description": "Ghiduri pas cu pas pentru iPhone: extrage audio din video, MP4 și MOV în MP3 sau M4A, decupează sunetul, salvează muzică, creează tonuri de apel. Gratuit."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Întrebări",
     "title": "Întrebări frecvente despre audio din video",
-    "learn_more": "Află mai multe",
-    "items": [
+    "learn_more_label": "Află mai multe"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extrage audio din video — MP3 și M4A",
+        "offers": {
+          "priceCurrency": "RON"
+        },
+        "featureList": [
+          "Extrage audio din video în MP3 sau M4A",
+          "Decupează videoclipul înainte de extragere",
+          "Extensie de partajare pentru Poze și Fișiere",
+          "Conversie pe dispozitiv, fără upload",
+          "Bibliotecă cu fișierele audio extrase"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Cum extragi audio dintr-un video pe iPhone?",
         "answer": "Deschide Extract Audio from Video⁺, alege videoclipul, decupează-l dacă e nevoie și atinge „Extrage audio”. Pista audio se salvează ca MP3 sau M4A pe iPhone. Poți începe și din Partajează în Poze.",
-        "url": "/ro/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Cum transformi un video în MP3 pe iPhone?",
         "answer": "Trimite videoclipul în aplicație din Partajează, atinge „Extrage audio” și alege MP3. Fișierul rămâne pe dispozitiv și îl poți salva în Fișiere, trimite prin AirDrop sau în orice aplicație.",
-        "url": "/ro/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Pot converti gratuit MP4 în MP3 pe iPhone?",
         "answer": "Da. Deschide MP4-ul în Fișiere sau Poze, trimite-l în aplicație și exportă-l ca MP3. Conversia de bază este gratuită.",
-        "url": "/ro/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Cum transformi un video MOV de pe iPhone în audio?",
         "answer": "Camera iPhone-ului filmează în format MOV. Trimite clipul din Poze în aplicație și exportă sunetul ca MP3 sau M4A.",
-        "url": "/ro/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Pot salva sunetul unui video ca M4A?",
         "answer": "Da, alege M4A la extragere. E formatul Apple: mai mic decât MP3 și ideal pentru tonuri de apel și GarageBand.",
-        "url": "/ro/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Se poate extrage audio din video pe iPhone fără aplicație?",
         "answer": "Da, cu o scurtătură care folosește „Codifică media” cu „Doar audio”. Dar salvează doar M4A și nu decupează; pentru MP3 sau fragmente scurte aplicația e mai rapidă.",
-        "url": "/ro/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Este sigur să extragi audio din video online?",
         "answer": "Serviciile online îți cer să încarci videoclipul pe serverul altcuiva. Extract Audio from Video⁺ convertește pe iPhone, așa că videoclipurile tale nu părăsesc dispozitivul.",
-        "url": "/ro/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Cum extragi muzica dintr-un video pe iPhone?",
         "answer": "Trimite videoclipul în aplicație, decupează în jurul melodiei și atinge „Extrage audio”. Salvează muzică doar din videoclipurile tale sau din cele la care ai drepturi.",
-        "url": "/ro/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Pot extrage doar o parte din sunetul unui video?",
         "answer": "Da. Atinge „Decupează video”, selectează porțiunea de care ai nevoie și extrage — se salvează doar acea parte.",
-        "url": "/ro/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Cum scoți sunetul dintr-o înregistrare de ecran?",
         "answer": "Înregistrările de ecran sunt salvate ca videoclipuri în Poze. Trimite una în aplicație și extrage sunetul. Dacă fișierul e mut, microfonul a fost oprit la înregistrare.",
-        "url": "/ro/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Cum asculți un curs înregistrat video ca audio?",
         "answer": "Convertește videoclipul cursului în MP3 și salvează-l în Fișiere. Îl asculți offline cu ecranul stins și ocupă mult mai puțin spațiu.",
-        "url": "/ro/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Pot face un ton de apel dintr-un video pe iPhone?",
         "answer": "Da. Decupează sunetul la 30 de secunde, salvează-l în Fișiere și, în iOS 26, atinge Partajează → „Folosește ca ton de apel”. În versiunile mai vechi folosește GarageBand.",
-        "url": "/ro/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

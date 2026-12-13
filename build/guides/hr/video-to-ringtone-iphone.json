@@ -19,22 +19,22 @@
       {
         "name": "Pošaljite video u aplikaciju",
         "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Skratite na 30 sekundi",
         "text": "Dodirnite „Skrati video” i odaberite najviše 30 sekundi – to je ograničenje za melodiju zvona.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Izdvojite i spremite u Datoteke",
         "text": "Dodirnite „Izdvoji zvuk” (M4A ili MP3), zatim Dijeli → Spremi u Datoteke.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Koristi kao melodiju zvona",
         "text": "U Datotekama dugo pritisnite audiodatoteku i dodirnite Dijeli → „Koristi kao melodiju zvona” (iOS 26). Provjerite u Postavke → Zvukovi i haptika → Melodija zvona.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

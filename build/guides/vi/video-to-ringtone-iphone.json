@@ -19,22 +19,22 @@
       {
         "name": "Gửi video vào ứng dụng",
         "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Cắt còn 30 giây",
         "text": "Chạm “Cắt video” và chọn tối đa 30 giây — đây là giới hạn cho nhạc chuông.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tách và lưu vào Tệp",
         "text": "Chạm “Tách âm thanh” (M4A hoặc MP3), rồi Chia sẻ → Lưu vào Tệp.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Dùng làm nhạc chuông",
         "text": "Trong Tệp, chạm và giữ tệp âm thanh, chạm Chia sẻ → “Dùng làm nhạc chuông” (iOS 26). Kiểm tra trong Cài đặt → Âm thanh & cảm ứng → Nhạc chuông.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

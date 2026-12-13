@@ -19,22 +19,22 @@
       {
         "name": "Temukan file MP4",
         "text": "Buka File (Unduhan, iCloud Drive, atau “Di iPhone Saya”) atau Foto dan cari MP4-nya.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Kirim ke “Ekstrak Audio”",
         "text": "Tekan lama file, lalu pilih Bagikan → “Ekstrak Audio”. MP4 terbuka di aplikasi.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Potong bagian yang diinginkan (opsional)",
         "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Simpan sebagai MP3",
         "text": "Ketuk “Ekstrak Audio”, pilih MP3, lalu Bagikan → Simpan ke File agar MP3 berada di samping MP4 aslinya.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Udtræk lyd fra video⁺"
   },
-  "app_info": {
-    "name": "Udtræk lyd fra video⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "DKK"
-  },
   "nav": {
     "how": "Sådan virker det",
     "guides": "Guides",
@@ -45,15 +38,7 @@
     "ratings": "bedømmelser",
     "trim_alt": "Beskæring af videolyd før udtrækning",
     "screenshots_label": "Skærmbilleder af appen",
-    "step": "Trin",
-    "iphone_app": "app til iPhone",
-    "features": [
-      "Udtræk lyd fra video til MP3 eller M4A",
-      "Beskær videoen før lyden udtrækkes",
-      "Del-udvidelse til Fotos og Filer",
-      "Konvertering på enheden, uden upload",
-      "Bibliotek med udtrukne lydfiler"
-    ]
+    "step": "Trin"
   },
   "hero": {
     "eyebrow": "Gratis lydudtræk til iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Sådan virker det",
-    "title": "Sådan udtrækker du lyd fra video på iPhone",
-    "subtitle": "Fire tryk, og du har en MP3 eller M4A. Start i appen eller fra Del i Fotos."
-  },
-  "howto_steps": {
+    "heading": "Sådan udtrækker du lyd fra video på iPhone",
+    "intro": "Fire tryk, og du har en MP3 eller M4A. Start i appen eller fra Del i Fotos.",
     "items": [
       {
         "name": "Vælg en video",
@@ -203,70 +186,88 @@
       "description": "Trin-for-trin-guides til iPhone: lyd fra video, MP4 og MOV til MP3 eller M4A, beskær lyd, gem musik, lav ringetoner fra video. Gratis og uden skyen."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Spørgsmål",
     "title": "Ofte stillede spørgsmål om lyd fra video",
-    "learn_more": "Læs mere",
-    "items": [
+    "learn_more_label": "Læs mere"
+  },
+  "seo": {
+    "breadcrumb_home": "Udtræk lyd fra video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "DKK"
+        },
+        "featureList": [
+          "Udtræk lyd fra video til MP3 eller M4A",
+          "Beskær videoen før lyden udtrækkes",
+          "Del-udvidelse til Fotos og Filer",
+          "Konvertering på enheden, uden upload",
+          "Bibliotek med udtrukne lydfiler"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Hvordan udtrækker man lyd fra en video på iPhone?",
         "answer": "Åbn Udtræk lyd fra video⁺, vælg videoen, beskær efter behov, og tryk på »Udtræk lyd«. Lyden gemmes som MP3 eller M4A på iPhone. Du kan også starte fra Del-knappen i Fotos.",
-        "url": "/da/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Hvordan konverterer man video til MP3 på iPhone?",
         "answer": "Send videoen til appen via Del, tryk på »Udtræk lyd«, og vælg MP3. Filen gemmes på enheden og kan sendes til Filer, med AirDrop eller til en hvilken som helst app.",
-        "url": "/da/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Kan man konvertere MP4 til MP3 gratis på iPhone?",
         "answer": "Ja. Åbn MP4-filen i Filer eller Fotos, send den til appen, og gem den som MP3. Den grundlæggende konvertering er gratis.",
-        "url": "/da/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Hvordan får man lyden fra en MOV-video fra iPhone-kameraet?",
         "answer": "iPhone-kameraet optager i MOV-format. Send videoen fra Fotos til appen, og gem lyden som MP3 eller M4A.",
-        "url": "/da/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Kan man gemme lyden fra en video som M4A?",
         "answer": "Ja, vælg M4A ved udtrækket. Det er Apples eget format – mindre end MP3 og velegnet til ringetoner og GarageBand.",
-        "url": "/da/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Kan man udtrække lyd fra video på iPhone uden en app?",
         "answer": "Ja, via Genveje med handlingen »Indkod medie« og indstillingen »Kun lyd«. Men resultatet er kun M4A og uden beskæring – appen er hurtigere til MP3 og korte klip.",
-        "url": "/da/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Er det sikkert at udtrække lyd fra video online?",
         "answer": "Onlinetjenester kræver, at du uploader videoen til en fremmed server. Udtræk lyd fra video⁺ konverterer på iPhone, så videoen forlader aldrig enheden.",
-        "url": "/da/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Hvordan udtrækker man musik fra en video på iPhone?",
         "answer": "Send videoen til appen, beskær omkring sangen, og tryk på »Udtræk lyd«. Gem kun musik fra dine egne videoer eller videoer, du har rettigheder til.",
-        "url": "/da/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Kan man klippe kun en del af lyden fra en video?",
         "answer": "Ja. Tryk på »Beskær video«, markér det ønskede stykke med markørerne, og udtræk – kun det stykke gemmes.",
-        "url": "/da/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Hvordan får man lyden fra en skærmoptagelse?",
         "answer": "Skærmoptagelser gemmes i Fotos som almindelige videoer. Send optagelsen til appen, og udtræk lyden. Er filen uden lyd, var mikrofonen slået fra under optagelsen.",
-        "url": "/da/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Hvordan lytter man til en videoforelæsning som lyd?",
         "answer": "Konverter forelæsningsvideoen til MP3, og gem den i Filer. Lyt offline med slukket skærm – filen fylder meget mindre.",
-        "url": "/da/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Kan man lave en ringetone fra en video på iPhone?",
         "answer": "Ja. Beskær lyden til højst 30 sekunder, gem den i Filer, og tryk i iOS 26 på Del → »Brug som ringetone«. På ældre iOS-versioner via GarageBand.",
-        "url": "/da/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

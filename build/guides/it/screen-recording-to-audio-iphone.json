@@ -19,22 +19,22 @@
       {
         "name": "Trova la registrazione in Foto",
         "text": "Le registrazioni schermo sono in Foto → «Tipi di media» → «Registrazioni schermo».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Inviala all’app",
         "text": "Apri la registrazione, tocca Condividi e scegli l’app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Taglia la parte che ti serve (facoltativo)",
         "text": "Tocca «Taglia video», trascina i marcatori gialli all’inizio e alla fine della parte che vuoi, ascoltala e tocca «Salva».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Estrai e salva",
         "text": "Tocca «Estrai audio» e salva l’MP3 o l’M4A su File.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

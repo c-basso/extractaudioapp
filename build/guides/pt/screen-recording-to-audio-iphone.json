@@ -19,22 +19,22 @@
       {
         "name": "Ache a gravação em Fotos",
         "text": "As gravações de tela ficam em Fotos → «Tipos de Mídia» → «Gravações de Tela».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Envie para o app",
         "text": "Abra a gravação, toque em Compartilhar e escolha o app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Corte o trecho que você precisa (opcional)",
         "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraia e salve",
         "text": "Toque em «Extrair áudio» e salve o MP3 ou M4A em Arquivos.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

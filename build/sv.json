@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extrahera ljud från video⁺"
   },
-  "app_info": {
-    "name": "Extrahera ljud från video⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "SEK"
-  },
   "nav": {
     "how": "Så fungerar det",
     "guides": "Guider",
@@ -45,15 +38,7 @@
     "ratings": "betyg",
     "trim_alt": "Trimning av videons ljud före extrahering",
     "screenshots_label": "Skärmbilder från appen",
-    "step": "Steg",
-    "iphone_app": "app för iPhone",
-    "features": [
-      "Extrahera ljud från video till MP3 eller M4A",
-      "Trimma videon innan ljudet extraheras",
-      "Dela-tillägg för Bilder och Filer",
-      "Konvertering på enheten, ingen uppladdning",
-      "Bibliotek med extraherade ljudfiler"
-    ]
+    "step": "Steg"
   },
   "hero": {
     "eyebrow": "Gratis ljudextrahering för iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Så fungerar det",
-    "title": "Så extraherar du ljud från video på iPhone",
-    "subtitle": "Fyra tryck, så har du en MP3 eller M4A. Börja i appen eller från Dela i Bilder."
-  },
-  "howto_steps": {
+    "heading": "Så extraherar du ljud från video på iPhone",
+    "intro": "Fyra tryck, så har du en MP3 eller M4A. Börja i appen eller från Dela i Bilder.",
     "items": [
       {
         "name": "Välj en video",
@@ -203,70 +186,88 @@
       "description": "Steg-för-steg-guider för iPhone: ljud från video, MP4 och MOV till MP3 eller M4A, trimma ljud, ta musik från video, skapa ringsignaler. Gratis, utan moln."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Frågor",
     "title": "Vanliga frågor om ljud från video",
-    "learn_more": "Läs mer",
-    "items": [
+    "learn_more_label": "Läs mer"
+  },
+  "seo": {
+    "breadcrumb_home": "Extrahera ljud från video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "SEK"
+        },
+        "featureList": [
+          "Extrahera ljud från video till MP3 eller M4A",
+          "Trimma videon innan ljudet extraheras",
+          "Dela-tillägg för Bilder och Filer",
+          "Konvertering på enheten, ingen uppladdning",
+          "Bibliotek med extraherade ljudfiler"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Hur extraherar man ljud från en video på iPhone?",
         "answer": "Öppna Extrahera ljud från video⁺, välj videon, trimma vid behov och tryck på ”Extrahera ljud”. Ljudet sparas som MP3 eller M4A på iPhone. Du kan också börja från Dela-knappen i Bilder.",
-        "url": "/sv/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Hur konverterar man video till MP3 på iPhone?",
         "answer": "Skicka videon till appen via Dela, tryck på ”Extrahera ljud” och välj MP3. Filen sparas på enheten och kan skickas till Filer, med AirDrop eller till vilken app som helst.",
-        "url": "/sv/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Kan man konvertera MP4 till MP3 gratis på iPhone?",
         "answer": "Ja. Öppna MP4-filen i Filer eller Bilder, skicka den till appen och spara som MP3. Den grundläggande konverteringen är gratis.",
-        "url": "/sv/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Hur får man ljudet från en MOV-video från iPhone-kameran?",
         "answer": "iPhone-kameran spelar in i MOV-format. Skicka videon från Bilder till appen och spara ljudet som MP3 eller M4A.",
-        "url": "/sv/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Kan man spara ljudet från en video som M4A?",
         "answer": "Ja, välj M4A vid extraheringen. Det är Apples eget format – mindre än MP3 och passar för ringsignaler och GarageBand.",
-        "url": "/sv/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Kan man extrahera ljud från video på iPhone utan app?",
         "answer": "Ja, via Genvägar med åtgärden ”Koda media” och alternativet ”Endast ljud”. Men resultatet blir bara M4A och utan trimning – appen är snabbare för MP3 och korta klipp.",
-        "url": "/sv/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Är det säkert att extrahera ljud från video online?",
         "answer": "Onlinetjänster kräver att du laddar upp videon till någon annans server. Extrahera ljud från video⁺ konverterar på iPhone, så videon lämnar aldrig enheten.",
-        "url": "/sv/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Hur tar man musik från en video på iPhone?",
         "answer": "Skicka videon till appen, trimma runt låten och tryck på ”Extrahera ljud”. Spara bara musik från dina egna videor eller videor du har rättigheter till.",
-        "url": "/sv/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Kan man klippa ut bara en del av ljudet från en video?",
         "answer": "Ja. Tryck på ”Trimma video”, markera önskad del med markörerna och extrahera – bara den delen sparas.",
-        "url": "/sv/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Hur får man ljudet från en skärminspelning?",
         "answer": "Skärminspelningar sparas i Bilder som vanliga videor. Skicka inspelningen till appen och extrahera ljudet. Saknar filen ljud var mikrofonen avstängd under inspelningen.",
-        "url": "/sv/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Hur lyssnar man på en videoföreläsning som ljud?",
         "answer": "Konvertera föreläsningsvideon till MP3 och spara den i Filer. Lyssna offline med skärmen avstängd – filen tar mycket mindre plats.",
-        "url": "/sv/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Kan man göra en ringsignal från en video på iPhone?",
         "answer": "Ja. Trimma ljudet till högst 30 sekunder, spara i Filer och tryck i iOS 26 på Dela → ”Använd som ringsignal”. I äldre iOS-versioner via GarageBand.",
-        "url": "/sv/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

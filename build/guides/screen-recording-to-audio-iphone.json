@@ -19,22 +19,22 @@
       {
         "name": "Find the recording in Photos",
         "text": "Screen recordings appear in Photos → Media Types → Screen Recordings.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Share to Extract Audio",
         "text": "Open the recording, tap Share and choose Extract Audio.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Trim to the part you need (optional)",
         "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extract and save",
         "text": "Tap Extract Audio and save the MP3 or M4A to Files.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

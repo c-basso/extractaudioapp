@@ -6,8 +6,8 @@
     <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
     <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
     <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":{{app_info.name|json}},"description":{{meta.description|json}},"operatingSystem":"iOS {{meta.app_min_ios}}+","applicationCategory":"MultimediaApplication","image":"https://extractaudioapp.com/store/app-icon-512.webp","downloadUrl":{{header.download_url|json}},"installUrl":{{header.download_url|json}},"softwareVersion":{{meta.app_version|json}},"fileSize":{{meta.app_file_size|json}},"offers":{"@type":"Offer","price":"0","priceCurrency":{{app_info.price_currency|json}} },"aggregateRating":{{meta.aggregate_rating_ld|json}},"publisher":{"@id":"https://extractaudioapp.com/#organization"} }</script>
-    <script type="application/ld+json">{{meta.organization_ld|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.software_application|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
 </head>
 <body class="lp guide-page">
 {{> site-header}}
@@ -31,13 +31,13 @@
                 <h2>{{guides.labels.step_by_step|attr}}</h2>
                 <ol class="guide-steps">
 {{#each guide.steps.items as |step|}}                <li class="guide-step" id="step-{{step.number}}">
-                    <img src="/screenshots/{{step.image}}.webp" alt="{{guides.labels.step|attr}} {{step.number}}: {{step.name|attr}}" width="460" height="995" loading="lazy" decoding="async">
+                    <img src="{{step.image}}" alt="{{guides.labels.step|attr}} {{step.number}}: {{step.name|attr}}" width="460" height="995" loading="lazy" decoding="async">
                     <div><h3><span>{{step.number}}.</span>{{step.name|attr}}</h3><p>{{step.text|attr}}</p></div>
                 </li>
 {{/each}}                </ol>
                 <div class="inline-cta">
                     <img class="icon" src="/images/logo.webp" alt="" width="56" height="56" loading="lazy">
-                    <p>{{app_info.name|attr}}<span>{{guides.labels.inline_cta_sub}}</span></p>
+                    <p>{{header.app_name|attr}}<span>{{guides.labels.inline_cta_sub}}</span></p>
                     {{> store-badge place="inline" width="144" height="48"}}
                 </div>
 {{#each guide.sections as |section|}}                <h2>{{section.heading|attr}}</h2>
@@ -55,8 +55,8 @@
             </article>
             <aside class="guide-aside" aria-label="{{guides.labels.aside_label|attr}}">
                 <div class="aside-card">
-                    <img class="shot" src="{{guide.screenshot.src}}" alt="{{app_info.name|attr}} — {{guides.labels.aside_shot_alt|attr}}" width="460" height="995" loading="lazy">
-                    <h2>{{app_info.name|attr}}</h2>
+                    <img class="shot" src="{{guide.screenshot.src}}" alt="{{header.app_name|attr}} — {{guides.labels.aside_shot_alt|attr}}" width="460" height="995" loading="lazy">
+                    <h2>{{header.app_name|attr}}</h2>
                     <p>★ {{meta.rating_value}} · {{meta.rating_count}}+ {{guides.labels.ratings|attr}}<br>{{guides.labels.free|attr}} · {{meta.app_file_size}} · iOS {{meta.app_min_ios}}+</p>
                     {{> store-badge place="aside" width="144" height="48"}}
                 </div>

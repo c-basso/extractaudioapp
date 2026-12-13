@@ -19,22 +19,22 @@
       {
         "name": "Pošlete video do aplikace",
         "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ořízněte potřebný úsek (volitelné)",
         "text": "Klepněte na „Oříznout video“, posuňte žluté značky na začátek a konec potřebné části, poslechněte si ji a klepněte na „Uložit“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Klepněte na „Extrahovat zvuk“",
         "text": "Klepněte na „Extrahovat zvuk“ – zvuková stopa se převede přímo na iPhonu během pár sekund, nic se nenahrává na internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Uložte nebo pošlete soubor",
         "text": "Hotový zvukový soubor se objeví v knihovně. Klepnutím na Sdílet ho uložíte do Souborů, pošlete přes AirDrop nebo do libovolné aplikace.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

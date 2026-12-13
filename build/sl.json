@@ -23,13 +23,6 @@
   "header": {
     "app_name": "Extract Audio from Video⁺"
   },
-  "app_info": {
-    "name": "Extract Audio from Video⁺",
-    "alternate_name": "Izvleči zvok iz videa",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "EUR"
-  },
   "nav": {
     "how": "Kako deluje",
     "guides": "Vodiči",
@@ -45,15 +38,7 @@
     "ratings": "ocen",
     "trim_alt": "Obrezovanje zvoka videa pred izvlekom",
     "screenshots_label": "Posnetki zaslona aplikacije",
-    "step": "Korak",
-    "iphone_app": "aplikacija za iPhone",
-    "features": [
-      "Izvlek zvoka iz videa v MP3 ali M4A",
-      "Obrezovanje videa pred izvlekom zvoka",
-      "Razširitev Deli za Fotografije in Datoteke",
-      "Pretvorba v napravi, brez nalaganja",
-      "Knjižnica izvlečenih zvočnih datotek"
-    ]
+    "step": "Korak"
   },
   "hero": {
     "eyebrow": "Brezplačen izvlek zvoka za iPhone",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "Kako deluje",
-    "title": "Kako izvleči zvok iz videa na iPhonu",
-    "subtitle": "Štirje dotiki in imate MP3 ali M4A. Začnite v aplikaciji ali z gumbom Deli v Fotografijah."
-  },
-  "howto_steps": {
+    "heading": "Kako izvleči zvok iz videa na iPhonu",
+    "intro": "Štirje dotiki in imate MP3 ali M4A. Začnite v aplikaciji ali z gumbom Deli v Fotografijah.",
     "items": [
       {
         "name": "Izberite video",
@@ -203,70 +186,88 @@
       "description": "Vodiči korak za korakom za iPhone: zvok iz videa, MP4 in MOV v MP3 ali M4A, obrezovanje zvoka, glasba iz videa, zvonjenja. Brezplačno in brez oblaka."
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "Vprašanja",
     "title": "Pogosta vprašanja o zvoku iz videa",
-    "learn_more": "Več o tem",
-    "items": [
+    "learn_more_label": "Več o tem"
+  },
+  "seo": {
+    "breadcrumb_home": "Extract Audio from Video⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Izvleči zvok iz videa",
+        "offers": {
+          "priceCurrency": "EUR"
+        },
+        "featureList": [
+          "Izvlek zvoka iz videa v MP3 ali M4A",
+          "Obrezovanje videa pred izvlekom zvoka",
+          "Razširitev Deli za Fotografije in Datoteke",
+          "Pretvorba v napravi, brez nalaganja",
+          "Knjižnica izvlečenih zvočnih datotek"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "Kako izvleči zvok iz videa na iPhonu?",
         "answer": "Odprite Extract Audio from Video⁺, izberite video, ga po potrebi obrežite in se dotaknite „Extract Audio“. Zvok se shrani kot MP3 ali M4A v iPhone. Začnete lahko tudi z gumbom Deli v Fotografijah.",
-        "url": "/sl/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "Kako pretvoriti video v MP3 na iPhonu?",
         "answer": "Pošljite video v aplikacijo prek Deli, se dotaknite „Extract Audio“ in izberite MP3. Datoteka se shrani v napravo in jo lahko pošljete v Datoteke, prek AirDropa ali v katero koli aplikacijo.",
-        "url": "/sl/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "Ali lahko MP4 brezplačno pretvorim v MP3 na iPhonu?",
         "answer": "Da. Odprite MP4 v Datotekah ali Fotografijah, ga pošljite v aplikacijo in shranite kot MP3. Osnovna pretvorba je brezplačna.",
-        "url": "/sl/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "Kako dobiti zvok iz videa MOV, posnetega s kamero iPhona?",
         "answer": "Kamera iPhona snema v formatu MOV. Pošljite video iz Fotografij v aplikacijo in shranite zvok kot MP3 ali M4A.",
-        "url": "/sl/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "Ali lahko zvok iz videa shranim kot M4A?",
         "answer": "Da, pri izvleku izberite M4A. To je Applov lastni format – manjši od MP3 in primeren za zvonjenja in GarageBand.",
-        "url": "/sl/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "Ali lahko zvok iz videa na iPhonu izvlečem brez aplikacije?",
         "answer": "Da, prek Bližnjic z dejanjem „Kodiraj predstavnost“ in možnostjo „Samo zvok“. Toda rezultat je samo M4A in brez obrezovanja – aplikacija je hitrejša za MP3 in kratke odlomke.",
-        "url": "/sl/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "Ali je izvlek zvoka iz videa na spletu varen?",
         "answer": "Spletne storitve zahtevajo, da video naložite na tuj strežnik. Extract Audio from Video⁺ pretvarja v iPhonu, zato video nikoli ne zapusti naprave.",
-        "url": "/sl/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "Kako izvleči glasbo iz videa na iPhonu?",
         "answer": "Pošljite video v aplikacijo, obrežite okoli pesmi in se dotaknite „Extract Audio“. Glasbo shranjujte samo iz svojih videov ali tistih, za katere imate pravice.",
-        "url": "/sl/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "Ali lahko izrežem samo del zvoka iz videa?",
         "answer": "Da. Dotaknite se „Trim Video“, z oznakama izberite želeni odlomek in ga izvlecite – shrani se samo ta.",
-        "url": "/sl/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "Kako dobiti zvok iz posnetka zaslona?",
         "answer": "Posnetki zaslona se shranijo v Fotografije kot običajni videi. Pošljite posnetek v aplikacijo in izvlecite zvok. Če datoteka nima zvoka, je bil mikrofon med snemanjem izklopljen.",
-        "url": "/sl/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "Kako poslušati video predavanje kot zvok?",
         "answer": "Pretvorite video predavanja v MP3 in ga shranite v Datoteke. Poslušajte brez povezave z izklopljenim zaslonom – datoteka zasede veliko manj prostora.",
-        "url": "/sl/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "Ali lahko na iPhonu naredim zvonjenje iz videa?",
         "answer": "Da. Obrežite zvok na največ 30 sekund, ga shranite v Datoteke in se v iOS 26 dotaknite Deli → „Uporabi kot zvonjenje“. V starejših različicah iOS prek GarageBanda.",
-        "url": "/sl/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

@@ -19,22 +19,22 @@
       {
         "name": "Send videoen til appen",
         "text": "Åbn videoen i Fotos eller Filer, tryk på Del, og vælg »Udtræk lyd«. Appen åbner med videoen allerede indlæst.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Beskær til 30 sekunder",
         "text": "Tryk på »Beskær video«, og vælg højst 30 sekunder – det er grænsen for en ringetone.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Udtræk og gem i Filer",
         "text": "Tryk på »Udtræk lyd« (M4A eller MP3), og derefter Del → Gem i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Brug som ringetone",
         "text": "Hold fingeren på lydfilen i Filer, og tryk på Del → »Brug som ringetone« (iOS 26). Tjek det i Indstillinger → Lyde og haptik → Ringetone.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

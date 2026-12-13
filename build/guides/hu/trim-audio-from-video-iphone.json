@@ -19,22 +19,22 @@
       {
         "name": "Nyissa meg az alkalmazást, és válasszon videót",
         "text": "Indítsa el a(z) Hang kinyerése videóból⁺ alkalmazást, és válasszon videót a Fotókból vagy a Fájlokból. Gyorsabban: a Fotókban koppintson a videón a Megosztásra, és válassza a „Hang kinyerése” lehetőséget.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Koppintson a „Videó vágása” gombra",
         "text": "A kinyerés képernyőn koppintson a „Videó vágása” gombra az idővonal megnyitásához.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Húzza a jelölőket",
         "text": "Húzza a bal oldali sárga jelölőt a kezdőpontra, a jobb oldalit a végpontra. A kijelölés ideje mellettük látható. Hallgassa meg, és koppintson a „Mentés” gombra.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Nyerje ki és mentse",
         "text": "Koppintson a „Hang kinyerése” gombra – csak a megvágott rész exportálódik. Küldje el, vagy mentse a Fájlokba.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

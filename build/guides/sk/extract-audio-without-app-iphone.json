@@ -19,22 +19,22 @@
       {
         "name": "Vytvorte novú skratku",
         "text": "Otvorte Skratky, ťuknite na + a pomenujte skratku „Zvuk z videa“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pridajte „Kódovať médiá“",
         "text": "Ťuknite na „Pridať akciu“, vyhľadajte „Kódovať médiá“, pridajte ju, rozbaľte voľby šípkou a zapnite „Iba zvuk“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pridajte „Uložiť súbor“",
         "text": "Pridajte akciu „Uložiť súbor“, aby sa výsledok ukladal do Súborov.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Zapnite zobrazenie v Zdieľať",
         "text": "Otvorte podrobnosti skratky (ikona i), zapnite „Zobraziť v hárku zdieľania“ a povoľte typ „Médiá“. Teraz pošlite video z Fotiek a zvoľte skratku.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

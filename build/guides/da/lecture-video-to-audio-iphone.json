@@ -19,22 +19,22 @@
       {
         "name": "Send videoen til appen",
         "text": "Åbn videoen i Fotos eller Filer, tryk på Del, og vælg »Udtræk lyd«. Appen åbner med videoen allerede indlæst.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Fjern intro og pauser (valgfrit)",
         "text": "Tryk på »Beskær video« for at fjerne ventetiden før start og den spørgerunde, du ikke har brug for.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tryk på »Udtræk lyd«",
         "text": "Tryk på »Udtræk lyd« – lydsporet konverteres direkte på iPhone på få sekunder, og intet uploades til internettet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Gem i mappen »Forelæsninger«",
         "text": "Tryk på Del → Gem i Filer, og opret en mappe til hvert fag, så du hurtigt finder optagelserne.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

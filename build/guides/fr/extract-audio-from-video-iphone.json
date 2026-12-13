@@ -19,22 +19,22 @@
       {
         "name": "Ouvrez l’app et choisissez une vidéo",
         "text": "Lancez Extraire Audio de Vidéo⁺ et choisissez une vidéo dans Photos ou Fichiers. Plus rapide : dans Photos, touchez Partager sur la vidéo et choisissez l’app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Coupez le passage voulu (facultatif)",
         "text": "Touchez « Couper la vidéo », faites glisser les repères jaunes au début et à la fin du passage souhaité, écoutez et touchez « Enregistrer ».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Touchez « Extraire l’audio »",
         "text": "Touchez « Extraire l’audio ». La piste son est convertie sur votre iPhone en quelques secondes — rien n’est envoyé en ligne.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Enregistrez ou partagez le fichier",
         "text": "Le nouveau fichier audio apparaît dans la bibliothèque. Touchez Partager pour l’enregistrer dans Fichiers, l’envoyer par AirDrop ou vers n’importe quelle app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

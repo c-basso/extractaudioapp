@@ -19,22 +19,22 @@
       {
         "name": "Znajdź nagranie w Zdjęciach",
         "text": "Nagrania ekranu są w Zdjęciach → „Typy multimediów” → „Nagrania ekranu”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Wyślij je do aplikacji",
         "text": "Otwórz nagranie, stuknij Udostępnij i wybierz aplikację.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Przytnij potrzebny fragment (opcjonalnie)",
         "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Wyodrębnij i zachowaj",
         "text": "Stuknij „Wyodrębnij audio” i zachowaj MP3 lub M4A w Plikach.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

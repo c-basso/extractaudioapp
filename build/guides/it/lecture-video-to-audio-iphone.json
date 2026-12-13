@@ -19,22 +19,22 @@
       {
         "name": "Invia il video all’app",
         "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Togli attese e pause (facoltativo)",
         "text": "Tocca «Taglia video» per eliminare l’attesa prima dell’inizio e le domande che non ti servono.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Tocca «Estrai audio»",
         "text": "Tocca «Estrai audio». La traccia audio viene convertita sul tuo iPhone in pochi secondi: non viene caricato nulla online.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Salvala in una cartella Lezioni",
         "text": "Tocca Condividi → Salva su File e crea una cartella per ogni corso per ritrovare tutto subito.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

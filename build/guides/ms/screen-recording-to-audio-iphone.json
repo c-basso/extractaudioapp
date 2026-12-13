@@ -19,22 +19,22 @@
       {
         "name": "Cari rakaman dalam Foto",
         "text": "Rakaman skrin ada dalam Foto → Jenis Media → Rakaman Skrin.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Hantar ke “Ekstrak Audio”",
         "text": "Buka rakaman, ketik Kongsi dan pilih “Ekstrak Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Potong bahagian yang dikehendaki (pilihan)",
         "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Ekstrak dan simpan",
         "text": "Ketik “Ekstrak Audio” dan simpan MP3 atau M4A ke Fail.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

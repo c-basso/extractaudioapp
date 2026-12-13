@@ -19,22 +19,22 @@
       {
         "name": "Lähetä video sovellukseen",
         "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Poista alku ja tauot (valinnainen)",
         "text": "Napauta ”Rajaa video” poistaaksesi odottelun ennen alkua ja tarpeettoman kysymysosuuden.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Napauta ”Irrota ääni”",
         "text": "Napauta ”Irrota ääni” – ääniraita muunnetaan suoraan iPhonella sekunneissa, eikä mitään ladata internetiin.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tallenna ”Luennot”-kansioon",
         "text": "Napauta Jaa → Tallenna Tiedostoihin ja luo kansio jokaiselle kurssille, niin löydät tallenteet nopeasti.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

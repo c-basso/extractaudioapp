@@ -19,22 +19,22 @@
       {
         "name": "Busca la grabación en Fotos",
         "text": "Las grabaciones de pantalla están en Fotos → «Tipos de contenido» → «Grabaciones de pantalla».",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Envíala a la app",
         "text": "Abre la grabación, toca «Compartir» y elige la app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Recorta la parte que necesitas (opcional)",
         "text": "Toca «Recortar vídeo», arrastra los marcadores amarillos al inicio y al final de la parte que quieres, escúchala y toca «Guardar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrae y guarda",
         "text": "Toca «Extraer audio» y guarda el MP3 o M4A en Archivos.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

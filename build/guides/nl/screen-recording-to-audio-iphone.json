@@ -19,22 +19,22 @@
       {
         "name": "Zoek de opname in Foto’s",
         "text": "Schermopnamen staan in Foto’s → ‘Mediatypen’ → ‘Schermopnamen’.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Stuur hem naar de app",
         "text": "Open de opname, tik op Deel en kies de app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Snijd het gewenste stuk bij (optioneel)",
         "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extraheer en bewaar",
         "text": "Tik op ‘Audio extraheren’ en bewaar de MP3 of M4A in Bestanden.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

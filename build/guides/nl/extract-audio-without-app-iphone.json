@@ -19,22 +19,22 @@
       {
         "name": "Maak een nieuwe opdracht",
         "text": "Open Opdrachten, tik op + en noem hem ‘Geluid uit video’.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Voeg ‘Codeer media’ toe",
         "text": "Tik op ‘Voeg actie toe’, zoek ‘Codeer media’, voeg die toe, klap de opties open en zet ‘Alleen audio’ aan.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Voeg ‘Bewaar bestand’ toe",
         "text": "Voeg de actie ‘Bewaar bestand’ toe zodat het resultaat in Bestanden terechtkomt.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Toon hem in Deel",
         "text": "Open de instellingen van de opdracht (i-symbool), zet ‘Toon in deelpaneel’ aan en sta ‘Media’ toe. Deel nu een video vanuit Foto’s en kies de opdracht.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

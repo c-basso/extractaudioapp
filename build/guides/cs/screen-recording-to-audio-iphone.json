@@ -19,22 +19,22 @@
       {
         "name": "Najděte záznam ve Fotkách",
         "text": "Záznamy obrazovky najdete ve Fotkách → Typy médií → Záznamy obrazovky.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Pošlete do „Extrahovat zvuk“",
         "text": "Otevřete záznam, klepněte na Sdílet a zvolte „Extrahovat zvuk“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ořízněte potřebný úsek (volitelné)",
         "text": "Klepněte na „Oříznout video“, posuňte žluté značky na začátek a konec potřebné části, poslechněte si ji a klepněte na „Uložit“.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrahujte a uložte",
         "text": "Klepněte na „Extrahovat zvuk“ a uložte MP3 nebo M4A do Souborů.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

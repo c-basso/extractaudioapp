@@ -19,22 +19,22 @@
       {
         "name": "Videoyu uygulamaya gönder",
         "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Şarkının çevresini kırp",
         "text": "“Videoyu Kırp”a dokun ve sarı işaretleri yalnızca şarkı kalacak şekilde sürükle. Başını ve sonunu dinle.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "“Sesi Çıkar”a dokun",
         "text": "“Sesi Çıkar”a dokun. Ses parçası iPhone’unda saniyeler içinde dönüştürülür — internete hiçbir şey yüklenmez.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ses dosyasını kaydet veya paylaş",
         "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

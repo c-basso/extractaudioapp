@@ -19,22 +19,22 @@
       {
         "name": "Vytvořte novou zkratku",
         "text": "Otevřete Zkratky, klepněte na + a pojmenujte zkratku „Zvuk z videa“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Přidejte „Kódovat média“",
         "text": "Klepněte na „Přidat akci“, vyhledejte „Kódovat média“, přidejte ji, rozbalte volby šipkou a zapněte „Pouze zvuk“.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Přidejte „Uložit soubor“",
         "text": "Přidejte akci „Uložit soubor“, aby se výsledek ukládal do Souborů.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Zapněte zobrazení ve Sdílet",
         "text": "Otevřete podrobnosti zkratky (ikona i), zapněte „Zobrazit v listu sdílení“ a povolte typ „Média“. Teď pošlete video z Fotek a zvolte zkratku.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

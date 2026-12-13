@@ -19,22 +19,22 @@
       {
         "name": "Pošljite video v aplikacijo",
         "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Izberite pesem",
         "text": "Dotaknite se „Trim Video“ in povlecite rumeni oznaki, da ostane samo pesem. Poslušajte začetek in konec.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Dotaknite se „Extract Audio“",
         "text": "Dotaknite se „Extract Audio“ – zvočni posnetek se v nekaj sekundah pretvori neposredno v iPhonu in nič se ne naloži na splet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Shranite ali pošljite datoteko",
         "text": "Končana zvočna datoteka se prikaže v knjižnici. Dotaknite se Deli, da jo shranite v Datoteke, pošljete prek AirDropa ali v katero koli aplikacijo.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

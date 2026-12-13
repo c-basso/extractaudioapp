@@ -19,22 +19,22 @@
       {
         "name": "Abra o app e escolha um vídeo",
         "text": "Abra o Extrair Áudio de Vídeo⁺ e escolha um vídeo de Fotos ou de Arquivos. Mais rápido: em Fotos, toque em Compartilhar no vídeo e escolha o app.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Corte o trecho que você precisa (opcional)",
         "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Toque em «Extrair áudio»",
         "text": "Toque em «Extrair áudio». A faixa de som é convertida no seu iPhone em segundos — nada é enviado para a internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Salve ou compartilhe o áudio",
         "text": "O novo arquivo de áudio aparece na biblioteca. Toque em Compartilhar para salvar em Arquivos, enviar por AirDrop ou para qualquer app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

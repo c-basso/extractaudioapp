@@ -19,22 +19,22 @@
       {
         "name": "Otvorite aplikaciju i odaberite video",
         "text": "Otvorite Izdvoji zvuk iz videa⁺ i odaberite video iz aplikacije Foto ili Datoteke. Brže: u aplikaciji Foto dodirnite Dijeli na videu i odaberite „Izdvoji zvuk”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Skratite željeni dio (nije obavezno)",
         "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Dodirnite „Izdvoji zvuk”",
         "text": "Dodirnite „Izdvoji zvuk” – zvučni zapis pretvara se izravno na iPhoneu za nekoliko sekundi i ništa se ne šalje na internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Spremite ili pošaljite datoteku",
         "text": "Gotova audiodatoteka pojavljuje se u knjižnici. Dodirnite Dijeli da biste je spremili u Datoteke, poslali putem AirDropa ili u bilo koju aplikaciju.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

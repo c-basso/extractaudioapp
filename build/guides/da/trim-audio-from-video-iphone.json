@@ -19,22 +19,22 @@
       {
         "name": "Åbn appen, og vælg en video",
         "text": "Åbn Udtræk lyd fra video⁺, og vælg en video fra Fotos eller Filer. Hurtigere: Tryk på Del på videoen i Fotos, og vælg »Udtræk lyd«.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tryk på »Beskær video«",
         "text": "Tryk på »Beskær video« på udtræksskærmen for at åbne tidslinjen.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Træk markørerne",
         "text": "Træk den venstre gule markør til starten og den højre til slutningen. Tiden for markeringen vises ved siden af. Lyt, og tryk på »Gem«.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Udtræk og gem",
         "text": "Tryk på »Udtræk lyd« – kun den beskårne del eksporteres. Send den, eller gem den i Filer.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

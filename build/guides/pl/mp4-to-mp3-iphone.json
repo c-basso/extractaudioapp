@@ -19,22 +19,22 @@
       {
         "name": "Znajdź plik MP4",
         "text": "Otwórz Pliki (Pobrane, iCloud Drive lub „Na moim iPhonie”) albo Zdjęcia i znajdź MP4.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Wyślij go do aplikacji",
         "text": "Przytrzymaj plik, stuknij Udostępnij i wybierz aplikację. MP4 otworzy się w niej.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Przytnij potrzebny fragment (opcjonalnie)",
         "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Zachowaj jako MP3",
         "text": "Stuknij „Wyodrębnij audio”, wybierz MP3, a potem Udostępnij → Zachowaj w Plikach, aby MP3 leżało obok oryginalnego MP4.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

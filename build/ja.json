@@ -23,13 +23,6 @@
   "header": {
     "app_name": "動画から音声抽出⁺"
   },
-  "app_info": {
-    "name": "動画から音声抽出⁺",
-    "alternate_name": "Extract Audio from Video⁺",
-    "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio",
-    "price_currency": "JPY"
-  },
   "nav": {
     "how": "使い方",
     "guides": "ガイド",
@@ -45,15 +38,7 @@
     "ratings": "件の評価",
     "trim_alt": "音声を抽出する前に動画をトリミング",
     "screenshots_label": "アプリのスクリーンショット",
-    "step": "ステップ",
-    "iphone_app": "iPhoneアプリ",
-    "features": [
-      "動画から音声をMP3・M4Aで抽出",
-      "抽出前に動画をトリミング",
-      "写真・ファイルから使える共有機能",
-      "端末内で変換、アップロード不要",
-      "抽出した音声ファイルのライブラリ"
-    ]
+    "step": "ステップ"
   },
   "hero": {
     "eyebrow": "iPhone向け 無料の音声抽出アプリ",
@@ -142,12 +127,10 @@
       }
     ]
   },
-  "demo": {
+  "steps": {
     "eyebrow": "使い方",
-    "title": "iPhoneで動画から音声を抽出する方法",
-    "subtitle": "4回のタップで動画からMP3・M4Aへ。アプリからでも、写真の「共有」からでも始められます。"
-  },
-  "howto_steps": {
+    "heading": "iPhoneで動画から音声を抽出する方法",
+    "intro": "4回のタップで動画からMP3・M4Aへ。アプリからでも、写真の「共有」からでも始められます。",
     "items": [
       {
         "name": "動画を選ぶ",
@@ -203,70 +186,88 @@
       "description": "iPhone向けの手順ガイド。動画から音声を抽出、MP4・MOVをMP3やM4Aに変換、音声のトリミング、音楽の保存、着信音の作り方まで。無料・端末内で完結。"
     }
   },
-  "faq": {
+  "faq_section": {
     "eyebrow": "よくある質問",
     "title": "動画の音声についてよくある質問",
-    "learn_more": "詳しく見る",
-    "items": [
+    "learn_more_label": "詳しく見る"
+  },
+  "seo": {
+    "breadcrumb_home": "動画から音声抽出⁺",
+    "structured_data": {
+      "software_application": {
+        "alternateName": "Extract Audio from Video⁺",
+        "offers": {
+          "priceCurrency": "JPY"
+        },
+        "featureList": [
+          "動画から音声をMP3・M4Aで抽出",
+          "抽出前に動画をトリミング",
+          "写真・ファイルから使える共有機能",
+          "端末内で変換、アップロード不要",
+          "抽出した音声ファイルのライブラリ"
+        ]
+      }
+    },
+    "faq": [
       {
         "question": "iPhoneで動画から音声を抽出するには？",
         "answer": "動画から音声抽出⁺を開き、動画を選んで、必要ならトリミングしてから「音声を抽出」をタップします。音声トラックがMP3またはM4AでiPhoneに保存されます。写真の「共有」から始めることもできます。",
-        "url": "/ja/guides/extract-audio-from-video-iphone/"
+        "guide": "extract-audio-from-video-iphone"
       },
       {
         "question": "iPhoneで動画をMP3に変換するには？",
         "answer": "「共有」で動画をアプリに送り、「音声を抽出」をタップしてMP3を選びます。ファイルは端末に残り、「ファイル」への保存やAirDrop、他のアプリへの送信ができます。",
-        "url": "/ja/guides/convert-video-to-mp3-iphone/"
+        "guide": "convert-video-to-mp3-iphone"
       },
       {
         "question": "iPhoneでMP4をMP3に無料で変換できますか？",
         "answer": "はい。「ファイル」または写真でMP4を開き、アプリに送ってMP3で書き出します。基本の変換は無料です。",
-        "url": "/ja/guides/mp4-to-mp3-iphone/"
+        "guide": "mp4-to-mp3-iphone"
       },
       {
         "question": "iPhoneで撮ったMOV動画を音声にするには？",
         "answer": "iPhoneのカメラはMOV形式で撮影します。写真からクリップをアプリに送り、MP3またはM4Aで音声を書き出します。",
-        "url": "/ja/guides/mov-to-mp3-iphone/"
+        "guide": "mov-to-mp3-iphone"
       },
       {
         "question": "動画の音声をM4Aで保存できますか？",
         "answer": "はい、抽出時にM4Aを選んでください。Apple純正の形式で、MP3より軽く、着信音やGarageBandに最適です。",
-        "url": "/ja/guides/video-to-m4a-iphone/"
+        "guide": "video-to-m4a-iphone"
       },
       {
         "question": "アプリなしでiPhoneの動画から音声を抽出できますか？",
         "answer": "はい。ショートカットで「メディアをエンコード」と「オーディオのみ」を使えば可能です。ただしM4Aのみでトリミングもできないため、MP3や短い部分ならアプリの方が速いです。",
-        "url": "/ja/guides/extract-audio-without-app-iphone/"
+        "guide": "extract-audio-without-app-iphone"
       },
       {
         "question": "オンラインで動画から音声を抽出しても安全ですか？",
         "answer": "オンラインサービスでは動画を外部のサーバーにアップロードする必要があります。動画から音声抽出⁺はiPhone内で変換するので、動画が端末の外に出ることはありません。",
-        "url": "/ja/guides/extract-audio-online-vs-app/"
+        "guide": "extract-audio-online-vs-app"
       },
       {
         "question": "iPhoneで動画から音楽だけを取り出すには？",
         "answer": "動画をアプリに送り、曲の部分だけトリミングして「音声を抽出」をタップします。自分で撮影した動画や、権利を持つ動画の音楽だけを保存してください。",
-        "url": "/ja/guides/save-music-from-video-iphone/"
+        "guide": "save-music-from-video-iphone"
       },
       {
         "question": "動画の音声の一部だけを抽出できますか？",
         "answer": "はい。「動画をトリミング」で必要な範囲を選んで抽出すれば、その部分だけが保存されます。",
-        "url": "/ja/guides/trim-audio-from-video-iphone/"
+        "guide": "trim-audio-from-video-iphone"
       },
       {
         "question": "画面収録の音声だけを取り出すには？",
         "answer": "画面収録は写真に動画として保存されます。アプリに送って音声を抽出してください。無音の場合は、収録時にマイクがオフになっていました。",
-        "url": "/ja/guides/screen-recording-to-audio-iphone/"
+        "guide": "screen-recording-to-audio-iphone"
       },
       {
         "question": "講義の動画を音声で聴くには？",
         "answer": "講義の動画をMP3に変換して「ファイル」に保存しましょう。画面を消したままオフラインで聴けて、容量もずっと少なくて済みます。",
-        "url": "/ja/guides/lecture-video-to-audio-iphone/"
+        "guide": "lecture-video-to-audio-iphone"
       },
       {
         "question": "iPhoneで動画から着信音を作れますか？",
         "answer": "はい。音声を30秒以内にトリミングして「ファイル」に保存し、iOS 26なら「共有」→「着信音として使用」をタップします。それ以前のiOSではGarageBandを使います。",
-        "url": "/ja/guides/video-to-ringtone-iphone/"
+        "guide": "video-to-ringtone-iphone"
       }
     ]
   },

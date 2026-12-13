@@ -19,22 +19,22 @@
       {
         "name": "Buksan ang app at pumili ng video",
         "text": "Buksan ang Extract Audio from Video⁺ at pumili ng video mula sa Photos o Files. Mas mabilis: sa Photos, i-tap ang Share sa video at piliin ang “Extract Audio”.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-tap ang “Trim Video”",
         "text": "Sa extract screen, i-tap ang “Trim Video” para buksan ang timeline.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "I-drag ang mga marker",
         "text": "I-drag ang kaliwang dilaw na marker sa simula at ang kanan sa dulo. Nakikita sa tabi ang oras ng napili. Pakinggan at i-tap ang “Save”.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "I-extract at i-save",
         "text": "I-tap ang “Extract Audio” – ang na-trim na bahagi lang ang mae-export. Ipadala ito o i-save sa Files.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

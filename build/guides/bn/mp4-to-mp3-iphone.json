@@ -19,22 +19,22 @@
       {
         "name": "MP4 ফাইল খুঁজুন",
         "text": "ফাইল (ডাউনলোড, iCloud Drive বা “আমার iPhone-এ”) বা ফটো খুলে MP4 খুঁজুন।",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "“Extract Audio”-তে পাঠান",
         "text": "ফাইলটি চেপে ধরে শেয়ার করুন → “Extract Audio” বেছে নিন। MP4 অ্যাপে খুলবে।",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "দরকারি অংশ ট্রিম করুন (ঐচ্ছিক)",
         "text": "“Trim Video” ট্যাপ করুন, হলুদ মার্কার দুটি পছন্দের অংশের শুরু ও শেষে টানুন, শুনে দেখুন এবং “Save” ট্যাপ করুন।",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "MP3 হিসেবে সেভ করুন",
         "text": "“Extract Audio” ট্যাপ করুন, MP3 বেছে নিন, তারপর শেয়ার করুন → ফাইলে সেভ করুন, যাতে MP3 মূল MP4-এর পাশেই থাকে।",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

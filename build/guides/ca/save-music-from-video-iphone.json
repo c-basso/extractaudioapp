@@ -19,22 +19,22 @@
       {
         "name": "Envia el vídeo a l’app",
         "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Tria la cançó",
         "text": "Toca «Trim Video» i arrossega els marcadors grocs perquè quedi només la cançó. Escolta’n l’inici i el final.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Toca «Extract Audio»",
         "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Desa o comparteix l’arxiu",
         "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

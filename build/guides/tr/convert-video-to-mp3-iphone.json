@@ -19,22 +19,22 @@
       {
         "name": "Videoyu uygulamaya gönder",
         "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "İstediğin kısmı kırp (isteğe bağlı)",
         "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "MP3 olarak çıkar",
         "text": "“Sesi Çıkar”a dokun ve MP3’ü seç. Dönüştürme iPhone’unda yapılır.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Ses dosyasını kaydet veya paylaş",
         "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },

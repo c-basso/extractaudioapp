@@ -19,22 +19,22 @@
       {
         "name": "Envoyez la vidéo à l’app",
         "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
-        "image": 2
+        "image": "/screenshots/2.webp"
       },
       {
         "name": "Coupez à 30 secondes",
         "text": "Touchez « Couper la vidéo » et sélectionnez 30 secondes au maximum — la limite des sonneries.",
-        "image": 3
+        "image": "/screenshots/3.webp"
       },
       {
         "name": "Extrayez et enregistrez dans Fichiers",
         "text": "Touchez « Extraire l’audio » (M4A ou MP3), puis Partager → Enregistrer dans Fichiers.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       },
       {
         "name": "Utiliser comme sonnerie",
         "text": "Dans Fichiers, maintenez le fichier audio, touchez Partager → « Utiliser comme sonnerie » (iOS 26). Vérifiez dans Réglages → Sons et vibrations → Sonnerie.",
-        "image": 4
+        "image": "/screenshots/4.webp"
       }
     ]
   },
