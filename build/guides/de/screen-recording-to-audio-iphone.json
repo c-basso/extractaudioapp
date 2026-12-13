@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "ton aus bildschirmaufnahme speichern iphone",
+  "title": "Ton aus einer Bildschirmaufnahme speichern auf dem iPhone",
+  "description": "Bildschirmaufnahme vom iPhone in eine MP3- oder M4A-Datei umwandeln. Stumme Aufnahmen verstehen, den richtigen Teil zuschneiden, Ton sichern. Einfache Schritte.",
+  "h1": "Ton aus einer Bildschirmaufnahme auf dem iPhone speichern",
+  "eyebrow": "Bildschirmaufnahme",
+  "card_title": "Ton aus Bildschirmaufnahme",
+  "card_summary": "Ton sichern und stumme Aufnahmen verstehen.",
+  "quick_answer": "Bildschirmaufnahmen landen als Videos in Fotos. Um den Ton zu speichern, öffnen Sie die Aufnahme, tippen auf „Teilen“, wählen Audio aus Video – MP3 & M4A, schneiden bei Bedarf zu und tippen auf „Audio extrahieren“. Ist die Datei stumm, wurde gar kein Ton aufgenommen – schalten Sie vor der Aufnahme das Mikrofon ein.",
+  "intro": "<p>Bildschirmaufnahmen sind ein beliebter Weg, eine Sprachnachricht, ein Telefonat auf Lautsprecher oder einen Clip aus einer App festzuhalten. So behalten Sie nur den Ton.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Aufnahme in Fotos finden",
+        "text": "Bildschirmaufnahmen finden Sie in Fotos unter „Medientypen“ → „Bildschirmaufnahmen“.",
+        "image": 2
+      },
+      {
+        "name": "An die App senden",
+        "text": "Aufnahme öffnen, auf „Teilen“ tippen und die App wählen.",
+        "image": 2
+      },
+      {
+        "name": "Gewünschten Teil zuschneiden (optional)",
+        "text": "Tippen Sie auf „Video zuschneiden“, ziehen Sie die gelben Marker an Anfang und Ende des gewünschten Teils, hören Sie kurz rein und tippen Sie auf „Sichern“.",
+        "image": 3
+      },
+      {
+        "name": "Extrahieren und sichern",
+        "text": "Tippen Sie auf „Audio extrahieren“ und sichern Sie die MP3 oder M4A in Dateien.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Warum ist meine Bildschirmaufnahme stumm?",
+      "html": "<ul>\n<li><strong>Mikrofon aus:</strong> Im Kontrollzentrum die Taste „Bildschirmaufnahme“ gedrückt halten und „Mikrofon“ aktivieren, damit Ihre Stimme aufgenommen wird.</li>\n<li><strong>Stummmodus:</strong> Manche App-Töne sind im Stummmodus aus.</li>\n<li><strong>Geschützte Inhalte:</strong> Viele Streaming-Apps blockieren Ton in Bildschirmaufnahmen – das ist so gewollt und lässt sich nicht umgehen.</li>\n</ul>"
+    },
+    {
+      "heading": "Privatsphäre respektieren",
+      "html": "<p>Nehmen Sie Gespräche und Telefonate nur mit Zustimmung aller Beteiligten auf und beachten Sie die geltenden Gesetze – in Deutschland ist das heimliche Aufnehmen nichtöffentlich gesprochener Worte strafbar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich eine Bildschirmaufnahme in MP3 umwandeln?",
+      "answer": "Ja. Bildschirmaufnahmen sind normale Videos – der Ton lässt sich als MP3 oder M4A extrahieren."
+    },
+    {
+      "question": "Wo speichert das iPhone Bildschirmaufnahmen?",
+      "answer": "In der Fotos-App unter „Medientypen“ → „Bildschirmaufnahmen“."
+    },
+    {
+      "question": "Warum höre ich in meiner Bildschirmaufnahme keinen Ton?",
+      "answer": "Das Mikrofon war aus oder die aufgenommene App blockiert Ton. Prüfen Sie vor dem Extrahieren, ob die Aufnahme mit Ton abspielt."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

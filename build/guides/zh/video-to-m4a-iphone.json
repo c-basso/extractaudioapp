@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "iphone视频转m4a",
+  "title": "iPhone视频转M4A：免费把MP4和MOV转成M4A",
+  "description": "在iPhone上把视频的声音存储为M4A，用于铃声、库乐队和Apple应用。免费、本地处理、支持裁剪，轻点四下把MP4或MOV转成M4A，文件直接保存在iPhone上。",
+  "h1": "如何在iPhone上把视频的声音存储为M4A",
+  "eyebrow": "视频转M4A",
+  "card_title": "视频转M4A",
+  "card_summary": "适合铃声和库乐队的Apple格式。",
+  "quick_answer": "要在iPhone上把视频转成M4A，从“照片”或“文件”把视频发送到“提取音频”，按需裁剪，轻点“提取音频”并选择M4A。从视频提取音频⁺会存储M4A（AAC）文件，可用于库乐队、iMovie、音乐播放器和铃声。",
+  "intro": "<p>M4A是Apple原生的音频格式。在音质相近的情况下，它比MP3更小，也是iPhone制作铃声和库乐队项目所需要的格式。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "把视频发送到应用",
+        "text": "在“照片”或“文件”中打开视频，轻点共享按钮并选择“提取音频”。应用会打开，视频已自动载入。",
+        "image": 2
+      },
+      {
+        "name": "裁剪需要的片段（可选）",
+        "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
+        "image": 3
+      },
+      {
+        "name": "提取为M4A",
+        "text": "轻点“提取音频”并选择M4A格式。",
+        "image": 2
+      },
+      {
+        "name": "存储或分享文件",
+        "text": "完成的音频文件会出现在资料库中。轻点共享按钮，即可存储到“文件”、通过隔空投送发送，或分享到任意应用。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A还是MP3：什么时候选M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A（AAC）</th><th>MP3</th></tr></thead><tbody>\n<tr><td>最适合</td><td>iPhone、Mac、铃声、库乐队</td><td>其他所有场景——Windows、安卓、车载</td></tr>\n<tr><td>文件大小</td><td>同等音质下更小</td><td>稍大一些</td></tr>\n<tr><td>兼容性</td><td>很好</td><td>几乎通用</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "把M4A设为铃声",
+      "html": "<p>在iOS 26中，短于30秒的M4A文件可以直接从“文件”设为铃声。详见：<a href=\"/zh/guides/video-to-ringtone-iphone/\">如何用视频做铃声</a>。</p>"
+    },
+    {
+      "heading": "在库乐队或iMovie中打开",
+      "html": "<p>把M4A存储到“文件”，然后在库乐队或iMovie中通过文件浏览器导入——用作背景音乐、旁白或音效。</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "M4A比MP3好吗？",
+      "answer": "在相同比特率下，M4A（AAC）通常音质不差甚至更好，而且体积更小。MP3兼容的设备更多。"
+    },
+    {
+      "question": "可以用“快捷指令”得到M4A吗？",
+      "answer": "可以，“编码媒体”操作开启“仅音频”后会生成M4A。但这样无法裁剪声音，也不能存储为MP3——应用可以做到。"
+    },
+    {
+      "question": "存储为M4A是免费的吗？",
+      "answer": "是的，从视频提取音频⁺的基础提取功能免费，包括导出M4A。"
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

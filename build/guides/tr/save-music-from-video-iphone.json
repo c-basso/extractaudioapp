@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "videodan müzik çıkarma iphone",
+  "title": "iPhone’da videodan müzik nasıl çıkarılır? (MP3 veya M4A)",
+  "description": "Bir videodaki şarkıyı veya fon müziğini iPhone’da MP3 ya da M4A olarak kaydet. Tam şarkıyı kırp, çevrimdışı dinle ve her yerde paylaş. Kısa rehber.",
+  "h1": "iPhone’da videodan müzik nasıl çıkarılır?",
+  "eyebrow": "Müzik",
+  "card_title": "Videodan müzik çıkarma",
+  "card_summary": "Şarkıyı tut, görüntüyü bırak.",
+  "quick_answer": "iPhone’da videodan müzik çıkarmak için videoyu Fotoğraflar’da aç, Paylaş’a dokun, Extract Audio from Video⁺ uygulamasını seç, kırpma işaretlerini şarkının çevresine koy ve “Sesi Çıkar”a dokun. Müzik MP3 veya M4A olarak kaydedilir; Dosyalar’da çevrimdışı dinleyebilir veya herhangi bir uygulamaya gönderebilirsin.",
+  "intro": "<p>Düğündeki bir şarkı, bir arkadaşın cover’ı, kendi kurgundaki müzik — bazen bir videoda en önemli şey sestir. Onu ayrı bir müzik dosyası olarak kaydetmenin yolu şu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "Şarkının çevresini kırp",
+        "text": "“Videoyu Kırp”a dokun ve sarı işaretleri yalnızca şarkı kalacak şekilde sürükle. Başını ve sonunu dinle.",
+        "image": 3
+      },
+      {
+        "name": "“Sesi Çıkar”a dokun",
+        "text": "“Sesi Çıkar”a dokun. Ses parçası iPhone’unda saniyeler içinde dönüştürülür — internete hiçbir şey yüklenmez.",
+        "image": 2
+      },
+      {
+        "name": "Ses dosyasını kaydet veya paylaş",
+        "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "En iyi ses için ipuçları",
+      "html": "<ul>\n<li>Baştaki ve sondaki konuşmaları ve alkışları kes.</li>\n<li>Araba teybi ve eski çalarlar için MP3, Apple cihazları için M4A.</li>\n<li>Kolay bulmak için dosyayı Dosyalar’da yeniden adlandır (basılı tut → Yeniden Adlandır).</li>\n</ul>"
+    },
+    {
+      "heading": "Telif hakkı hakkında",
+      "html": "<p>Yalnızca kendi videolarından veya hakkına sahip olduğun videolardan müzik kaydet. Ticari şarkılar telif hakkıyla korunur: kendi kaydının kişisel bir kopyası sorun değildir, başkasının müziğini yeniden yayınlamak ise değildir.</p>"
+    },
+    {
+      "heading": "Zil sesi yap",
+      "html": "<p>En sevdiğin 30 saniyeyi mi buldun? <a href=\"/tr/guides/video-to-ringtone-iphone/\">Onu zil sesine çevir</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’umdaki bir videodan şarkıyı nasıl alırım?",
+      "answer": "Videoyu Extract Audio from Video⁺ uygulamasına gönder, şarkının çevresini kırp ve “Sesi Çıkar”a dokun. Şarkı bir ses dosyası olarak kaydedilir."
+    },
+    {
+      "question": "Çıkardığım şarkıyı Apple Music’e ekleyebilir miyim?",
+      "answer": "iPhone’daki Müzik uygulaması yerel dosyaları doğrudan içe aktaramaz. Dosyayı Dosyalar’da tut veya bir Mac ya da PC’den eşzamanla."
+    },
+    {
+      "question": "WhatsApp veya Mesajlar videolarıyla çalışır mı?",
+      "answer": "Evet. Önce videoyu Fotoğraflar’a veya Dosyalar’a kaydet, sonra sesi çıkar."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

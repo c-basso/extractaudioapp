@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "cách cắt một phần âm thanh từ video trên iphone",
+  "title": "Cách cắt một phần âm thanh từ video trên iPhone",
+  "description": "Chỉ cần 10 giây âm thanh? Cắt video trên iPhone và chỉ lưu đoạn đó thành MP3 hoặc M4A. Điểm đánh dấu, nghe thử, xuất tệp — tất cả đều miễn phí và ngay trên máy.",
+  "h1": "Cách chỉ tách một phần âm thanh từ video trên iPhone",
+  "eyebrow": "Cắt đoạn",
+  "card_title": "Cắt một phần âm thanh",
+  "card_summary": "Cắt chính xác tới từng giây.",
+  "quick_answer": "Để cắt một phần âm thanh từ video trên iPhone, mở video trong Tách âm thanh từ video⁺, chạm “Cắt video”, kéo điểm đánh dấu đầu và cuối màu vàng quanh đoạn cần, chạm “Lưu”, rồi chạm “Tách âm thanh”. Chỉ đoạn đã chọn được lưu thành MP3 hoặc M4A.",
+  "intro": "<p>Thường thì bạn không cần cả rãnh âm thanh, mà chỉ một câu nói, một đoạn điệp khúc hay một hiệu ứng âm thanh. Cắt trước sẽ cho ra một đoạn nhỏ và gọn.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Mở ứng dụng và chọn video",
+        "text": "Mở Tách âm thanh từ video⁺ và chọn video từ Ảnh hoặc Tệp. Nhanh hơn: trong Ảnh, chạm Chia sẻ trên video và chọn “Tách âm thanh”.",
+        "image": 2
+      },
+      {
+        "name": "Chạm “Cắt video”",
+        "text": "Trên màn hình tách, chạm “Cắt video” để mở dòng thời gian.",
+        "image": 2
+      },
+      {
+        "name": "Kéo điểm đánh dấu",
+        "text": "Kéo điểm đánh dấu vàng bên trái tới điểm bắt đầu, bên phải tới điểm kết thúc. Thời gian của đoạn chọn hiển thị bên cạnh. Nghe thử rồi chạm “Lưu”.",
+        "image": 3
+      },
+      {
+        "name": "Tách và lưu",
+        "text": "Chạm “Tách âm thanh” — chỉ phần đã cắt được xuất ra. Gửi đi hoặc lưu vào Tệp.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Mẹo để cắt chính xác",
+      "html": "<ul>\n<li>Chừa nửa giây trước và sau lời nói để không bị mất chữ.</li>\n<li>Với nhạc chuông, chọn tối đa 30 giây.</li>\n<li>Cần nhiều đoạn từ một video? Lặp lại việc cắt cho từng đoạn — mọi tệp đều nằm trong thư viện.</li>\n</ul>"
+    },
+    {
+      "heading": "Người ta thường cắt gì",
+      "html": "<p>Một câu trong bài phát biểu, điệp khúc của bài hát, hiệu ứng âm thanh để dựng video, những tiếng nói đầu tiên của con hoặc đúng một phút quan trọng trong bản ghi cuộc họp dài.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Có thể cắt âm thanh từ video trên iPhone không?",
+      "answer": "Có. Cắt video tới đoạn cần trong Tách âm thanh từ video⁺ rồi tách âm thanh — chỉ đoạn đó được lưu."
+    },
+    {
+      "question": "Việc cắt có thay đổi video gốc không?",
+      "answer": "Không. Video gốc trong Ảnh giữ nguyên, chỉ tệp âm thanh xuất ra bị cắt."
+    },
+    {
+      "question": "Có thể cắt nhiều đoạn từ một video không?",
+      "answer": "Có. Cắt và tách âm thanh lại cho từng đoạn bạn cần."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

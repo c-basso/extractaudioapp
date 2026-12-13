@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "kunin ang audio sa video iphone nang walang app",
+  "title": "Paano kunin ang audio sa video sa iPhone nang walang app",
+  "description": "Makukuha ang audio ng video sa iPhone kahit walang app – gamit ang Shortcuts at action na “Encode Media”. Setup, limitasyon at mas mabilis na paraan.",
+  "h1": "Paano kunin ang audio sa video sa iPhone nang walang app",
+  "eyebrow": "Shortcuts o app",
+  "card_title": "Walang app (Shortcuts)",
+  "card_summary": "Ang libreng recipe at mga limitasyon nito.",
+  "quick_answer": "Kahit walang third-party app, makukuha ang audio gamit ang Shortcuts: idagdag ang action na “Encode Media”, i-on ang “Audio Only”, idagdag ang “Save File” at i-on ang pagpapakita sa Share menu. Pagkatapos, ipadala ang video sa shortcut. M4A lang ang resulta at walang trim; para sa MP3 at maiikling clip, mas mabilis ang app.",
+  "intro": "<p>Kayang ihiwalay ng libreng Shortcuts app ng Apple ang audio mula sa video. Ilang minuto lang ang setup. Ito ang eksaktong recipe – at ang mga limitasyon nito.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Gumawa ng bagong shortcut",
+        "text": "Buksan ang Shortcuts, i-tap ang + at pangalanan ang shortcut na “Audio mula sa video”.",
+        "image": 2
+      },
+      {
+        "name": "Idagdag ang “Encode Media”",
+        "text": "I-tap ang “Add Action”, hanapin ang “Encode Media”, idagdag ito, buksan ang options gamit ang arrow at i-on ang “Audio Only”.",
+        "image": 2
+      },
+      {
+        "name": "Idagdag ang “Save File”",
+        "text": "Idagdag ang action na “Save File” para mapunta sa Files ang resulta.",
+        "image": 4
+      },
+      {
+        "name": "Ipakita sa Share menu",
+        "text": "Buksan ang details ng shortcut (i icon), i-on ang “Show in Share Sheet” at payagan ang type na “Media”. Ngayon, ipadala ang video mula sa Photos at piliin ang shortcut.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Mga limitasyon ng paraang Shortcuts",
+      "html": "<ul>\n<li><strong>M4A lang</strong> – walang MP3.</li>\n<li><strong>Walang trim</strong> – laging buong audio track ang nase-save.</li>\n<li><strong>Walang library</strong> – napupunta sa Files ang mga file at kailangan mong hanapin at palitan ang pangalan nang mano-mano.</li>\n<li>Sa mahahabang video, puwedeng tumigil ang shortcut nang walang malinaw na error.</li>\n</ul>"
+    },
+    {
+      "heading": "Ang opsyong isang tap",
+      "html": "<p>Ganoon din ang ginagawa ng Extract Audio from Video⁺, pero may trim, pagpili ng MP3 o M4A at library ng lahat ng na-extract na file. Nasa Share menu rin ang app, kaya hindi ito mas mabagal – at wala kang kailangang buuin.</p>"
+    },
+    {
+      "heading": "Iba pang paraan na walang app",
+      "html": "<p>Puwede ring ihiwalay ang audio sa iMovie o GarageBand, pero mas maraming hakbang at limitado ang export format. Gumagana rin ang mga website, pero kailangang i-upload ang video sa internet – tingnan ang <a href=\"/fil/guides/extract-audio-online-vs-app/\">online o app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "May built-in bang paraan ang iPhone para kunin ang audio?",
+      "answer": "Walang hiwalay na button sa Photos. Ang pinakamalapit na built-in na opsyon ay ang action na “Encode Media” na may “Audio Only” sa Shortcuts app."
+    },
+    {
+      "question": "Anong format sine-save ng shortcut ang audio?",
+      "answer": "M4A. Hindi puwedeng mag-save ng MP3 gamit ang Shortcuts."
+    },
+    {
+      "question": "Puwede bang i-trim ang audio gamit ang shortcut?",
+      "answer": "Hindi nang madali. Para mag-trim, gumamit ng app na may timeline, gaya ng Extract Audio from Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

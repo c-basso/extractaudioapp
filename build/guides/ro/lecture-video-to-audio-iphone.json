@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "curs video în audio",
+  "title": "Cum transformi un curs video în audio pe iPhone (MP3)",
+  "description": "Transformă cursuri înregistrate, webinarii și prezentări în MP3 pe iPhone și învață oriunde. Fișiere mici, ascultare offline, partajare ușoară. Ghid pas cu pas.",
+  "h1": "Cum transformi un curs video în audio pe iPhone",
+  "eyebrow": "Studiu",
+  "card_title": "Curs video în audio",
+  "card_summary": "Învață oriunde cu MP3-uri mici.",
+  "quick_answer": "Ca să transformi un curs video în audio, deschide înregistrarea în Poze sau Fișiere, atinge Partajează, alege Extract Audio from Video⁺ și atinge „Extrage audio”. Salvează MP3-ul în Fișiere și ascultă-l offline — în autobuz, la sală sau cu ecranul stins — ocupând o fracțiune din spațiu.",
+  "intro": "<p>La un curs contează ce se spune, nu ce se vede. Ca audio, cursul devine un podcast pe care îl reasculți oriunde.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Taie așteptarea și pauzele (opțional)",
+        "text": "Atinge „Decupează video” ca să elimini așteptarea de la început și întrebările de care nu ai nevoie.",
+        "image": 3
+      },
+      {
+        "name": "Atinge „Extrage audio”",
+        "text": "Atinge „Extrage audio”. Pista audio este convertită pe iPhone în câteva secunde — nu se încarcă nimic pe internet.",
+        "image": 2
+      },
+      {
+        "name": "Salvează într-un dosar Cursuri",
+        "text": "Atinge Partajează → Salvează în Fișiere și creează câte un dosar pe materie, ca să găsești totul repede.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "De ce să înveți cu audio",
+      "html": "<ul>\n<li><strong>Fișiere mici:</strong> o oră de audio ocupă o fracțiune dintr-o oră de video.</li>\n<li><strong>Ecran stins:</strong> ascultă cu telefonul blocat și economisește bateria.</li>\n<li><strong>Oriunde:</strong> pe drum, la plimbare, la sală — fără Wi-Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Transformă-l în notițe",
+      "html": "<p>Ai nevoie de text? Importă audio în aplicația de transcriere pe care o folosești deja și caută mai târziu în transcriere.</p>"
+    },
+    {
+      "heading": "Verifică regulile",
+      "html": "<p>Multe universități permit înregistrarea pentru uz personal, dar nu distribuirea ei. Verifică regulile cursului înainte să înregistrezi sau să partajezi.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pot asculta un video pe iPhone cu ecranul stins?",
+      "answer": "Majoritatea playerelor video se opresc la blocare. Convertit în MP3, îl poți asculta cu ecranul stins în Fișiere sau în orice player audio."
+    },
+    {
+      "question": "Merge cu un curs de o oră?",
+      "answer": "Da. Înregistrările lungi merg la fel, doar durează puțin mai mult."
+    },
+    {
+      "question": "Pot converti înregistrări Zoom sau webinarii?",
+      "answer": "Da, imediat ce înregistrarea MP4 se află în Poze sau Fișiere pe iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

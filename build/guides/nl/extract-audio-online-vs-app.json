@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "audio uit video halen online",
+  "title": "Audio uit video halen: online gratis of met een iPhone-app?",
+  "description": "Audio uit video halen online of met een app? We vergelijken privacy, snelheid, limieten en bijsnijden op de iPhone — en waarom de app op je telefoon wint.",
+  "h1": "Audio uit video halen: online (gratis) of met een iPhone-app",
+  "eyebrow": "Online of app",
+  "card_title": "Online of app",
+  "card_summary": "Privacy, snelheid en limieten vergeleken.",
+  "quick_answer": "Online tools werken op elk apparaat, maar je moet de hele video uploaden, wachten en het resultaat downloaden — traag via mobiele data en niet privé. Op de iPhone is een app als Audio uit Video naar MP3⁺ sneller, werkt offline, houdt je video’s op je toestel en snijdt bij vóór het exporteren.",
+  "intro": "<p>Wie zoekt op ‘audio uit video halen online’ vindt tientallen gratis websites. Op een laptop met snel internet zijn die handig. Op de iPhone ligt dat anders.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Tik op ‘Audio extraheren’",
+        "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar of deel het audiobestand",
+        "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Vergelijking",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online tool</th><th>Audio uit Video naar MP3⁺</th></tr></thead><tbody>\n<tr><td>Privacy</td><td>Video wordt naar een externe server geüpload</td><td>Blijft op je iPhone</td></tr>\n<tr><td>Snelheid</td><td>Upload + wachtrij + download</td><td>Seconden, op je toestel</td></tr>\n<tr><td>Offline</td><td>Nee</td><td>Ja</td></tr>\n<tr><td>Groottelimiet</td><td>Vaak bij gratis versies</td><td>Alleen je opslag</td></tr>\n<tr><td>Bijsnijden</td><td>Soms</td><td>Ingebouwde tijdlijn</td></tr>\n<tr><td>Advertenties en pop-ups</td><td>Vaak</td><td>Geen web-pop-ups</td></tr>\n<tr><td>Prijs</td><td>Gratis met limieten</td><td>Basisfuncties gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Wanneer een online tool zinvol is",
+      "html": "<p>Zit je achter een Windows-pc en staat de video daar al, dan is een betrouwbare website prima. Upload alleen niets persoonlijks: familievideo’s, vergaderingen of klantmateriaal.</p>"
+    },
+    {
+      "heading": "Wanneer de app beter is",
+      "html": "<p>Staat de video op je iPhone, dan wint de app: geen upload via mobiele data, geen wachten, geen download — en je knipt precies het stuk dat je nodig hebt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is het veilig om online audio uit een video te halen?",
+      "answer": "Dat hangt van de website af. Je video komt op een server van derden, dus vermijd het voor privémateriaal. Apps die op je toestel werken, uploaden niets."
+    },
+    {
+      "question": "Is er een gratis manier op iPhone zonder upload?",
+      "answer": "Ja. Audio uit Video naar MP3⁺ is gratis om te beginnen en zet om op je toestel — je video wordt nooit geüpload."
+    },
+    {
+      "question": "Waarom is online omzetten zo traag op je telefoon?",
+      "answer": "Omdat eerst de hele video geüpload moet worden. Telefoonvideo’s zijn groot en uploaden via mobiele data is meestal veel trager dan downloaden."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "extraer audio de video iphone sin app",
+  "title": "Extraer el audio de un vídeo en iPhone sin app (con Atajos)",
+  "description": "Puedes extraer el audio en iPhone sin instalar nada: con Atajos y «Codificar contenido multimedia». Configuración, límites (solo M4A) y una vía más rápida.",
+  "h1": "Cómo extraer el audio de un vídeo en iPhone sin app",
+  "eyebrow": "Atajos o app",
+  "card_title": "Sin app (Atajos)",
+  "card_summary": "La receta gratis de Atajos y sus límites.",
+  "quick_answer": "Sin apps adicionales se hace con un atajo: añade la acción «Codificar contenido multimedia», activa «Solo audio», añade «Guardar archivo» y activa «Mostrar en la hoja de compartir». Luego comparte el vídeo con el atajo. Solo exporta M4A y no recorta; para MP3 o fragmentos cortos, una app es más rápida.",
+  "intro": "<p>La app gratuita Atajos de Apple puede separar el audio de un vídeo. Configurarlo lleva unos dos minutos. Esta es la receta exacta y sus límites.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Crea un atajo nuevo",
+        "text": "Abre Atajos, toca + y llámalo «Audio del vídeo».",
+        "image": 2
+      },
+      {
+        "name": "Añade «Codificar contenido multimedia»",
+        "text": "Toca «Añadir acción», busca «Codificar contenido multimedia», añádela, despliega sus opciones y activa «Solo audio».",
+        "image": 2
+      },
+      {
+        "name": "Añade «Guardar archivo»",
+        "text": "Añade la acción «Guardar archivo» para que el resultado vaya a Archivos.",
+        "image": 4
+      },
+      {
+        "name": "Muéstralo en «Compartir»",
+        "text": "Abre los ajustes del atajo (icono i), activa «Mostrar en la hoja de compartir» y permite «Contenido multimedia». Ahora comparte un vídeo desde Fotos y elige el atajo.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Límites del método con Atajos",
+      "html": "<ul>\n<li><strong>Solo M4A</strong>: no hay MP3.</li>\n<li><strong>Sin recorte</strong>: siempre se guarda la pista completa.</li>\n<li><strong>Sin biblioteca</strong>: los archivos van a Archivos y tienes que buscarlos y renombrarlos a mano.</li>\n<li>Con vídeos largos, el atajo puede detenerse sin un error claro.</li>\n</ul>"
+    },
+    {
+      "heading": "La alternativa de un toque",
+      "html": "<p>Extraer Audio de Video⁺ hace lo mismo con recorte, MP3 o M4A y una biblioteca con todo lo que extraes. También está en el menú «Compartir», así que es igual de rápida y no hay nada que configurar.</p>"
+    },
+    {
+      "heading": "Otras opciones sin app",
+      "html": "<p>iMovie y GarageBand también pueden separar el sonido, pero requieren más pasos y exportan en formatos limitados. Las webs funcionan, aunque tienes que subir el vídeo; ver <a href=\"/es/guides/extract-audio-online-vs-app/\">online o app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El iPhone tiene un extractor de audio integrado?",
+      "answer": "No como botón en Fotos. Lo más parecido es la acción «Codificar contenido multimedia» con «Solo audio» en la app Atajos."
+    },
+    {
+      "question": "¿En qué formato guarda el atajo?",
+      "answer": "En M4A. Con Atajos no se puede guardar en MP3."
+    },
+    {
+      "question": "¿El atajo puede recortar el audio?",
+      "answer": "No de forma cómoda. Para recortar, usa una app con línea de tiempo como Extraer Audio de Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

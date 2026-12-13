@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "extreure àudio de vídeo en línia",
+  "title": "Extreure l’àudio d’un vídeo en línia o amb una app a l’iPhone?",
+  "description": "Extreure l’àudio d’un vídeo en línia o amb una app? Comparem privacitat, velocitat, límits i retallada a l’iPhone – i què triar quan el vídeo és al mòbil.",
+  "h1": "Extreure l’àudio d’un vídeo en línia o amb una app: què triar a l’iPhone",
+  "eyebrow": "En línia o app",
+  "card_title": "En línia o app",
+  "card_summary": "Privacitat, velocitat i límits – comparativa.",
+  "quick_answer": "Els serveis en línia funcionen a qualsevol dispositiu, però cal pujar tot el vídeo, esperar el processament i descarregar el resultat – lent amb dades mòbils i arriscat per a gravacions personals. A l’iPhone, una app com Extract Audio from Video⁺ és més ràpida, funciona sense connexió, manté el vídeo al dispositiu i pot retallar l’àudio.",
+  "intro": "<p>Si cerques «extreure àudio de vídeo en línia» trobaràs desenes de webs gratuïtes. En un portàtil amb bona connexió són pràctiques. A l’iPhone, la cosa canvia.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envia el vídeo a l’app",
+        "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Toca «Extract Audio»",
+        "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
+        "image": 2
+      },
+      {
+        "name": "Desa o comparteix l’arxiu",
+        "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Comparativa",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Servei en línia</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Privacitat</td><td>El vídeo es puja a un servidor aliè</td><td>Es queda a l’iPhone</td></tr>\n<tr><td>Velocitat</td><td>Pujada + cua + descàrrega</td><td>Segons, al dispositiu</td></tr>\n<tr><td>Sense internet</td><td>No</td><td>Sí</td></tr>\n<tr><td>Límits de mida</td><td>Habituals en plans gratuïts</td><td>Només l’espai de l’iPhone</td></tr>\n<tr><td>Retallada</td><td>De vegades</td><td>Línia de temps integrada</td></tr>\n<tr><td>Anuncis i finestres emergents</td><td>Sovint</td><td>Sense anuncis web</td></tr>\n<tr><td>Preu</td><td>Gratis amb límits</td><td>Funcions bàsiques gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Quan té sentit un servei en línia",
+      "html": "<p>Si ets davant d’un ordinador amb Windows i el vídeo ja hi és, n’hi ha prou amb un convertidor en línia fiable. No pugis res personal: vídeos familiars, reunions de feina o material de clients.</p>"
+    },
+    {
+      "heading": "Quan és millor l’app",
+      "html": "<p>Quan el vídeo és a l’iPhone, guanya l’app: no cal pujar-lo per la xarxa mòbil, ni esperar, ni descarregar el resultat, i retalles el fragment exacte que necessites.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "És segur extreure l’àudio d’un vídeo en línia?",
+      "answer": "Depèn de la web. El vídeo es puja al servidor d’un tercer, així que amb gravacions personals és millor evitar-ho. Les apps que treballen al dispositiu no pugen res."
+    },
+    {
+      "question": "Puc extreure l’àudio gratis a l’iPhone sense pujar res?",
+      "answer": "Sí. Extract Audio from Video⁺ converteix vídeos gratis directament al dispositiu i el vídeo no va enlloc."
+    },
+    {
+      "question": "Per què la conversió en línia és tan lenta al mòbil?",
+      "answer": "Primer s’ha de pujar tot el vídeo. Els vídeos del mòbil són grans i la velocitat de pujada a la xarxa mòbil sol ser molt més baixa que la de baixada."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

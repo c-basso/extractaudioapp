@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "cara mengubah video ke mp3 di iphone",
+  "title": "Cara mengubah video ke MP3 di iPhone – cepat dan gratis",
+  "description": "Ubah video apa pun di iPhone ke MP3 dalam hitungan detik. Bisa dari Foto, file tetap di perangkat, dan bisa dipotong sebelum ekspor.",
+  "h1": "Cara mengubah video ke MP3 di iPhone",
+  "eyebrow": "Video ke MP3",
+  "card_title": "Video ke MP3 di iPhone",
+  "card_summary": "Video apa pun jadi MP3 universal.",
+  "quick_answer": "Buka video di Foto, ketuk Bagikan, lalu pilih “Ekstrak Audio” (Ekstrak Audio dari Video⁺). Potong jika perlu, ketuk “Ekstrak Audio”, dan simpan sebagai MP3. File tetap ada di iPhone – bisa dikirim ke File, lewat AirDrop, atau ke aplikasi apa pun. Tidak perlu komputer atau akun.",
+  "intro": "<p>MP3 adalah format audio paling kompatibel: bisa diputar di mobil, komputer, dan editor mana pun. Berikut cara mengubah video ke MP3 tanpa melepas iPhone dari tangan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kirim video ke aplikasi",
+        "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
+        "image": 2
+      },
+      {
+        "name": "Potong bagian yang diinginkan (opsional)",
+        "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ekstrak ke MP3",
+        "text": "Ketuk “Ekstrak Audio” lalu pilih format MP3. Konversi video ke MP3 berlangsung langsung di iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau kirim file",
+        "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kenapa aplikasi, bukan konverter online?",
+      "html": "<p>Konverter online mengharuskan Anda mengunggah seluruh video, menunggu antrean, lalu mengunduh MP3-nya lagi – lambat dengan kuota seluler dan berisiko untuk video pribadi. Aplikasi bekerja offline, menyimpan file di perangkat, dan bisa memotong rekaman sebelum dikonversi. Perbandingan lengkap: <a href=\"/id/guides/extract-audio-online-vs-app/\">online atau aplikasi</a>.</p>"
+    },
+    {
+      "heading": "Video apa saja yang bisa diubah ke MP3?",
+      "html": "<p>Semua yang bisa diputar iPhone: rekaman kamera (<a href=\"/id/guides/mov-to-mp3-iphone/\">MOV</a>), video unduhan (<a href=\"/id/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/id/guides/screen-recording-to-audio-iphone/\">rekaman layar</a>, serta video dari Pesan, WhatsApp, Telegram, dan AirDrop.</p>"
+    },
+    {
+      "heading": "Apa yang bisa dilakukan dengan MP3",
+      "html": "<ul>\n<li>Simpan ke <strong>File</strong> dan dengarkan offline.</li>\n<li>Kirim ke komputer lewat <strong>AirDrop</strong>.</li>\n<li>Jadikan 30 detik sebagai <a href=\"/id/guides/video-to-ringtone-iphone/\">nada dering</a>.</li>\n<li>Tambahkan ke GarageBand, CapCut, atau editor podcast.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bisakah iPhone mengubah video ke MP3 tanpa aplikasi?",
+      "answer": "Tidak secara langsung. Pintasan hanya bisa menyimpan audio sebagai M4A. Untuk MP3 di iPhone, Anda butuh aplikasi atau situs web."
+    },
+    {
+      "question": "Apakah konversi ke MP3 gratis?",
+      "answer": "Ya, konversi dasar di Ekstrak Audio dari Video⁺ gratis. Fitur tambahan lewat pembelian di dalam aplikasi."
+    },
+    {
+      "question": "Perlukah internet untuk mengubah video ke MP3?",
+      "answer": "Tidak. Konversi dilakukan di iPhone dan bisa offline. Hanya video yang tersimpan di iCloud yang perlu diunduh dulu."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

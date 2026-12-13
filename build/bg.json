@@ -20,11 +20,15 @@
     "geo_region": "BG",
     "geo_placename": "Bulgaria"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Извличане на звук от видео",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Как работи",
@@ -172,7 +176,18 @@
     "title": "Ръководства за всяка задача „видео в звук“",
     "subtitle": "Отговори стъпка по стъпка на най-честите въпроси – с екранни снимки.",
     "all_label": "Всички ръководства",
-    "read_label": "Прочетете"
+    "read_label": "Прочетете",
+    "labels": {
+      "home": "Начало",
+      "guides": "Ръководства",
+      "reading_time": "{n} мин четене"
+    },
+    "hub": {
+      "title": "Ръководства: как да извадите звука от видео на iPhone",
+      "h1": "Как да извадите звука от видео на iPhone: всички ръководства",
+      "subtitle": "Изберете задачата си. Всяко ръководство съдържа кратък отговор, точни стъпки с екранни снимки и решения на чести проблеми.",
+      "description": "Ръководства стъпка по стъпка за iPhone: звук от видео, MP4 и MOV в MP3 или M4A, изрязване на звук, музика от видео, мелодии. Безплатно и без облак."
+    }
   },
   "faq": {
     "eyebrow": "Въпроси",
@@ -257,20 +272,15 @@
     "support_text": "Поддръжка",
     "languages_title": "Езици",
     "developer_info": "Разработено от Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Всички права запазени."
+    "copyright": "© {year} c-basso. Всички права запазени.",
+    "about_text": "За нас"
   },
   "floating_cta": {
     "text": "Изтеглете безплатно"
   },
   "guide_ui": {
-    "lang": "bg",
-    "og_locale": "bg_BG",
-    "locale": "bg-BG",
-    "home": "Начало",
-    "guides": "Ръководства",
     "guide": "Ръководство",
     "updated": "Обновено:",
-    "min_read": "мин четене",
     "by": "автор:",
     "quick_answer": "Накратко",
     "step_by_step": "Стъпка по стъпка",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "екран за извличане на звук",
     "ratings": "оценки",
     "free": "Безплатно",
-    "iphone_app": "приложение за iPhone",
-    "step": "Стъпка",
-    "hub_title": "Ръководства: как да извадите звука от видео на iPhone",
-    "hub_description": "Ръководства стъпка по стъпка за iPhone: звук от видео, MP4 и MOV в MP3 или M4A, изрязване на звук, музика от видео, мелодии. Безплатно и без облак.",
-    "hub_h1": "Как да извадите звука от видео на iPhone: всички ръководства",
-    "hub_sub": "Изберете задачата си. Всяко ръководство съдържа кратък отговор, точни стъпки с екранни снимки и решения на чести проблеми.",
-    "published": "2026-09-28"
+    "step": "Стъпка"
   }
 }

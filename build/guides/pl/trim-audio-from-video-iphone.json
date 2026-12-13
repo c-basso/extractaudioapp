@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "fragment dźwięku z filmu iphone",
+  "title": "Jak wyciągnąć tylko fragment dźwięku z filmu na iPhonie",
+  "description": "Potrzebujesz tylko 10 sekund dźwięku? Przytnij film na iPhonie i wyodrębnij tylko ten fragment jako MP3 lub M4A. Przeciągnij znaczniki i eksportuj.",
+  "h1": "Jak wyciągnąć tylko fragment dźwięku z filmu na iPhonie",
+  "eyebrow": "Przycinanie",
+  "card_title": "Tylko fragment dźwięku",
+  "card_summary": "Przycinanie co do sekundy.",
+  "quick_answer": "Aby wyciągnąć tylko fragment dźwięku z filmu, otwórz go w Extract Audio from Video⁺, stuknij „Przytnij wideo”, przeciągnij żółte znaczniki początku i końca wokół potrzebnego fragmentu, stuknij „Zachowaj”, a potem „Wyodrębnij audio”. Wyeksportowana zostanie tylko zaznaczona część, jako MP3 lub M4A.",
+  "intro": "<p>Zwykle nie potrzebujesz całej ścieżki — tylko cytatu, refrenu albo efektu dźwiękowego. Przycinając najpierw, dostajesz mały i czysty plik.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otwórz aplikację i wybierz film",
+        "text": "Uruchom Extract Audio from Video⁺ i wybierz film ze Zdjęć lub Plików. Szybciej: w Zdjęciach stuknij Udostępnij przy filmie i wybierz aplikację.",
+        "image": 2
+      },
+      {
+        "name": "Stuknij „Przytnij wideo”",
+        "text": "Na ekranie wyodrębniania stuknij „Przytnij wideo”, aby otworzyć oś czasu.",
+        "image": 2
+      },
+      {
+        "name": "Przeciągnij znaczniki",
+        "text": "Przesuń lewy żółty znacznik na początek, a prawy na koniec. Czasy pokazują dokładny zakres. Odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Wyodrębnij i zachowaj fragment",
+        "text": "Stuknij „Wyodrębnij audio”. Wyeksportowana zostanie tylko przycięta część — udostępnij ją lub zachowaj w Plikach.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Wskazówki do precyzyjnego przycinania",
+      "html": "<ul>\n<li>Zostaw pół sekundy przed i po mowie, żeby nie uciąć słów.</li>\n<li>Na dzwonek zaznacz maksymalnie 30 sekund.</li>\n<li>Kilka fragmentów z jednego filmu? Powtórz przycinanie dla każdego — wszystko zostaje w bibliotece.</li>\n</ul>"
+    },
+    {
+      "heading": "Co najczęściej się wycina",
+      "html": "<p>Jedno zdanie z przemówienia, refren piosenki, efekt dźwiękowy do montażu, pierwsze słowa dziecka albo ta jedna ważna minuta z długiego spotkania.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy mogę wyciąć dźwięk z filmu na iPhonie?",
+      "answer": "Tak. Przytnij film w Extract Audio from Video⁺ do potrzebnego fragmentu i wyodrębnij — jako audio zapisze się tylko ta część."
+    },
+    {
+      "question": "Czy przycinanie zmienia oryginalny film?",
+      "answer": "Nie. Oryginał w Zdjęciach pozostaje nietknięty, przycinany jest tylko eksportowany plik audio."
+    },
+    {
+      "question": "Czy mogę wyciągnąć kilka fragmentów z jednego filmu?",
+      "answer": "Tak. Przytnij i wyodrębnij ponownie dla każdego fragmentu."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

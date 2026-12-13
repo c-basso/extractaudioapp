@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "leikkaa ääni videosta iphone",
+  "title": "Näin leikkaat osan äänestä videosta iPhonella (rajaus)",
+  "description": "Tarvitsetko vain 10 sekuntia ääntä? Rajaa video iPhonella ja tallenna vain se kohta MP3- tai M4A-muodossa. Merkit, esikuuntelu ja vienti – ilmaiseksi.",
+  "h1": "Näin irrotat vain osan videon äänestä iPhonella",
+  "eyebrow": "Rajaus",
+  "card_title": "Leikkaa osa äänestä",
+  "card_summary": "Rajaus sekunnin tarkkuudella.",
+  "quick_answer": "Leikataksesi osan äänestä videosta iPhonella avaa se Irrota ääni videosta⁺-sovelluksessa, napauta ”Rajaa video”, vedä keltaiset alku- ja loppumerkit halutun kohdan ympärille, napauta ”Tallenna” ja sitten ”Irrota ääni”. Vain valittu kohta tallentuu MP3:na tai M4A:na.",
+  "intro": "<p>Useimmiten et tarvitse koko ääniraitaa vaan lainauksen, kertosäkeen tai ääniefektin. Kun rajaat ensin, saat pienen ja siistin pätkän.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Avaa sovellus ja valitse video",
+        "text": "Avaa Irrota ääni videosta⁺ ja valitse video Kuvista tai Tiedostoista. Nopeammin: napauta Kuvissa videon Jaa-painiketta ja valitse ”Irrota ääni”.",
+        "image": 2
+      },
+      {
+        "name": "Napauta ”Rajaa video”",
+        "text": "Napauta irrotusnäkymässä ”Rajaa video” avataksesi aikajanan.",
+        "image": 2
+      },
+      {
+        "name": "Vedä merkkejä",
+        "text": "Vedä vasen keltainen merkki alkuun ja oikea loppuun. Valinnan aika näkyy vieressä. Kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Irrota ja tallenna",
+        "text": "Napauta ”Irrota ääni” – vain rajattu osa viedään. Lähetä se tai tallenna Tiedostoihin.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Vinkkejä tarkkaan rajaukseen",
+      "html": "<ul>\n<li>Jätä puoli sekuntia ennen ja jälkeen puheen, ettei sanoja katkea.</li>\n<li>Soittoääneen valitse enintään 30 sekuntia.</li>\n<li>Tarvitsetko useita kohtia samasta videosta? Toista rajaus jokaiselle – kaikki tiedostot tallentuvat kirjastoon.</li>\n</ul>"
+    },
+    {
+      "heading": "Mitä yleensä leikataan",
+      "html": "<p>Yksi lause puheesta, kappaleen kertosäe, ääniefekti editointiin, lapsen ensimmäiset sanat tai pitkän palaveritallenteen tärkein minuutti.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voiko videon ääntä rajata iPhonella?",
+      "answer": "Kyllä. Rajaa video haluttuun kohtaan Irrota ääni videosta⁺-sovelluksessa ja irrota ääni – vain se kohta tallentuu."
+    },
+    {
+      "question": "Muuttaako rajaus alkuperäistä videota?",
+      "answer": "Ei. Alkuperäinen Kuvissa pysyy ennallaan, vain vietävä äänitiedosto rajataan."
+    },
+    {
+      "question": "Voiko samasta videosta leikata useita kohtia?",
+      "answer": "Kyllä. Rajaa ja irrota ääni uudelleen jokaiselle tarvitsemallesi kohdalle."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

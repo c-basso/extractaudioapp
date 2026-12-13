@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov v mp3 iphone",
+  "title": "MOV v MP3 na iPhonu – zvok iz videov, posnetih s kamero",
+  "description": "Videi, posneti s kamero iPhona, so datoteke MOV. Pretvorite MOV v MP3 neposredno v telefonu: izberite video, obrežite in se dotaknite „Extract Audio“. Brezplačno.",
+  "h1": "Kako pretvoriti MOV v MP3 na iPhonu",
+  "eyebrow": "MOV v MP3",
+  "card_title": "MOV v MP3",
+  "card_summary": "Zvok iz videov, posnetih s kamero iPhona.",
+  "quick_answer": "Vsi videi, posneti s kamero iPhona, se shranijo v formatu MOV. Za MP3 odprite video v Fotografijah, se dotaknite Deli → „Extract Audio“, po potrebi obrežite in se v Extract Audio from Video⁺ dotaknite „Extract Audio“. MP3 se shrani v iPhone – računalnik ni potreben.",
+  "intro": "<p>MOV je Applov video format, v katerem snema kamera iPhona: koncerti, govori, prijatelj s kitaro, glas, ki ga želite ohraniti. Kot MP3 lahko ta zvok poslušate kjer koli.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošljite video v aplikacijo",
+        "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
+        "image": 2
+      },
+      {
+        "name": "Obrežite želeni del (neobvezno)",
+        "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
+        "image": 3
+      },
+      {
+        "name": "Dotaknite se „Extract Audio“",
+        "text": "Dotaknite se „Extract Audio“ – zvočni posnetek se v nekaj sekundah pretvori neposredno v iPhonu in nič se ne naloži na splet.",
+        "image": 2
+      },
+      {
+        "name": "Shranite ali pošljite datoteko",
+        "text": "Končana zvočna datoteka se prikaže v knjižnici. Dotaknite se Deli, da jo shranite v Datoteke, pošljete prek AirDropa ali v katero koli aplikacijo.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kdaj je MOV v MP3 uporaben",
+      "html": "<ul>\n<li>Ohranite zvok koncerta ali nastopa, ki ste ga posneli.</li>\n<li>Zdravico ali govor spremenite v zvočni spomin.</li>\n<li>Posnetek vaje pošljite skupini brez ogromnega videa.</li>\n<li>Poslušajte <a href=\"/sl/guides/lecture-video-to-audio-iphone/\">posneto predavanje</a> na poti.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K in filmski način",
+      "html": "<p>Videi v HEVC in 4K se obdelajo enako. Pretvori se samo zvok, zato tudi zelo velike datoteke MOV dajo majhne zvočne datoteke.</p>"
+    },
+    {
+      "heading": "Zakaj ne potrebujete računalnika",
+      "html": "<p>Prenos večgigabajtne datoteke MOV v računalnik zaradi zvoka traja dlje kot pretvorba v telefonu. Aplikacija to naredi tam, kjer je video že shranjen.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "V katerem formatu snema iPhone video?",
+      "answer": "Kamera iPhona snema datoteke MOV, običajno z videom HEVC ali H.264 in zvokom AAC."
+    },
+    {
+      "question": "Ali lahko MOV pretvorim v MP3 brez izgube kakovosti?",
+      "answer": "Aplikacija ohrani kakovost izvirnega posnetka: MP3 zveni enako kot video med predvajanjem."
+    },
+    {
+      "question": "Ali lahko MOV shranim kot M4A?",
+      "answer": "Da, izberite format M4A. Primeren je za zvonjenja in Applove aplikacije."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

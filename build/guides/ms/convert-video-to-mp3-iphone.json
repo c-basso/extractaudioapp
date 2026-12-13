@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "cara tukar video ke mp3 di iphone",
+  "title": "Cara tukar video ke MP3 di iPhone – pantas dan percuma",
+  "description": "Tukar mana-mana video iPhone ke MP3 dalam beberapa saat. Berfungsi dari Foto, fail kekal pada peranti dan boleh dipotong sebelum eksport.",
+  "h1": "Cara tukar video ke MP3 di iPhone",
+  "eyebrow": "Video ke MP3",
+  "card_title": "Video ke MP3 di iPhone",
+  "card_summary": "Mana-mana video menjadi MP3 universal.",
+  "quick_answer": "Buka video dalam Foto, ketik Kongsi dan pilih “Ekstrak Audio” (Ekstrak Audio daripada Video⁺). Potong jika perlu, ketik “Ekstrak Audio” dan simpan sebagai MP3. Fail kekal di iPhone – boleh dihantar ke Fail, melalui AirDrop atau ke mana-mana apl. Tidak perlu komputer atau akaun.",
+  "intro": "<p>MP3 ialah format audio paling serasi: boleh dimainkan dalam mana-mana kereta, komputer dan penyunting. Begini cara menukar video ke MP3 tanpa melepaskan iPhone dari tangan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hantar video ke apl",
+        "text": "Buka video dalam Foto atau Fail, ketik Kongsi dan pilih “Ekstrak Audio”. Apl dibuka dengan video yang sudah dimuatkan.",
+        "image": 2
+      },
+      {
+        "name": "Potong bahagian yang dikehendaki (pilihan)",
+        "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ekstrak ke MP3",
+        "text": "Ketik “Ekstrak Audio” dan pilih format MP3. Penukaran video ke MP3 berlaku terus di iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau hantar fail",
+        "text": "Fail audio yang siap muncul dalam pustaka. Ketik Kongsi untuk menyimpannya ke Fail, menghantarnya melalui AirDrop atau ke mana-mana apl.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kenapa apl, bukan penukar online?",
+      "html": "<p>Penukar online memerlukan anda memuat naik seluruh video, menunggu giliran dan memuat turun MP3 semula – perlahan dengan data mudah alih dan berisiko untuk video peribadi. Apl berfungsi di luar talian, menyimpan fail pada peranti dan membolehkan anda memotong rakaman sebelum ditukar. Perbandingan penuh: <a href=\"/ms/guides/extract-audio-online-vs-app/\">online atau apl</a>.</p>"
+    },
+    {
+      "heading": "Video apa yang boleh ditukar ke MP3?",
+      "html": "<p>Semua yang boleh dimainkan oleh iPhone: rakaman kamera (<a href=\"/ms/guides/mov-to-mp3-iphone/\">MOV</a>), video yang dimuat turun (<a href=\"/ms/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/ms/guides/screen-recording-to-audio-iphone/\">rakaman skrin</a>, serta video daripada Mesej, WhatsApp, Telegram dan AirDrop.</p>"
+    },
+    {
+      "heading": "Apa yang boleh dibuat dengan MP3",
+      "html": "<ul>\n<li>Simpan ke <strong>Fail</strong> dan dengar di luar talian.</li>\n<li>Hantar ke komputer melalui <strong>AirDrop</strong>.</li>\n<li>Jadikan 30 saat sebagai <a href=\"/ms/guides/video-to-ringtone-iphone/\">nada dering</a>.</li>\n<li>Tambah ke GarageBand, CapCut atau penyunting podcast.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bolehkah iPhone menukar video ke MP3 tanpa apl?",
+      "answer": "Tidak secara terus. Pintasan hanya boleh menyimpan audio sebagai M4A. Untuk MP3 di iPhone, anda perlukan apl atau laman web."
+    },
+    {
+      "question": "Adakah penukaran ke MP3 percuma?",
+      "answer": "Ya, penukaran asas dalam Ekstrak Audio daripada Video⁺ adalah percuma. Ciri tambahan melalui pembelian dalam apl."
+    },
+    {
+      "question": "Perlukah internet untuk menukar video ke MP3?",
+      "answer": "Tidak. Penukaran berlaku di iPhone dan berfungsi di luar talian. Hanya video yang disimpan dalam iCloud perlu dimuat turun dahulu."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

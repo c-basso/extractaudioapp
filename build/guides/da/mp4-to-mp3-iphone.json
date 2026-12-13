@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 til mp3 iphone",
+  "title": "MP4 til MP3 på iPhone: gratis konverter uden upload",
+  "description": "Konverter MP4 til MP3 på iPhone gratis: åbn filen i Filer eller Fotos, og tryk på Del → »Udtræk lyd«. Offline, med beskæring. Kun fire enkle trin.",
+  "h1": "Sådan konverterer du MP4 til MP3 på iPhone",
+  "eyebrow": "MP4 til MP3",
+  "card_title": "MP4 til MP3 på iPhone",
+  "card_summary": "Hentede MP4-filer fra Filer og Fotos til MP3.",
+  "quick_answer": "For at konvertere MP4 til MP3 på iPhone skal du åbne filen i Filer eller Fotos, trykke på Del og vælge »Udtræk lyd«. Beskær eventuelt optagelsen i Udtræk lyd fra video⁺, tryk på »Udtræk lyd«, vælg MP3, og gem. Gratis, på enheden, uden internet.",
+  "intro": "<p>MP4-filer kommer typisk som overførsler, vedhæftede filer i mails eller via AirDrop og ligger derfor ofte i appen <strong>Filer</strong> i stedet for Fotos. Appen virker med begge.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Find MP4-filen",
+        "text": "Åbn Filer (Overførsler, iCloud Drive eller »På min iPhone«) eller Fotos, og find MP4-filen.",
+        "image": 2
+      },
+      {
+        "name": "Send til »Udtræk lyd«",
+        "text": "Hold fingeren på filen, og vælg Del → »Udtræk lyd«. MP4-filen åbner i appen.",
+        "image": 2
+      },
+      {
+        "name": "Beskær det ønskede stykke (valgfrit)",
+        "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
+        "image": 3
+      },
+      {
+        "name": "Gem som MP3",
+        "text": "Tryk på »Udtræk lyd«, vælg MP3, og derefter Del → Gem i Filer, så MP3-filen ligger ved siden af den oprindelige MP4.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Forskellen på MP4 og MP3",
+      "html": "<p>MP4 er en container med både billede og lyd; MP3 indeholder kun lyd. Når MP4 konverteres til MP3, bevares lydsporet, og billedet fjernes: filen bliver meget mindre og kan afspilles i enhver afspiller.</p>"
+    },
+    {
+      "heading": "MP4 fra Messenger, WhatsApp og mail",
+      "html": "<p>Gem først den vedhæftede fil: Åbn videoen i chatten → Del → »Gem video« (i Fotos) eller »Gem i Filer«. Følg derefter trinene ovenfor. Konverter kun dine egne videoer eller videoer, du har rettigheder til.</p>"
+    },
+    {
+      "heading": "Skal du bruge M4A?",
+      "html": "<p>Til ringetoner og Apples apps passer M4A bedre. Se <a href=\"/da/guides/video-to-m4a-iphone/\">sådan gemmer du video som M4A på iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man konvertere MP4 til MP3 gratis på iPhone?",
+      "answer": "Ja. Udtræk lyd fra video⁺ konverterer MP4 til MP3 gratis direkte på enheden. Køb i appen låser op for ekstra funktioner."
+    },
+    {
+      "question": "Bliver MP3-filen mindre end MP4-filen?",
+      "answer": "Ja, som regel meget mindre: videosporet fjernes, og kun lyden er tilbage."
+    },
+    {
+      "question": "Kan man konvertere flere MP4-filer?",
+      "answer": "Ja. Konverter dem én ad gangen – alle MP3-filer gemmes i appens bibliotek."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "tách âm thanh từ video online",
+  "title": "Tách âm thanh từ video online hay bằng ứng dụng iPhone?",
+  "description": "Tách âm thanh từ video online hay bằng ứng dụng? So sánh quyền riêng tư, tốc độ, giới hạn và khả năng cắt trên iPhone — và nên chọn gì khi video ở trên máy.",
+  "h1": "Tách âm thanh từ video online hay bằng ứng dụng: chọn gì trên iPhone",
+  "eyebrow": "Online hay ứng dụng",
+  "card_title": "Online hay ứng dụng",
+  "card_summary": "So sánh quyền riêng tư, tốc độ và giới hạn.",
+  "quick_answer": "Dịch vụ online chạy trên mọi thiết bị, nhưng bắt bạn tải lên toàn bộ video, chờ xử lý và tải kết quả về — chậm trên mạng di động và không an toàn cho video cá nhân. Trên iPhone, một ứng dụng như Tách âm thanh từ video⁺ nhanh hơn, hoạt động ngoại tuyến, giữ video trên máy và cho phép cắt âm thanh.",
+  "intro": "<p>Tìm “tách âm thanh từ video online” sẽ ra hàng chục trang web miễn phí. Trên laptop có mạng nhanh, chúng khá tiện. Trên iPhone thì khác.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Gửi video vào ứng dụng",
+        "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
+        "image": 2
+      },
+      {
+        "name": "Cắt đoạn cần lấy (tùy chọn)",
+        "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
+        "image": 3
+      },
+      {
+        "name": "Chạm “Tách âm thanh”",
+        "text": "Chạm “Tách âm thanh” — rãnh âm thanh được chuyển đổi ngay trên iPhone trong vài giây, không có gì bị tải lên internet.",
+        "image": 2
+      },
+      {
+        "name": "Lưu hoặc gửi tệp",
+        "text": "Tệp âm thanh xuất hiện trong thư viện. Chạm Chia sẻ để lưu vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "So sánh",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Dịch vụ online</th><th>Tách âm thanh từ video⁺</th></tr></thead><tbody>\n<tr><td>Quyền riêng tư</td><td>Video bị tải lên máy chủ của người khác</td><td>Ở lại trên iPhone</td></tr>\n<tr><td>Tốc độ</td><td>Tải lên + xếp hàng + tải về</td><td>Vài giây, trên máy</td></tr>\n<tr><td>Không cần internet</td><td>Không</td><td>Có</td></tr>\n<tr><td>Giới hạn dung lượng</td><td>Thường có ở gói miễn phí</td><td>Chỉ bộ nhớ iPhone</td></tr>\n<tr><td>Cắt đoạn</td><td>Đôi khi</td><td>Dòng thời gian tích hợp</td></tr>\n<tr><td>Quảng cáo và cửa sổ bật lên</td><td>Thường xuyên</td><td>Không có quảng cáo web</td></tr>\n<tr><td>Giá</td><td>Miễn phí có giới hạn</td><td>Tính năng cơ bản miễn phí</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Khi nào nên dùng dịch vụ online",
+      "html": "<p>Nếu bạn đang dùng máy tính Windows và video đã ở đó, một trang chuyển đổi đáng tin cậy là đủ. Đừng tải lên nội dung riêng tư: video gia đình, cuộc họp công việc, tài liệu của khách hàng.</p>"
+    },
+    {
+      "heading": "Khi nào ứng dụng tốt hơn",
+      "html": "<p>Nếu video ở trên iPhone, ứng dụng thắng: không phải tải video lên qua mạng di động, không phải chờ rồi tải kết quả về, và có thể cắt chính xác đoạn cần.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Tách âm thanh từ video online có an toàn không?",
+      "answer": "Tùy trang web. Video bị tải lên máy chủ bên thứ ba, nên với bản ghi cá nhân tốt nhất nên tránh. Ứng dụng xử lý trên máy không tải gì lên."
+    },
+    {
+      "question": "Có thể tách âm thanh miễn phí trên iPhone mà không tải lên internet không?",
+      "answer": "Có. Tách âm thanh từ video⁺ chuyển đổi video miễn phí ngay trên máy, video không được gửi đi đâu cả."
+    },
+    {
+      "question": "Vì sao chuyển đổi online trên điện thoại chậm như vậy?",
+      "answer": "Trước tiên phải tải lên toàn bộ video. Video từ điện thoại rất nặng, và tốc độ tải lên của mạng di động thường thấp hơn nhiều so với tốc độ tải xuống."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

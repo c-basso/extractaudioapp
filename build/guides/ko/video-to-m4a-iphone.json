@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "동영상 m4a 변환 아이폰",
+  "title": "아이폰 동영상 M4A 변환 | MP4·MOV를 M4A로",
+  "description": "동영상 소리를 M4A로 저장해 벨소리, GarageBand, Apple 앱에서 활용하세요. 무료·기기 내 처리·구간 자르기 지원으로 MP4나 MOV를 4번의 탭으로 M4A로 변환합니다.",
+  "h1": "아이폰에서 동영상을 M4A로 변환하는 방법",
+  "eyebrow": "동영상 → M4A",
+  "card_title": "동영상 M4A 변환",
+  "card_summary": "벨소리·GarageBand용 Apple 형식.",
+  "quick_answer": "아이폰에서 동영상을 M4A로 바꾸려면 사진이나 ‘파일’에서 ‘공유’로 영상 오디오 추출⁺에 동영상을 보내고, 필요하면 자른 뒤 ‘오디오 추출’을 탭해 M4A를 선택하세요. GarageBand, iMovie, 음악 플레이어, 벨소리에 쓸 수 있는 M4A(AAC) 파일이 만들어집니다.",
+  "intro": "<p>M4A는 Apple의 오디오 형식입니다. 비슷한 음질이라면 MP3보다 가볍고, 아이폰 벨소리와 GarageBand 프로젝트에서 쓰는 형식이기도 합니다.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "동영상을 앱으로 보내기",
+        "text": "사진이나 ‘파일’에서 동영상을 열고 ‘공유’를 탭한 뒤 앱을 선택하세요. 동영상이 불러와진 상태로 앱이 열립니다.",
+        "image": 2
+      },
+      {
+        "name": "필요한 구간 자르기(선택)",
+        "text": "‘영상 자르기’를 탭하고 노란색 마커를 원하는 구간의 시작과 끝으로 드래그한 뒤, 들어 보고 ‘저장’을 탭하세요.",
+        "image": 3
+      },
+      {
+        "name": "M4A로 추출",
+        "text": "‘오디오 추출’을 탭하고 M4A를 선택하세요.",
+        "image": 2
+      },
+      {
+        "name": "오디오 파일 저장 또는 공유",
+        "text": "새 오디오 파일이 보관함에 나타납니다. ‘공유’를 탭해 ‘파일’에 저장하거나 AirDrop, 다른 앱으로 보내세요.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A와 MP3, M4A를 고를 때",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>잘 맞는 용도</td><td>아이폰, Mac, 벨소리, GarageBand</td><td>그 외 전부: 윈도우, 안드로이드, 자동차</td></tr>\n<tr><td>파일 크기</td><td>같은 음질에서 더 가벼움</td><td>조금 더 큼</td></tr>\n<tr><td>호환성</td><td>매우 좋음</td><td>거의 모든 기기</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "M4A를 벨소리로",
+      "html": "<p>iOS 26에서는 30초 미만의 M4A를 ‘파일’에서 바로 벨소리로 설정할 수 있습니다. 자세한 방법은 <a href=\"/ko/guides/video-to-ringtone-iphone/\">동영상으로 벨소리 만들기</a>를 참고하세요.</p>"
+    },
+    {
+      "heading": "GarageBand·iMovie에서 열기",
+      "html": "<p>M4A를 ‘파일’에 저장하고 GarageBand나 iMovie의 파일 브라우저에서 불러오면 배경음악, 내레이션, 효과음으로 쓸 수 있습니다.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "M4A가 MP3보다 좋은가요?",
+      "answer": "같은 비트레이트라면 M4A(AAC)가 보통 비슷하거나 더 좋은 음질에 용량도 작습니다. MP3는 더 많은 기기에서 재생됩니다."
+    },
+    {
+      "question": "단축어로 M4A를 만들 수 있나요?",
+      "answer": "네, ‘미디어 인코딩’에서 ‘오디오만’을 켜면 M4A가 됩니다. 하지만 자르기나 MP3 내보내기는 안 되며, 앱에서는 둘 다 가능합니다."
+    },
+    {
+      "question": "M4A 변환은 무료인가요?",
+      "answer": "네, 영상 오디오 추출⁺의 기본 추출은 무료이며 M4A 내보내기도 포함됩니다."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

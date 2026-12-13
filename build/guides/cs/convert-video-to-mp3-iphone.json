@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "jak převést video na mp3 na iphonu",
+  "title": "Jak převést video na MP3 na iPhonu – rychle a zdarma",
+  "description": "Převeďte jakékoli video z iPhonu na MP3 během pár sekund. Funguje z Fotek, soubory zůstávají v zařízení a před exportem můžete ořezávat. Návod krok za krokem.",
+  "h1": "Jak převést video na MP3 na iPhonu",
+  "eyebrow": "Video na MP3",
+  "card_title": "Video na MP3 na iPhonu",
+  "card_summary": "Jakékoli video do univerzálního MP3.",
+  "quick_answer": "Otevřete video ve Fotkách, klepněte na Sdílet a zvolte „Extrahovat zvuk“ (Extrahovat zvuk z videa⁺). Podle potřeby ořízněte, klepněte na „Extrahovat zvuk“ a uložte jako MP3. Soubor zůstane na iPhonu – můžete ho poslat do Souborů, přes AirDrop nebo do libovolné aplikace. Počítač ani registrace nejsou potřeba.",
+  "intro": "<p>MP3 je nejkompatibilnější zvukový formát: přehraje ho každé auto, každý počítač i každý editor. Takhle převedete video na MP3, aniž byste pustili iPhone z ruky.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlete video do aplikace",
+        "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
+        "image": 2
+      },
+      {
+        "name": "Ořízněte potřebný úsek (volitelné)",
+        "text": "Klepněte na „Oříznout video“, posuňte žluté značky na začátek a konec potřebné části, poslechněte si ji a klepněte na „Uložit“.",
+        "image": 3
+      },
+      {
+        "name": "Extrahujte do MP3",
+        "text": "Klepněte na „Extrahovat zvuk“ a zvolte formát MP3. Převod videa na MP3 probíhá přímo na iPhonu.",
+        "image": 2
+      },
+      {
+        "name": "Uložte nebo pošlete soubor",
+        "text": "Hotový zvukový soubor se objeví v knihovně. Klepnutím na Sdílet ho uložíte do Souborů, pošlete přes AirDrop nebo do libovolné aplikace.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Proč aplikace, a ne webový převodník?",
+      "html": "<p>Online převodníky vás nutí nahrát celé video, čekat ve frontě a pak MP3 znovu stáhnout – na mobilních datech je to pomalé a u osobních videí riskantní. Aplikace funguje offline, soubor drží v zařízení a umožní záznam před převodem oříznout. Podrobné srovnání: <a href=\"/cs/guides/extract-audio-online-vs-app/\">online, nebo aplikace</a>.</p>"
+    },
+    {
+      "heading": "Která videa lze převést na MP3?",
+      "html": "<p>Vše, co iPhone přehraje: záznamy z fotoaparátu (<a href=\"/cs/guides/mov-to-mp3-iphone/\">MOV</a>), stažená videa (<a href=\"/cs/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/cs/guides/screen-recording-to-audio-iphone/\">záznamy obrazovky</a>, videa ze Zpráv, WhatsAppu, Messengeru a AirDropu.</p>"
+    },
+    {
+      "heading": "Co s MP3 dál",
+      "html": "<ul>\n<li>Uložit do <strong>Souborů</strong> a poslouchat offline.</li>\n<li>Poslat do počítače přes <strong>AirDrop</strong>.</li>\n<li>Udělat z 30 sekund <a href=\"/cs/guides/video-to-ringtone-iphone/\">vyzvánění</a>.</li>\n<li>Přidat do GarageBandu, CapCutu nebo editoru podcastů.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Umí iPhone převést video na MP3 bez aplikace?",
+      "answer": "Přímo ne. Zkratky umí uložit zvuk jen jako M4A. Pro MP3 na iPhonu potřebujete aplikaci nebo web."
+    },
+    {
+      "question": "Je převod na MP3 zdarma?",
+      "answer": "Ano, základní převod v Extrahovat zvuk z videa⁺ je zdarma. Další funkce přes nákupy v aplikaci."
+    },
+    {
+      "question": "Potřebuji k převodu videa na MP3 internet?",
+      "answer": "Ne. Převod probíhá na iPhonu a funguje offline. Předem stačí stáhnout jen videa uložená na iCloudu."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

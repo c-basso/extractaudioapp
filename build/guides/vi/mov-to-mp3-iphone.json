@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-27",
+  "keywords": "chuyển mov sang mp3 trên iphone",
+  "title": "Chuyển MOV sang MP3 trên iPhone — tiếng từ video camera",
+  "description": "Video quay bằng camera iPhone là tệp MOV. Chuyển MOV sang MP3 ngay trên điện thoại: chọn video, cắt, chạm “Tách âm thanh”. Miễn phí và hoạt động ngoại tuyến.",
+  "h1": "Cách chuyển MOV sang MP3 trên iPhone",
+  "eyebrow": "MOV sang MP3",
+  "card_title": "MOV sang MP3",
+  "card_summary": "Âm thanh từ video quay bằng iPhone.",
+  "quick_answer": "Mọi video quay bằng camera iPhone đều được lưu ở định dạng MOV. Để có MP3, mở video trong Ảnh, chạm Chia sẻ → “Tách âm thanh”, cắt nếu cần rồi chạm “Tách âm thanh” trong Tách âm thanh từ video⁺. MP3 được lưu trên iPhone — không cần máy tính.",
+  "intro": "<p>MOV là định dạng video của Apple, định dạng mà camera iPhone dùng để quay: buổi hòa nhạc, bài phát biểu, bạn bè chơi guitar, giọng nói bạn muốn giữ lại. Ở dạng MP3, bạn có thể nghe âm thanh đó ở bất cứ đâu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Gửi video vào ứng dụng",
+        "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
+        "image": 2
+      },
+      {
+        "name": "Cắt đoạn cần lấy (tùy chọn)",
+        "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
+        "image": 3
+      },
+      {
+        "name": "Chạm “Tách âm thanh”",
+        "text": "Chạm “Tách âm thanh” — rãnh âm thanh được chuyển đổi ngay trên iPhone trong vài giây, không có gì bị tải lên internet.",
+        "image": 2
+      },
+      {
+        "name": "Lưu hoặc gửi tệp",
+        "text": "Tệp âm thanh xuất hiện trong thư viện. Chạm Chia sẻ để lưu vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Khi nào cần chuyển MOV sang MP3",
+      "html": "<ul>\n<li>Giữ lại âm thanh buổi hòa nhạc hay buổi biểu diễn bạn đã quay.</li>\n<li>Biến lời chúc hay bài phát biểu thành âm thanh làm kỷ niệm.</li>\n<li>Gửi bản thu buổi tập cho cả nhóm mà không cần video nặng.</li>\n<li>Nghe <a href=\"/vi/guides/lecture-video-to-audio-iphone/\">bài giảng đã quay</a> khi di chuyển.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K và chế độ Điện ảnh",
+      "html": "<p>Video HEVC và 4K được xử lý như nhau. Chỉ phần âm thanh được chuyển đổi, nên cả những tệp MOV rất lớn cũng cho ra tệp âm thanh gọn nhẹ.</p>"
+    },
+    {
+      "heading": "Vì sao không cần máy tính",
+      "html": "<p>Chép một tệp MOV vài gigabyte sang máy tính chỉ để lấy tiếng còn lâu hơn chuyển đổi ngay trên điện thoại. Ứng dụng làm việc đó ngay nơi video đang nằm.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone quay video ở định dạng nào?",
+      "answer": "Camera iPhone ghi tệp MOV, thường có video HEVC hoặc H.264 và âm thanh AAC."
+    },
+    {
+      "question": "Có thể chuyển MOV sang MP3 mà không giảm chất lượng không?",
+      "answer": "Ứng dụng giữ nguyên chất lượng của bản ghi gốc: MP3 nghe giống như khi bạn phát video."
+    },
+    {
+      "question": "Có thể lưu MOV thành M4A không?",
+      "answer": "Có, chọn định dạng M4A. Định dạng này tiện cho nhạc chuông và ứng dụng của Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

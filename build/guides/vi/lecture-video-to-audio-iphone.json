@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "chuyển video bài giảng sang âm thanh",
+  "title": "Cách chuyển video bài giảng sang âm thanh MP3 trên iPhone",
+  "description": "Biến bài giảng, webinar và bài nói đã ghi thành MP3 trên iPhone để học khi di chuyển. Tệp nhẹ, nghe ngoại tuyến, dễ chia sẻ. Hướng dẫn từng bước.",
+  "h1": "Cách chuyển video bài giảng sang âm thanh trên iPhone",
+  "eyebrow": "Học tập",
+  "card_title": "Video bài giảng sang âm thanh",
+  "card_summary": "Học khi di chuyển với MP3 gọn nhẹ.",
+  "quick_answer": "Để chuyển video bài giảng sang âm thanh, mở bản ghi trong Ảnh hoặc Tệp, chạm Chia sẻ → “Tách âm thanh”, rồi chạm “Tách âm thanh” trong Tách âm thanh từ video⁺. Lưu MP3 vào Tệp và nghe ngoại tuyến — khi di chuyển, ở phòng tập hay khi tắt màn hình, tốn ít dung lượng hơn nhiều lần.",
+  "intro": "<p>Với bài giảng, điều quan trọng là lời giảng chứ không phải hình ảnh. Chuyển video bài giảng sang âm thanh, bạn có một podcast để nghe lại ở bất cứ đâu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Gửi video vào ứng dụng",
+        "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
+        "image": 2
+      },
+      {
+        "name": "Bỏ phần mở đầu và giờ nghỉ (tùy chọn)",
+        "text": "Chạm “Cắt video” để bỏ phần chờ trước khi bắt đầu và phần hỏi đáp không cần thiết.",
+        "image": 3
+      },
+      {
+        "name": "Chạm “Tách âm thanh”",
+        "text": "Chạm “Tách âm thanh” — rãnh âm thanh được chuyển đổi ngay trên iPhone trong vài giây, không có gì bị tải lên internet.",
+        "image": 2
+      },
+      {
+        "name": "Lưu vào thư mục “Bài giảng”",
+        "text": "Chạm Chia sẻ → Lưu vào Tệp và tạo một thư mục cho mỗi môn để tìm lại nhanh.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Vì sao học bằng âm thanh tiện lợi",
+      "html": "<ul>\n<li><strong>Tệp nhẹ:</strong> một giờ âm thanh nhẹ hơn một giờ video nhiều lần.</li>\n<li><strong>Tắt màn hình:</strong> nghe khi khóa điện thoại và tiết kiệm pin.</li>\n<li><strong>Ở bất cứ đâu:</strong> trên xe buýt, khi đi dạo, ở phòng tập — không cần Wi‑Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Biến thành ghi chú",
+      "html": "<p>Cần văn bản? Nhập tệp âm thanh vào ứng dụng chuyển giọng nói thành văn bản bạn đang dùng và tìm kiếm trong nội dung.</p>"
+    },
+    {
+      "heading": "Kiểm tra quy định",
+      "html": "<p>Nhiều trường cho phép ghi bài giảng để dùng cá nhân nhưng không cho phát tán. Hãy kiểm tra quy định của môn học trước khi ghi hay chia sẻ bài giảng.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Có thể nghe video trên iPhone khi tắt màn hình không?",
+      "answer": "Hầu hết trình phát video tạm dừng khi khóa máy. Nếu chuyển video sang MP3, bạn có thể nghe khi tắt màn hình trong Tệp hoặc trình phát nhạc bất kỳ."
+    },
+    {
+      "question": "Bài giảng dài một giờ có được không?",
+      "answer": "Có. Bản ghi dài được xử lý như nhau, chỉ lâu hơn một chút."
+    },
+    {
+      "question": "Có thể chuyển bản ghi Zoom và webinar không?",
+      "answer": "Có, miễn là bản ghi MP4 đã nằm trong Ảnh hoặc Tệp trên iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

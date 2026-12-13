@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "como fazer toque com vídeo no iphone",
+  "title": "Como fazer um toque com um vídeo no iPhone (iOS 26)",
+  "description": "Transforme um vídeo em toque do iPhone: corte o áudio em 30 s, salve em Arquivos e toque em Compartilhar → «Usar como Toque». iOS 26, com GarageBand no iOS 18.",
+  "h1": "Como fazer um toque com um vídeo no iPhone",
+  "eyebrow": "Toques",
+  "card_title": "Toque com um vídeo",
+  "card_summary": "«Usar como Toque» no iOS 26, em 4 passos.",
+  "quick_answer": "Para fazer um toque com um vídeo, abra no Extrair Áudio de Vídeo⁺, corte em no máximo 30 segundos, extraia em M4A ou MP3 e salve em Arquivos. No iOS 26, toque e segure o arquivo no Arquivos, toque em Compartilhar e escolha «Usar como Toque». Em versões anteriores do iOS, importe o áudio no GarageBand e exporte como toque.",
+  "intro": "<p>Uma risada, uma música de festa, o latido do seu cachorro — qualquer som dos seus vídeos pode virar toque. Com o iOS 26 ficou fácil, é só ter o arquivo de áudio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envie o vídeo para o app",
+        "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
+        "image": 2
+      },
+      {
+        "name": "Corte em 30 segundos",
+        "text": "Toque em «Cortar vídeo» e selecione no máximo 30 segundos — o limite para toques.",
+        "image": 3
+      },
+      {
+        "name": "Extraia e salve em Arquivos",
+        "text": "Toque em «Extrair áudio» (M4A ou MP3) e depois em Compartilhar → Salvar em Arquivos.",
+        "image": 4
+      },
+      {
+        "name": "Usar como Toque",
+        "text": "No Arquivos, toque e segure o áudio, toque em Compartilhar → «Usar como Toque» (iOS 26). Confira em Ajustes → Sons e Tátil → Toque.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "No iOS 18: o método com GarageBand",
+      "html": "<ol>\n<li>Extraia e corte o áudio como acima e salve em Arquivos.</li>\n<li>Abra o GarageBand, crie um projeto com o «Gravador de Áudio» e mude para a visualização de faixas.</li>\n<li>Abra o navegador de loops → «Arquivos» → «Explorar itens do app Arquivos» e arraste o áudio para uma faixa.</li>\n<li>Volte para «Minhas Músicas», toque e segure o projeto → Compartilhar → Toque → Exportar.</li>\n</ol>"
+    },
+    {
+      "heading": "Por que «Usar como Toque» não aparece",
+      "html": "<ul>\n<li>O arquivo tem mais de 30 segundos — corte de novo.</li>\n<li>O arquivo não é MP3 nem M4A.</li>\n<li>Seu iPhone ainda não tem iOS 26 — use o GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto tempo pode ter um toque de iPhone?",
+      "answer": "Até 30 segundos para toques personalizados criados a partir de arquivos de áudio."
+    },
+    {
+      "question": "Qual formato um toque de iPhone precisa?",
+      "answer": "No iOS 26, arquivos MP3 ou M4A com menos de 30 segundos podem ser definidos com «Usar como Toque»."
+    },
+    {
+      "question": "Posso usar um vídeo direto como toque?",
+      "answer": "Não. Primeiro extraia o áudio do vídeo e depois defina o arquivo de áudio como toque."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

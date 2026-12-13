@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "extraire son d’une vidéo en ligne",
+  "title": "Extraire le son d’une vidéo en ligne ou avec une app iPhone",
+  "description": "Extraire le son d’une vidéo en ligne ou avec une app ? Confidentialité, vitesse, limites et coupe sur iPhone comparées — et pourquoi l’app gagne sur mobile.",
+  "h1": "Extraire le son d’une vidéo en ligne (gratuit) ou avec une app iPhone",
+  "eyebrow": "En ligne ou app",
+  "card_title": "En ligne ou app",
+  "card_summary": "Confidentialité, vitesse et limites comparées.",
+  "quick_answer": "Les sites en ligne fonctionnent sur tout appareil, mais exigent d’envoyer toute la vidéo, d’attendre puis de télécharger le résultat — lent en 4G/5G et peu confidentiel. Sur iPhone, une app comme Extraire Audio de Vidéo⁺ est plus rapide, fonctionne hors ligne, garde vos vidéos sur l’appareil et coupe avant l’export.",
+  "intro": "<p>En cherchant « extraire son d’une vidéo en ligne », on trouve des dizaines de sites gratuits. Sur un ordinateur avec une bonne connexion, c’est pratique. Sur iPhone, le calcul est différent.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envoyez la vidéo à l’app",
+        "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
+        "image": 2
+      },
+      {
+        "name": "Coupez le passage voulu (facultatif)",
+        "text": "Touchez « Couper la vidéo », faites glisser les repères jaunes au début et à la fin du passage souhaité, écoutez et touchez « Enregistrer ».",
+        "image": 3
+      },
+      {
+        "name": "Touchez « Extraire l’audio »",
+        "text": "Touchez « Extraire l’audio ». La piste son est convertie sur votre iPhone en quelques secondes — rien n’est envoyé en ligne.",
+        "image": 2
+      },
+      {
+        "name": "Enregistrez ou partagez le fichier",
+        "text": "Le nouveau fichier audio apparaît dans la bibliothèque. Touchez Partager pour l’enregistrer dans Fichiers, l’envoyer par AirDrop ou vers n’importe quelle app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Comparatif",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Site en ligne</th><th>Extraire Audio de Vidéo⁺</th></tr></thead><tbody>\n<tr><td>Confidentialité</td><td>Vidéo envoyée sur un serveur tiers</td><td>Reste sur l’iPhone</td></tr>\n<tr><td>Vitesse</td><td>Envoi + file d’attente + téléchargement</td><td>Quelques secondes, sur l’appareil</td></tr>\n<tr><td>Hors ligne</td><td>Non</td><td>Oui</td></tr>\n<tr><td>Limite de taille</td><td>Fréquente en version gratuite</td><td>Seulement le stockage</td></tr>\n<tr><td>Coupe</td><td>Parfois</td><td>Timeline intégrée</td></tr>\n<tr><td>Publicités et pop-ups</td><td>Fréquents</td><td>Aucun pop-up web</td></tr>\n<tr><td>Prix</td><td>Gratuit avec limites</td><td>Fonctions de base gratuites</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Quand un site en ligne est utile",
+      "html": "<p>Si vous êtes sur un PC Windows et que la vidéo s’y trouve déjà, un site fiable fera l’affaire. Mais n’y envoyez rien de personnel : vidéos de famille, réunions, documents clients.</p>"
+    },
+    {
+      "heading": "Quand l’app est préférable",
+      "html": "<p>Si la vidéo est sur votre iPhone, l’app l’emporte : pas d’envoi en données mobiles, pas d’attente, pas de téléchargement, et vous coupez exactement le passage voulu.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Est-il sûr d’extraire le son d’une vidéo en ligne ?",
+      "answer": "Cela dépend du site. Votre vidéo se retrouve sur un serveur tiers : à éviter pour les contenus privés. Les apps qui travaillent sur l’appareil n’envoient rien."
+    },
+    {
+      "question": "Existe-t-il une solution gratuite sur iPhone sans envoi ?",
+      "answer": "Oui. Extraire Audio de Vidéo⁺ est gratuit pour commencer et convertit sur l’appareil : votre vidéo n’est jamais envoyée."
+    },
+    {
+      "question": "Pourquoi la conversion en ligne est-elle si lente sur mobile ?",
+      "answer": "Parce qu’il faut d’abord envoyer toute la vidéo. Les vidéos du téléphone sont lourdes et l’envoi en données mobiles est bien plus lent que le téléchargement."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "tách âm thanh từ video trên iphone không cần ứng dụng",
+  "title": "Cách tách âm thanh từ video trên iPhone không cần ứng dụng",
+  "description": "Có thể lấy âm thanh từ video trên iPhone không cần ứng dụng — bằng Phím tắt và tác vụ “Mã hóa phương tiện”. Cách thiết lập đầy đủ, giới hạn và cách nhanh hơn.",
+  "h1": "Cách tách âm thanh từ video trên iPhone không cần ứng dụng",
+  "eyebrow": "Phím tắt hay ứng dụng",
+  "card_title": "Không cần ứng dụng (Phím tắt)",
+  "card_summary": "Công thức miễn phí và các giới hạn.",
+  "quick_answer": "Không cần ứng dụng bên thứ ba, bạn có thể tách âm thanh bằng Phím tắt: thêm tác vụ “Mã hóa phương tiện”, bật “Chỉ âm thanh”, thêm “Lưu tệp” và bật hiển thị trong menu Chia sẻ. Sau đó gửi video vào phím tắt này. Kết quả chỉ là M4A và không cắt được; với MP3 và đoạn ngắn, ứng dụng nhanh hơn.",
+  "intro": "<p>Ứng dụng Phím tắt miễn phí của Apple có thể tách âm thanh khỏi video. Thiết lập mất vài phút. Đây là công thức chính xác — và các giới hạn của nó.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Tạo phím tắt mới",
+        "text": "Mở Phím tắt, chạm + và đặt tên phím tắt là “Âm thanh từ video”.",
+        "image": 2
+      },
+      {
+        "name": "Thêm “Mã hóa phương tiện”",
+        "text": "Chạm “Thêm tác vụ”, tìm “Mã hóa phương tiện”, thêm vào, mở rộng tùy chọn bằng mũi tên và bật “Chỉ âm thanh”.",
+        "image": 2
+      },
+      {
+        "name": "Thêm “Lưu tệp”",
+        "text": "Thêm tác vụ “Lưu tệp” để kết quả được lưu vào Tệp.",
+        "image": 4
+      },
+      {
+        "name": "Bật hiển thị trong Chia sẻ",
+        "text": "Mở chi tiết phím tắt (biểu tượng i), bật “Hiển thị trong Bảng chia sẻ” và cho phép loại “Phương tiện”. Giờ hãy gửi video từ Ảnh và chọn phím tắt.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Giới hạn của cách dùng Phím tắt",
+      "html": "<ul>\n<li><strong>Chỉ M4A</strong> — không có MP3.</li>\n<li><strong>Không cắt được</strong> — luôn lưu toàn bộ rãnh âm thanh.</li>\n<li><strong>Không có thư viện</strong> — tệp nằm trong Tệp, bạn phải tự tìm và đổi tên.</li>\n<li>Với video dài, phím tắt có thể dừng mà không báo lỗi rõ ràng.</li>\n</ul>"
+    },
+    {
+      "heading": "Lựa chọn chỉ một lần chạm",
+      "html": "<p>Tách âm thanh từ video⁺ làm điều tương tự, nhưng có cắt đoạn, chọn MP3 hoặc M4A và thư viện chứa mọi tệp đã tách. Ứng dụng cũng nằm sẵn trong menu Chia sẻ, nên không chậm hơn — và không cần tự tạo gì cả.</p>"
+    },
+    {
+      "heading": "Các cách khác không cần ứng dụng",
+      "html": "<p>Bạn cũng có thể tách âm thanh trong iMovie hoặc GarageBand, nhưng nhiều bước hơn và định dạng xuất bị giới hạn. Trang web cũng dùng được, nhưng phải tải video lên internet — xem <a href=\"/vi/guides/extract-audio-online-vs-app/\">online hay ứng dụng</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone có cách tích hợp sẵn để tách âm thanh không?",
+      "answer": "Ảnh không có nút riêng. Cách tích hợp gần nhất là tác vụ “Mã hóa phương tiện” với tùy chọn “Chỉ âm thanh” trong ứng dụng Phím tắt."
+    },
+    {
+      "question": "Phím tắt lưu âm thanh ở định dạng nào?",
+      "answer": "M4A. Không thể lưu MP3 bằng Phím tắt."
+    },
+    {
+      "question": "Có thể cắt âm thanh bằng phím tắt không?",
+      "answer": "Không có cách tiện lợi. Để cắt, hãy dùng ứng dụng có dòng thời gian như Tách âm thanh từ video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

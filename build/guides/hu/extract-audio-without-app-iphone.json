@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "hang kinyerése videóból iphone alkalmazás nélkül",
+  "title": "Hang kinyerése videóból iPhone-on alkalmazás nélkül",
+  "description": "A videó hangja iPhone-on alkalmazás nélkül is kinyerhető – a Parancsokkal és a „Média kódolása” művelettel. Teljes beállítás, korlátok és egy gyorsabb megoldás.",
+  "h1": "Hogyan lehet hangot kinyerni videóból iPhone-on alkalmazás nélkül",
+  "eyebrow": "Parancsok vagy alkalmazás",
+  "card_title": "Alkalmazás nélkül (Parancsok)",
+  "card_summary": "Az ingyenes recept és a korlátai.",
+  "quick_answer": "Harmadik féltől származó alkalmazás nélkül a hang a Parancsokkal nyerhető ki: adja hozzá a „Média kódolása” műveletet, kapcsolja be a „Csak hang” beállítást, adja hozzá a „Fájl mentése” műveletet, és kapcsolja be a megjelenítést a Megosztás menüben. Ezután küldje a videót a parancsnak. Az eredmény csak M4A, vágás nélkül; MP3-hoz és rövid részletekhez az alkalmazás gyorsabb.",
+  "intro": "<p>Az Apple ingyenes Parancsok alkalmazása képes leválasztani a hangot a videóról. A beállítás néhány percet vesz igénybe. Íme a pontos recept – és a korlátai.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hozzon létre új parancsot",
+        "text": "Nyissa meg a Parancsokat, koppintson a + gombra, és nevezze el a parancsot „Hang videóból” néven.",
+        "image": 2
+      },
+      {
+        "name": "Adja hozzá a „Média kódolása” műveletet",
+        "text": "Koppintson a „Művelet hozzáadása” elemre, keressen rá a „Média kódolása” kifejezésre, adja hozzá, nyissa ki a beállításokat a nyíllal, és kapcsolja be a „Csak hang” lehetőséget.",
+        "image": 2
+      },
+      {
+        "name": "Adja hozzá a „Fájl mentése” műveletet",
+        "text": "Adja hozzá a „Fájl mentése” műveletet, hogy az eredmény a Fájlokba kerüljön.",
+        "image": 4
+      },
+      {
+        "name": "Megjelenítés a Megosztás menüben",
+        "text": "Nyissa meg a parancs részleteit (i ikon), kapcsolja be a „Megjelenítés a megosztási lapon” lehetőséget, és engedélyezze a „Média” típust. Most küldjön egy videót a Fotókból, és válassza a parancsot.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "A Parancsok módszer korlátai",
+      "html": "<ul>\n<li><strong>Csak M4A</strong> – MP3 nem készíthető.</li>\n<li><strong>Nincs vágás</strong> – mindig a teljes hangsáv mentődik.</li>\n<li><strong>Nincs könyvtár</strong> – a fájlok a Fájlokba kerülnek, kézzel kell megkeresni és átnevezni őket.</li>\n<li>Hosszú videóknál a parancs érthető hibaüzenet nélkül leállhat.</li>\n</ul>"
+    },
+    {
+      "heading": "Az egykoppintásos megoldás",
+      "html": "<p>A(z) Hang kinyerése videóból⁺ ugyanezt teszi, de vágással, MP3 vagy M4A választással és az összes kinyert fájl könyvtárával. Az alkalmazás is a Megosztás menüben van, így nem lassabb – és semmit sem kell összerakni.</p>"
+    },
+    {
+      "heading": "Más módszerek alkalmazás nélkül",
+      "html": "<p>A hangot iMovie-ban vagy GarageBandben is leválaszthatja, de több lépéssel és kevesebb exportformátummal. Weboldalak is működnek, de a videót fel kell tölteni az internetre – lásd <a href=\"/hu/guides/extract-audio-online-vs-app/\">online vagy alkalmazás</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Van az iPhone-on beépített mód a hang kinyerésére?",
+      "answer": "A Fotókban nincs külön gomb. A legközelebbi beépített lehetőség a Parancsok alkalmazás „Média kódolása” művelete a „Csak hang” beállítással."
+    },
+    {
+      "question": "Milyen formátumban menti a parancs a hangot?",
+      "answer": "M4A-ban. MP3-ként nem lehet menteni a Parancsokkal."
+    },
+    {
+      "question": "Vágható a hang paranccsal?",
+      "answer": "Kényelmesen nem. A vágáshoz használjon idővonalas alkalmazást, például a(z) Hang kinyerése videóból⁺ alkalmazást."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

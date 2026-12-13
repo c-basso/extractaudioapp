@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "tirar áudio de gravação de tela iphone",
+  "title": "Como tirar o áudio de uma gravação de tela no iPhone",
+  "description": "Transforme uma gravação de tela do iPhone em arquivo MP3 ou M4A. Entenda por que ela ficou muda, corte o trecho certo e salve o som. Passos simples.",
+  "h1": "Como tirar o áudio de uma gravação de tela no iPhone",
+  "eyebrow": "Gravação de tela",
+  "card_title": "Áudio de gravação de tela",
+  "card_summary": "Salve o som e entenda por que ele sumiu.",
+  "quick_answer": "As gravações de tela do iPhone ficam salvas como vídeos em Fotos. Para tirar o áudio, abra a gravação, toque em Compartilhar, escolha o Extrair Áudio de Vídeo⁺, corte se precisar e toque em «Extrair áudio». Se o arquivo sair mudo, a gravação não captou som: ative o microfone antes de gravar.",
+  "intro": "<p>Gravar a tela é um jeito comum de guardar um áudio de mensagem, uma ligação no viva-voz ou um trecho de um app. Veja como ficar só com o som.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ache a gravação em Fotos",
+        "text": "As gravações de tela ficam em Fotos → «Tipos de Mídia» → «Gravações de Tela».",
+        "image": 2
+      },
+      {
+        "name": "Envie para o app",
+        "text": "Abra a gravação, toque em Compartilhar e escolha o app.",
+        "image": 2
+      },
+      {
+        "name": "Corte o trecho que você precisa (opcional)",
+        "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
+        "image": 3
+      },
+      {
+        "name": "Extraia e salve",
+        "text": "Toque em «Extrair áudio» e salve o MP3 ou M4A em Arquivos.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por que minha gravação de tela ficou sem som?",
+      "html": "<ul>\n<li><strong>Microfone desligado:</strong> na Central de Controle, toque e segure o botão de Gravação de Tela e ative «Microfone» para gravar sua voz.</li>\n<li><strong>Modo silencioso:</strong> alguns apps ficam sem som no modo silencioso.</li>\n<li><strong>Conteúdo protegido:</strong> muitos apps de streaming bloqueiam o som em gravações de tela — é proposital e não dá para contornar.</li>\n</ul>"
+    },
+    {
+      "heading": "Respeite a privacidade",
+      "html": "<p>Grave e guarde ligações ou conversas só com o consentimento de todos os participantes e respeitando a lei do seu país.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá para converter gravação de tela em MP3?",
+      "answer": "Sim. Gravações de tela são vídeos comuns, então o áudio delas pode ser salvo em MP3 ou M4A."
+    },
+    {
+      "question": "Onde o iPhone salva as gravações de tela?",
+      "answer": "No app Fotos, em «Tipos de Mídia» → «Gravações de Tela»."
+    },
+    {
+      "question": "Por que não dá para ouvir nada na minha gravação de tela?",
+      "answer": "O microfone estava desligado ou o app gravado bloqueia o som. Confira se a gravação tem som antes de extrair."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

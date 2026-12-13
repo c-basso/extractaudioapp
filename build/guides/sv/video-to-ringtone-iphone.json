@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "ringsignal från video iphone",
+  "title": "Så gör du en ringsignal från en video på iPhone (iOS 26)",
+  "description": "Gör vilken video som helst till ringsignal på iPhone: trimma ljudet till 30 sekunder, spara i Filer och tryck på Dela → ”Använd som ringsignal”. iOS 26.",
+  "h1": "Så gör du en ringsignal från en video på iPhone",
+  "eyebrow": "Ringsignaler",
+  "card_title": "Ringsignal från video",
+  "card_summary": "”Använd som ringsignal” i iOS 26 – i fyra steg.",
+  "quick_answer": "För att göra en ringsignal från en video öppnar du den i Extrahera ljud från video⁺, trimmar till högst 30 sekunder, extraherar ljudet som M4A eller MP3 och sparar det i Filer. I iOS 26 håller du fingret på filen i Filer och trycker på Dela → ”Använd som ringsignal”. I äldre iOS-versioner importerar du ljudet i GarageBand och exporterar det som ringsignal.",
+  "intro": "<p>Skratt, en låt från festen, en hund som skäller – vilket ljud som helst från dina videor kan bli en ringsignal. I iOS 26 är det enkelt när du har en ljudfil.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Trimma till 30 sekunder",
+        "text": "Tryck på ”Trimma video” och välj högst 30 sekunder – det är gränsen för en ringsignal.",
+        "image": 3
+      },
+      {
+        "name": "Extrahera och spara i Filer",
+        "text": "Tryck på ”Extrahera ljud” (M4A eller MP3) och sedan Dela → Spara i Filer.",
+        "image": 4
+      },
+      {
+        "name": "Använd som ringsignal",
+        "text": "Håll fingret på ljudfilen i Filer och tryck på Dela → ”Använd som ringsignal” (iOS 26). Kontrollera i Inställningar → Ljud och haptik → Ringsignal.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "På iOS 18: metoden med GarageBand",
+      "html": "<ol>\n<li>Extrahera och trimma ljudet enligt ovan och spara det i Filer.</li>\n<li>Öppna GarageBand, skapa ett projekt med ”Ljudinspelare” och växla till spårvyn.</li>\n<li>Öppna loopbläddraren → Filer → ”Bläddra bland objekt från appen Filer” och dra ljudet till spåret.</li>\n<li>Gå tillbaka till ”Mina låtar”, håll fingret på projektet → Dela → Ringsignal → Exportera.</li>\n</ol>"
+    },
+    {
+      "heading": "Varför ”Använd som ringsignal” saknas",
+      "html": "<ul>\n<li>Filen är längre än 30 sekunder – trimma den igen.</li>\n<li>Filen är inte i MP3- eller M4A-format.</li>\n<li>iPhonen har inte iOS 26 än – använd GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hur lång kan en ringsignal på iPhone vara?",
+      "answer": "Egna ringsignaler från ljudfiler kan vara högst 30 sekunder."
+    },
+    {
+      "question": "Vilket format behöver en ringsignal på iPhone?",
+      "answer": "I iOS 26 kan MP3- eller M4A-filer under 30 sekunder ställas in som ringsignal via ”Använd som ringsignal”."
+    },
+    {
+      "question": "Kan man ställa in en video direkt som ringsignal?",
+      "answer": "Nej. Extrahera först ljudet från videon och ställ sedan in ljudfilen som ringsignal."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

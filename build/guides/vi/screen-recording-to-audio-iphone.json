@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "cách lấy âm thanh từ bản ghi màn hình iphone",
+  "title": "Cách lấy âm thanh từ bản ghi màn hình iPhone (MP3, M4A)",
+  "description": "Biến bản ghi màn hình iPhone thành tệp MP3 hoặc M4A. Tìm hiểu vì sao bản ghi không có tiếng, cách cắt đúng phần cần và lưu âm thanh. Các bước đơn giản.",
+  "h1": "Cách lấy âm thanh từ bản ghi màn hình trên iPhone",
+  "eyebrow": "Ghi màn hình",
+  "card_title": "Âm thanh từ bản ghi màn hình",
+  "card_summary": "Lưu âm thanh và biết vì sao bị mất tiếng.",
+  "quick_answer": "Bản ghi màn hình iPhone được lưu trong Ảnh dưới dạng video. Để lấy âm thanh, mở bản ghi, chạm Chia sẻ → “Tách âm thanh”, cắt nếu cần rồi chạm “Tách âm thanh” trong Tách âm thanh từ video⁺. Nếu tệp không có tiếng, âm thanh đã không được ghi từ đầu — hãy bật micrô trước khi ghi.",
+  "intro": "<p>Ghi màn hình là cách phổ biến để giữ lại tin nhắn thoại, cuộc gọi bật loa ngoài hay một đoạn trong ứng dụng. Đây là cách chỉ giữ lại phần âm thanh.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Tìm bản ghi trong Ảnh",
+        "text": "Bản ghi màn hình nằm trong Ảnh → Loại phương tiện → Bản ghi màn hình.",
+        "image": 2
+      },
+      {
+        "name": "Gửi vào “Tách âm thanh”",
+        "text": "Mở bản ghi, chạm Chia sẻ và chọn “Tách âm thanh”.",
+        "image": 2
+      },
+      {
+        "name": "Cắt đoạn cần lấy (tùy chọn)",
+        "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
+        "image": 3
+      },
+      {
+        "name": "Tách và lưu",
+        "text": "Chạm “Tách âm thanh” và lưu MP3 hoặc M4A vào Tệp.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Vì sao bản ghi màn hình không có tiếng?",
+      "html": "<ul>\n<li><strong>Micrô đang tắt:</strong> trong Trung tâm điều khiển, chạm và giữ nút Ghi màn hình rồi bật “Micrô” để ghi giọng nói của bạn.</li>\n<li><strong>Chế độ im lặng:</strong> âm thanh của một số ứng dụng bị tắt khi ở chế độ im lặng.</li>\n<li><strong>Nội dung được bảo vệ:</strong> nhiều dịch vụ phát trực tuyến chặn âm thanh khi ghi màn hình — đây là giới hạn và không thể vượt qua.</li>\n</ul>"
+    },
+    {
+      "heading": "Tôn trọng quyền riêng tư",
+      "html": "<p>Chỉ ghi và lưu cuộc gọi, cuộc trò chuyện khi tất cả người tham gia đồng ý và theo đúng luật pháp nơi bạn sống.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Có thể chuyển bản ghi màn hình sang MP3 không?",
+      "answer": "Có. Bản ghi màn hình là video bình thường, nên âm thanh có thể lưu thành MP3 hoặc M4A."
+    },
+    {
+      "question": "Bản ghi màn hình trên iPhone nằm ở đâu?",
+      "answer": "Trong ứng dụng Ảnh, mục Loại phương tiện → Bản ghi màn hình."
+    },
+    {
+      "question": "Vì sao bản ghi màn hình không có tiếng?",
+      "answer": "Micrô đã tắt hoặc ứng dụng chặn ghi âm thanh. Trước khi tách, hãy kiểm tra bản ghi phát ra có tiếng."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

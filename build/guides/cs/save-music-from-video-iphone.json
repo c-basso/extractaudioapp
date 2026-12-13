@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "jak vyjmout hudbu z videa na iphonu",
+  "title": "Jak vyjmout hudbu z videa na iPhonu (MP3 nebo M4A)",
+  "description": "Uložte píseň nebo hudbu na pozadí z videa na iPhonu jako MP3 nebo M4A. Ořízněte přesně podle skladby, poslouchejte offline, sdílejte. Krátký návod se snímky.",
+  "h1": "Jak vyjmout hudbu z videa na iPhonu",
+  "eyebrow": "Hudba",
+  "card_title": "Vyjmout hudbu z videa",
+  "card_summary": "Nechte si píseň, obraz zahoďte.",
+  "quick_answer": "Chcete-li vyjmout hudbu z videa na iPhonu, otevřete video ve Fotkách, klepněte na Sdílet → „Extrahovat zvuk“, označte značkami píseň a klepněte na „Extrahovat zvuk“ v Extrahovat zvuk z videa⁺. Hudba se uloží jako MP3 nebo M4A – můžete ji poslouchat offline v Souborech nebo poslat do libovolné aplikace.",
+  "intro": "<p>Píseň ze svatby, cover od kamaráda, hudba z vašeho sestřihu – někdy je na videu nejcennější zvuk. Takhle ho uložíte jako samostatný hudební soubor.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlete video do aplikace",
+        "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
+        "image": 2
+      },
+      {
+        "name": "Označte píseň",
+        "text": "Klepněte na „Oříznout video“ a posuňte žluté značky tak, aby zůstala jen píseň. Poslechněte si začátek i konec.",
+        "image": 3
+      },
+      {
+        "name": "Klepněte na „Extrahovat zvuk“",
+        "text": "Klepněte na „Extrahovat zvuk“ – zvuková stopa se převede přímo na iPhonu během pár sekund, nic se nenahrává na internet.",
+        "image": 2
+      },
+      {
+        "name": "Uložte nebo pošlete soubor",
+        "text": "Hotový zvukový soubor se objeví v knihovně. Klepnutím na Sdílet ho uložíte do Souborů, pošlete přes AirDrop nebo do libovolné aplikace.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Jak dosáhnout nejlepšího zvuku",
+      "html": "<ul>\n<li>Odstřihněte povídání a potlesk na začátku a na konci.</li>\n<li>MP3 do auta a starších přehrávačů, M4A pro zařízení Apple.</li>\n<li>Přejmenujte soubor v Souborech (podržte → „Přejmenovat“), ať ho později snadno najdete.</li>\n</ul>"
+    },
+    {
+      "heading": "Autorská práva",
+      "html": "<p>Ukládejte hudbu z vlastních videí nebo z těch, k nimž máte práva. Komerční písně jsou chráněny autorským právem: osobní kopie vlastního záznamu je v pořádku, zveřejňovat cizí hudbu ne.</p>"
+    },
+    {
+      "heading": "Nastavte jako vyzvánění",
+      "html": "<p>Našli jste 30 oblíbených sekund? <a href=\"/cs/guides/video-to-ringtone-iphone/\">Udělejte z nich vyzvánění</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Jak dostat píseň z videa na iPhonu?",
+      "answer": "Pošlete video do Extrahovat zvuk z videa⁺, při ořezu označte píseň a klepněte na „Extrahovat zvuk“. Píseň se uloží jako zvukový soubor."
+    },
+    {
+      "question": "Dá se extrahovaná píseň přidat do Apple Music?",
+      "answer": "Aplikace Hudba na iPhonu neimportuje místní soubory přímo. Uchovávejte soubor v Souborech nebo synchronizujte přes Mac či PC."
+    },
+    {
+      "question": "Dá se vyjmout hudba z videa z WhatsAppu nebo Zpráv?",
+      "answer": "Ano. Nejdřív video uložte do Fotek nebo Souborů a pak z něj extrahujte zvuk."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

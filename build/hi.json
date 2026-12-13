@@ -20,11 +20,15 @@
     "geo_region": "IN",
     "geo_placename": "India"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "वीडियो से ऑडियो निकालें",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "INR"
   },
   "nav": {
     "how": "कैसे काम करता है",
@@ -115,7 +119,18 @@
     "title": "हर “वीडियो से ऑडियो” काम के लिए गाइड",
     "subtitle": "सबसे आम सवालों के चरण-दर-चरण जवाब – स्क्रीनशॉट के साथ।",
     "all_label": "सभी गाइड",
-    "read_label": "पढ़ें"
+    "read_label": "पढ़ें",
+    "labels": {
+      "home": "होम",
+      "guides": "गाइड",
+      "reading_time": "{n} मिनट में पढ़ें"
+    },
+    "hub": {
+      "title": "गाइड: iPhone पर वीडियो से ऑडियो कैसे निकालें (MP3, M4A)",
+      "h1": "iPhone पर वीडियो से ऑडियो कैसे निकालें: सभी गाइड",
+      "subtitle": "अपना काम चुनें। हर गाइड में छोटा जवाब, स्क्रीनशॉट के साथ सटीक चरण और आम समस्याओं के हल हैं।",
+      "description": "iPhone के लिए चरण-दर-चरण गाइड: वीडियो से ऑडियो, MP4 और MOV से MP3 या M4A, ऑडियो ट्रिम करना, वीडियो से गाना और रिंगटोन। मुफ़्त और बिना क्लाउड।"
+    }
   },
   "faq": {
     "eyebrow": "सवाल",
@@ -152,20 +167,15 @@
     "support_text": "सहायता",
     "languages_title": "भाषाएँ",
     "developer_info": "Vladimir Ivakhnenko (c-basso) द्वारा विकसित",
-    "copyright": "© {year} c-basso. सर्वाधिकार सुरक्षित।"
+    "copyright": "© {year} c-basso. सर्वाधिकार सुरक्षित।",
+    "about_text": "परिचय"
   },
   "floating_cta": {
     "text": "मुफ़्त डाउनलोड करें"
   },
   "guide_ui": {
-    "lang": "hi",
-    "og_locale": "hi_IN",
-    "locale": "hi-IN",
-    "home": "होम",
-    "guides": "गाइड",
     "guide": "गाइड",
     "updated": "अपडेट:",
-    "min_read": "मिनट में पढ़ें",
     "by": "लेखक:",
     "quick_answer": "छोटा जवाब",
     "step_by_step": "चरण-दर-चरण",
@@ -177,12 +187,6 @@
     "aside_shot_alt": "ऑडियो निकालने की स्क्रीन",
     "ratings": "रेटिंग",
     "free": "मुफ़्त",
-    "iphone_app": "iPhone ऐप",
-    "step": "चरण",
-    "hub_title": "गाइड: iPhone पर वीडियो से ऑडियो कैसे निकालें (MP3, M4A)",
-    "hub_description": "iPhone के लिए चरण-दर-चरण गाइड: वीडियो से ऑडियो, MP4 और MOV से MP3 या M4A, ऑडियो ट्रिम करना, वीडियो से गाना और रिंगटोन। मुफ़्त और बिना क्लाउड।",
-    "hub_h1": "iPhone पर वीडियो से ऑडियो कैसे निकालें: सभी गाइड",
-    "hub_sub": "अपना काम चुनें। हर गाइड में छोटा जवाब, स्क्रीनशॉट के साथ सटीक चरण और आम समस्याओं के हल हैं।",
-    "published": "2026-09-28"
+    "step": "चरण"
   }
 }

@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "izvleči glasbo iz videa iphone",
+  "title": "Kako izvleči glasbo iz videa na iPhonu (MP3 ali M4A)",
+  "description": "Shranite pesem ali glasbeno podlago iz videa na iPhonu kot MP3 ali M4A. Obrežite natančno po pesmi, poslušajte brez povezave, delite. Kratek vodič s slikami.",
+  "h1": "Kako izvleči glasbo iz videa na iPhonu",
+  "eyebrow": "Glasba",
+  "card_title": "Glasba iz videa",
+  "card_summary": "Obdržite pesem, brez slike.",
+  "quick_answer": "Če želite izvleči glasbo iz videa na iPhonu, odprite video v Fotografijah, se dotaknite Deli → „Extract Audio“, z oznakama izberite pesem in se v Extract Audio from Video⁺ dotaknite „Extract Audio“. Glasba se shrani kot MP3 ali M4A – poslušajte jo brez povezave v Datotekah ali jo pošljite v katero koli aplikacijo.",
+  "intro": "<p>Pesem s poroke, priredba prijatelja, glasba iz vaše montaže – včasih je v videu najdragocenejši zvok. Tako ga shranite kot ločeno glasbeno datoteko.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošljite video v aplikacijo",
+        "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
+        "image": 2
+      },
+      {
+        "name": "Izberite pesem",
+        "text": "Dotaknite se „Trim Video“ in povlecite rumeni oznaki, da ostane samo pesem. Poslušajte začetek in konec.",
+        "image": 3
+      },
+      {
+        "name": "Dotaknite se „Extract Audio“",
+        "text": "Dotaknite se „Extract Audio“ – zvočni posnetek se v nekaj sekundah pretvori neposredno v iPhonu in nič se ne naloži na splet.",
+        "image": 2
+      },
+      {
+        "name": "Shranite ali pošljite datoteko",
+        "text": "Končana zvočna datoteka se prikaže v knjižnici. Dotaknite se Deli, da jo shranite v Datoteke, pošljete prek AirDropa ali v katero koli aplikacijo.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kako dobiti najboljši zvok",
+      "html": "<ul>\n<li>Odrežite govorjenje in ploskanje na začetku in koncu.</li>\n<li>MP3 za avto in starejše predvajalnike, M4A za Applove naprave.</li>\n<li>Preimenujte datoteko v Datotekah (pridržite → „Preimenuj“), da jo boste zlahka našli.</li>\n</ul>"
+    },
+    {
+      "heading": "O avtorskih pravicah",
+      "html": "<p>Shranjujte glasbo iz svojih videov ali tistih, za katere imate pravice. Komercialne pesmi so zaščitene z avtorsko pravico: osebna kopija lastnega posnetka je v redu, objavljanje tuje glasbe ni.</p>"
+    },
+    {
+      "heading": "Nastavite kot zvonjenje",
+      "html": "<p>Ste našli svojih najljubših 30 sekund? <a href=\"/sl/guides/video-to-ringtone-iphone/\">Naredite iz njih zvonjenje</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kako dobiti pesem iz videa na iPhonu?",
+      "answer": "Pošljite video v Extract Audio from Video⁺, pri obrezovanju izberite pesem in se dotaknite „Extract Audio“. Pesem se shrani kot zvočna datoteka."
+    },
+    {
+      "question": "Ali lahko izvlečeno pesem dodam v Apple Music?",
+      "answer": "Aplikacija Glasba na iPhonu ne uvaža lokalnih datotek neposredno. Datoteko hranite v Datotekah ali jo sinhronizirajte prek Maca ali računalnika."
+    },
+    {
+      "question": "Ali lahko izvlečem glasbo iz videa iz Vibra ali Sporočil?",
+      "answer": "Da. Najprej shranite video v Fotografije ali Datoteke, nato izvlecite zvok."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

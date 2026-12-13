@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "transformar videoaula em áudio",
+  "title": "Como transformar videoaula em áudio no iPhone (MP3)",
+  "description": "Transforme aulas gravadas, webinars e palestras em MP3 no iPhone e estude em qualquer lugar. Arquivos leves, escuta offline e fácil de compartilhar.",
+  "h1": "Como transformar uma videoaula em áudio no iPhone",
+  "eyebrow": "Estudos",
+  "card_title": "Videoaula em áudio",
+  "card_summary": "Estude em qualquer lugar com MP3 leves.",
+  "quick_answer": "Para transformar uma videoaula em áudio, abra a gravação em Fotos ou Arquivos, toque em Compartilhar, escolha o Extrair Áudio de Vídeo⁺ e toque em «Extrair áudio». Salve o MP3 em Arquivos e ouça offline — no ônibus, na academia ou com a tela desligada — ocupando uma fração do espaço.",
+  "intro": "<p>Numa aula, o que importa é o que é dito, não o que aparece. Em áudio, a aula vira um podcast para ouvir de novo onde você quiser.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envie o vídeo para o app",
+        "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
+        "image": 2
+      },
+      {
+        "name": "Tire a espera e as pausas (opcional)",
+        "text": "Toque em «Cortar vídeo» para tirar a espera antes do início e as perguntas que você não precisa.",
+        "image": 3
+      },
+      {
+        "name": "Toque em «Extrair áudio»",
+        "text": "Toque em «Extrair áudio». A faixa de som é convertida no seu iPhone em segundos — nada é enviado para a internet.",
+        "image": 2
+      },
+      {
+        "name": "Salve numa pasta de aulas",
+        "text": "Toque em Compartilhar → Salvar em Arquivos e crie uma pasta por matéria para achar tudo rápido.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por que estudar com áudio",
+      "html": "<ul>\n<li><strong>Arquivos leves:</strong> uma hora de áudio ocupa uma fração de uma hora de vídeo.</li>\n<li><strong>Tela desligada:</strong> ouça com o celular bloqueado e economize bateria.</li>\n<li><strong>Em qualquer lugar:</strong> ônibus, caminhada, academia — sem Wi-Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Transforme em anotações",
+      "html": "<p>Quer texto? Importe o áudio no app de transcrição que você já usa e pesquise na transcrição depois.</p>"
+    },
+    {
+      "heading": "Confira as regras",
+      "html": "<p>Muitas faculdades permitem gravar para uso pessoal, mas não compartilhar. Confira as regras da sua disciplina antes de gravar ou compartilhar uma aula.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá para ouvir um vídeo no iPhone com a tela desligada?",
+      "answer": "A maioria dos players de vídeo pausa ao bloquear a tela. Convertido em MP3, dá para ouvir com a tela desligada no Arquivos ou em qualquer player de áudio."
+    },
+    {
+      "question": "Funciona com uma aula de uma hora?",
+      "answer": "Sim. Gravações longas funcionam do mesmo jeito, só demoram um pouco mais."
+    },
+    {
+      "question": "Posso converter gravações do Zoom ou de webinars?",
+      "answer": "Sim, assim que a gravação MP4 estiver em Fotos ou Arquivos no seu iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

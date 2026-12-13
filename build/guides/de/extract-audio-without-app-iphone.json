@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "audio aus video extrahieren iphone ohne app",
+  "title": "Audio aus Video extrahieren am iPhone ohne App (Kurzbefehle)",
+  "description": "Ton aus Videos geht auf dem iPhone auch ohne App – mit Kurzbefehlen und „Medien codieren“. Komplette Einrichtung, Grenzen (nur M4A) und der schnellere Weg.",
+  "h1": "Audio aus Video extrahieren auf dem iPhone ohne App",
+  "eyebrow": "Kurzbefehle vs. App",
+  "card_title": "Ohne App (Kurzbefehle)",
+  "card_summary": "Das kostenlose Kurzbefehl-Rezept und seine Grenzen.",
+  "quick_answer": "Ohne zusätzliche App klappt es mit einem Kurzbefehl: Aktion „Medien codieren“ hinzufügen, „Nur Audio“ aktivieren, „Datei sichern“ ergänzen und „Im Share-Sheet anzeigen“ einschalten. Dann das Video an den Kurzbefehl teilen. Ergebnis: nur M4A, ohne Zuschneiden – für MP3 oder kurze Ausschnitte ist eine App schneller.",
+  "intro": "<p>Apples kostenlose App Kurzbefehle kann den Ton von einem Video trennen. Die Einrichtung dauert etwa zwei Minuten. Hier das genaue Rezept – und seine Grenzen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Neuen Kurzbefehl anlegen",
+        "text": "Öffnen Sie Kurzbefehle, tippen Sie auf + und nennen Sie ihn „Ton aus Video“.",
+        "image": 2
+      },
+      {
+        "name": "„Medien codieren“ mit „Nur Audio“",
+        "text": "Tippen Sie auf „Aktion hinzufügen“, suchen Sie „Medien codieren“, fügen Sie sie hinzu, klappen Sie die Optionen auf und aktivieren Sie „Nur Audio“.",
+        "image": 2
+      },
+      {
+        "name": "„Datei sichern“ hinzufügen",
+        "text": "Ergänzen Sie die Aktion „Datei sichern“, damit das Ergebnis in Dateien landet.",
+        "image": 4
+      },
+      {
+        "name": "Im Share-Sheet anzeigen",
+        "text": "Öffnen Sie die Kurzbefehl-Einstellungen (i-Symbol), aktivieren Sie „Im Share-Sheet anzeigen“ und erlauben Sie „Medien“. Jetzt ein Video aus Fotos teilen und den Kurzbefehl wählen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Grenzen der Kurzbefehl-Methode",
+      "html": "<ul>\n<li><strong>Nur M4A</strong> – kein MP3.</li>\n<li><strong>Kein Zuschneiden</strong> – es wird immer die ganze Tonspur gesichert.</li>\n<li><strong>Keine Mediathek</strong> – Dateien landen in Dateien und müssen manuell gefunden und umbenannt werden.</li>\n<li>Bei langen Videos bricht der Kurzbefehl mitunter ohne klare Fehlermeldung ab.</li>\n</ul>"
+    },
+    {
+      "heading": "Die Ein-Tipp-Alternative",
+      "html": "<p>Audio aus Video – MP3 & M4A erledigt dasselbe – mit Zuschneiden, MP3 oder M4A und einer Mediathek aller extrahierten Dateien. Die App steckt ebenfalls im „Teilen“-Menü, ist also genauso schnell – und es gibt nichts einzurichten.</p>"
+    },
+    {
+      "heading": "Weitere Wege ohne App",
+      "html": "<p>Auch iMovie und GarageBand können Ton trennen, brauchen aber mehr Schritte und exportieren nur eingeschränkt. Websites funktionieren ebenfalls, dafür müssen Sie Ihr Video hochladen – siehe <a href=\"/de/guides/extract-audio-online-vs-app/\">online oder App</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hat das iPhone einen eingebauten Audio-Extraktor?",
+      "answer": "Nicht als Knopf in Fotos. Am nächsten kommt die Aktion „Medien codieren“ mit „Nur Audio“ in der App Kurzbefehle."
+    },
+    {
+      "question": "In welchem Format speichert der Kurzbefehl?",
+      "answer": "Als M4A. MP3 ist mit Kurzbefehlen nicht möglich."
+    },
+    {
+      "question": "Kann der Kurzbefehl den Ton zuschneiden?",
+      "answer": "Nicht komfortabel. Zum Zuschneiden nutzen Sie eine App mit Zeitleiste wie Audio aus Video – MP3 & M4A."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

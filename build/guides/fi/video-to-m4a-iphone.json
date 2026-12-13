@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video m4a iphone",
+  "title": "Video M4A:ksi iPhonella – MP4 ja MOV M4A:ksi ilmaiseksi",
+  "description": "Tallenna videon ääni M4A-muodossa iPhonella soittoääniin, GarageBandiin ja Applen sovelluksiin. Ilmainen, laitteella ja rajauksella – MP4 tai MOV M4A:ksi.",
+  "h1": "Näin tallennat videon äänen M4A-muodossa iPhonella",
+  "eyebrow": "Video M4A:ksi",
+  "card_title": "Video M4A:ksi",
+  "card_summary": "Applen muoto soittoääniin ja GarageBandiin.",
+  "quick_answer": "Muuntaaksesi videon M4A:ksi iPhonella lähetä video Kuvista tai Tiedostoista ”Irrota ääni” -sovellukseen, rajaa halutessasi, napauta ”Irrota ääni” ja valitse M4A. Irrota ääni videosta⁺ tallentaa M4A-tiedoston (AAC), joka sopii GarageBandiin, iMovieen, soittimiin ja soittoääniksi.",
+  "intro": "<p>M4A on Applen oma äänimuoto. Vastaavalla laadulla se on MP3:a pienempi, ja juuri sitä iPhone odottaa soittoääniin ja GarageBand-projekteihin.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lähetä video sovellukseen",
+        "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Irrota M4A:ksi",
+        "text": "Napauta ”Irrota ääni” ja valitse M4A-muoto.",
+        "image": 2
+      },
+      {
+        "name": "Tallenna tai lähetä tiedosto",
+        "text": "Valmis äänitiedosto näkyy kirjastossa. Napauta Jaa tallentaaksesi sen Tiedostoihin, lähettääksesi AirDropilla tai mihin tahansa sovellukseen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A vai MP3 – milloin valita M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Paras käyttöön</td><td>iPhone, Mac, soittoäänet, GarageBand</td><td>Kaikki muu – Windows, Android, auto</td></tr>\n<tr><td>Tiedostokoko</td><td>Pienempi samalla laadulla</td><td>Hieman suurempi</td></tr>\n<tr><td>Yhteensopivuus</td><td>Erittäin hyvä</td><td>Yleinen</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Aseta M4A soittoääneksi",
+      "html": "<p>iOS 26:ssa alle 30 sekunnin M4A-tiedoston voi asettaa soittoääneksi suoraan Tiedostoista. Lisää: <a href=\"/fi/guides/video-to-ringtone-iphone/\">näin teet soittoäänen videosta</a>.</p>"
+    },
+    {
+      "heading": "Avaa GarageBandissa tai iMoviessa",
+      "html": "<p>Tallenna M4A Tiedostoihin ja tuo se GarageBandin tai iMovien tiedostoselaimen kautta – taustamusiikiksi, selostukseksi tai ääniefektiksi.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Onko M4A parempi kuin MP3?",
+      "answer": "Samalla bittinopeudella M4A (AAC) kuulostaa yleensä yhtä hyvältä tai paremmalta ja vie vähemmän tilaa. MP3 on yhteensopiva useampien laitteiden kanssa."
+    },
+    {
+      "question": "Voiko M4A:n tehdä Pikakomennoilla?",
+      "answer": "Kyllä, toiminto ”Koodaa media” valinnalla ”Vain ääni” luo M4A:n. Ääntä ei kuitenkaan voi rajata eikä tallentaa MP3:na näin – sovelluksessa voi."
+    },
+    {
+      "question": "Onko M4A-tallennus ilmainen?",
+      "answer": "Kyllä, perusirrotus Irrota ääni videosta⁺-sovelluksessa on ilmainen, mukaan lukien M4A-vienti."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

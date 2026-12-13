@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "zene kinyerése videóból iphone",
+  "title": "Zene kinyerése videóból iPhone-on (MP3 vagy M4A)",
+  "description": "Mentse egy videó dalát vagy háttérzenéjét iPhone-on MP3-ként vagy M4A-ként. Vágjon pontosan a dalhoz, hallgassa internet nélkül, ossza meg. Rövid útmutató.",
+  "h1": "Hogyan lehet zenét kinyerni videóból iPhone-on",
+  "eyebrow": "Zene",
+  "card_title": "Zene kinyerése videóból",
+  "card_summary": "A dal marad, a kép nem.",
+  "quick_answer": "A zene videóból való kinyeréséhez iPhone-on nyissa meg a videót a Fotókban, koppintson a Megosztás → „Hang kinyerése” lehetőségre, jelölje ki a dalt, és koppintson a „Hang kinyerése” gombra a(z) Hang kinyerése videóból⁺ alkalmazásban. A zene MP3-ként vagy M4A-ként mentődik – hallgassa internet nélkül a Fájlokban, vagy küldje bármely alkalmazásba.",
+  "intro": "<p>Az esküvői dal, egy barát feldolgozása, a saját vágásának zenéje – néha a hang a videó legértékesebb része. Így mentheti külön zenefájlként.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Jelölje ki a dalt",
+        "text": "Koppintson a „Videó vágása” gombra, és húzza a sárga jelölőket úgy, hogy csak a dal maradjon. Hallgassa meg az elejét és a végét.",
+        "image": 3
+      },
+      {
+        "name": "Koppintson a „Hang kinyerése” gombra",
+        "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
+        "image": 2
+      },
+      {
+        "name": "Mentse vagy küldje el a fájlt",
+        "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Így lesz a legjobb a hang",
+      "html": "<ul>\n<li>Vágja le a beszédet és a tapsot az elején és a végén.</li>\n<li>MP3 az autóba és régebbi lejátszókra, M4A az Apple-eszközökre.</li>\n<li>Nevezze át a fájlt a Fájlokban (hosszú nyomás → „Átnevezés”), hogy később könnyen megtalálja.</li>\n</ul>"
+    },
+    {
+      "heading": "A szerzői jogokról",
+      "html": "<p>Csak saját videóiból vagy olyanokból mentsen zenét, amelyekhez joga van. A kereskedelmi dalokat szerzői jog védi: a saját felvétel személyes másolata rendben van, mások zenéjének közzététele nem.</p>"
+    },
+    {
+      "heading": "Állítsa be csengőhangnak",
+      "html": "<p>Megvan a kedvenc 30 másodperce? <a href=\"/hu/guides/video-to-ringtone-iphone/\">Készítsen belőle csengőhangot</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hogyan lehet egy dalt kinyerni videóból iPhone-on?",
+      "answer": "Küldje a videót a(z) Hang kinyerése videóból⁺ alkalmazásba, vágáskor jelölje ki a dalt, és koppintson a „Hang kinyerése” gombra. A dal hangfájlként mentődik."
+    },
+    {
+      "question": "Hozzáadható a kinyert dal az Apple Musichoz?",
+      "answer": "Az iPhone Zene alkalmazása nem importál közvetlenül helyi fájlokat. Tartsa a fájlt a Fájlokban, vagy szinkronizálja Macen vagy PC-n keresztül."
+    },
+    {
+      "question": "Kinyerhető a zene Messenger- vagy Üzenetek-videóból?",
+      "answer": "Igen. Először mentse a videót a Fotókba vagy a Fájlokba, majd nyerje ki a hangot."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "irrota ääni videosta iphone ilman sovellusta",
+  "title": "Näin irrotat äänen videosta iPhonella ilman sovellusta",
+  "description": "Videon äänen saa iPhonella irti ilman sovellusta – Pikakomennoilla ja toiminnolla ”Koodaa media”. Asetus, rajoitukset ja nopeampi vaihtoehto.",
+  "h1": "Näin irrotat äänen videosta iPhonella ilman sovellusta",
+  "eyebrow": "Pikakomennot vai sovellus",
+  "card_title": "Ilman sovellusta (Pikakomennot)",
+  "card_summary": "Ilmainen ohje ja sen rajat.",
+  "quick_answer": "Ilman kolmannen osapuolen sovelluksia ääni irrotetaan Pikakomennoilla: lisää toiminto ”Koodaa media”, laita ”Vain ääni” päälle, lisää ”Tallenna tiedosto” ja ota käyttöön näkyminen Jaa-valikossa. Lähetä sitten video pikakomentoon. Tulos on vain M4A eikä rajausta ole; MP3:lle ja lyhyille pätkille sovellus on nopeampi.",
+  "intro": "<p>Applen ilmainen Pikakomennot-sovellus osaa erottaa äänen videosta. Asetus vie muutaman minuutin. Tässä tarkka ohje – ja sen rajoitukset.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Luo uusi pikakomento",
+        "text": "Avaa Pikakomennot, napauta + ja nimeä pikakomento ”Ääni videosta”.",
+        "image": 2
+      },
+      {
+        "name": "Lisää ”Koodaa media”",
+        "text": "Napauta ”Lisää toiminto”, etsi ”Koodaa media”, lisää se, avaa valinnat nuolesta ja laita ”Vain ääni” päälle.",
+        "image": 2
+      },
+      {
+        "name": "Lisää ”Tallenna tiedosto”",
+        "text": "Lisää toiminto ”Tallenna tiedosto”, jotta tulos päätyy Tiedostoihin.",
+        "image": 4
+      },
+      {
+        "name": "Näytä Jaa-valikossa",
+        "text": "Avaa pikakomennon tiedot (i-kuvake), laita ”Näytä jakotaulukossa” päälle ja salli tyyppi ”Media”. Lähetä nyt video Kuvista ja valitse pikakomento.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pikakomento-menetelmän rajoitukset",
+      "html": "<ul>\n<li><strong>Vain M4A</strong> – MP3:ta ei saa.</li>\n<li><strong>Ei rajausta</strong> – koko ääniraita tallentuu aina.</li>\n<li><strong>Ei kirjastoa</strong> – tiedostot päätyvät Tiedostoihin, ja ne pitää etsiä ja nimetä käsin.</li>\n<li>Pitkissä videoissa pikakomento voi pysähtyä ilman ymmärrettävää virheilmoitusta.</li>\n</ul>"
+    },
+    {
+      "heading": "Yhden napautuksen vaihtoehto",
+      "html": "<p>Irrota ääni videosta⁺ tekee saman, mutta rajauksella, MP3- tai M4A-valinnalla ja kirjastolla kaikille irrotetuille tiedostoille. Sovellus on myös suoraan Jaa-valikossa, joten se ei ole hitaampi – eikä mitään tarvitse rakentaa.</p>"
+    },
+    {
+      "heading": "Muita tapoja ilman sovellusta",
+      "html": "<p>Äänen voi erottaa myös iMoviessa tai GarageBandissa, mutta vaiheita on enemmän ja vientimuotoja vähemmän. Verkkosivutkin toimivat, mutta video pitää ladata internetiin – katso <a href=\"/fi/guides/extract-audio-online-vs-app/\">verkossa vai sovelluksella</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Onko iPhonessa sisäänrakennettu tapa irrottaa ääni?",
+      "answer": "Kuvissa ei ole erillistä painiketta. Lähin sisäänrakennettu vaihtoehto on Pikakomennot-sovelluksen toiminto ”Koodaa media” valinnalla ”Vain ääni”."
+    },
+    {
+      "question": "Missä muodossa pikakomento tallentaa äänen?",
+      "answer": "M4A-muodossa. MP3:na tallentaminen ei onnistu Pikakomennoilla."
+    },
+    {
+      "question": "Voiko ääntä rajata pikakomennolla?",
+      "answer": "Ei kätevästi. Rajaukseen käytä sovellusta, jossa on aikajana, esimerkiksi Irrota ääni videosta⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

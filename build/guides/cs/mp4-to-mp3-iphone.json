@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 na mp3 na iphonu",
+  "title": "MP4 na MP3 na iPhonu: bezplatný převodník bez nahrávání",
+  "description": "Převeďte MP4 na MP3 na iPhonu zdarma: otevřete soubor v Souborech nebo Fotkách a klepněte na Sdílet → „Extrahovat zvuk“. Offline, s ořezem. Jen 4 kroky.",
+  "h1": "Jak převést MP4 na MP3 na iPhonu",
+  "eyebrow": "MP4 na MP3",
+  "card_title": "MP4 na MP3 na iPhonu",
+  "card_summary": "Stažená MP4 ze Souborů a Fotek do MP3.",
+  "quick_answer": "Chcete-li převést MP4 na MP3 na iPhonu, otevřete soubor v Souborech nebo Fotkách, klepněte na Sdílet a zvolte „Extrahovat zvuk“. V Extrahovat zvuk z videa⁺ záznam případně ořízněte, klepněte na „Extrahovat zvuk“, zvolte MP3 a uložte. Zdarma, v zařízení, bez internetu.",
+  "intro": "<p>Soubory MP4 obvykle přicházejí jako stažené soubory, přílohy e-mailů nebo přes AirDrop, a proto často leží v aplikaci <strong>Soubory</strong>, ne ve Fotkách. Aplikace pracuje s oběma.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Najděte soubor MP4",
+        "text": "Otevřete Soubory (Stažené, iCloud Drive nebo „Na iPhonu“) nebo Fotky a najděte MP4.",
+        "image": 2
+      },
+      {
+        "name": "Pošlete do „Extrahovat zvuk“",
+        "text": "Podržte soubor, zvolte Sdílet → „Extrahovat zvuk“. MP4 se otevře v aplikaci.",
+        "image": 2
+      },
+      {
+        "name": "Ořízněte potřebný úsek (volitelné)",
+        "text": "Klepněte na „Oříznout video“, posuňte žluté značky na začátek a konec potřebné části, poslechněte si ji a klepněte na „Uložit“.",
+        "image": 3
+      },
+      {
+        "name": "Uložte jako MP3",
+        "text": "Klepněte na „Extrahovat zvuk“, zvolte MP3 a pak Sdílet → Uložit do Souborů, aby MP3 leželo vedle původního MP4.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Rozdíl mezi MP4 a MP3",
+      "html": "<p>MP4 je kontejner s obrazem i zvukem; MP3 obsahuje jen zvuk. Při převodu MP4 na MP3 zůstane zvuková stopa a obraz se odstraní: soubor je mnohem menší a přehraje ho jakýkoli přehrávač.</p>"
+    },
+    {
+      "heading": "MP4 z WhatsAppu, Messengeru a e-mailu",
+      "html": "<p>Nejdřív přílohu uložte: v chatu otevřete video → Sdílet → „Uložit video“ (do Fotek) nebo „Uložit do Souborů“. Pak postupujte podle kroků výše. Převádějte jen vlastní videa nebo ta, k nimž máte práva.</p>"
+    },
+    {
+      "heading": "Potřebujete M4A?",
+      "html": "<p>Pro vyzvánění a aplikace Applu se hodí spíš M4A. Viz <a href=\"/cs/guides/video-to-m4a-iphone/\">jak uložit video jako M4A na iPhonu</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá se na iPhonu zdarma převést MP4 na MP3?",
+      "answer": "Ano. Extrahovat zvuk z videa⁺ převádí MP4 na MP3 zdarma přímo v zařízení. Nákupy v aplikaci odemykají další funkce."
+    },
+    {
+      "question": "Bude MP3 menší než MP4?",
+      "answer": "Ano, obvykle mnohem menší: obrazová stopa se odstraní a zůstane jen zvuk."
+    },
+    {
+      "question": "Můžu převést víc souborů MP4?",
+      "answer": "Ano. Převádějte je postupně – všechny MP3 se ukládají do knihovny aplikace."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

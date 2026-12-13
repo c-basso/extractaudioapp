@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "extrage audio din video online",
+  "title": "Audio din video: online gratuit sau aplicație pe iPhone?",
+  "description": "Extragi audio din video online sau cu o aplicație? Comparăm confidențialitatea, viteza, limitele și decuparea pe iPhone — și de ce pe telefon câștigă aplicația.",
+  "h1": "Extrage audio din video online (gratuit) sau cu o aplicație iPhone",
+  "eyebrow": "Online sau aplicație",
+  "card_title": "Online sau aplicație",
+  "card_summary": "Confidențialitate, viteză și limite comparate.",
+  "quick_answer": "Serviciile online merg pe orice dispozitiv, dar cer să încarci tot videoclipul, să aștepți și să descarci rezultatul — lent pe date mobile și deloc privat. Pe iPhone, o aplicație ca Extract Audio from Video⁺ e mai rapidă, funcționează offline, păstrează videoclipurile pe dispozitiv și decupează înainte de export.",
+  "intro": "<p>Dacă cauți „extrage audio din video online”, găsești zeci de site-uri gratuite. Pe un laptop cu internet rapid sunt comode. Pe iPhone, socoteala e alta.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Atinge „Extrage audio”",
+        "text": "Atinge „Extrage audio”. Pista audio este convertită pe iPhone în câteva secunde — nu se încarcă nimic pe internet.",
+        "image": 2
+      },
+      {
+        "name": "Salvează sau partajează fișierul audio",
+        "text": "Noul fișier audio apare în bibliotecă. Atinge Partajează pentru a-l salva în Fișiere, a-l trimite prin AirDrop sau în orice aplicație.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Comparație",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Serviciu online</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Confidențialitate</td><td>Videoclipul ajunge pe serverul altcuiva</td><td>Rămâne pe iPhone</td></tr>\n<tr><td>Viteză</td><td>Upload + coadă + descărcare</td><td>Secunde, pe dispozitiv</td></tr>\n<tr><td>Offline</td><td>Nu</td><td>Da</td></tr>\n<tr><td>Limită de dimensiune</td><td>Frecventă la planurile gratuite</td><td>Doar spațiul de stocare</td></tr>\n<tr><td>Decupare</td><td>Uneori</td><td>Cronologie integrată</td></tr>\n<tr><td>Reclame și pop-up-uri</td><td>Frecvente</td><td>Fără pop-up-uri web</td></tr>\n<tr><td>Preț</td><td>Gratuit cu limite</td><td>Funcții de bază gratuite</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Când are sens un serviciu online",
+      "html": "<p>Dacă ești la un PC cu Windows și videoclipul e deja acolo, un site de încredere e în regulă. Nu încărca însă nimic personal: videoclipuri de familie, ședințe sau materiale ale clienților.</p>"
+    },
+    {
+      "heading": "Când e mai bună aplicația",
+      "html": "<p>Dacă videoclipul e pe iPhone, câștigă aplicația: fără upload pe date mobile, fără așteptare, fără descărcare — și decupezi exact porțiunea de care ai nevoie.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Este sigur să extragi audio din video online?",
+      "answer": "Depinde de site. Videoclipul ajunge pe serverul unei terțe părți, așa că evită asta pentru conținut privat. Aplicațiile care lucrează pe dispozitiv nu încarcă nimic."
+    },
+    {
+      "question": "Există o variantă gratuită pe iPhone fără upload?",
+      "answer": "Da. Extract Audio from Video⁺ e gratuit pentru început și convertește pe dispozitiv — videoclipul tău nu este încărcat niciodată."
+    },
+    {
+      "question": "De ce e atât de lentă conversia online pe telefon?",
+      "answer": "Pentru că mai întâi trebuie încărcat tot videoclipul. Videoclipurile de pe telefon sunt mari, iar uploadul pe date mobile e de obicei mult mai lent decât descărcarea."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

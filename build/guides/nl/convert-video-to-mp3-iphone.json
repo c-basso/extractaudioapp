@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "video naar mp3 iphone",
+  "title": "Video naar MP3 omzetten op je iPhone — snel en gratis",
+  "description": "Zet elke iPhone-video in seconden om naar MP3 met een gratis converter. Direct vanuit Foto’s, zonder upload en met bijsnijden vóór het exporteren. Zo werkt het.",
+  "h1": "Zo zet je een video om naar MP3 op je iPhone",
+  "eyebrow": "Video naar MP3",
+  "card_title": "Video naar MP3",
+  "card_summary": "Elke iPhone-video als universele MP3.",
+  "quick_answer": "Open de video in Foto’s, tik op Deel en kies Audio uit Video naar MP3⁺. Snijd bij als dat nodig is, tik op ‘Audio extraheren’ en exporteer als MP3. De MP3 blijft op je iPhone en kun je bewaren in Bestanden, via AirDrop versturen of naar elke app sturen. Zonder computer, upload of account.",
+  "intro": "<p>MP3 is het meest compatibele audioformaat dat er is: het speelt in elke auto, op elke computer en in elk programma. Zo zet je elke iPhone-video om naar MP3 zonder je telefoon weg te leggen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Extraheer als MP3",
+        "text": "Tik op ‘Audio extraheren’ en kies MP3. De omzetting gebeurt op je iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar of deel het audiobestand",
+        "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Waarom een app in plaats van een online converter?",
+      "html": "<p>Online converters laten je de hele video uploaden, wachten en de MP3 weer downloaden — traag via mobiele data en riskant voor privévideo’s. De app werkt offline, houdt het bestand op je toestel en snijdt bij vóór het omzetten. Vergelijking: <a href=\"/nl/guides/extract-audio-online-vs-app/\">online of app</a>.</p>"
+    },
+    {
+      "heading": "Welke video’s kun je naar MP3 omzetten?",
+      "html": "<p>Alles wat je iPhone afspeelt: camera-opnamen (<a href=\"/nl/guides/mov-to-mp3-iphone/\">MOV</a>), gedownloade clips (<a href=\"/nl/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/nl/guides/screen-recording-to-audio-iphone/\">schermopnamen</a> en video’s uit Berichten, WhatsApp of AirDrop.</p>"
+    },
+    {
+      "heading": "Wat doe je met de MP3?",
+      "html": "<ul>\n<li>Bewaren in <strong>Bestanden</strong> en offline luisteren.</li>\n<li>Via <strong>AirDrop</strong> naar je Mac sturen.</li>\n<li>30 seconden gebruiken als <a href=\"/nl/guides/video-to-ringtone-iphone/\">beltoon</a>.</li>\n<li>Importeren in GarageBand, CapCut of een podcast-editor.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan een iPhone zonder app een video naar MP3 omzetten?",
+      "answer": "Niet direct. Opdrachten kan audio alleen als M4A bewaren, niet als MP3. Voor MP3 op je iPhone heb je een converter-app of een website nodig."
+    },
+    {
+      "question": "Is omzetten naar MP3 gratis?",
+      "answer": "Ja, de basisconversie in Audio uit Video naar MP3⁺ is gratis. In-app aankopen voegen extra functies toe."
+    },
+    {
+      "question": "Heb ik wifi nodig om een video naar MP3 om te zetten?",
+      "answer": "Nee. De omzetting gebeurt op je iPhone en werkt offline. Alleen video’s in iCloud moeten eerst gedownload worden."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

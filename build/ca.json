@@ -20,11 +20,15 @@
     "geo_region": "ES",
     "geo_placename": "Spain"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Extreure àudio de vídeo",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Com funciona",
@@ -115,7 +119,18 @@
     "title": "Guies per a cada tasca «vídeo a àudio»",
     "subtitle": "Respostes pas a pas a les preguntes més habituals – amb captures de pantalla.",
     "all_label": "Totes les guies",
-    "read_label": "Llegeix"
+    "read_label": "Llegeix",
+    "labels": {
+      "home": "Inici",
+      "guides": "Guies",
+      "reading_time": "{n} min de lectura"
+    },
+    "hub": {
+      "title": "Guies: com extreure l’àudio d’un vídeo a l’iPhone (MP3, M4A)",
+      "h1": "Com extreure l’àudio d’un vídeo a l’iPhone: totes les guies",
+      "subtitle": "Tria la tasca. Cada guia té una resposta ràpida, passos detallats amb captures i solucions als problemes habituals.",
+      "description": "Guies pas a pas per a iPhone: àudio de vídeo, MP4 i MOV a MP3 o M4A, retallar àudio, música de vídeos i tons de trucada. Gratis i sense núvol."
+    }
   },
   "faq": {
     "eyebrow": "Preguntes",
@@ -152,20 +167,15 @@
     "support_text": "Suport",
     "languages_title": "Idiomes",
     "developer_info": "Desenvolupat per Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Tots els drets reservats."
+    "copyright": "© {year} c-basso. Tots els drets reservats.",
+    "about_text": "Quant a"
   },
   "floating_cta": {
     "text": "Descarrega gratis"
   },
   "guide_ui": {
-    "lang": "ca",
-    "og_locale": "ca_ES",
-    "locale": "ca-ES",
-    "home": "Inici",
-    "guides": "Guies",
     "guide": "Guia",
     "updated": "Actualitzat:",
-    "min_read": "min de lectura",
     "by": "per",
     "quick_answer": "Resposta ràpida",
     "step_by_step": "Pas a pas",
@@ -177,12 +187,6 @@
     "aside_shot_alt": "pantalla d’extracció d’àudio",
     "ratings": "valoracions",
     "free": "Gratis",
-    "iphone_app": "app per a iPhone",
-    "step": "Pas",
-    "hub_title": "Guies: com extreure l’àudio d’un vídeo a l’iPhone (MP3, M4A)",
-    "hub_description": "Guies pas a pas per a iPhone: àudio de vídeo, MP4 i MOV a MP3 o M4A, retallar àudio, música de vídeos i tons de trucada. Gratis i sense núvol.",
-    "hub_h1": "Com extreure l’àudio d’un vídeo a l’iPhone: totes les guies",
-    "hub_sub": "Tria la tasca. Cada guia té una resposta ràpida, passos detallats amb captures i solucions als problemes habituals.",
-    "published": "2026-09-28"
+    "step": "Pas"
   }
 }

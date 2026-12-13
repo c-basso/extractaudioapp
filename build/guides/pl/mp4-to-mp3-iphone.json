@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 na mp3 iphone",
+  "title": "MP4 na MP3 na iPhonie — za darmo i bez wysyłania",
+  "description": "Zamień MP4 na MP3 na iPhonie za darmo: otwórz plik w Plikach lub Zdjęciach, stuknij Udostępnij i wybierz aplikację. Offline, z przycinaniem, w 4 krokach.",
+  "h1": "Jak zamienić MP4 na MP3 na iPhonie",
+  "eyebrow": "MP4 na MP3",
+  "card_title": "MP4 na MP3",
+  "card_summary": "Pobrane MP4 z Plików lub Zdjęć na MP3.",
+  "quick_answer": "Aby zamienić MP4 na MP3 na iPhonie, otwórz plik w Plikach lub Zdjęciach, stuknij Udostępnij i wybierz Extract Audio from Video⁺. Przytnij, jeśli chcesz, stuknij „Wyodrębnij audio”, wybierz MP3 i zachowaj. Za darmo, na urządzeniu i bez internetu.",
+  "intro": "<p>Pliki MP4 zwykle przychodzą jako pobrania, załączniki e-mail lub przez AirDrop, więc częściej są w aplikacji <strong>Pliki</strong> niż w Zdjęciach. Aplikacja obsługuje oba miejsca.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Znajdź plik MP4",
+        "text": "Otwórz Pliki (Pobrane, iCloud Drive lub „Na moim iPhonie”) albo Zdjęcia i znajdź MP4.",
+        "image": 2
+      },
+      {
+        "name": "Wyślij go do aplikacji",
+        "text": "Przytrzymaj plik, stuknij Udostępnij i wybierz aplikację. MP4 otworzy się w niej.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij potrzebny fragment (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Zachowaj jako MP3",
+        "text": "Stuknij „Wyodrębnij audio”, wybierz MP3, a potem Udostępnij → Zachowaj w Plikach, aby MP3 leżało obok oryginalnego MP4.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4 a MP3 w jednym zdaniu",
+      "html": "<p>MP4 to kontener z obrazem <em>i</em> dźwiękiem; MP3 to sam dźwięk. Przy konwersji zostaje ścieżka audio, a obraz znika — plik robi się dużo mniejszy i zagra w każdym odtwarzaczu.</p>"
+    },
+    {
+      "heading": "MP4 z WhatsAppa, Messengera i e-maila",
+      "html": "<p>Najpierw zapisz załącznik: w czacie otwórz film → Udostępnij → „Zachowaj wideo” (do Zdjęć) lub „Zachowaj w Plikach”. Potem postępuj według kroków powyżej. Konwertuj tylko własne filmy lub takie, do których masz prawa.</p>"
+    },
+    {
+      "heading": "Wolisz M4A?",
+      "html": "<p>Na dzwonki i do aplikacji Apple lepszy jest M4A. Zobacz <a href=\"/pl/guides/video-to-m4a-iphone/\">jak zamienić film na M4A na iPhonie</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy mogę za darmo zamienić MP4 na MP3 na iPhonie?",
+      "answer": "Tak. Extract Audio from Video⁺ za darmo konwertuje MP4 na MP3 bezpośrednio na urządzeniu. Zakupy w aplikacji odblokowują dodatki."
+    },
+    {
+      "question": "Czy MP3 będzie mniejsze niż MP4?",
+      "answer": "Tak, zwykle dużo mniejsze, bo usuwana jest ścieżka wideo i zostaje tylko dźwięk."
+    },
+    {
+      "question": "Czy mogę przekonwertować kilka plików MP4?",
+      "answer": "Tak. Konwertuj je po kolei — każde MP3 zostaje w bibliotece aplikacji."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

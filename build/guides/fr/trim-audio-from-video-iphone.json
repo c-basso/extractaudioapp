@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "extraire une partie du son d’une vidéo iphone",
+  "title": "Extraire seulement une partie du son d’une vidéo sur iPhone",
+  "description": "Besoin de 10 secondes de son seulement ? Coupez la vidéo sur iPhone et extrayez juste ce passage en MP3 ou M4A. Glissez les repères, écoutez, exportez. Gratuit.",
+  "h1": "Comment extraire seulement une partie du son d’une vidéo sur iPhone",
+  "eyebrow": "Coupe",
+  "card_title": "Extraire une partie du son",
+  "card_summary": "Coupez à la seconde près.",
+  "quick_answer": "Pour extraire une partie du son d’une vidéo sur iPhone, ouvrez-la dans Extraire Audio de Vidéo⁺, touchez « Couper la vidéo », faites glisser les repères jaunes de début et de fin autour du passage, touchez « Enregistrer » puis « Extraire l’audio ». Seule la partie sélectionnée est exportée en MP3 ou M4A.",
+  "intro": "<p>La plupart du temps, vous n’avez pas besoin de toute la piste : juste une citation, un refrain ou un effet sonore. En coupant d’abord, vous obtenez un fichier court et propre.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ouvrez l’app et choisissez une vidéo",
+        "text": "Lancez Extraire Audio de Vidéo⁺ et choisissez une vidéo dans Photos ou Fichiers. Plus rapide : dans Photos, touchez Partager sur la vidéo et choisissez l’app.",
+        "image": 2
+      },
+      {
+        "name": "Touchez « Couper la vidéo »",
+        "text": "Sur l’écran d’extraction, touchez « Couper la vidéo » pour ouvrir la timeline.",
+        "image": 2
+      },
+      {
+        "name": "Faites glisser les repères",
+        "text": "Amenez le repère jaune de gauche au début et celui de droite à la fin. Les durées affichent la sélection exacte. Écoutez, puis touchez « Enregistrer ».",
+        "image": 3
+      },
+      {
+        "name": "Extrayez et enregistrez l’extrait",
+        "text": "Touchez « Extraire l’audio ». Seule la partie coupée est exportée ; partagez-la ou enregistrez-la dans Fichiers.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Conseils pour une coupe précise",
+      "html": "<ul>\n<li>Laissez une demi-seconde avant et après la voix pour ne pas couper de mots.</li>\n<li>Pour une sonnerie, sélectionnez 30 secondes au maximum.</li>\n<li>Plusieurs extraits d’une même vidéo ? Recommencez la coupe pour chacun : tout reste dans la bibliothèque.</li>\n</ul>"
+    },
+    {
+      "heading": "Ce qu’on coupe le plus souvent",
+      "html": "<p>Une phrase d’un discours, le refrain d’une chanson, un effet sonore pour un montage, les premiers mots de votre enfant ou la minute importante d’une longue réunion.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on couper le son d’une vidéo sur iPhone ?",
+      "answer": "Oui. Coupez la vidéo au passage voulu dans Extraire Audio de Vidéo⁺, puis extrayez : seule cette partie est enregistrée en audio."
+    },
+    {
+      "question": "La coupe modifie-t-elle la vidéo d’origine ?",
+      "answer": "Non. L’original dans Photos reste intact ; seul le fichier audio exporté est coupé."
+    },
+    {
+      "question": "Peut-on extraire plusieurs passages d’une même vidéo ?",
+      "answer": "Oui. Coupez et extrayez de nouveau pour chaque passage."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

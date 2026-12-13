@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "extrahovat zvuk z videa online",
+  "title": "Extrahovat zvuk z videa online, nebo v aplikaci na iPhonu?",
+  "description": "Extrahovat zvuk z videa online, nebo aplikací? Srovnáváme soukromí, rychlost, limity a ořez na iPhonu – a co zvolit, když máte video v telefonu.",
+  "h1": "Extrahovat zvuk z videa online, nebo v aplikaci: co zvolit na iPhonu",
+  "eyebrow": "Online, nebo aplikace",
+  "card_title": "Online, nebo aplikace",
+  "card_summary": "Soukromí, rychlost a limity – srovnání.",
+  "quick_answer": "Online služby fungují na každém zařízení, ale vyžadují nahrát celé video, počkat na zpracování a stáhnout výsledek – na mobilních datech pomalé a u osobních záznamů nebezpečné. Na iPhonu je aplikace jako Extrahovat zvuk z videa⁺ rychlejší, funguje offline, video nepustí ze zařízení a umí zvuk oříznout.",
+  "intro": "<p>Na dotaz „extrahovat zvuk z videa online“ najdete desítky bezplatných webů. Na notebooku s rychlým internetem jsou pohodlné. Na iPhonu je situace jiná.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlete video do aplikace",
+        "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
+        "image": 2
+      },
+      {
+        "name": "Ořízněte potřebný úsek (volitelné)",
+        "text": "Klepněte na „Oříznout video“, posuňte žluté značky na začátek a konec potřebné části, poslechněte si ji a klepněte na „Uložit“.",
+        "image": 3
+      },
+      {
+        "name": "Klepněte na „Extrahovat zvuk“",
+        "text": "Klepněte na „Extrahovat zvuk“ – zvuková stopa se převede přímo na iPhonu během pár sekund, nic se nenahrává na internet.",
+        "image": 2
+      },
+      {
+        "name": "Uložte nebo pošlete soubor",
+        "text": "Hotový zvukový soubor se objeví v knihovně. Klepnutím na Sdílet ho uložíte do Souborů, pošlete přes AirDrop nebo do libovolné aplikace.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Srovnání",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online služba</th><th>Extrahovat zvuk z videa⁺</th></tr></thead><tbody>\n<tr><td>Soukromí</td><td>Video se nahrává na cizí server</td><td>Zůstává na iPhonu</td></tr>\n<tr><td>Rychlost</td><td>Nahrání + fronta + stažení</td><td>Sekundy, v zařízení</td></tr>\n<tr><td>Bez internetu</td><td>Ne</td><td>Ano</td></tr>\n<tr><td>Limity velikosti</td><td>Často u bezplatných tarifů</td><td>Jen úložiště iPhonu</td></tr>\n<tr><td>Ořez</td><td>Někdy</td><td>Vestavěná časová osa</td></tr>\n<tr><td>Reklamy a vyskakovací okna</td><td>Často</td><td>Žádné webové reklamy</td></tr>\n<tr><td>Cena</td><td>Zdarma s omezeními</td><td>Základní funkce zdarma</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Kdy má online služba smysl",
+      "html": "<p>Pokud sedíte u počítače s Windows a video už tam je, spolehlivý webový převodník postačí. Nenahrávejte tam nic osobního: rodinná videa, pracovní schůzky, materiály klientů.</p>"
+    },
+    {
+      "heading": "Kdy je lepší aplikace",
+      "html": "<p>Když je video na iPhonu, vyhrává aplikace: nemusíte ho nahrávat přes mobilní síť, čekat a stahovat výsledek a potřebný úsek vystřihnete přesně.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Je extrakce zvuku z videa online bezpečná?",
+      "answer": "Záleží na webu. Video se nahrává na server třetí strany, takže u osobních záznamů je lepší se tomu vyhnout. Aplikace pracující v zařízení nic nenahrávají."
+    },
+    {
+      "question": "Dá se na iPhonu zdarma extrahovat zvuk bez nahrávání na internet?",
+      "answer": "Ano. Extrahovat zvuk z videa⁺ převádí videa zdarma přímo v zařízení, video se nikam neposílá."
+    },
+    {
+      "question": "Proč je online převod v telefonu tak pomalý?",
+      "answer": "Nejdřív se musí nahrát celé video. Videa z telefonu jsou velká a rychlost nahrávání v mobilní síti bývá mnohem nižší než rychlost stahování."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

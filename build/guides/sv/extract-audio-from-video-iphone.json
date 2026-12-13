@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "extrahera ljud från video iphone",
+  "title": "Så extraherar du ljud från video på iPhone – steg för steg",
+  "description": "Extrahera ljudet från vilken video som helst på iPhone med fyra tryck: välj video, trimma, tryck på ”Extrahera ljud” och spara som MP3 eller M4A. Gratis.",
+  "h1": "Så extraherar du ljud från video på iPhone",
+  "eyebrow": "Grunderna",
+  "card_title": "Extrahera ljud från video på iPhone",
+  "card_summary": "Metoden med fyra tryck – från Bilder eller via Dela.",
+  "quick_answer": "För att extrahera ljud från en video på iPhone öppnar du Extrahera ljud från video⁺, väljer videon från Bilder, trimmar vid behov och trycker på ”Extrahera ljud”. Appen sparar ljudspåret som MP3 eller M4A på iPhone på några sekunder. Det är gratis och fungerar utan internet.",
+  "intro": "<p>Bilder på iPhone har ingen knapp för ”spara bara ljudet”. Du kan bygga en genväg (se <a href=\"/sv/guides/extract-audio-without-app-iphone/\">metoden utan app</a>) eller ladda upp videon till en webbplats, men båda är långsamma när du bara behöver ljudet. Här är det snabbaste sättet: en gratis app som fungerar direkt från Dela-menyn.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Öppna appen och välj en video",
+        "text": "Öppna Extrahera ljud från video⁺ och välj en video från Bilder eller Filer. Snabbare: tryck på Dela på videon i Bilder och välj ”Extrahera ljud”.",
+        "image": 2
+      },
+      {
+        "name": "Trimma önskad del (valfritt)",
+        "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Tryck på ”Extrahera ljud”",
+        "text": "Tryck på ”Extrahera ljud” – ljudspåret konverteras direkt på iPhone på några sekunder och inget laddas upp till internet.",
+        "image": 2
+      },
+      {
+        "name": "Spara eller skicka filen",
+        "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Det här behöver du",
+      "html": "<ul>\n<li>En iPhone med iOS 18.6 eller senare.</li>\n<li>Extrahera ljud från video⁺ – gratis på App Store (ca 23 MB).</li>\n<li>En video med ljud: kamerainspelningar (MOV), nedladdade videor (MP4), skärminspelningar, videor från Meddelanden.</li>\n</ul>"
+    },
+    {
+      "heading": "Det snabbaste sättet – via Dela",
+      "html": "<p>Du behöver inte ens öppna appen. Öppna videon i <strong>Bilder</strong> eller <strong>Filer</strong>, tryck på <strong>Dela</strong>, bläddra i raden med appar och välj <strong>”Extrahera ljud”</strong>. Syns den inte, tryck på ”Mer” och lägg till den bland favoriterna – då finns den alltid till hands.</p>"
+    },
+    {
+      "heading": "MP3 eller M4A – vad ska du välja?",
+      "html": "<p><strong>MP3</strong> spelas upp överallt: Windows, Android, bilstereo, webbplatser och videoredigerare. <strong>M4A</strong> (AAC) är Apples eget format: mindre vid samma kvalitet och perfekt för ringsignaler, GarageBand och iMovie. Är du osäker, välj MP3. Läs mer: <a href=\"/sv/guides/convert-video-to-mp3-iphone/\">video till MP3</a> och <a href=\"/sv/guides/video-to-m4a-iphone/\">video till M4A</a>.</p>"
+    },
+    {
+      "heading": "Var sparas ljudet?",
+      "html": "<p>Varje extraherad fil visas i appens bibliotek med längd, storlek och datum. Därifrån trycker du på <strong>Dela → Spara i Filer</strong> för att lägga den i iCloud Drive eller ”På min iPhone”, eller skickar den till Messenger, WhatsApp, Anteckningar, GarageBand eller med AirDrop till datorn.</p>"
+    },
+    {
+      "heading": "Om något går fel",
+      "html": "<ul>\n<li><strong>Filen saknar ljud.</strong> Själva videon har inget ljudspår – det händer med skärminspelningar utan mikrofon. Kontrollera videon i Bilder först.</li>\n<li><strong>Videon ligger i iCloud.</strong> Bilder hämtar originalet först – vänta tills det är klart.</li>\n<li><strong>Du behöver bara 20 sekunder.</strong> Trimma före extraheringen – se <a href=\"/sv/guides/trim-audio-from-video-iphone/\">så klipper du ut en del av ljudet</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man extrahera ljud från video på iPhone gratis?",
+      "answer": "Ja. Extrahera ljud från video⁺ är gratis att ladda ner och den grundläggande ljudextraheringen är också gratis. Extra funktioner finns via köp i appen."
+    },
+    {
+      "question": "Försämras kvaliteten när ljudet extraheras?",
+      "answer": "Appen sparar videons ljudspår som MP3 eller M4A i hög kvalitet. Ljudet blir inte bättre än originalet, men låter som när du spelar upp videon."
+    },
+    {
+      "question": "Kan man extrahera ljud från en lång video?",
+      "answer": "Ja. Föreläsningar, konserter och möten hanteras på samma sätt, det tar bara lite längre tid. Behöver du bara en del, trimma först."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

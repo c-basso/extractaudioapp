@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "konvertera video till mp3 iphone",
+  "title": "Så konverterar du video till MP3 på iPhone – gratis",
+  "description": "Konvertera vilken iPhone-video som helst till MP3 på sekunder. Fungerar från Bilder, filerna stannar på enheten och du kan trimma före export.",
+  "h1": "Så konverterar du video till MP3 på iPhone",
+  "eyebrow": "Video till MP3",
+  "card_title": "Video till MP3 på iPhone",
+  "card_summary": "Vilken video som helst till universell MP3.",
+  "quick_answer": "Öppna videon i Bilder, tryck på Dela och välj ”Extrahera ljud” (Extrahera ljud från video⁺). Trimma vid behov, tryck på ”Extrahera ljud” och spara som MP3. Filen stannar på iPhone – du kan skicka den till Filer, med AirDrop eller till vilken app som helst. Ingen dator eller konto behövs.",
+  "intro": "<p>MP3 är det mest kompatibla ljudformatet: det spelas upp i alla bilar, på alla datorer och i alla redigeringsprogram. Så här konverterar du video till MP3 utan att släppa iPhonen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Trimma önskad del (valfritt)",
+        "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Extrahera som MP3",
+        "text": "Tryck på ”Extrahera ljud” och välj formatet MP3. Konverteringen från video till MP3 sker direkt på iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Spara eller skicka filen",
+        "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Varför en app och inte en onlinekonverterare?",
+      "html": "<p>Onlinekonverterare kräver att du laddar upp hela videon, väntar i kö och laddar ner MP3-filen igen – långsamt på mobildata och riskabelt för privata videor. Appen fungerar offline, behåller filen på enheten och låter dig trimma inspelningen före konvertering. Utförlig jämförelse: <a href=\"/sv/guides/extract-audio-online-vs-app/\">online eller app</a>.</p>"
+    },
+    {
+      "heading": "Vilka videor kan konverteras till MP3?",
+      "html": "<p>Allt som iPhone kan spela upp: kamerainspelningar (<a href=\"/sv/guides/mov-to-mp3-iphone/\">MOV</a>), nedladdade videor (<a href=\"/sv/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/sv/guides/screen-recording-to-audio-iphone/\">skärminspelningar</a> och videor från Meddelanden, Messenger, WhatsApp och AirDrop.</p>"
+    },
+    {
+      "heading": "Vad du kan göra med MP3-filen",
+      "html": "<ul>\n<li>Spara den i <strong>Filer</strong> och lyssna offline.</li>\n<li>Skicka den till datorn med <strong>AirDrop</strong>.</li>\n<li>Göra om 30 sekunder till en <a href=\"/sv/guides/video-to-ringtone-iphone/\">ringsignal</a>.</li>\n<li>Lägga till den i GarageBand, CapCut eller en poddredigerare.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan iPhone konvertera video till MP3 utan app?",
+      "answer": "Inte direkt. Genvägar kan bara spara ljud som M4A. För MP3 på iPhone behövs en app eller en webbplats."
+    },
+    {
+      "question": "Är konvertering till MP3 gratis?",
+      "answer": "Ja, den grundläggande konverteringen i Extrahera ljud från video⁺ är gratis. Extra funktioner via köp i appen."
+    },
+    {
+      "question": "Behövs internet för att konvertera video till MP3?",
+      "answer": "Nej. Konverteringen sker på iPhone och fungerar offline. Bara videor som ligger i iCloud måste hämtas först."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

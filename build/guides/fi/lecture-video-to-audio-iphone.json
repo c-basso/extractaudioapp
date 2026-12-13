@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "luentovideo ääneksi",
+  "title": "Näin muutat luentovideon ääneksi (MP3) iPhonella",
+  "description": "Muunna tallennetut luennot, webinaarit ja esitelmät MP3:ksi iPhonella ja opiskele liikkeellä. Pienet tiedostot, kuuntelu ilman verkkoa, helppo jakaminen.",
+  "h1": "Näin muutat luentovideon ääneksi iPhonella",
+  "eyebrow": "Opiskelu",
+  "card_title": "Luentovideo ääneksi",
+  "card_summary": "Opiskele liikkeellä pienillä MP3-tiedostoilla.",
+  "quick_answer": "Muuttaaksesi luentovideon ääneksi avaa tallenne Kuvissa tai Tiedostoissa, napauta Jaa → ”Irrota ääni” ja sitten ”Irrota ääni” Irrota ääni videosta⁺-sovelluksessa. Tallenna MP3 Tiedostoihin ja kuuntele ilman verkkoa – matkalla, salilla tai näyttö sammutettuna, paljon pienemmällä tiedostokoolla.",
+  "intro": "<p>Luennossa tärkeää on se, mitä sanotaan, ei mitä näytetään. Kun muutat luentovideon ääneksi, saat podcastin, jonka voit kuunnella uudelleen missä vain.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lähetä video sovellukseen",
+        "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
+        "image": 2
+      },
+      {
+        "name": "Poista alku ja tauot (valinnainen)",
+        "text": "Napauta ”Rajaa video” poistaaksesi odottelun ennen alkua ja tarpeettoman kysymysosuuden.",
+        "image": 3
+      },
+      {
+        "name": "Napauta ”Irrota ääni”",
+        "text": "Napauta ”Irrota ääni” – ääniraita muunnetaan suoraan iPhonella sekunneissa, eikä mitään ladata internetiin.",
+        "image": 2
+      },
+      {
+        "name": "Tallenna ”Luennot”-kansioon",
+        "text": "Napauta Jaa → Tallenna Tiedostoihin ja luo kansio jokaiselle kurssille, niin löydät tallenteet nopeasti.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Miksi äänellä opiskelu on kätevää",
+      "html": "<ul>\n<li><strong>Pienet tiedostot:</strong> tunti ääntä vie paljon vähemmän kuin tunti videota.</li>\n<li><strong>Näyttö sammutettuna:</strong> kuuntele puhelin lukittuna ja säästä akkua.</li>\n<li><strong>Missä vain:</strong> ratikassa, kävelyllä, salilla – Wi‑Fiä ei tarvita.</li>\n</ul>"
+    },
+    {
+      "heading": "Tee siitä muistiinpanot",
+      "html": "<p>Tarvitsetko tekstiä? Tuo ääni käyttämääsi litterointisovellukseen ja hae tekstistä.</p>"
+    },
+    {
+      "heading": "Tarkista säännöt",
+      "html": "<p>Monet oppilaitokset sallivat luentojen tallentamisen omaan käyttöön mutta eivät niiden jakamista. Tarkista kurssin säännöt ennen kuin tallennat tai jaat luennon.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voiko iPhonella kuunnella videota näyttö sammutettuna?",
+      "answer": "Useimmat videosoittimet pysähtyvät, kun puhelin lukitaan. Kun muunnat videon MP3:ksi, voit kuunnella sitä näyttö sammutettuna Tiedostoissa tai missä tahansa äänisoittimessa."
+    },
+    {
+      "question": "Toimiiko tunnin mittainen luento?",
+      "answer": "Kyllä. Pitkät tallenteet käsitellään samalla tavalla, vain hieman hitaammin."
+    },
+    {
+      "question": "Voiko Zoom- ja webinaaritallenteita muuntaa?",
+      "answer": "Kyllä, kunhan MP4-tallenne on iPhonen Kuvissa tai Tiedostoissa."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

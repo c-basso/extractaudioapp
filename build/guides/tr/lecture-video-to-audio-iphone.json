@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "ders videosunu sese çevirme",
+  "title": "iPhone’da ders videosunu sese (MP3) çevirme rehberi",
+  "description": "Kaydedilmiş dersleri, webinarları ve sunumları iPhone’da MP3’e çevir, her yerde çalış. Küçük dosyalar, çevrimdışı dinleme, kolay paylaşım. Adım adım rehber.",
+  "h1": "iPhone’da ders videosu sese nasıl çevrilir?",
+  "eyebrow": "Ders",
+  "card_title": "Ders videosunu sese",
+  "card_summary": "Küçük MP3’lerle her yerde çalış.",
+  "quick_answer": "Bir ders videosunu sese çevirmek için kaydı Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun, Extract Audio from Video⁺ uygulamasını seç ve “Sesi Çıkar”a dokun. MP3’ü Dosyalar’a kaydet ve çevrimdışı dinle — yolda, spor salonunda ya da ekran kapalıyken — çok daha az yer kaplayarak.",
+  "intro": "<p>Bir derste önemli olan söylenenlerdir, görünenler değil. Sese çevrilen ders, istediğin yerde tekrar dinleyebileceğin bir podcast olur.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "Beklemeleri ve araları kes (isteğe bağlı)",
+        "text": "Başlangıçtan önceki bekleme süresini ve ihtiyacın olmayan soru-cevap kısmını kesmek için “Videoyu Kırp”a dokun.",
+        "image": 3
+      },
+      {
+        "name": "“Sesi Çıkar”a dokun",
+        "text": "“Sesi Çıkar”a dokun. Ses parçası iPhone’unda saniyeler içinde dönüştürülür — internete hiçbir şey yüklenmez.",
+        "image": 2
+      },
+      {
+        "name": "Dersler klasörüne kaydet",
+        "text": "Paylaş → Dosyalar’a Kaydet’e dokun ve her ders için bir klasör oluştur, böylece her şeyi hızla bulursun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Neden sesle çalışmalı",
+      "html": "<ul>\n<li><strong>Küçük dosyalar:</strong> Bir saatlik ses, bir saatlik videonun çok küçük bir kısmı kadar yer kaplar.</li>\n<li><strong>Ekran kapalı:</strong> Telefon kilitliyken dinle, pilden tasarruf et.</li>\n<li><strong>Her yerde:</strong> Yolda, yürüyüşte, spor salonunda — Wi-Fi gerekmez.</li>\n</ul>"
+    },
+    {
+      "heading": "Nota dönüştür",
+      "html": "<p>Metin mi lazım? Sesi zaten kullandığın transkripsiyon uygulamasına aktar ve daha sonra metinde ara.</p>"
+    },
+    {
+      "heading": "Kuralları kontrol et",
+      "html": "<p>Birçok üniversite kişisel kullanım için kayda izin verir ama paylaşmaya izin vermez. Bir dersi kaydetmeden veya paylaşmadan önce kuralları kontrol et.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’da ekran kapalıyken video dinleyebilir miyim?",
+      "answer": "Çoğu video oynatıcısı kilitleyince durur. MP3’e çevrildiğinde Dosyalar’da veya herhangi bir ses oynatıcıda ekran kapalıyken dinleyebilirsin."
+    },
+    {
+      "question": "Bir saatlik bir dersle çalışır mı?",
+      "answer": "Evet. Uzun kayıtlar aynı şekilde çalışır, sadece biraz daha uzun sürer."
+    },
+    {
+      "question": "Zoom veya webinar kayıtlarını çevirebilir miyim?",
+      "answer": "Evet, MP4 kaydı iPhone’undaki Fotoğraflar’da veya Dosyalar’da olduğu anda."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

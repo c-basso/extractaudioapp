@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "extrair áudio de vídeo online grátis",
+  "title": "Extrair áudio de vídeo online grátis ou com app no iPhone",
+  "description": "Extrair áudio de vídeo online ou com um app? Compare privacidade, velocidade, limites e corte no iPhone — e veja por que no celular o app vence.",
+  "h1": "Extrair áudio de vídeo online (grátis) ou com um app de iPhone",
+  "eyebrow": "Online ou app",
+  "card_title": "Online ou app",
+  "card_summary": "Privacidade, velocidade e limites comparados.",
+  "quick_answer": "Sites online funcionam em qualquer aparelho, mas exigem subir o vídeo inteiro, esperar e baixar o resultado — lento no 4G/5G e pouco privado. No iPhone, um app como o Extrair Áudio de Vídeo⁺ é mais rápido, funciona offline, mantém os vídeos no aparelho e corta antes de exportar.",
+  "intro": "<p>Quem busca «extrair áudio de vídeo online grátis» encontra dezenas de sites. No notebook com internet boa, eles quebram um galho. No iPhone, a conta é outra.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envie o vídeo para o app",
+        "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
+        "image": 2
+      },
+      {
+        "name": "Corte o trecho que você precisa (opcional)",
+        "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
+        "image": 3
+      },
+      {
+        "name": "Toque em «Extrair áudio»",
+        "text": "Toque em «Extrair áudio». A faixa de som é convertida no seu iPhone em segundos — nada é enviado para a internet.",
+        "image": 2
+      },
+      {
+        "name": "Salve ou compartilhe o áudio",
+        "text": "O novo arquivo de áudio aparece na biblioteca. Toque em Compartilhar para salvar em Arquivos, enviar por AirDrop ou para qualquer app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Comparação",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Site online</th><th>Extrair Áudio de Vídeo⁺</th></tr></thead><tbody>\n<tr><td>Privacidade</td><td>Vídeo enviado para servidor de terceiros</td><td>Fica no iPhone</td></tr>\n<tr><td>Velocidade</td><td>Upload + fila + download</td><td>Segundos, no aparelho</td></tr>\n<tr><td>Offline</td><td>Não</td><td>Sim</td></tr>\n<tr><td>Limite de tamanho</td><td>Comum nos planos grátis</td><td>Só o armazenamento</td></tr>\n<tr><td>Corte</td><td>Às vezes</td><td>Linha do tempo integrada</td></tr>\n<tr><td>Anúncios e pop-ups</td><td>Frequentes</td><td>Sem pop-ups de site</td></tr>\n<tr><td>Preço</td><td>Grátis com limites</td><td>Recursos básicos grátis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Quando um site online faz sentido",
+      "html": "<p>Se você está num PC com Windows e o vídeo já está lá, um site confiável resolve. Mas não suba nada pessoal: vídeos de família, reuniões ou material de clientes.</p>"
+    },
+    {
+      "heading": "Quando o app é melhor",
+      "html": "<p>Se o vídeo está no seu iPhone, o app ganha: nada de subir o vídeo pelos dados móveis, sem espera, sem download, e você corta exatamente o trecho que precisa.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "É seguro extrair áudio de vídeo online?",
+      "answer": "Depende do site. O vídeo vai parar num servidor de terceiros, então evite com conteúdo pessoal. Apps que trabalham no aparelho não enviam nada."
+    },
+    {
+      "question": "Tem um jeito grátis no iPhone sem subir o vídeo?",
+      "answer": "Sim. O Extrair Áudio de Vídeo⁺ é grátis para começar e converte no aparelho — o vídeo nunca é enviado."
+    },
+    {
+      "question": "Por que converter online é tão lento no celular?",
+      "answer": "Porque primeiro é preciso subir o vídeo inteiro. Vídeos do celular são pesados e o upload nos dados móveis costuma ser bem mais lento que o download."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

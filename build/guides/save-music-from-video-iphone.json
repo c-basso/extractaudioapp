@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "save music from video iphone",
+  "title": "How to Save Music from a Video on iPhone (MP3 or M4A)",
+  "description": "Save the song or background music from a video on your iPhone as MP3 or M4A. Trim to the exact part, listen offline, share anywhere. Quick guide + screenshots.",
+  "h1": "How to Save Music from a Video on iPhone",
+  "eyebrow": "Music",
+  "card_title": "Save music from a video",
+  "card_summary": "Keep the song, drop the picture.",
+  "quick_answer": "To save music from a video on iPhone, open the video in Photos, tap Share → Extract Audio, drag the trim handles around the song, then tap Extract Audio in Extract Audio from Video⁺. The music is saved as an MP3 or M4A you can play offline in Files or share to any app.",
+  "intro": "<p>A song at a wedding, a friend’s cover, the music from your own edit — sometimes the sound is the part you want to keep. Here is how to save it as a standalone music file.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Share the video to the app",
+        "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
+        "image": 2
+      },
+      {
+        "name": "Trim around the song",
+        "text": "Tap Trim Video and drag the yellow handles so only the song is selected. Play it to check the start and end.",
+        "image": 3
+      },
+      {
+        "name": "Tap Extract Audio",
+        "text": "Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.",
+        "image": 2
+      },
+      {
+        "name": "Save or share the audio file",
+        "text": "The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tips for the best sound",
+      "html": "<ul>\n<li>Trim off talking and applause at the start and end.</li>\n<li>Choose MP3 for car stereos and older players, M4A for Apple devices.</li>\n<li>Rename the file in Files (long-press → Rename) so you can find it later.</li>\n</ul>"
+    },
+    {
+      "heading": "A note on copyright",
+      "html": "<p>Save music from videos you recorded yourself or have the rights to. Commercial songs are protected by copyright — personal copies of your own recordings are fine; re-publishing someone else’s music is not.</p>"
+    },
+    {
+      "heading": "Make it your ringtone",
+      "html": "<p>Found a 30-second part you love? <a href=\"/guides/video-to-ringtone-iphone/\">Turn it into a ringtone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I get the song from a video on my iPhone?",
+      "answer": "Share the video to Extract Audio from Video⁺, trim around the song and tap Extract Audio. The song is saved as an audio file."
+    },
+    {
+      "question": "Can I add the extracted song to Apple Music?",
+      "answer": "The Music app on iPhone cannot import local files directly. Keep the file in Files, or sync it from a Mac or PC."
+    },
+    {
+      "question": "Can I save music from a video I got in Messages?",
+      "answer": "Yes. Save the video to Photos first, then extract the audio."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

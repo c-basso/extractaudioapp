@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "iphone videodan ses çıkarma",
+  "title": "iPhone’da videodan ses nasıl çıkarılır? (2026 rehberi)",
+  "description": "iPhone’da her videodan sesi 4 dokunuşta çıkar: videoyu seç, kırp, “Sesi Çıkar”a dokun ve MP3 veya M4A olarak kaydet. Ücretsiz, yükleme yok, ekran görüntülü.",
+  "h1": "iPhone’da videodan ses nasıl çıkarılır?",
+  "eyebrow": "Temel rehber",
+  "card_title": "iPhone’da videodan ses çıkarma",
+  "card_summary": "Fotoğraflar’dan veya Paylaş’tan 4 dokunuşta.",
+  "quick_answer": "iPhone’da videodan ses çıkarmak için Extract Audio from Video⁺ uygulamasını aç, Fotoğraflar’dan videoyu seç, istersen kırp ve “Sesi Çıkar”a dokun. Uygulama ses parçasını saniyeler içinde MP3 veya M4A olarak iPhone’una kaydeder. Başlamak ücretsiz, çevrimdışı çalışır ve hiçbir şey yüklenmez.",
+  "intro": "<p>Fotoğraflar uygulamasında “yalnızca sesi kaydet” düğmesi yok. Bir kestirme oluşturabilir (bkz. <a href=\"/tr/guides/extract-audio-without-app-iphone/\">uygulamasız yöntem</a>) ya da videoyu bir siteye yükleyebilirsin, ama sadece sese ihtiyacın varken ikisi de zahmetli. En hızlı yol şu: doğrudan Paylaş menüsünden çalışan ücretsiz bir uygulama.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Uygulamayı aç ve bir video seç",
+        "text": "Extract Audio from Video⁺ uygulamasını aç ve Fotoğraflar’dan ya da Dosyalar’dan bir video seç. Daha hızlısı: Fotoğraflar’da videoda Paylaş’a dokunup uygulamayı seç.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "“Sesi Çıkar”a dokun",
+        "text": "“Sesi Çıkar”a dokun. Ses parçası iPhone’unda saniyeler içinde dönüştürülür — internete hiçbir şey yüklenmez.",
+        "image": 2
+      },
+      {
+        "name": "Ses dosyasını kaydet veya paylaş",
+        "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Neye ihtiyacın var",
+      "html": "<ul>\n<li>iOS 18.6 veya üzeri bir iPhone.</li>\n<li>Extract Audio from Video⁺ — App Store’da ücretsiz (yaklaşık 23 MB).</li>\n<li>Sesli bir video: kamera kayıtları (MOV), indirilenler (MP4), ekran kayıtları veya Mesajlar’dan gelen videolar.</li>\n</ul>"
+    },
+    {
+      "heading": "En hızlısı: Paylaş menüsünden",
+      "html": "<p>Uygulamayı açmana bile gerek yok. <strong>Fotoğraflar</strong> veya <strong>Dosyalar</strong>’da videoyu aç, <strong>Paylaş</strong>’a dokun, uygulama sırasını kaydır ve uygulamayı seç. Görünmüyorsa “Diğer”e dokunup bir kez favorilere ekle — sonra hep elinin altında olur.</p>"
+    },
+    {
+      "heading": "MP3 mü M4A mı?",
+      "html": "<p><strong>MP3</strong> her yerde çalar: Windows, Android, araba teybi, web siteleri ve düzenleme programları. <strong>M4A</strong> (AAC) Apple’ın formatıdır: aynı kalitede daha küçüktür, zil sesleri, GarageBand ve iMovie için idealdir. Emin değilsen MP3’ü seç. Ayrıntılar: <a href=\"/tr/guides/convert-video-to-mp3-iphone/\">videoyu MP3’e çevirme</a> ve <a href=\"/tr/guides/video-to-m4a-iphone/\">videoyu M4A’ya çevirme</a>.</p>"
+    },
+    {
+      "heading": "Ses dosyası nereye kaydedilir?",
+      "html": "<p>Çıkarılan her dosya süresi, boyutu ve tarihiyle uygulamanın arşivinde listelenir. Oradan <strong>Paylaş → Dosyalar’a Kaydet</strong> ile iCloud Drive’a veya “iPhone’umda”ya kaydet ya da WhatsApp, Mail, Notlar, GarageBand’e veya AirDrop ile Mac’ine gönder.</p>"
+    },
+    {
+      "heading": "Sorun giderme",
+      "html": "<ul>\n<li><strong>Dosya sessiz.</strong> Videonun kendisinde ses yok — mikrofonsuz ekran kayıtlarında sık görülür. Önce videoyu Fotoğraflar’da oynat.</li>\n<li><strong>Video iCloud’da.</strong> Fotoğraflar önce orijinali indirir; ilerleme halkası dolana kadar bekle.</li>\n<li><strong>Sadece 20 saniye lazım.</strong> Çıkarmadan önce kırp — bkz. <a href=\"/tr/guides/trim-audio-from-video-iphone/\">sesin bir kısmını çıkarma</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’da videodan ses çıkarmak ücretsiz mi?",
+      "answer": "Evet. Extract Audio from Video⁺ ücretsiz indirilir ve temel ses çıkarma ücretsizdir. İsteğe bağlı uygulama içi satın alımlar ekstra özellikleri açar."
+    },
+    {
+      "question": "Ses çıkarınca kalite düşer mi?",
+      "answer": "Uygulama videonun ses parçasını yüksek kaliteli MP3 veya M4A’ya dönüştürür. Orijinalden daha iyi olmaz, ama videoyu oynattığında duyduğun gibi olur."
+    },
+    {
+      "question": "Uzun videolarla da çalışır mı?",
+      "answer": "Evet. Dersler, konserler ve toplantılar aynı şekilde çalışır, sadece biraz daha uzun sürer. Bir kısmı gerekiyorsa önce kırp."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

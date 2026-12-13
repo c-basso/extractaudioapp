@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "faire une sonnerie avec une vidéo iphone",
+  "title": "Faire une sonnerie à partir d’une vidéo sur iPhone (iOS 26)",
+  "description": "Transformez une vidéo en sonnerie iPhone : coupez le son à 30 s, enregistrez-le dans Fichiers, puis Partager → « Utiliser comme sonnerie ». iOS 26, GarageBand.",
+  "h1": "Comment faire une sonnerie à partir d’une vidéo sur iPhone",
+  "eyebrow": "Sonneries",
+  "card_title": "Sonnerie à partir d’une vidéo",
+  "card_summary": "« Utiliser comme sonnerie » sous iOS 26, en 4 étapes.",
+  "quick_answer": "Pour faire une sonnerie à partir d’une vidéo, ouvrez-la dans Extraire Audio de Vidéo⁺, coupez à 30 secondes maximum, extrayez en M4A ou MP3 et enregistrez dans Fichiers. Sous iOS 26, maintenez le fichier dans Fichiers, touchez Partager et choisissez « Utiliser comme sonnerie ». Sur les versions plus anciennes, importez le son dans GarageBand et exportez-le en sonnerie.",
+  "intro": "<p>Un rire, une chanson de soirée, l’aboiement de votre chien : n’importe quel son de vos vidéos peut devenir votre sonnerie. Avec iOS 26, c’est très simple dès que vous avez un fichier audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envoyez la vidéo à l’app",
+        "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
+        "image": 2
+      },
+      {
+        "name": "Coupez à 30 secondes",
+        "text": "Touchez « Couper la vidéo » et sélectionnez 30 secondes au maximum — la limite des sonneries.",
+        "image": 3
+      },
+      {
+        "name": "Extrayez et enregistrez dans Fichiers",
+        "text": "Touchez « Extraire l’audio » (M4A ou MP3), puis Partager → Enregistrer dans Fichiers.",
+        "image": 4
+      },
+      {
+        "name": "Utiliser comme sonnerie",
+        "text": "Dans Fichiers, maintenez le fichier audio, touchez Partager → « Utiliser comme sonnerie » (iOS 26). Vérifiez dans Réglages → Sons et vibrations → Sonnerie.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sous iOS 18 : la méthode GarageBand",
+      "html": "<ol>\n<li>Extrayez et coupez le son comme ci-dessus, puis enregistrez-le dans Fichiers.</li>\n<li>Ouvrez GarageBand, créez un projet « Enregistreur audio » et passez en vue Pistes.</li>\n<li>Ouvrez le navigateur de boucles → « Fichiers » → « Parcourir les éléments de l’app Fichiers » et glissez l’audio sur une piste.</li>\n<li>Revenez à « Mes morceaux », maintenez le projet → Partager → Sonnerie → Exporter.</li>\n</ol>"
+    },
+    {
+      "heading": "Pourquoi « Utiliser comme sonnerie » n’apparaît pas",
+      "html": "<ul>\n<li>Le fichier dure plus de 30 secondes — coupez-le à nouveau.</li>\n<li>Le fichier n’est ni en MP3 ni en M4A.</li>\n<li>Votre iPhone n’est pas encore sous iOS 26 — utilisez GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelle durée pour une sonnerie iPhone ?",
+      "answer": "Jusqu’à 30 secondes pour les sonneries personnalisées créées à partir de fichiers audio."
+    },
+    {
+      "question": "Quel format faut-il pour une sonnerie iPhone ?",
+      "answer": "Sous iOS 26, les fichiers MP3 ou M4A de moins de 30 secondes peuvent être définis avec « Utiliser comme sonnerie »."
+    },
+    {
+      "question": "Peut-on utiliser directement une vidéo comme sonnerie ?",
+      "answer": "Non. Extrayez d’abord le son de la vidéo, puis définissez le fichier audio comme sonnerie."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

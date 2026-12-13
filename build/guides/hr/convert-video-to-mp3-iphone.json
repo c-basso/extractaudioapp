@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "pretvoriti video u mp3 iphone",
+  "title": "Kako pretvoriti video u MP3 na iPhoneu – brzo i besplatno",
+  "description": "Pretvorite bilo koji video s iPhonea u MP3 za nekoliko sekundi. Radi iz aplikacije Foto, datoteke ostaju na uređaju, a prije izvoza možete skratiti.",
+  "h1": "Kako pretvoriti video u MP3 na iPhoneu",
+  "eyebrow": "Video u MP3",
+  "card_title": "Video u MP3 na iPhoneu",
+  "card_summary": "Bilo koji video u univerzalni MP3.",
+  "quick_answer": "Otvorite video u aplikaciji Foto, dodirnite Dijeli i odaberite „Izdvoji zvuk” (Izdvoji zvuk iz videa⁺). Skratite po potrebi, dodirnite „Izdvoji zvuk” i spremite kao MP3. Datoteka ostaje na iPhoneu – možete je poslati u Datoteke, putem AirDropa ili u bilo koju aplikaciju. Ne treba vam računalo ni račun.",
+  "intro": "<p>MP3 je najkompatibilniji audioformat: reproducira se u svakom autu, na svakom računalu i u svakom uređivaču. Evo kako pretvoriti video u MP3 bez ispuštanja iPhonea iz ruke.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošaljite video u aplikaciju",
+        "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
+        "image": 2
+      },
+      {
+        "name": "Skratite željeni dio (nije obavezno)",
+        "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Izdvojite u MP3",
+        "text": "Dodirnite „Izdvoji zvuk” i odaberite format MP3. Pretvorba videa u MP3 odvija se izravno na iPhoneu.",
+        "image": 2
+      },
+      {
+        "name": "Spremite ili pošaljite datoteku",
+        "text": "Gotova audiodatoteka pojavljuje se u knjižnici. Dodirnite Dijeli da biste je spremili u Datoteke, poslali putem AirDropa ili u bilo koju aplikaciju.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Zašto aplikacija, a ne online pretvarač?",
+      "html": "<p>Online pretvarači traže da prenesete cijeli video, pričekate u redu i ponovno preuzmete MP3 – sporo na mobilnim podacima i rizično za osobne videozapise. Aplikacija radi bez interneta, datoteku drži na uređaju i omogućuje skraćivanje prije pretvorbe. Detaljna usporedba: <a href=\"/hr/guides/extract-audio-online-vs-app/\">online ili aplikacija</a>.</p>"
+    },
+    {
+      "heading": "Koje se videozapise može pretvoriti u MP3?",
+      "html": "<p>Sve što iPhone reproducira: snimke kamere (<a href=\"/hr/guides/mov-to-mp3-iphone/\">MOV</a>), preuzete videozapise (<a href=\"/hr/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/hr/guides/screen-recording-to-audio-iphone/\">snimanja zaslona</a> te videozapise iz Poruka, WhatsAppa, Vibera i AirDropa.</p>"
+    },
+    {
+      "heading": "Što napraviti s MP3-om",
+      "html": "<ul>\n<li>Spremiti ga u <strong>Datoteke</strong> i slušati bez interneta.</li>\n<li>Poslati ga na računalo putem <strong>AirDropa</strong>.</li>\n<li>Od 30 sekundi napraviti <a href=\"/hr/guides/video-to-ringtone-iphone/\">melodiju zvona</a>.</li>\n<li>Dodati ga u GarageBand, CapCut ili uređivač podcasta.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Može li iPhone pretvoriti video u MP3 bez aplikacije?",
+      "answer": "Ne izravno. Prečaci spremaju zvuk samo kao M4A. Za MP3 na iPhoneu treba vam aplikacija ili web-stranica."
+    },
+    {
+      "question": "Je li pretvorba u MP3 besplatna?",
+      "answer": "Da, osnovna pretvorba u aplikaciji Izdvoji zvuk iz videa⁺ je besplatna. Dodatne funkcije putem kupnje unutar aplikacije."
+    },
+    {
+      "question": "Treba li internet za pretvorbu videa u MP3?",
+      "answer": "Ne. Pretvorba se odvija na iPhoneu i radi bez interneta. Samo videozapise pohranjene na iCloudu treba najprije preuzeti."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

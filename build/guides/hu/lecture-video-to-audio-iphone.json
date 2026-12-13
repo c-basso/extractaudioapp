@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "videós előadás hanggá alakítása",
+  "title": "Videós előadás hanggá (MP3) alakítása iPhone-on",
+  "description": "Alakítsa a felvett előadásokat, webináriumokat és beszédeket MP3-má iPhone-on, és tanuljon útközben. Kis fájlok, internet nélküli hallgatás, egyszerű megosztás.",
+  "h1": "Hogyan alakítható egy videós előadás hanggá iPhone-on",
+  "eyebrow": "Tanulás",
+  "card_title": "Videós előadás hanggá",
+  "card_summary": "Tanuljon útközben kis MP3-fájlokkal.",
+  "quick_answer": "Egy videós előadás hanggá alakításához nyissa meg a felvételt a Fotókban vagy a Fájlokban, koppintson a Megosztás → „Hang kinyerése” lehetőségre, majd a „Hang kinyerése” gombra a(z) Hang kinyerése videóból⁺ alkalmazásban. Mentse az MP3-at a Fájlokba, és hallgassa internet nélkül – útközben, edzés közben vagy kikapcsolt képernyővel, jóval kisebb fájllal.",
+  "intro": "<p>Egy előadásnál az számít, ami elhangzik, nem az, ami látszik. Ha a videós előadást hanggá alakítja, olyan podcastot kap, amelyet bárhol újrahallgathat.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Vágja le a bevezetőt és a szüneteket (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, hogy eltávolítsa a kezdés előtti várakozást és a felesleges kérdés-válasz részt.",
+        "image": 3
+      },
+      {
+        "name": "Koppintson a „Hang kinyerése” gombra",
+        "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
+        "image": 2
+      },
+      {
+        "name": "Mentse az „Előadások” mappába",
+        "text": "Koppintson a Megosztás → Mentés a Fájlokba lehetőségre, és hozzon létre mappát minden tárgyhoz, hogy gyorsan megtalálja a felvételeket.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Miért kényelmes hangból tanulni",
+      "html": "<ul>\n<li><strong>Kis fájlok:</strong> egy óra hang sokkal kevesebb helyet foglal, mint egy óra videó.</li>\n<li><strong>Kikapcsolt képernyő:</strong> hallgassa zárolt telefonnal, és kímélje az akkumulátort.</li>\n<li><strong>Bárhol:</strong> villamoson, sétán, edzőteremben – Wi‑Fi nélkül.</li>\n</ul>"
+    },
+    {
+      "heading": "Készítsen belőle jegyzetet",
+      "html": "<p>Szövegre van szüksége? Importálja a hangot a már használt átíró alkalmazásba, és keressen a szövegben.</p>"
+    },
+    {
+      "heading": "Nézze meg a szabályokat",
+      "html": "<p>Sok egyetem engedi az előadások rögzítését saját használatra, de a terjesztésüket nem. Rögzítés vagy megosztás előtt nézze meg a kurzus szabályait.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hallgatható videó iPhone-on kikapcsolt képernyővel?",
+      "answer": "A legtöbb videólejátszó megáll a telefon zárolásakor. Ha a videót MP3-má alakítja, kikapcsolt képernyővel hallgathatja a Fájlokban vagy bármely lejátszóban."
+    },
+    {
+      "question": "Működik egy egyórás előadással is?",
+      "answer": "Igen. A hosszú felvételek ugyanígy dolgozhatók fel, csak kicsit tovább tart."
+    },
+    {
+      "question": "Konvertálhatók a Zoom- és webináriumfelvételek?",
+      "answer": "Igen, amint az MP4-felvétel a Fotókban vagy a Fájlokban van az iPhone-on."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "vídeo a m4a iphone",
+  "title": "Vídeo a M4A a l’iPhone – MP4 i MOV a M4A gratis",
+  "description": "Desa l’àudio d’un vídeo com a M4A a l’iPhone per a tons de trucada, GarageBand i apps d’Apple. Gratis, al dispositiu i amb retallada – en quatre tocs.",
+  "h1": "Com desar l’àudio d’un vídeo com a M4A a l’iPhone",
+  "eyebrow": "Vídeo a M4A",
+  "card_title": "Vídeo a M4A",
+  "card_summary": "El format d’Apple per a tons de trucada i GarageBand.",
+  "quick_answer": "Per convertir un vídeo a M4A a l’iPhone, envia’l de Fotos o Arxius a «Extract Audio», retalla si vols, toca «Extract Audio» i tria M4A. Extract Audio from Video⁺ desa un arxiu M4A (AAC) apte per a GarageBand, iMovie, reproductors i tons de trucada.",
+  "intro": "<p>L’M4A és el format d’àudio propi d’Apple. Amb una qualitat similar, ocupa menys que l’MP3 i és justament el format que l’iPhone espera per als tons de trucada i els projectes de GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envia el vídeo a l’app",
+        "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Extreu a M4A",
+        "text": "Toca «Extract Audio» i tria el format M4A.",
+        "image": 2
+      },
+      {
+        "name": "Desa o comparteix l’arxiu",
+        "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A o MP3 – quan triar M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Millor per a</td><td>iPhone, Mac, tons de trucada, GarageBand</td><td>Tota la resta – Windows, Android, cotxe</td></tr>\n<tr><td>Mida de l’arxiu</td><td>Més petit amb la mateixa qualitat</td><td>Una mica més gran</td></tr>\n<tr><td>Compatibilitat</td><td>Molt bona</td><td>Universal</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Posa l’M4A com a to de trucada",
+      "html": "<p>A iOS 26 pots definir un M4A de menys de 30 segons com a to de trucada directament des d’Arxius. Detalls: <a href=\"/ca/guides/video-to-ringtone-iphone/\">com fer un to de trucada a partir d’un vídeo</a>.</p>"
+    },
+    {
+      "heading": "Obre’l a GarageBand o iMovie",
+      "html": "<p>Desa l’M4A a Arxius i importa’l amb el navegador d’arxius de GarageBand o iMovie – com a música de fons, narració o efecte de so.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’M4A és millor que l’MP3?",
+      "answer": "Amb la mateixa taxa de bits, l’M4A (AAC) sol sonar igual o millor i ocupa menys. L’MP3 és compatible amb més dispositius."
+    },
+    {
+      "question": "Puc crear un M4A amb Dreceres?",
+      "answer": "Sí, l’acció «Codificar multimèdia» amb l’opció «Només àudio» crea un M4A. Però així no pots retallar l’àudio ni desar MP3 – a l’app, sí."
+    },
+    {
+      "question": "Desar com a M4A és gratuït?",
+      "answer": "Sí, l’extracció bàsica a Extract Audio from Video⁺ és gratuïta, inclosa l’exportació a M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

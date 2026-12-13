@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "vorlesung video in audio umwandeln",
+  "title": "Vorlesungsvideo in Audio umwandeln auf dem iPhone (MP3)",
+  "description": "Aufgezeichnete Vorlesungen, Webinare und Vorträge auf dem iPhone in MP3 umwandeln und unterwegs lernen. Kleine Dateien, offline hören, leicht teilen. Anleitung.",
+  "h1": "Vorlesungsvideo in Audio umwandeln auf dem iPhone",
+  "eyebrow": "Studium",
+  "card_title": "Vorlesungsvideo in Audio",
+  "card_summary": "Unterwegs lernen mit kleinen MP3-Dateien.",
+  "quick_answer": "Um ein Vorlesungsvideo in Audio umzuwandeln, öffnen Sie die Aufnahme in Fotos oder Dateien, tippen auf „Teilen“, wählen Audio aus Video – MP3 & M4A und tippen auf „Audio extrahieren“. Sichern Sie die MP3 in Dateien und hören Sie offline – in der Bahn, im Fitnessstudio oder mit ausgeschaltetem Bildschirm, bei einem Bruchteil des Speichers.",
+  "intro": "<p>Bei Vorlesungen zählt, was gesagt wird – nicht, was man sieht. Als Audio wird die Vorlesung zum Podcast, den Sie überall wiederholen können.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video an die App senden",
+        "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
+        "image": 2
+      },
+      {
+        "name": "Vorlauf und Pausen wegschneiden (optional)",
+        "text": "Tippen Sie auf „Video zuschneiden“, um Wartezeit vor Beginn und nicht benötigte Fragerunden zu entfernen.",
+        "image": 3
+      },
+      {
+        "name": "Auf „Audio extrahieren“ tippen",
+        "text": "Tippen Sie auf „Audio extrahieren“. Die Tonspur wird in Sekunden direkt auf dem iPhone umgewandelt – nichts wird hochgeladen.",
+        "image": 2
+      },
+      {
+        "name": "In einem Vorlesungs-Ordner sichern",
+        "text": "Tippen Sie auf „Teilen“ → „In Dateien sichern“ und legen Sie pro Kurs einen Ordner an.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Warum mit Audio lernen",
+      "html": "<ul>\n<li><strong>Kleine Dateien:</strong> Eine Stunde Audio braucht nur einen Bruchteil des Platzes einer Stunde Video.</li>\n<li><strong>Bildschirm aus:</strong> Mit gesperrtem Handy hören und Akku sparen.</li>\n<li><strong>Überall:</strong> Pendeln, Spaziergang, Fitnessstudio – kein WLAN nötig.</li>\n</ul>"
+    },
+    {
+      "heading": "Zu Notizen machen",
+      "html": "<p>Sie wollen Text? Importieren Sie das Audio in Ihre gewohnte Transkriptions-App und durchsuchen Sie später das Transkript.</p>"
+    },
+    {
+      "heading": "Regeln beachten",
+      "html": "<p>Viele Hochschulen erlauben Aufnahmen für den Eigengebrauch, aber keine Weitergabe. Prüfen Sie die Regeln Ihres Kurses, bevor Sie eine Vorlesung aufnehmen oder teilen.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich ein Video auf dem iPhone mit ausgeschaltetem Bildschirm hören?",
+      "answer": "Die meisten Video-Player pausieren beim Sperren. Als MP3 können Sie mit ausgeschaltetem Bildschirm in Dateien oder jedem Audio-Player hören."
+    },
+    {
+      "question": "Funktioniert eine einstündige Vorlesung?",
+      "answer": "Ja. Lange Aufnahmen funktionieren genauso, sie dauern nur etwas länger."
+    },
+    {
+      "question": "Kann ich Zoom- oder Webinar-Aufzeichnungen umwandeln?",
+      "answer": "Ja, sobald die MP4-Aufzeichnung in Fotos oder Dateien auf dem iPhone liegt."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "extrair áudio de vídeo no iphone sem app",
+  "title": "Extrair áudio de vídeo no iPhone sem app (com Atalhos)",
+  "description": "Dá para extrair o áudio no iPhone sem instalar nada, com o Atalhos e «Codificar Mídia». Configuração completa, limites (só M4A) e um jeito mais rápido.",
+  "h1": "Como extrair o áudio de um vídeo no iPhone sem app",
+  "eyebrow": "Atalhos ou app",
+  "card_title": "Sem app (Atalhos)",
+  "card_summary": "A receita grátis do Atalhos e os limites.",
+  "quick_answer": "Sem app extra, o caminho é um atalho: adicione a ação «Codificar Mídia», ative «Somente Áudio», adicione «Salvar Arquivo» e ative «Mostrar na Folha de Compartilhamento». Depois compartilhe o vídeo com o atalho. Ele só exporta M4A e não corta — para MP3 ou trechos curtos, um app é mais rápido.",
+  "intro": "<p>O app gratuito Atalhos, da Apple, consegue separar o som de um vídeo. A configuração leva uns dois minutos. Aqui está a receita exata — e os limites dela.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Crie um novo atalho",
+        "text": "Abra o Atalhos, toque em + e dê o nome «Áudio do vídeo».",
+        "image": 2
+      },
+      {
+        "name": "Adicione «Codificar Mídia»",
+        "text": "Toque em «Adicionar Ação», busque «Codificar Mídia», adicione, expanda as opções e ative «Somente Áudio».",
+        "image": 2
+      },
+      {
+        "name": "Adicione «Salvar Arquivo»",
+        "text": "Adicione a ação «Salvar Arquivo» para que o resultado vá para o Arquivos.",
+        "image": 4
+      },
+      {
+        "name": "Mostre no Compartilhar",
+        "text": "Abra os ajustes do atalho (ícone i), ative «Mostrar na Folha de Compartilhamento» e permita «Mídia». Agora compartilhe um vídeo de Fotos e escolha o atalho.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Limites do método com Atalhos",
+      "html": "<ul>\n<li><strong>Só M4A</strong> — sem MP3.</li>\n<li><strong>Sem corte</strong> — sempre salva a faixa inteira.</li>\n<li><strong>Sem biblioteca</strong> — os arquivos vão para o Arquivos e você precisa encontrar e renomear na mão.</li>\n<li>Com vídeos longos, o atalho pode parar sem um erro claro.</li>\n</ul>"
+    },
+    {
+      "heading": "A alternativa em um toque",
+      "html": "<p>O Extrair Áudio de Vídeo⁺ faz a mesma coisa com corte, MP3 ou M4A e uma biblioteca com tudo o que você extraiu. Ele também está no menu Compartilhar, então é igualmente rápido — e não há nada para configurar.</p>"
+    },
+    {
+      "heading": "Outras opções sem app",
+      "html": "<p>O iMovie e o GarageBand também separam o som, mas com mais passos e formatos de exportação limitados. Sites funcionam, mas é preciso subir o vídeo — veja <a href=\"/pt/guides/extract-audio-online-vs-app/\">online ou app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "O iPhone tem um extrator de áudio nativo?",
+      "answer": "Não como botão no Fotos. O mais próximo é a ação «Codificar Mídia» com «Somente Áudio» no app Atalhos."
+    },
+    {
+      "question": "Em que formato o atalho salva?",
+      "answer": "Em M4A. Com o Atalhos não dá para salvar em MP3."
+    },
+    {
+      "question": "O atalho consegue cortar o áudio?",
+      "answer": "Não de um jeito prático. Para cortar, use um app com linha do tempo como o Extrair Áudio de Vídeo⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

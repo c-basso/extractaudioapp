@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "how to extract audio from video on iphone",
+  "title": "How to Extract Audio from Video on iPhone (2026 Guide)",
+  "description": "Extract audio from any video on iPhone in 4 taps: pick a video, trim, tap Extract Audio, save as MP3 or M4A. Free, on-device, no upload. Steps with screenshots.",
+  "h1": "How to Extract Audio from Video on iPhone",
+  "eyebrow": "Core guide",
+  "card_title": "Extract audio from video on iPhone",
+  "card_summary": "The 4-tap method, from Photos or the Share button.",
+  "quick_answer": "To extract audio from a video on iPhone, open Extract Audio from Video⁺, pick the video from Photos, optionally trim it, and tap Extract Audio. The app saves the soundtrack as an MP3 or M4A file on your iPhone in seconds. It is free to start and works offline — nothing is uploaded.",
+  "intro": "<p>iPhone has no built-in “save audio only” button in Photos. You can build a Shortcut (see <a href=\"/guides/extract-audio-without-app-iphone/\">the no-app method</a>) or upload the clip to a website, but both are slow when you just want the sound. This guide shows the fastest way: a free audio extractor app that works straight from the Share button.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the app and pick a video",
+        "text": "Launch Extract Audio from Video⁺ and choose a video from your Photos library or the Files app. Shortcut: in Photos, tap Share on the video and choose Extract Audio.",
+        "image": 2
+      },
+      {
+        "name": "Trim to the part you need (optional)",
+        "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
+        "image": 3
+      },
+      {
+        "name": "Tap Extract Audio",
+        "text": "Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.",
+        "image": 2
+      },
+      {
+        "name": "Save or share the audio file",
+        "text": "The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What you need",
+      "html": "<ul>\n<li>An iPhone on iOS 18.6 or later.</li>\n<li>Extract Audio from Video⁺ — free on the App Store (about 23 MB).</li>\n<li>A video with sound: camera clips (MOV), downloads (MP4), screen recordings, or videos saved from Messages.</li>\n</ul>"
+    },
+    {
+      "heading": "Fastest way: start from the Share button",
+      "html": "<p>You don’t even need to open the app first. In <strong>Photos</strong> or <strong>Files</strong>, open the video, tap <strong>Share</strong>, scroll the app row and tap <strong>Extract Audio</strong>. If you don’t see it, tap <em>More</em> and add it to your favorites once — after that it is always one tap away.</p>"
+    },
+    {
+      "heading": "MP3 or M4A — which should I pick?",
+      "html": "<p><strong>MP3</strong> plays everywhere: Windows, Android, car stereos, web uploads and editing apps. <strong>M4A</strong> (AAC audio) is Apple’s native format — smaller at the same quality and ideal for iPhone ringtones, GarageBand and iMovie. Not sure? Choose MP3. More in <a href=\"/guides/convert-video-to-mp3-iphone/\">convert video to MP3</a> and <a href=\"/guides/video-to-m4a-iphone/\">video to M4A</a>.</p>"
+    },
+    {
+      "heading": "Where does the audio file go?",
+      "html": "<p>Every extracted file is listed in the app’s library with its duration, size and date. From there tap <strong>Share</strong> → <strong>Save to Files</strong> to keep it in iCloud Drive or <em>On My iPhone</em>, or send it to WhatsApp, Mail, Notes, GarageBand, or your computer with AirDrop.</p>"
+    },
+    {
+      "heading": "Troubleshooting",
+      "html": "<ul>\n<li><strong>The audio file is silent.</strong> The video itself has no sound — common with screen recordings made with the microphone off. Play the video in Photos first to check.</li>\n<li><strong>The video is in iCloud.</strong> Photos downloads the original first; wait for the progress circle to finish.</li>\n<li><strong>I only need 20 seconds.</strong> Trim before extracting — see <a href=\"/guides/trim-audio-from-video-iphone/\">extract part of the audio</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it free to extract audio from video on iPhone?",
+      "answer": "Yes. Extract Audio from Video⁺ is free to download and core audio extraction is free. Optional in-app purchases unlock extra features."
+    },
+    {
+      "question": "Does extracting audio reduce quality?",
+      "answer": "The app converts the existing soundtrack of your video into a high-quality MP3 or M4A file. The result cannot sound better than the original video, but it keeps the quality you hear when you play the clip."
+    },
+    {
+      "question": "Can I extract audio from a long video?",
+      "answer": "Yes. Long lectures, concerts and meetings work the same way; conversion time grows with the length of the clip. Trim first if you only need part of it."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

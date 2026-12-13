@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "ton de apel din video iphone",
+  "title": "Cum faci un ton de apel dintr-un video pe iPhone (iOS 26)",
+  "description": "Fă din orice video un ton de apel: decupează sunetul la 30 s, salvează-l în Fișiere și atinge Partajează → „Folosește ca ton de apel”. iOS 26, GarageBand.",
+  "h1": "Cum faci un ton de apel dintr-un video pe iPhone",
+  "eyebrow": "Tonuri de apel",
+  "card_title": "Ton de apel din video",
+  "card_summary": "„Folosește ca ton de apel” în iOS 26, în 4 pași.",
+  "quick_answer": "Ca să faci un ton de apel dintr-un video, deschide-l în Extract Audio from Video⁺, decupează-l la cel mult 30 de secunde, extrage ca M4A sau MP3 și salvează în Fișiere. În iOS 26, ține apăsat pe fișier în Fișiere, atinge Partajează și alege „Folosește ca ton de apel”. În versiunile mai vechi de iOS, importă sunetul în GarageBand și exportă-l ca ton de apel.",
+  "intro": "<p>Un râs, o melodie de la o petrecere, lătratul câinelui tău — orice sunet din videoclipurile tale poate deveni ton de apel. Cu iOS 26 e simplu, de îndată ce ai un fișier audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Decupează la 30 de secunde",
+        "text": "Atinge „Decupează video” și selectează cel mult 30 de secunde — limita pentru tonuri de apel.",
+        "image": 3
+      },
+      {
+        "name": "Extrage și salvează în Fișiere",
+        "text": "Atinge „Extrage audio” (M4A sau MP3), apoi Partajează → Salvează în Fișiere.",
+        "image": 4
+      },
+      {
+        "name": "Folosește ca ton de apel",
+        "text": "În Fișiere ține apăsat pe fișierul audio, atinge Partajează → „Folosește ca ton de apel” (iOS 26). Verifică în Configurări → Sunete și haptică → Ton de apel.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "În iOS 18: metoda cu GarageBand",
+      "html": "<ol>\n<li>Extrage și decupează sunetul ca mai sus și salvează-l în Fișiere.</li>\n<li>Deschide GarageBand, creează un proiect cu „Înregistrator audio” și treci la vizualizarea piste.</li>\n<li>Deschide browserul de bucle → „Fișiere” → „Explorează articolele din aplicația Fișiere” și trage audio pe o pistă.</li>\n<li>Întoarce-te la „Melodiile mele”, ține apăsat pe proiect → Partajează → Ton de apel → Exportă.</li>\n</ol>"
+    },
+    {
+      "heading": "De ce lipsește „Folosește ca ton de apel”",
+      "html": "<ul>\n<li>Fișierul are peste 30 de secunde — decupează-l din nou.</li>\n<li>Fișierul nu e MP3 sau M4A.</li>\n<li>iPhone-ul tău nu are încă iOS 26 — folosește GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Cât de lung poate fi un ton de apel pe iPhone?",
+      "answer": "Tonurile personalizate create din fișiere audio pot avea până la 30 de secunde."
+    },
+    {
+      "question": "Ce format trebuie să aibă un ton de apel pe iPhone?",
+      "answer": "În iOS 26 poți seta fișiere MP3 sau M4A mai scurte de 30 de secunde cu „Folosește ca ton de apel”."
+    },
+    {
+      "question": "Pot folosi direct un video ca ton de apel?",
+      "answer": "Nu. Extrage mai întâi sunetul din video, apoi setează fișierul audio ca ton de apel."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

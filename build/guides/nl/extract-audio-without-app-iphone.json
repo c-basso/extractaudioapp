@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "audio uit video halen iphone zonder app",
+  "title": "Audio uit video halen op iPhone zonder app (met Opdrachten)",
+  "description": "Je kunt op je iPhone zonder extra app audio uit video halen met Opdrachten en ‘Codeer media’. Instellen, beperkingen (alleen M4A) en een snellere optie.",
+  "h1": "Zo haal je audio uit een video op je iPhone zonder app",
+  "eyebrow": "Opdrachten of app",
+  "card_title": "Zonder app (Opdrachten)",
+  "card_summary": "Het gratis Opdrachten-recept en de beperkingen.",
+  "quick_answer": "Zonder extra app gebruik je een opdracht: voeg de actie ‘Codeer media’ toe, zet ‘Alleen audio’ aan, voeg ‘Bewaar bestand’ toe en zet ‘Toon in deelpaneel’ aan. Deel daarna de video met de opdracht. Die maakt alleen M4A en kan niet bijsnijden — voor MP3 of korte stukjes is een app sneller.",
+  "intro": "<p>Apples gratis app Opdrachten kan het geluid van een video scheiden. Het instellen duurt zo’n twee minuten. Dit is het exacte recept — en de beperkingen ervan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Maak een nieuwe opdracht",
+        "text": "Open Opdrachten, tik op + en noem hem ‘Geluid uit video’.",
+        "image": 2
+      },
+      {
+        "name": "Voeg ‘Codeer media’ toe",
+        "text": "Tik op ‘Voeg actie toe’, zoek ‘Codeer media’, voeg die toe, klap de opties open en zet ‘Alleen audio’ aan.",
+        "image": 2
+      },
+      {
+        "name": "Voeg ‘Bewaar bestand’ toe",
+        "text": "Voeg de actie ‘Bewaar bestand’ toe zodat het resultaat in Bestanden terechtkomt.",
+        "image": 4
+      },
+      {
+        "name": "Toon hem in Deel",
+        "text": "Open de instellingen van de opdracht (i-symbool), zet ‘Toon in deelpaneel’ aan en sta ‘Media’ toe. Deel nu een video vanuit Foto’s en kies de opdracht.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Beperkingen van de Opdrachten-methode",
+      "html": "<ul>\n<li><strong>Alleen M4A</strong> — geen MP3.</li>\n<li><strong>Niet bijsnijden</strong> — je krijgt altijd het hele geluidsspoor.</li>\n<li><strong>Geen bibliotheek</strong> — bestanden komen in Bestanden en je moet ze zelf zoeken en hernoemen.</li>\n<li>Bij lange video’s stopt de opdracht soms zonder duidelijke foutmelding.</li>\n</ul>"
+    },
+    {
+      "heading": "Het alternatief in één tik",
+      "html": "<p>Audio uit Video naar MP3⁺ doet hetzelfde, maar met bijsnijden, keuze tussen MP3 en M4A en een bibliotheek met alles wat je hebt geëxtraheerd. De app zit ook in het Deel-menu, dus het is net zo snel — en er valt niets in te stellen.</p>"
+    },
+    {
+      "heading": "Andere opties zonder app",
+      "html": "<p>Ook iMovie en GarageBand kunnen geluid scheiden, maar met meer stappen en beperkte exportformaten. Websites werken ook, maar dan moet je je video uploaden — zie <a href=\"/nl/guides/extract-audio-online-vs-app/\">online of app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Heeft de iPhone een ingebouwde audio-extractor?",
+      "answer": "Niet als knop in Foto’s. Het dichtst in de buurt komt de actie ‘Codeer media’ met ‘Alleen audio’ in de app Opdrachten."
+    },
+    {
+      "question": "In welk formaat bewaart de opdracht?",
+      "answer": "Als M4A. Met Opdrachten kun je niet als MP3 bewaren."
+    },
+    {
+      "question": "Kan de opdracht het geluid bijsnijden?",
+      "answer": "Niet handig. Om bij te snijden gebruik je een app met tijdlijn, zoals Audio uit Video naar MP3⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

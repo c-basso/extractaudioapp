@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "cách làm nhạc chuông từ video trên iphone",
+  "title": "Cách làm nhạc chuông từ video trên iPhone (iOS 26 và 18)",
+  "description": "Biến mọi video thành nhạc chuông iPhone: cắt âm thanh còn 30 giây, lưu vào Tệp rồi chạm Chia sẻ → “Dùng làm nhạc chuông”. Cách cho iOS 26 và GarageBand.",
+  "h1": "Cách làm nhạc chuông từ video trên iPhone",
+  "eyebrow": "Nhạc chuông",
+  "card_title": "Nhạc chuông từ video",
+  "card_summary": "“Dùng làm nhạc chuông” trên iOS 26 — 4 bước.",
+  "quick_answer": "Để làm nhạc chuông từ video, mở video trong Tách âm thanh từ video⁺, cắt còn tối đa 30 giây, tách âm thanh thành M4A hoặc MP3 và lưu vào Tệp. Trên iOS 26, chạm và giữ tệp trong Tệp, chạm Chia sẻ → “Dùng làm nhạc chuông”. Trên iOS cũ hơn, nhập âm thanh vào GarageBand và xuất dưới dạng nhạc chuông.",
+  "intro": "<p>Tiếng cười, bài hát trong bữa tiệc, tiếng chó sủa — mọi âm thanh trong video của bạn đều có thể thành nhạc chuông. Trên iOS 26 việc này rất đơn giản nếu bạn có tệp âm thanh.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Gửi video vào ứng dụng",
+        "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
+        "image": 2
+      },
+      {
+        "name": "Cắt còn 30 giây",
+        "text": "Chạm “Cắt video” và chọn tối đa 30 giây — đây là giới hạn cho nhạc chuông.",
+        "image": 3
+      },
+      {
+        "name": "Tách và lưu vào Tệp",
+        "text": "Chạm “Tách âm thanh” (M4A hoặc MP3), rồi Chia sẻ → Lưu vào Tệp.",
+        "image": 4
+      },
+      {
+        "name": "Dùng làm nhạc chuông",
+        "text": "Trong Tệp, chạm và giữ tệp âm thanh, chạm Chia sẻ → “Dùng làm nhạc chuông” (iOS 26). Kiểm tra trong Cài đặt → Âm thanh & cảm ứng → Nhạc chuông.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Trên iOS 18: dùng GarageBand",
+      "html": "<ol>\n<li>Tách và cắt âm thanh như hướng dẫn trên, rồi lưu vào Tệp.</li>\n<li>Mở GarageBand, tạo dự án “Máy ghi âm” và chuyển sang chế độ xem rãnh.</li>\n<li>Mở trình duyệt loop → Tệp → “Duyệt các mục từ ứng dụng Tệp” và kéo âm thanh vào rãnh.</li>\n<li>Quay lại “Bài hát của tôi”, chạm và giữ dự án → Chia sẻ → Nhạc chuông → Xuất.</li>\n</ol>"
+    },
+    {
+      "heading": "Vì sao không thấy “Dùng làm nhạc chuông”",
+      "html": "<ul>\n<li>Tệp dài hơn 30 giây — hãy cắt lại.</li>\n<li>Tệp không ở định dạng MP3 hoặc M4A.</li>\n<li>iPhone chưa lên iOS 26 — hãy dùng GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Nhạc chuông iPhone dài tối đa bao lâu?",
+      "answer": "Tối đa 30 giây cho nhạc chuông tự tạo từ tệp âm thanh."
+    },
+    {
+      "question": "Nhạc chuông iPhone cần định dạng nào?",
+      "answer": "Trên iOS 26, “Dùng làm nhạc chuông” nhận tệp MP3 hoặc M4A ngắn hơn 30 giây."
+    },
+    {
+      "question": "Có thể đặt video làm nhạc chuông trực tiếp không?",
+      "answer": "Không. Trước tiên hãy tách âm thanh từ video, sau đó đặt tệp âm thanh làm nhạc chuông."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

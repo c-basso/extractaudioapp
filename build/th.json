@@ -20,11 +20,15 @@
     "geo_region": "TH",
     "geo_placename": "Thailand"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "แยกเสียงจากวิดีโอ",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "THB"
   },
   "nav": {
     "how": "วิธีใช้",
@@ -172,7 +176,18 @@
     "title": "คู่มือแปลงวิดีโอเป็นเสียงทุกรูปแบบ",
     "subtitle": "ตอบคำถามที่ค้นหาบ่อยที่สุดแบบทีละขั้นตอน พร้อมภาพหน้าจอ",
     "all_label": "คู่มือทั้งหมด",
-    "read_label": "อ่านคู่มือ"
+    "read_label": "อ่านคู่มือ",
+    "labels": {
+      "home": "หน้าแรก",
+      "guides": "คู่มือ",
+      "reading_time": "{n} นาทีในการอ่าน"
+    },
+    "hub": {
+      "title": "คู่มือแยกเสียงจากวิดีโอบน iPhone (MP3, M4A)",
+      "h1": "แยกเสียงจากวิดีโอบน iPhone: คู่มือทั้งหมด",
+      "subtitle": "เลือกสิ่งที่คุณต้องการทำ แต่ละคู่มือมีคำตอบสั้นๆ ขั้นตอนที่ชัดเจนพร้อมภาพหน้าจอ และวิธีแก้ปัญหาที่พบบ่อย",
+      "description": "คู่มือทีละขั้นตอนสำหรับ iPhone: แยกเสียงจากวิดีโอ แปลง MP4 และ MOV เป็น MP3 หรือ M4A ตัดเสียง บันทึกเพลง และทำริงโทน ฟรีและประมวลผลบนเครื่อง"
+    }
   },
   "faq": {
     "eyebrow": "คำถามที่พบบ่อย",
@@ -257,20 +272,15 @@
     "support_text": "ช่วยเหลือ",
     "languages_title": "ภาษา",
     "developer_info": "พัฒนาโดย Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso สงวนลิขสิทธิ์"
+    "copyright": "© {year} c-basso สงวนลิขสิทธิ์",
+    "about_text": "เกี่ยวกับ"
   },
   "floating_cta": {
     "text": "ดาวน์โหลดฟรี"
   },
   "guide_ui": {
-    "lang": "th",
-    "og_locale": "th_TH",
-    "locale": "th-TH",
-    "home": "หน้าแรก",
-    "guides": "คู่มือ",
     "guide": "คู่มือ",
     "updated": "อัปเดต:",
-    "min_read": "นาทีในการอ่าน",
     "by": "โดย",
     "quick_answer": "คำตอบสั้นๆ",
     "step_by_step": "ทีละขั้นตอน",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "หน้าจอแยกเสียง",
     "ratings": "คะแนน",
     "free": "ฟรี",
-    "iphone_app": "แอป iPhone",
-    "step": "ขั้นตอนที่",
-    "hub_title": "คู่มือแยกเสียงจากวิดีโอบน iPhone (MP3, M4A)",
-    "hub_description": "คู่มือทีละขั้นตอนสำหรับ iPhone: แยกเสียงจากวิดีโอ แปลง MP4 และ MOV เป็น MP3 หรือ M4A ตัดเสียง บันทึกเพลง และทำริงโทน ฟรีและประมวลผลบนเครื่อง",
-    "hub_h1": "แยกเสียงจากวิดีโอบน iPhone: คู่มือทั้งหมด",
-    "hub_sub": "เลือกสิ่งที่คุณต้องการทำ แต่ละคู่มือมีคำตอบสั้นๆ ขั้นตอนที่ชัดเจนพร้อมภาพหน้าจอ และวิธีแก้ปัญหาที่พบบ่อย",
-    "published": "2026-09-27"
+    "step": "ขั้นตอนที่"
   }
 }

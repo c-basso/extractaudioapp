@@ -20,11 +20,15 @@
     "geo_region": "GR",
     "geo_placename": "Greece"
   },
+  "header": {
+    "app_name": "Εξαγωγή ήχου από βίντεο⁺"
+  },
   "app_info": {
     "name": "Εξαγωγή ήχου από βίντεο⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Πώς λειτουργεί",
@@ -172,7 +176,18 @@
     "title": "Οδηγοί για κάθε εργασία «βίντεο σε ήχο»",
     "subtitle": "Απαντήσεις βήμα προς βήμα στις πιο συχνές ερωτήσεις – με στιγμιότυπα.",
     "all_label": "Όλοι οι οδηγοί",
-    "read_label": "Διαβάστε"
+    "read_label": "Διαβάστε",
+    "labels": {
+      "home": "Αρχική",
+      "guides": "Οδηγοί",
+      "reading_time": "{n} λεπτά ανάγνωσης"
+    },
+    "hub": {
+      "title": "Οδηγοί: εξαγωγή ήχου από βίντεο στο iPhone (MP3, M4A)",
+      "h1": "Εξαγωγή ήχου από βίντεο στο iPhone: όλοι οι οδηγοί",
+      "subtitle": "Επιλέξτε την εργασία σας. Κάθε οδηγός έχει σύντομη απάντηση, ακριβή βήματα με στιγμιότυπα και λύσεις σε συνηθισμένα προβλήματα.",
+      "description": "Οδηγοί βήμα προς βήμα για iPhone: ήχος από βίντεο, MP4 και MOV σε MP3 ή M4A, περικοπή ήχου, μουσική από βίντεο, ήχοι κλήσης. Δωρεάν, χωρίς cloud."
+    }
   },
   "faq": {
     "eyebrow": "Ερωτήσεις",
@@ -257,20 +272,15 @@
     "support_text": "Υποστήριξη",
     "languages_title": "Γλώσσες",
     "developer_info": "Ανάπτυξη: Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Με την επιφύλαξη παντός δικαιώματος."
+    "copyright": "© {year} c-basso. Με την επιφύλαξη παντός δικαιώματος.",
+    "about_text": "Σχετικά"
   },
   "floating_cta": {
     "text": "Δωρεάν λήψη"
   },
   "guide_ui": {
-    "lang": "el",
-    "og_locale": "el_GR",
-    "locale": "el-GR",
-    "home": "Αρχική",
-    "guides": "Οδηγοί",
     "guide": "Οδηγός",
     "updated": "Ενημέρωση:",
-    "min_read": "λεπτά ανάγνωσης",
     "by": "από",
     "quick_answer": "Σύντομη απάντηση",
     "step_by_step": "Βήμα προς βήμα",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "οθόνη εξαγωγής ήχου",
     "ratings": "αξιολογήσεις",
     "free": "Δωρεάν",
-    "iphone_app": "εφαρμογή για iPhone",
-    "step": "Βήμα",
-    "hub_title": "Οδηγοί: εξαγωγή ήχου από βίντεο στο iPhone (MP3, M4A)",
-    "hub_description": "Οδηγοί βήμα προς βήμα για iPhone: ήχος από βίντεο, MP4 και MOV σε MP3 ή M4A, περικοπή ήχου, μουσική από βίντεο, ήχοι κλήσης. Δωρεάν, χωρίς cloud.",
-    "hub_h1": "Εξαγωγή ήχου από βίντεο στο iPhone: όλοι οι οδηγοί",
-    "hub_sub": "Επιλέξτε την εργασία σας. Κάθε οδηγός έχει σύντομη απάντηση, ακριβή βήματα με στιγμιότυπα και λύσεις σε συνηθισμένα προβλήματα.",
-    "published": "2026-09-28"
+    "step": "Βήμα"
   }
 }

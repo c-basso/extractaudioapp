@@ -20,11 +20,15 @@
     "geo_region": "VN",
     "geo_placename": "Vietnam"
   },
+  "header": {
+    "app_name": "Tách âm thanh từ video⁺"
+  },
   "app_info": {
     "name": "Tách âm thanh từ video⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "VND"
   },
   "nav": {
     "how": "Cách hoạt động",
@@ -115,7 +119,18 @@
     "title": "Hướng dẫn cho mọi nhu cầu “video sang âm thanh”",
     "subtitle": "Câu trả lời từng bước cho những câu hỏi phổ biến nhất — kèm ảnh màn hình.",
     "all_label": "Tất cả hướng dẫn",
-    "read_label": "Đọc"
+    "read_label": "Đọc",
+    "labels": {
+      "home": "Trang chủ",
+      "guides": "Hướng dẫn",
+      "reading_time": "{n} phút đọc"
+    },
+    "hub": {
+      "title": "Hướng dẫn tách âm thanh từ video trên iPhone (MP3, M4A)",
+      "h1": "Cách tách âm thanh từ video trên iPhone: mọi hướng dẫn",
+      "subtitle": "Chọn việc bạn cần làm. Mỗi hướng dẫn có câu trả lời ngắn, các bước chính xác kèm ảnh màn hình và cách xử lý lỗi thường gặp.",
+      "description": "Hướng dẫn từng bước cho iPhone: tách âm thanh từ video, MP4 và MOV sang MP3 hoặc M4A, cắt âm thanh, lưu nhạc, làm nhạc chuông. Miễn phí, không đám mây."
+    }
   },
   "faq": {
     "eyebrow": "Hỏi đáp",
@@ -152,20 +167,15 @@
     "support_text": "Hỗ trợ",
     "languages_title": "Ngôn ngữ",
     "developer_info": "Phát triển bởi Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Bảo lưu mọi quyền."
+    "copyright": "© {year} c-basso. Bảo lưu mọi quyền.",
+    "about_text": "Giới thiệu"
   },
   "floating_cta": {
     "text": "Tải miễn phí"
   },
   "guide_ui": {
-    "lang": "vi",
-    "og_locale": "vi_VN",
-    "locale": "vi-VN",
-    "home": "Trang chủ",
-    "guides": "Hướng dẫn",
     "guide": "Hướng dẫn",
     "updated": "Cập nhật:",
-    "min_read": "phút đọc",
     "by": "tác giả",
     "quick_answer": "Trả lời nhanh",
     "step_by_step": "Từng bước",
@@ -177,12 +187,6 @@
     "aside_shot_alt": "màn hình tách âm thanh",
     "ratings": "lượt đánh giá",
     "free": "Miễn phí",
-    "iphone_app": "ứng dụng iPhone",
-    "step": "Bước",
-    "hub_title": "Hướng dẫn tách âm thanh từ video trên iPhone (MP3, M4A)",
-    "hub_description": "Hướng dẫn từng bước cho iPhone: tách âm thanh từ video, MP4 và MOV sang MP3 hoặc M4A, cắt âm thanh, lưu nhạc, làm nhạc chuông. Miễn phí, không đám mây.",
-    "hub_h1": "Cách tách âm thanh từ video trên iPhone: mọi hướng dẫn",
-    "hub_sub": "Chọn việc bạn cần làm. Mỗi hướng dẫn có câu trả lời ngắn, các bước chính xác kèm ảnh màn hình và cách xử lý lỗi thường gặp.",
-    "published": "2026-09-27"
+    "step": "Bước"
   }
 }

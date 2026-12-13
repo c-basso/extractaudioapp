@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "ta musik från video iphone",
+  "title": "Så tar du musik från en video på iPhone (MP3 eller M4A)",
+  "description": "Spara en låt eller bakgrundsmusik från en video på iPhone som MP3 eller M4A. Trimma exakt efter låten, lyssna offline och dela. Kort guide med skärmbilder.",
+  "h1": "Så tar du musik från en video på iPhone",
+  "eyebrow": "Musik",
+  "card_title": "Ta musik från video",
+  "card_summary": "Behåll låten, släpp bilden.",
+  "quick_answer": "För att ta musik från en video på iPhone öppnar du videon i Bilder, trycker på Dela → ”Extrahera ljud”, markerar låten med markörerna och trycker på ”Extrahera ljud” i Extrahera ljud från video⁺. Musiken sparas som MP3 eller M4A – lyssna offline i Filer eller skicka den till vilken app som helst.",
+  "intro": "<p>Låten från bröllopet, en väns cover, musiken från din egen redigering – ibland är ljudet det mest värdefulla i en video. Så sparar du det som en egen musikfil.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Markera låten",
+        "text": "Tryck på ”Trimma video” och dra de gula markörerna så att bara låten finns kvar. Lyssna på början och slutet.",
+        "image": 3
+      },
+      {
+        "name": "Tryck på ”Extrahera ljud”",
+        "text": "Tryck på ”Extrahera ljud” – ljudspåret konverteras direkt på iPhone på några sekunder och inget laddas upp till internet.",
+        "image": 2
+      },
+      {
+        "name": "Spara eller skicka filen",
+        "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Så får du bästa ljud",
+      "html": "<ul>\n<li>Klipp bort prat och applåder i början och slutet.</li>\n<li>MP3 för bilen och äldre spelare, M4A för Apple-enheter.</li>\n<li>Byt namn på filen i Filer (håll fingret på den → ”Byt namn”) så hittar du den lätt.</li>\n</ul>"
+    },
+    {
+      "heading": "Om upphovsrätt",
+      "html": "<p>Spara musik från dina egna videor eller videor du har rättigheter till. Kommersiella låtar skyddas av upphovsrätt: en privat kopia av din egen inspelning är okej, att publicera andras musik är det inte.</p>"
+    },
+    {
+      "heading": "Använd den som ringsignal",
+      "html": "<p>Har du hittat dina favoritsekunder? <a href=\"/sv/guides/video-to-ringtone-iphone/\">Gör dem till en ringsignal</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hur får man ut en låt ur en video på iPhone?",
+      "answer": "Skicka videon till Extrahera ljud från video⁺, markera låten vid trimningen och tryck på ”Extrahera ljud”. Låten sparas som ljudfil."
+    },
+    {
+      "question": "Kan man lägga till den extraherade låten i Apple Music?",
+      "answer": "Musik-appen på iPhone importerar inte lokala filer direkt. Behåll filen i Filer eller synka via Mac eller PC."
+    },
+    {
+      "question": "Kan man ta musik från en video från Messenger eller Meddelanden?",
+      "answer": "Ja. Spara först videon i Bilder eller Filer och extrahera sedan ljudet."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

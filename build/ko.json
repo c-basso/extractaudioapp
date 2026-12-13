@@ -20,11 +20,15 @@
     "geo_region": "KR",
     "geo_placename": "South Korea"
   },
+  "header": {
+    "app_name": "영상 오디오 추출⁺"
+  },
   "app_info": {
     "name": "영상 오디오 추출⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "KRW"
   },
   "nav": {
     "how": "사용 방법",
@@ -172,7 +176,18 @@
     "title": "동영상 → 오디오, 상황별 가이드",
     "subtitle": "많이 검색하는 질문에 스크린샷과 함께 단계별로 답합니다.",
     "all_label": "전체 가이드",
-    "read_label": "가이드 보기"
+    "read_label": "가이드 보기",
+    "labels": {
+      "home": "홈",
+      "guides": "가이드",
+      "reading_time": "{n} 분 분량"
+    },
+    "hub": {
+      "title": "아이폰 동영상 음원 추출 가이드 모음 (MP3·M4A)",
+      "h1": "아이폰 동영상 음원 추출: 전체 가이드",
+      "subtitle": "하고 싶은 작업을 고르세요. 각 가이드에 빠른 답변, 스크린샷이 포함된 정확한 단계, 자주 생기는 문제의 해결법이 있습니다.",
+      "description": "아이폰 단계별 가이드: 동영상 음원 추출, MP4·MOV를 MP3나 M4A로 변환, 오디오 자르기, 음악 저장, 벨소리 만들기까지. 무료, 기기 안에서 처리."
+    }
   },
   "faq": {
     "eyebrow": "자주 묻는 질문",
@@ -257,20 +272,15 @@
     "support_text": "고객 지원",
     "languages_title": "언어",
     "developer_info": "개발: Vladimir Ivakhnenko(c-basso)",
-    "copyright": "© {year} c-basso. All rights reserved."
+    "copyright": "© {year} c-basso. All rights reserved.",
+    "about_text": "소개"
   },
   "floating_cta": {
     "text": "무료 다운로드"
   },
   "guide_ui": {
-    "lang": "ko",
-    "og_locale": "ko_KR",
-    "locale": "ko-KR",
-    "home": "홈",
-    "guides": "가이드",
     "guide": "가이드",
     "updated": "업데이트:",
-    "min_read": "분 분량",
     "by": "작성:",
     "quick_answer": "빠른 답변",
     "step_by_step": "단계별 방법",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "오디오 추출 화면",
     "ratings": "개 평가",
     "free": "무료",
-    "iphone_app": "아이폰 앱",
-    "step": "단계",
-    "hub_title": "아이폰 동영상 음원 추출 가이드 모음 (MP3·M4A)",
-    "hub_description": "아이폰 단계별 가이드: 동영상 음원 추출, MP4·MOV를 MP3나 M4A로 변환, 오디오 자르기, 음악 저장, 벨소리 만들기까지. 무료, 기기 안에서 처리.",
-    "hub_h1": "아이폰 동영상 음원 추출: 전체 가이드",
-    "hub_sub": "하고 싶은 작업을 고르세요. 각 가이드에 빠른 답변, 스크린샷이 포함된 정확한 단계, 자주 생기는 문제의 해결법이 있습니다.",
-    "published": "2026-09-27"
+    "step": "단계"
   }
 }

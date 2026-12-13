@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov mp3 iphone",
+  "title": "MOV MP3-ba iPhone-on – hang az iPhone kamerás videóiból",
+  "description": "Az iPhone kamerájával készült videók MOV-fájlok. Alakítsa a MOV-ot MP3-má a telefonon: válasszon videót, vágja meg, és koppintson a „Hang kinyerése” gombra.",
+  "h1": "Hogyan lehet MOV-ot MP3-ba konvertálni iPhone-on",
+  "eyebrow": "MOV MP3-ba",
+  "card_title": "MOV MP3-ba",
+  "card_summary": "Hang az iPhone kamerás videóiból.",
+  "quick_answer": "Az iPhone kamerájával készült összes videó MOV formátumban mentődik. MP3-hoz nyissa meg a videót a Fotókban, koppintson a Megosztás → „Hang kinyerése” lehetőségre, szükség esetén vágja meg, és koppintson a „Hang kinyerése” gombra a(z) Hang kinyerése videóból⁺ alkalmazásban. Az MP3 az iPhone-ra mentődik – számítógép nem kell.",
+  "intro": "<p>A MOV az Apple videóformátuma, ebben rögzít az iPhone kamerája: koncertek, beszédek, egy barát gitárral, egy hang, amelyet meg szeretne őrizni. MP3-ként bárhol meghallgathatja.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Koppintson a „Hang kinyerése” gombra",
+        "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
+        "image": 2
+      },
+      {
+        "name": "Mentse vagy küldje el a fájlt",
+        "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Mikor hasznos a MOV MP3-ba alakítása",
+      "html": "<ul>\n<li>Megőrizni egy felvett koncert vagy fellépés hangját.</li>\n<li>Egy pohárköszöntőt vagy beszédet hangos emlékké alakítani.</li>\n<li>Próbafelvételt küldeni a zenekarnak hatalmas videó nélkül.</li>\n<li>Útközben hallgatni egy <a href=\"/hu/guides/lecture-video-to-audio-iphone/\">felvett előadást</a>.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K és Filmes mód",
+      "html": "<p>A HEVC és a 4K videók ugyanígy dolgozhatók fel. Csak a hang konvertálódik, így a nagyon nagy MOV-fájlokból is kis hangfájlok lesznek.</p>"
+    },
+    {
+      "heading": "Miért nincs szükség számítógépre",
+      "html": "<p>Egy több gigabájtos MOV átvitele a számítógépre a hang miatt tovább tart, mint a telefonon konvertálni. Az alkalmazás ott végzi el, ahol a videó már van.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Milyen formátumban rögzít videót az iPhone?",
+      "answer": "Az iPhone kamerája MOV-fájlokat rögzít, általában HEVC vagy H.264 videóval és AAC hanggal."
+    },
+    {
+      "question": "Konvertálható a MOV MP3-ba minőségromlás nélkül?",
+      "answer": "Az alkalmazás megőrzi az eredeti felvétel minőségét: az MP3 úgy szól, mint a videó lejátszáskor."
+    },
+    {
+      "question": "Menthető a MOV M4A-ként?",
+      "answer": "Igen, válassza az M4A formátumot. Csengőhangokhoz és az Apple alkalmazásaihoz praktikus."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

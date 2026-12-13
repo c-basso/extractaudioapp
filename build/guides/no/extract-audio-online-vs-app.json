@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "trekk ut lyd fra video online",
+  "title": "Trekk ut lyd fra video på nett eller med app på iPhone?",
+  "description": "Trekke ut lyd fra video på nett eller med app? Vi sammenligner personvern, hastighet, begrensninger og klipping på iPhone – og hva du bør velge.",
+  "h1": "Trekk ut lyd fra video på nett eller med app: hva velger du på iPhone",
+  "eyebrow": "På nett eller app",
+  "card_title": "På nett eller app",
+  "card_summary": "Personvern, hastighet og grenser – sammenlignet.",
+  "quick_answer": "Nettjenester fungerer på alle enheter, men krever at du laster opp hele videoen, venter på behandling og laster ned resultatet – tregt på mobildata og utrygt for private opptak. På iPhone er en app som Trekk ut lyd fra video⁺ raskere, fungerer uten nett, beholder videoen på enheten og kan klippe lyden.",
+  "intro": "<p>Søker du på «trekk ut lyd fra video online», finner du dusinvis av gratis nettsteder. På en bærbar med raskt nett er de praktiske. På iPhone er det annerledes.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
+        "image": 2
+      },
+      {
+        "name": "Klipp ut ønsket del (valgfritt)",
+        "text": "Trykk på «Klipp video», dra de gule markørene til start og slutt på delen du vil ha, lytt og trykk på «Lagre».",
+        "image": 3
+      },
+      {
+        "name": "Trykk på «Trekk ut lyd»",
+        "text": "Trykk på «Trekk ut lyd» – lydsporet konverteres rett på iPhone på sekunder, og ingenting lastes opp til internett.",
+        "image": 2
+      },
+      {
+        "name": "Arkiver eller send filen",
+        "text": "Den ferdige lydfilen vises i biblioteket. Trykk på Del for å arkivere den i Filer, sende den med AirDrop eller til hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sammenligning",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Nettjeneste</th><th>Trekk ut lyd fra video⁺</th></tr></thead><tbody>\n<tr><td>Personvern</td><td>Videoen lastes opp til en fremmed server</td><td>Blir på iPhone</td></tr>\n<tr><td>Hastighet</td><td>Opplasting + kø + nedlasting</td><td>Sekunder, på enheten</td></tr>\n<tr><td>Uten internett</td><td>Nei</td><td>Ja</td></tr>\n<tr><td>Størrelsesgrenser</td><td>Ofte på gratisversjoner</td><td>Bare iPhones lagring</td></tr>\n<tr><td>Klipping</td><td>Noen ganger</td><td>Innebygd tidslinje</td></tr>\n<tr><td>Reklame og popup-vinduer</td><td>Ofte</td><td>Ingen nettreklame</td></tr>\n<tr><td>Pris</td><td>Gratis med begrensninger</td><td>Grunnfunksjoner gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Når en nettjeneste gir mening",
+      "html": "<p>Sitter du ved en Windows-PC og videoen allerede ligger der, holder en pålitelig nettkonverter. Ikke last opp noe privat: familievideoer, jobbmøter eller kundemateriale.</p>"
+    },
+    {
+      "heading": "Når appen er bedre",
+      "html": "<p>Når videoen ligger på iPhone, vinner appen: Du slipper å laste den opp over mobilnettet, vente og laste ned resultatet, og du kan klippe ut akkurat den delen du trenger.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Er det trygt å trekke ut lyd fra video på nett?",
+      "answer": "Det avhenger av nettstedet. Videoen lastes opp til en tredjepartsserver, så unngå det med private opptak. Apper som jobber på enheten, laster ikke opp noe."
+    },
+    {
+      "question": "Kan man trekke ut lyd gratis på iPhone uten opplasting?",
+      "answer": "Ja. Trekk ut lyd fra video⁺ konverterer videoer gratis rett på enheten, og videoen sendes ingen steder."
+    },
+    {
+      "question": "Hvorfor er nettkonvertering på mobilen så treg?",
+      "answer": "Hele videoen må lastes opp først. Videoer fra mobilen er store, og opplastingshastigheten på mobilnettet er vanligvis mye lavere enn nedlastingshastigheten."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

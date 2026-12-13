@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "paano kunin ang audio sa video iphone",
+  "title": "Paano kunin ang audio sa video sa iPhone – step by step",
+  "description": "Kunin ang audio sa kahit anong video sa iPhone sa apat na tap: pumili ng video, i-trim, i-tap ang “Extract Audio” at i-save bilang MP3 o M4A. Libre.",
+  "h1": "Paano kunin ang audio sa video sa iPhone",
+  "eyebrow": "Basics",
+  "card_title": "Kunin ang audio sa video sa iPhone",
+  "card_summary": "Paraang apat na tap – mula sa Photos o Share.",
+  "quick_answer": "Para kunin ang audio sa video sa iPhone, buksan ang Extract Audio from Video⁺, piliin ang video mula sa Photos, i-trim kung kailangan at i-tap ang “Extract Audio”. Sine-save ng app ang audio track bilang MP3 o M4A sa iPhone sa ilang segundo. Libre ito at gumagana kahit walang internet.",
+  "intro": "<p>Walang button na “audio lang ang i-save” sa Photos ng iPhone. Puwede kang gumawa ng shortcut (tingnan ang <a href=\"/fil/guides/extract-audio-without-app-iphone/\">paraang walang app</a>) o i-upload ang video sa website, pero mabagal pareho kung audio lang ang kailangan mo. Ito ang pinakamabilis na paraan: isang libreng app na gumagana direkta sa Share menu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buksan ang app at pumili ng video",
+        "text": "Buksan ang Extract Audio from Video⁺ at pumili ng video mula sa Photos o Files. Mas mabilis: sa Photos, i-tap ang Share sa video at piliin ang “Extract Audio”.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-tap ang “Extract Audio”",
+        "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
+        "image": 2
+      },
+      {
+        "name": "I-save o ipadala ang file",
+        "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Ano ang kailangan mo",
+      "html": "<ul>\n<li>iPhone na may iOS 18.6 o mas bago.</li>\n<li>Extract Audio from Video⁺ – libre sa App Store (mga 23 MB).</li>\n<li>Video na may tunog: kuha ng camera (MOV), na-download na video (MP4), screen recording, video mula sa Messages o Messenger.</li>\n</ul>"
+    },
+    {
+      "heading": "Pinakamabilis na paraan – gamit ang Share",
+      "html": "<p>Hindi mo na kailangang buksan ang app. Sa <strong>Photos</strong> o <strong>Files</strong>, buksan ang video, i-tap ang <strong>Share</strong>, i-scroll ang hanay ng mga app at piliin ang <strong>“Extract Audio”</strong>. Kung hindi mo makita, i-tap ang “More” at idagdag ito sa Favorites – palagi na itong nandiyan.</p>"
+    },
+    {
+      "heading": "MP3 o M4A – alin ang pipiliin?",
+      "html": "<p>Tumutugtog ang <strong>MP3</strong> kahit saan: Windows, Android, car stereo, website at video editor. Ang <strong>M4A</strong> (AAC) ay sariling format ng Apple: mas maliit sa parehong kalidad, bagay sa ringtone, GarageBand at iMovie. Kung hindi sigurado, MP3 ang piliin. Dagdag: <a href=\"/fil/guides/convert-video-to-mp3-iphone/\">video to MP3</a> at <a href=\"/fil/guides/video-to-m4a-iphone/\">video to M4A</a>.</p>"
+    },
+    {
+      "heading": "Saan nase-save ang audio?",
+      "html": "<p>Lumalabas ang bawat na-extract na file sa library ng app kasama ang haba, laki at petsa. Doon, i-tap ang <strong>Share → Save to Files</strong> para ilagay sa iCloud Drive o “On My iPhone”, o ipadala sa Messenger, Viber, Notes, GarageBand o gamit ang AirDrop sa computer.</p>"
+    },
+    {
+      "heading": "Kung may problema",
+      "html": "<ul>\n<li><strong>Walang tunog ang file.</strong> Walang audio track ang video mismo – nangyayari ito sa screen recording na walang mikropono. Tingnan muna ang video sa Photos.</li>\n<li><strong>Nasa iCloud ang video.</strong> Dina-download muna ng Photos ang original – hintaying matapos.</li>\n<li><strong>20 segundo lang ang kailangan mo.</strong> I-trim bago i-extract – tingnan ang <a href=\"/fil/guides/trim-audio-from-video-iphone/\">paano kunin ang bahagi lang ng audio</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Libre bang kunin ang audio sa video sa iPhone?",
+      "answer": "Oo. Libre i-download ang Extract Audio from Video⁺ at libre rin ang basic na pagkuha ng audio. May dagdag na features sa in-app purchase."
+    },
+    {
+      "question": "Bumababa ba ang kalidad kapag kinuha ang audio?",
+      "answer": "Sine-save ng app ang audio track ng video bilang de-kalidad na MP3 o M4A. Hindi ito gaganda kaysa original, pero kapareho ito ng tunog kapag pinapanood mo ang video."
+    },
+    {
+      "question": "Puwede bang kunin ang audio sa mahabang video?",
+      "answer": "Oo. Ganoon din ang proseso para sa lecture, concert at meeting, medyo mas matagal lang. Kung bahagi lang ang kailangan, i-trim muna."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "kako izdvojiti zvuk iz videa na iphoneu",
+  "title": "Kako izdvojiti zvuk iz videa na iPhoneu – korak po korak",
+  "description": "Izdvojite zvuk iz bilo kojeg videa na iPhoneu s četiri dodira: odaberite video, skratite, dodirnite „Izdvoji zvuk” i spremite kao MP3 ili M4A. Besplatno.",
+  "h1": "Kako izdvojiti zvuk iz videa na iPhoneu",
+  "eyebrow": "Osnove",
+  "card_title": "Izdvojite zvuk iz videa na iPhoneu",
+  "card_summary": "Način s četiri dodira – iz aplikacije Foto ili putem Dijeli.",
+  "quick_answer": "Da biste izdvojili zvuk iz videa na iPhoneu, otvorite Izdvoji zvuk iz videa⁺, odaberite video iz aplikacije Foto, po potrebi ga skratite i dodirnite „Izdvoji zvuk”. Aplikacija za nekoliko sekundi sprema zvučni zapis kao MP3 ili M4A na iPhone. Besplatno je i radi bez interneta.",
+  "intro": "<p>Aplikacija Foto na iPhoneu nema tipku „spremi samo zvuk”. Možete napraviti prečac (vidi <a href=\"/hr/guides/extract-audio-without-app-iphone/\">način bez aplikacije</a>) ili prenijeti video na web-stranicu, ali oboje je sporo kad vam treba samo zvuk. Evo najbržeg načina: besplatna aplikacija koja radi izravno iz izbornika Dijeli.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorite aplikaciju i odaberite video",
+        "text": "Otvorite Izdvoji zvuk iz videa⁺ i odaberite video iz aplikacije Foto ili Datoteke. Brže: u aplikaciji Foto dodirnite Dijeli na videu i odaberite „Izdvoji zvuk”.",
+        "image": 2
+      },
+      {
+        "name": "Skratite željeni dio (nije obavezno)",
+        "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Dodirnite „Izdvoji zvuk”",
+        "text": "Dodirnite „Izdvoji zvuk” – zvučni zapis pretvara se izravno na iPhoneu za nekoliko sekundi i ništa se ne šalje na internet.",
+        "image": 2
+      },
+      {
+        "name": "Spremite ili pošaljite datoteku",
+        "text": "Gotova audiodatoteka pojavljuje se u knjižnici. Dodirnite Dijeli da biste je spremili u Datoteke, poslali putem AirDropa ili u bilo koju aplikaciju.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Što vam treba",
+      "html": "<ul>\n<li>iPhone s iOS‑om 18.6 ili novijim.</li>\n<li>Izdvoji zvuk iz videa⁺ – besplatno u App Storeu (oko 23 MB).</li>\n<li>Video sa zvukom: snimke kamere (MOV), preuzeti videozapisi (MP4), snimanja zaslona, videozapisi iz Poruka.</li>\n</ul>"
+    },
+    {
+      "heading": "Najbrži način – putem Dijeli",
+      "html": "<p>Aplikaciju ne morate ni otvarati. U aplikaciji <strong>Foto</strong> ili <strong>Datoteke</strong> otvorite video, dodirnite <strong>Dijeli</strong>, pomaknite red aplikacija i odaberite <strong>„Izdvoji zvuk”</strong>. Ako ga ne vidite, dodirnite „Više” i dodajte ga u favorite – tako će uvijek biti pri ruci.</p>"
+    },
+    {
+      "heading": "MP3 ili M4A – što odabrati?",
+      "html": "<p><strong>MP3</strong> se reproducira posvuda: Windows, Android, auto-radio, web-stranice i uređivači videa. <strong>M4A</strong> (AAC) je Appleov format: manji uz istu kvalitetu, idealan za melodije zvona, GarageBand i iMovie. Ako niste sigurni, odaberite MP3. Više: <a href=\"/hr/guides/convert-video-to-mp3-iphone/\">video u MP3</a> i <a href=\"/hr/guides/video-to-m4a-iphone/\">video u M4A</a>.</p>"
+    },
+    {
+      "heading": "Gdje se sprema zvuk?",
+      "html": "<p>Svaka izdvojena datoteka pojavljuje se u knjižnici aplikacije s trajanjem, veličinom i datumom. Odatle dodirnite <strong>Dijeli → Spremi u Datoteke</strong> da je spremite na iCloud Drive ili „Na mom iPhoneu”, ili je pošaljite u WhatsApp, Viber, Bilješke, GarageBand ili putem AirDropa na računalo.</p>"
+    },
+    {
+      "heading": "Ako nešto ne radi",
+      "html": "<ul>\n<li><strong>Datoteka nema zvuka.</strong> Sam video nema zvučni zapis – to se događa kod snimanja zaslona bez mikrofona. Najprije provjerite video u aplikaciji Foto.</li>\n<li><strong>Video je na iCloudu.</strong> Foto najprije preuzima original – pričekajte da završi.</li>\n<li><strong>Treba vam samo 20 sekundi.</strong> Skratite prije izdvajanja – vidi <a href=\"/hr/guides/trim-audio-from-video-iphone/\">kako izrezati dio zvuka</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Može li se zvuk iz videa na iPhoneu izdvojiti besplatno?",
+      "answer": "Da. Izdvoji zvuk iz videa⁺ se besplatno preuzima, a osnovno izdvajanje zvuka također je besplatno. Dodatne funkcije dostupne su putem kupnje unutar aplikacije."
+    },
+    {
+      "question": "Gubi li se kvaliteta pri izdvajanju?",
+      "answer": "Aplikacija sprema zvučni zapis videa kao kvalitetan MP3 ili M4A. Zvuk neće biti bolji od originala, ali zvučat će kao kad reproducirate video."
+    },
+    {
+      "question": "Može li se zvuk izdvojiti iz dugog videa?",
+      "answer": "Da. Predavanja, koncerti i sastanci obrađuju se na isti način, samo malo dulje. Ako vam treba samo dio, najprije skratite."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

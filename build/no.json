@@ -20,11 +20,15 @@
     "geo_region": "NO",
     "geo_placename": "Norway"
   },
+  "header": {
+    "app_name": "Trekk ut lyd fra video⁺"
+  },
   "app_info": {
     "name": "Trekk ut lyd fra video⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "NOK"
   },
   "nav": {
     "how": "Slik fungerer det",
@@ -172,7 +176,18 @@
     "title": "Guider for alle oppgaver med «video til lyd»",
     "subtitle": "Trinnvise svar på de vanligste spørsmålene – med skjermbilder.",
     "all_label": "Alle guider",
-    "read_label": "Les"
+    "read_label": "Les",
+    "labels": {
+      "home": "Forside",
+      "guides": "Guider",
+      "reading_time": "{n} min lesing"
+    },
+    "hub": {
+      "title": "Guider: trekk ut lyd fra video på iPhone (MP3 og M4A)",
+      "h1": "Slik trekker du ut lyd fra video på iPhone: alle guider",
+      "subtitle": "Velg oppgaven din. Hver guide har et kort svar, presise trinn med skjermbilder og løsninger på vanlige problemer.",
+      "description": "Trinnvise guider for iPhone: lyd fra video, MP4 og MOV til MP3 eller M4A, klipp lyd, hent musikk fra video, lag ringetoner. Gratis og uten sky."
+    }
   },
   "faq": {
     "eyebrow": "Spørsmål",
@@ -257,20 +272,15 @@
     "support_text": "Kundestøtte",
     "languages_title": "Språk",
     "developer_info": "Utviklet av Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Alle rettigheter forbeholdt."
+    "copyright": "© {year} c-basso. Alle rettigheter forbeholdt.",
+    "about_text": "Om oss"
   },
   "floating_cta": {
     "text": "Last ned gratis"
   },
   "guide_ui": {
-    "lang": "no",
-    "og_locale": "nb_NO",
-    "locale": "nb-NO",
-    "home": "Forside",
-    "guides": "Guider",
     "guide": "Guide",
     "updated": "Oppdatert:",
-    "min_read": "min lesing",
     "by": "av",
     "quick_answer": "Kort svar",
     "step_by_step": "Trinn for trinn",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "skjerm for lyduttrekk",
     "ratings": "vurderinger",
     "free": "Gratis",
-    "iphone_app": "app for iPhone",
-    "step": "Trinn",
-    "hub_title": "Guider: trekk ut lyd fra video på iPhone (MP3 og M4A)",
-    "hub_description": "Trinnvise guider for iPhone: lyd fra video, MP4 og MOV til MP3 eller M4A, klipp lyd, hent musikk fra video, lag ringetoner. Gratis og uten sky.",
-    "hub_h1": "Slik trekker du ut lyd fra video på iPhone: alle guider",
-    "hub_sub": "Velg oppgaven din. Hver guide har et kort svar, presise trinn med skjermbilder og løsninger på vanlige problemer.",
-    "published": "2026-09-28"
+    "step": "Trinn"
   }
 }

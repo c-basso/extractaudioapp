@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "ekstrak audio dari video online",
+  "title": "Ekstrak audio dari video online atau pakai aplikasi iPhone?",
+  "description": "Ekstrak audio dari video secara online atau pakai aplikasi? Kami bandingkan privasi, kecepatan, batasan, dan fitur potong di iPhone.",
+  "h1": "Ekstrak audio dari video online atau pakai aplikasi: mana yang cocok di iPhone",
+  "eyebrow": "Online atau aplikasi",
+  "card_title": "Online atau aplikasi",
+  "card_summary": "Privasi, kecepatan, dan batasan – perbandingan.",
+  "quick_answer": "Layanan online bisa dipakai di perangkat apa pun, tapi Anda harus mengunggah seluruh video, menunggu proses, lalu mengunduh hasilnya – lambat dengan kuota seluler dan tidak aman untuk rekaman pribadi. Di iPhone, aplikasi seperti Ekstrak Audio dari Video⁺ lebih cepat, bisa offline, menyimpan video di perangkat, dan bisa memotong audio.",
+  "intro": "<p>Mencari “ekstrak audio dari video online” akan menampilkan puluhan situs gratis. Di laptop dengan internet cepat, situs itu praktis. Di iPhone, ceritanya lain.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kirim video ke aplikasi",
+        "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
+        "image": 2
+      },
+      {
+        "name": "Potong bagian yang diinginkan (opsional)",
+        "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ketuk “Ekstrak Audio”",
+        "text": "Ketuk “Ekstrak Audio” – trek audio dikonversi langsung di iPhone dalam hitungan detik, tanpa ada yang diunggah ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau kirim file",
+        "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perbandingan",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Layanan online</th><th>Ekstrak Audio dari Video⁺</th></tr></thead><tbody>\n<tr><td>Privasi</td><td>Video diunggah ke server orang lain</td><td>Tetap di iPhone</td></tr>\n<tr><td>Kecepatan</td><td>Upload + antre + unduh</td><td>Detik, di perangkat</td></tr>\n<tr><td>Tanpa internet</td><td>Tidak</td><td>Ya</td></tr>\n<tr><td>Batas ukuran</td><td>Sering ada di paket gratis</td><td>Hanya penyimpanan iPhone</td></tr>\n<tr><td>Potong</td><td>Kadang-kadang</td><td>Timeline bawaan</td></tr>\n<tr><td>Iklan dan pop-up</td><td>Sering</td><td>Tanpa iklan web</td></tr>\n<tr><td>Harga</td><td>Gratis dengan batasan</td><td>Fitur dasar gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Kapan layanan online masuk akal",
+      "html": "<p>Jika Anda sedang di komputer Windows dan videonya sudah ada di sana, konverter online yang tepercaya sudah cukup. Jangan unggah hal pribadi: video keluarga, rapat kerja, atau materi klien.</p>"
+    },
+    {
+      "heading": "Kapan aplikasi lebih baik",
+      "html": "<p>Jika videonya ada di iPhone, aplikasi menang: tidak perlu mengunggah lewat jaringan seluler, menunggu, dan mengunduh hasilnya, dan bagian yang dibutuhkan bisa dipotong dengan tepat.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Amankah ekstrak audio dari video secara online?",
+      "answer": "Tergantung situsnya. Video diunggah ke server pihak ketiga, jadi sebaiknya hindari untuk rekaman pribadi. Aplikasi yang bekerja di perangkat tidak mengunggah apa pun."
+    },
+    {
+      "question": "Bisakah mengambil audio gratis di iPhone tanpa upload?",
+      "answer": "Bisa. Ekstrak Audio dari Video⁺ mengonversi video secara gratis langsung di perangkat, dan video tidak dikirim ke mana pun."
+    },
+    {
+      "question": "Kenapa konversi online di ponsel begitu lambat?",
+      "answer": "Seluruh video harus diunggah dulu. Video dari ponsel berukuran besar, dan kecepatan upload jaringan seluler biasanya jauh lebih rendah daripada kecepatan unduh."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

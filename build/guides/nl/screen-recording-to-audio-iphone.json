@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "geluid uit schermopname halen iphone",
+  "title": "Geluid uit een schermopname halen op je iPhone (MP3)",
+  "description": "Zet een schermopname van je iPhone om naar een MP3- of M4A-bestand. Ontdek waarom een opname stil is, knip het juiste stuk en bewaar het geluid.",
+  "h1": "Zo haal je het geluid uit een schermopname op je iPhone",
+  "eyebrow": "Schermopname",
+  "card_title": "Geluid uit schermopname",
+  "card_summary": "Bewaar het geluid en ontdek waarom het ontbreekt.",
+  "quick_answer": "Schermopnamen van de iPhone worden als video in Foto’s bewaard. Om het geluid eruit te halen, open je de opname, tik je op Deel, kies je Audio uit Video naar MP3⁺, snijd je eventueel bij en tik je op ‘Audio extraheren’. Is het bestand stil, dan is er geen geluid opgenomen — zet de microfoon aan vóór het opnemen.",
+  "intro": "<p>Een schermopname is een veelgebruikte manier om een spraakbericht, een gesprek op de luidspreker of een fragment uit een app vast te leggen. Zo houd je alleen het geluid over.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Zoek de opname in Foto’s",
+        "text": "Schermopnamen staan in Foto’s → ‘Mediatypen’ → ‘Schermopnamen’.",
+        "image": 2
+      },
+      {
+        "name": "Stuur hem naar de app",
+        "text": "Open de opname, tik op Deel en kies de app.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Extraheer en bewaar",
+        "text": "Tik op ‘Audio extraheren’ en bewaar de MP3 of M4A in Bestanden.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Waarom is mijn schermopname stil?",
+      "html": "<ul>\n<li><strong>Microfoon uit:</strong> houd in het bedieningspaneel de schermopnameknop ingedrukt en zet ‘Microfoon’ aan om je stem op te nemen.</li>\n<li><strong>Stille modus:</strong> sommige apps maken geen geluid in de stille modus.</li>\n<li><strong>Beschermde content:</strong> veel streamingapps blokkeren geluid in schermopnamen — dat is zo bedoeld en niet te omzeilen.</li>\n</ul>"
+    },
+    {
+      "heading": "Respecteer privacy",
+      "html": "<p>Neem gesprekken en telefoontjes alleen op en bewaar ze alleen met toestemming van iedereen die meedoet, en houd je aan de wetgeving in jouw land.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik een schermopname naar MP3 omzetten?",
+      "answer": "Ja. Schermopnamen zijn gewone video’s, dus het geluid kan als MP3 of M4A worden bewaard."
+    },
+    {
+      "question": "Waar bewaart de iPhone schermopnamen?",
+      "answer": "In de Foto’s-app, onder ‘Mediatypen’ → ‘Schermopnamen’."
+    },
+    {
+      "question": "Waarom hoor ik niets in mijn schermopname?",
+      "answer": "De microfoon stond uit of de opgenomen app blokkeert geluid. Controleer vóór het extraheren of de opname met geluid afspeelt."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

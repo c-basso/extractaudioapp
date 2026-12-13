@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 mp3 dönüştürme iphone",
+  "title": "iPhone’da MP4’ü MP3’e dönüştürme — ücretsiz, yüklemesiz",
+  "description": "iPhone’da MP4’ü ücretsiz MP3’e dönüştür: dosyayı Dosyalar’da veya Fotoğraflar’da aç, Paylaş’a dokun ve uygulamayı seç. Çevrimdışı, kırpmalı, 4 adımda.",
+  "h1": "iPhone’da MP4 MP3’e nasıl dönüştürülür?",
+  "eyebrow": "MP4’ten MP3’e",
+  "card_title": "MP4’ü MP3’e dönüştürme",
+  "card_summary": "Dosyalar’daki veya Fotoğraflar’daki MP4’ler MP3 olsun.",
+  "quick_answer": "iPhone’da MP4’ü MP3’e dönüştürmek için dosyayı Dosyalar’da veya Fotoğraflar’da aç, Paylaş’a dokun ve Extract Audio from Video⁺ uygulamasını seç. İstersen kırp, “Sesi Çıkar”a dokun, MP3’ü seç ve kaydet. Ücretsiz, cihazda ve internetsiz.",
+  "intro": "<p>MP4 dosyaları genellikle indirme, e-posta eki veya AirDrop ile gelir; bu yüzden çoğu zaman Fotoğraflar’da değil <strong>Dosyalar</strong> uygulamasındadır. Uygulama ikisiyle de çalışır.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "MP4 dosyasını bul",
+        "text": "Dosyalar’ı (İndirilenler, iCloud Drive veya “iPhone’umda”) ya da Fotoğraflar’ı aç ve MP4’ü bul.",
+        "image": 2
+      },
+      {
+        "name": "Uygulamaya gönder",
+        "text": "Dosyaya basılı tut, Paylaş’a dokun ve uygulamayı seç. MP4 uygulamada açılır.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "MP3 olarak kaydet",
+        "text": "“Sesi Çıkar”a dokun, MP3’ü seç, sonra Paylaş → Dosyalar’a Kaydet ile MP3’ü orijinal MP4’ün yanına koy.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tek cümlede MP4 ve MP3",
+      "html": "<p>MP4 görüntü <em>ve</em> ses içeren bir kapsayıcıdır; MP3 yalnızca sestir. Dönüştürünce ses parçası kalır, görüntü gider — dosya çok küçülür ve her oynatıcıda çalar.</p>"
+    },
+    {
+      "heading": "WhatsApp, Telegram ve e-postadan gelen MP4’ler",
+      "html": "<p>Önce eki kaydet: sohbette videoyu aç → Paylaş → “Videoyu Kaydet” (Fotoğraflar’a) veya “Dosyalar’a Kaydet”. Sonra yukarıdaki adımları izle. Yalnızca sana ait veya hakkına sahip olduğun videoları dönüştür.</p>"
+    },
+    {
+      "heading": "M4A mı tercih edersin?",
+      "html": "<p>Zil sesleri ve Apple uygulamaları için M4A daha iyidir. Bkz. <a href=\"/tr/guides/video-to-m4a-iphone/\">iPhone’da videoyu M4A’ya çevirme</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’da MP4’ü ücretsiz MP3’e çevirebilir miyim?",
+      "answer": "Evet. Extract Audio from Video⁺ MP4’ü doğrudan cihazda ücretsiz olarak MP3’e çevirir. Uygulama içi satın alımlar ekstraları açar."
+    },
+    {
+      "question": "MP3, MP4’ten küçük olur mu?",
+      "answer": "Evet, genellikle çok daha küçük, çünkü video parçası kaldırılır ve yalnızca ses kalır."
+    },
+    {
+      "question": "Birden fazla MP4 dönüştürebilir miyim?",
+      "answer": "Evet. Sırayla dönüştür — her MP3 uygulamanın arşivinde kalır."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "izvući pjesmu iz videa iphone",
+  "title": "Kako izvući pjesmu iz videa na iPhoneu (MP3 ili M4A)",
+  "description": "Spremite pjesmu ili pozadinsku glazbu iz videa na iPhoneu kao MP3 ili M4A. Skratite točno po pjesmi, slušajte bez interneta i dijelite. Kratak vodič sa slikama.",
+  "h1": "Kako izvući pjesmu iz videa na iPhoneu",
+  "eyebrow": "Glazba",
+  "card_title": "Izvucite pjesmu iz videa",
+  "card_summary": "Zadržite pjesmu, bez slike.",
+  "quick_answer": "Da biste izvukli pjesmu iz videa na iPhoneu, otvorite video u aplikaciji Foto, dodirnite Dijeli → „Izdvoji zvuk”, oznakama odaberite pjesmu i dodirnite „Izdvoji zvuk” u aplikaciji Izdvoji zvuk iz videa⁺. Glazba se sprema kao MP3 ili M4A – slušajte je bez interneta u Datotekama ili je pošaljite u bilo koju aplikaciju.",
+  "intro": "<p>Pjesma s vjenčanja, obrada prijatelja, glazba iz vaše montaže – ponekad je zvuk najvrjedniji dio videa. Evo kako ga spremiti kao zasebnu glazbenu datoteku.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošaljite video u aplikaciju",
+        "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
+        "image": 2
+      },
+      {
+        "name": "Odaberite pjesmu",
+        "text": "Dodirnite „Skrati video” i povucite žute oznake tako da ostane samo pjesma. Preslušajte početak i kraj.",
+        "image": 3
+      },
+      {
+        "name": "Dodirnite „Izdvoji zvuk”",
+        "text": "Dodirnite „Izdvoji zvuk” – zvučni zapis pretvara se izravno na iPhoneu za nekoliko sekundi i ništa se ne šalje na internet.",
+        "image": 2
+      },
+      {
+        "name": "Spremite ili pošaljite datoteku",
+        "text": "Gotova audiodatoteka pojavljuje se u knjižnici. Dodirnite Dijeli da biste je spremili u Datoteke, poslali putem AirDropa ili u bilo koju aplikaciju.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kako dobiti najbolji zvuk",
+      "html": "<ul>\n<li>Odrežite razgovor i pljesak na početku i kraju.</li>\n<li>MP3 za auto i starije playere, M4A za Appleove uređaje.</li>\n<li>Preimenujte datoteku u Datotekama (dugi pritisak → „Preimenuj”) kako biste je lako pronašli.</li>\n</ul>"
+    },
+    {
+      "heading": "O autorskim pravima",
+      "html": "<p>Spremajte glazbu iz svojih videa ili onih za koje imate prava. Komercijalne pjesme zaštićene su autorskim pravom: osobna kopija vlastite snimke je u redu, objavljivanje tuđe glazbe nije.</p>"
+    },
+    {
+      "heading": "Postavite kao melodiju zvona",
+      "html": "<p>Pronašli ste omiljenih 30 sekundi? <a href=\"/hr/guides/video-to-ringtone-iphone/\">Napravite od njih melodiju zvona</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kako izvući pjesmu iz videa na iPhoneu?",
+      "answer": "Pošaljite video u Izdvoji zvuk iz videa⁺, pri skraćivanju odaberite pjesmu i dodirnite „Izdvoji zvuk”. Pjesma se sprema kao audiodatoteka."
+    },
+    {
+      "question": "Može li se izdvojena pjesma dodati u Apple Music?",
+      "answer": "Aplikacija Glazba na iPhoneu ne uvozi lokalne datoteke izravno. Držite datoteku u Datotekama ili sinkronizirajte putem Maca ili računala."
+    },
+    {
+      "question": "Može li se izvući glazba iz videa iz WhatsAppa ili Poruka?",
+      "answer": "Da. Najprije spremite video u Foto ili Datoteke, a zatim izdvojite zvuk."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

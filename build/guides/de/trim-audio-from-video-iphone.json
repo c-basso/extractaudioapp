@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "audio aus video ausschneiden iphone",
+  "title": "Nur einen Teil des Tons aus Video ausschneiden (iPhone)",
+  "description": "Nur 10 Sekunden Ton nötig? Video auf dem iPhone zuschneiden und genau diesen Teil als MP3 oder M4A extrahieren. Marker ziehen, anhören, exportieren – gratis.",
+  "h1": "Nur einen Teil des Tons aus einem Video extrahieren (iPhone)",
+  "eyebrow": "Zuschneiden",
+  "card_title": "Nur einen Teil extrahieren",
+  "card_summary": "Auf die Sekunde genau zuschneiden.",
+  "quick_answer": "Um nur einen Teil des Tons aus einem Video zu extrahieren, öffnen Sie es in Audio aus Video – MP3 & M4A, tippen auf „Video zuschneiden“, ziehen die gelben Start- und Endmarker um den gewünschten Abschnitt, tippen auf „Sichern“ und dann auf „Audio extrahieren“. Nur der gewählte Teil wird als MP3 oder M4A exportiert.",
+  "intro": "<p>Meist brauchen Sie nicht die ganze Tonspur – nur ein Zitat, einen Refrain oder einen Soundeffekt. Wer vorher zuschneidet, bekommt eine kleine, saubere Datei.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "App öffnen und Video wählen",
+        "text": "Starten Sie Audio aus Video – MP3 & M4A und wählen Sie ein Video aus Fotos oder Dateien. Schneller: In Fotos beim Video auf „Teilen“ tippen und die App wählen.",
+        "image": 2
+      },
+      {
+        "name": "„Video zuschneiden“ tippen",
+        "text": "Tippen Sie im Extrahieren-Bildschirm auf „Video zuschneiden“, um die Zeitleiste zu öffnen.",
+        "image": 2
+      },
+      {
+        "name": "Marker ziehen",
+        "text": "Ziehen Sie den linken gelben Marker an den Anfang und den rechten an das Ende. Die Zeitangaben zeigen die genaue Auswahl. Anhören, dann „Sichern“.",
+        "image": 3
+      },
+      {
+        "name": "Ausschnitt extrahieren und sichern",
+        "text": "Tippen Sie auf „Audio extrahieren“. Nur der zugeschnittene Teil wird exportiert – teilen oder in Dateien sichern.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tipps für präzises Zuschneiden",
+      "html": "<ul>\n<li>Vor und nach Sprache eine halbe Sekunde Luft lassen, damit keine Wörter abgeschnitten werden.</li>\n<li>Für Klingeltöne höchstens 30 Sekunden auswählen.</li>\n<li>Mehrere Ausschnitte aus einem Video? Einfach für jeden Teil wiederholen – alle Exporte bleiben in der Mediathek.</li>\n</ul>"
+    },
+    {
+      "heading": "Typische Ausschnitte",
+      "html": "<p>Ein Satz aus einer Rede, der Refrain eines Songs, ein Soundeffekt für den Schnitt, die ersten Worte Ihres Kindes oder die eine wichtige Minute aus einer langen Meeting-Aufnahme.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich den Ton aus einem Video auf dem iPhone schneiden?",
+      "answer": "Ja. Schneiden Sie das Video in Audio aus Video – MP3 & M4A auf den gewünschten Abschnitt zu und extrahieren Sie – nur dieser Teil wird als Audio gesichert."
+    },
+    {
+      "question": "Verändert das Zuschneiden mein Originalvideo?",
+      "answer": "Nein. Das Original in Fotos bleibt unverändert, zugeschnitten wird nur die exportierte Audiodatei."
+    },
+    {
+      "question": "Kann ich mehrere Teile aus einem Video extrahieren?",
+      "answer": "Ja. Für jeden Teil erneut zuschneiden und extrahieren."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "video predavanje u zvuk",
+  "title": "Kako pretvoriti video predavanje u zvuk (MP3) na iPhoneu",
+  "description": "Pretvorite snimljena predavanja, webinare i govore u MP3 na iPhoneu i učite u pokretu. Male datoteke, slušanje bez interneta, jednostavno dijeljenje.",
+  "h1": "Kako pretvoriti video predavanje u zvuk na iPhoneu",
+  "eyebrow": "Učenje",
+  "card_title": "Video predavanje u zvuk",
+  "card_summary": "Učite u pokretu uz male MP3 datoteke.",
+  "quick_answer": "Da biste video predavanje pretvorili u zvuk, otvorite snimku u aplikaciji Foto ili Datoteke, dodirnite Dijeli → „Izdvoji zvuk”, a zatim „Izdvoji zvuk” u aplikaciji Izdvoji zvuk iz videa⁺. Spremite MP3 u Datoteke i slušajte bez interneta – u prijevozu, u teretani ili s isključenim zaslonom, uz mnogo manju datoteku.",
+  "intro": "<p>Na predavanju je važno ono što se govori, a ne ono što se vidi. Kad video predavanje pretvorite u zvuk, dobivate podcast koji možete ponovno slušati bilo gdje.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošaljite video u aplikaciju",
+        "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
+        "image": 2
+      },
+      {
+        "name": "Uklonite uvod i pauze (nije obavezno)",
+        "text": "Dodirnite „Skrati video” da uklonite čekanje prije početka i nepotreban dio s pitanjima.",
+        "image": 3
+      },
+      {
+        "name": "Dodirnite „Izdvoji zvuk”",
+        "text": "Dodirnite „Izdvoji zvuk” – zvučni zapis pretvara se izravno na iPhoneu za nekoliko sekundi i ništa se ne šalje na internet.",
+        "image": 2
+      },
+      {
+        "name": "Spremite u mapu „Predavanja”",
+        "text": "Dodirnite Dijeli → Spremi u Datoteke i napravite mapu za svaki kolegij kako biste brzo pronašli snimke.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Zašto je učenje uz zvuk praktično",
+      "html": "<ul>\n<li><strong>Male datoteke:</strong> sat zvuka zauzima mnogo manje od sata videa.</li>\n<li><strong>Isključen zaslon:</strong> slušajte sa zaključanim mobitelom i štedite bateriju.</li>\n<li><strong>Bilo gdje:</strong> u tramvaju, u šetnji, u teretani – Wi‑Fi nije potreban.</li>\n</ul>"
+    },
+    {
+      "heading": "Pretvorite u bilješke",
+      "html": "<p>Treba vam tekst? Uvezite zvuk u aplikaciju za transkripciju koju već koristite i pretražujte tekst.</p>"
+    },
+    {
+      "heading": "Provjerite pravila",
+      "html": "<p>Mnogi fakulteti dopuštaju snimanje predavanja za osobnu upotrebu, ali ne i njihovo dijeljenje. Provjerite pravila kolegija prije snimanja ili dijeljenja predavanja.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Može li se video na iPhoneu slušati s isključenim zaslonom?",
+      "answer": "Većina video playera zaustavi se kad zaključate mobitel. Ako video pretvorite u MP3, možete ga slušati s isključenim zaslonom u Datotekama ili bilo kojem audio playeru."
+    },
+    {
+      "question": "Radi li to s predavanjem od sat vremena?",
+      "answer": "Da. Duge snimke obrađuju se na isti način, samo malo dulje."
+    },
+    {
+      "question": "Mogu li se pretvoriti snimke sa Zooma i webinara?",
+      "answer": "Da, čim se MP4 snimka nađe u aplikaciji Foto ili Datoteke na iPhoneu."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

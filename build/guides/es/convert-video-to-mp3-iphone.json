@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "convertir video a mp3 iphone",
+  "title": "Cómo convertir un vídeo a MP3 en iPhone — rápido y gratis",
+  "description": "Convierte cualquier vídeo del iPhone a MP3 en segundos con un conversor gratis. Desde Fotos, sin subir archivos y con recorte antes de exportar. Paso a paso.",
+  "h1": "Cómo convertir un vídeo a MP3 en iPhone",
+  "eyebrow": "Vídeo a MP3",
+  "card_title": "Convertir vídeo a MP3",
+  "card_summary": "Cualquier vídeo del iPhone en un MP3 universal.",
+  "quick_answer": "Abre el vídeo en Fotos, toca «Compartir» y elige Extraer Audio de Video⁺. Recorta si hace falta, toca «Extraer audio» y exporta en MP3. El MP3 se queda en tu iPhone y puedes guardarlo en Archivos, enviarlo por AirDrop o a cualquier app. Sin ordenador, sin subidas y sin cuenta.",
+  "intro": "<p>El MP3 es el formato de audio más compatible: suena en cualquier coche, ordenador y editor. Así conviertes cualquier vídeo del iPhone a MP3 sin soltar el móvil.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envía el vídeo a la app",
+        "text": "Abre el vídeo en Fotos o Archivos, toca «Compartir» y elige la app. Se abrirá con el vídeo ya cargado.",
+        "image": 2
+      },
+      {
+        "name": "Recorta la parte que necesitas (opcional)",
+        "text": "Toca «Recortar vídeo», arrastra los marcadores amarillos al inicio y al final de la parte que quieres, escúchala y toca «Guardar».",
+        "image": 3
+      },
+      {
+        "name": "Extrae en MP3",
+        "text": "Toca «Extraer audio» y elige MP3. La conversión se hace en tu iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Guarda o comparte el audio",
+        "text": "El nuevo archivo de audio aparece en tu biblioteca. Toca «Compartir» para guardarlo en Archivos, enviarlo por AirDrop o a cualquier app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "¿Por qué una app y no un conversor web?",
+      "html": "<p>Los conversores online te obligan a subir el vídeo entero, esperar y volver a descargar el MP3: lento con datos móviles y arriesgado para vídeos privados. La app funciona sin conexión, deja el archivo en tu dispositivo y recorta antes de convertir. Comparativa: <a href=\"/es/guides/extract-audio-online-vs-app/\">online o app</a>.</p>"
+    },
+    {
+      "heading": "¿Qué vídeos puedo pasar a MP3?",
+      "html": "<p>Todo lo que reproduce tu iPhone: grabaciones de la cámara (<a href=\"/es/guides/mov-to-mp3-iphone/\">MOV</a>), clips descargados (<a href=\"/es/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/es/guides/screen-recording-to-audio-iphone/\">grabaciones de pantalla</a> y vídeos de Mensajes, WhatsApp o AirDrop.</p>"
+    },
+    {
+      "heading": "Qué hacer con el MP3",
+      "html": "<ul>\n<li>Guardarlo en <strong>Archivos</strong> y escucharlo sin conexión.</li>\n<li>Enviarlo a tu Mac por <strong>AirDrop</strong>.</li>\n<li>Convertir 30 segundos en un <a href=\"/es/guides/video-to-ringtone-iphone/\">tono de llamada</a>.</li>\n<li>Llevarlo a GarageBand, CapCut o un editor de pódcast.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El iPhone puede pasar un vídeo a MP3 sin app?",
+      "answer": "No directamente. Atajos solo guarda el audio en M4A, no en MP3. Para MP3 en iPhone necesitas una app conversora o una web."
+    },
+    {
+      "question": "¿Convertir a MP3 es gratis?",
+      "answer": "Sí, la conversión básica en Extraer Audio de Video⁺ es gratis. Las compras dentro de la app añaden extras."
+    },
+    {
+      "question": "¿Necesito wifi para pasar un vídeo a MP3?",
+      "answer": "No. La conversión se hace en el iPhone y funciona sin conexión. Solo los vídeos guardados en iCloud necesitan descargarse antes."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

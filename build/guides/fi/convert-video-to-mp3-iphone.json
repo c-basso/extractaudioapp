@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "video mp3:ksi iphone",
+  "title": "Näin muunnat videon MP3:ksi iPhonella – ilmaiseksi",
+  "description": "Muunna mikä tahansa iPhonen video MP3:ksi sekunneissa. Toimii Kuvista, tiedostot pysyvät laitteella ja voit rajata ennen vientiä. Vaiheittainen opas.",
+  "h1": "Näin muunnat videon MP3:ksi iPhonella",
+  "eyebrow": "Video MP3:ksi",
+  "card_title": "Video MP3:ksi iPhonella",
+  "card_summary": "Mikä tahansa video yleiseksi MP3:ksi.",
+  "quick_answer": "Avaa video Kuvissa, napauta Jaa ja valitse ”Irrota ääni” (Irrota ääni videosta⁺). Rajaa tarvittaessa, napauta ”Irrota ääni” ja tallenna MP3:na. Tiedosto jää iPhonelle – voit lähettää sen Tiedostoihin, AirDropilla tai mihin tahansa sovellukseen. Tietokonetta tai tiliä ei tarvita.",
+  "intro": "<p>MP3 on yhteensopivin äänimuoto: se soi jokaisessa autossa, tietokoneessa ja editorissa. Näin muunnat videon MP3:ksi laskematta iPhonea kädestä.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lähetä video sovellukseen",
+        "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Irrota MP3:ksi",
+        "text": "Napauta ”Irrota ääni” ja valitse MP3-muoto. Videon muunnos MP3:ksi tapahtuu suoraan iPhonella.",
+        "image": 2
+      },
+      {
+        "name": "Tallenna tai lähetä tiedosto",
+        "text": "Valmis äänitiedosto näkyy kirjastossa. Napauta Jaa tallentaaksesi sen Tiedostoihin, lähettääksesi AirDropilla tai mihin tahansa sovellukseen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Miksi sovellus eikä verkkomuunnin?",
+      "html": "<p>Verkkomuuntimet vaativat koko videon lataamisen, jonottamisen ja MP3:n noutamisen takaisin – hidasta mobiilidatalla ja riskialtista henkilökohtaisille videoille. Sovellus toimii ilman verkkoa, pitää tiedoston laitteella ja antaa rajata tallenteen ennen muunnosta. Tarkka vertailu: <a href=\"/fi/guides/extract-audio-online-vs-app/\">verkossa vai sovelluksella</a>.</p>"
+    },
+    {
+      "heading": "Mitkä videot voi muuntaa MP3:ksi?",
+      "html": "<p>Kaikki, mitä iPhone toistaa: kameran tallenteet (<a href=\"/fi/guides/mov-to-mp3-iphone/\">MOV</a>), ladatut videot (<a href=\"/fi/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/fi/guides/screen-recording-to-audio-iphone/\">näyttötallenteet</a> sekä videot Viesteistä, WhatsAppista, Messengeristä ja AirDropista.</p>"
+    },
+    {
+      "heading": "Mitä MP3:lla voi tehdä",
+      "html": "<ul>\n<li>Tallentaa <strong>Tiedostoihin</strong> ja kuunnella ilman verkkoa.</li>\n<li>Lähettää tietokoneelle <strong>AirDropilla</strong>.</li>\n<li>Tehdä 30 sekunnista <a href=\"/fi/guides/video-to-ringtone-iphone/\">soittoäänen</a>.</li>\n<li>Lisätä GarageBandiin, CapCutiin tai podcast-editoriin.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voiko iPhone muuntaa videon MP3:ksi ilman sovellusta?",
+      "answer": "Ei suoraan. Pikakomennot tallentavat äänen vain M4A-muodossa. MP3:ta varten iPhonella tarvitaan sovellus tai verkkosivu."
+    },
+    {
+      "question": "Onko MP3-muunnos ilmainen?",
+      "answer": "Kyllä, perusmuunnos Irrota ääni videosta⁺-sovelluksessa on ilmainen. Lisäominaisuudet sovelluksen sisäisillä ostoilla."
+    },
+    {
+      "question": "Tarvitaanko internetiä videon muuntamiseen MP3:ksi?",
+      "answer": "Ei. Muunnos tapahtuu iPhonella ja toimii ilman verkkoa. Vain iCloudissa olevat videot pitää ladata ensin."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

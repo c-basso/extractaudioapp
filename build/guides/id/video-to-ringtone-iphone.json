@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "cara membuat nada dering dari video di iphone",
+  "title": "Cara membuat nada dering dari video di iPhone (iOS 26)",
+  "description": "Jadikan video apa pun nada dering iPhone: potong audio ke 30 detik, simpan ke File, lalu ketuk Bagikan → “Gunakan sebagai Nada Dering”. iOS 26 dan GarageBand.",
+  "h1": "Cara membuat nada dering dari video di iPhone",
+  "eyebrow": "Nada dering",
+  "card_title": "Nada dering dari video",
+  "card_summary": "“Gunakan sebagai Nada Dering” di iOS 26 – empat langkah.",
+  "quick_answer": "Untuk membuat nada dering dari video, buka video di Ekstrak Audio dari Video⁺, potong maksimal 30 detik, ekstrak audionya ke M4A atau MP3, lalu simpan ke File. Di iOS 26, tekan lama file di File lalu ketuk Bagikan → “Gunakan sebagai Nada Dering”. Di iOS yang lebih lama, impor audio ke GarageBand dan ekspor sebagai nada dering.",
+  "intro": "<p>Tawa, lagu dari pesta, gonggongan anjing – suara apa pun dari video Anda bisa jadi nada dering. Di iOS 26 caranya mudah, asalkan ada file audionya.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kirim video ke aplikasi",
+        "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
+        "image": 2
+      },
+      {
+        "name": "Potong ke 30 detik",
+        "text": "Ketuk “Potong Video” dan pilih maksimal 30 detik – itu batas untuk nada dering.",
+        "image": 3
+      },
+      {
+        "name": "Ekstrak dan simpan ke File",
+        "text": "Ketuk “Ekstrak Audio” (M4A atau MP3), lalu Bagikan → Simpan ke File.",
+        "image": 4
+      },
+      {
+        "name": "Gunakan sebagai Nada Dering",
+        "text": "Di File, tekan lama file audio lalu ketuk Bagikan → “Gunakan sebagai Nada Dering” (iOS 26). Periksa di Pengaturan → Suara & Haptik → Nada Dering.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Di iOS 18: cara dengan GarageBand",
+      "html": "<ol>\n<li>Ekstrak dan potong audio seperti di atas, lalu simpan ke File.</li>\n<li>Buka GarageBand, buat proyek “Perekam Audio”, lalu beralih ke tampilan trek.</li>\n<li>Buka penelusur loop → File → “Telusuri item dari app File”, lalu seret audio ke trek.</li>\n<li>Kembali ke “Lagu Saya”, tekan lama proyek → Bagikan → Nada Dering → Ekspor.</li>\n</ol>"
+    },
+    {
+      "heading": "Kenapa “Gunakan sebagai Nada Dering” tidak muncul",
+      "html": "<ul>\n<li>File lebih dari 30 detik – potong lagi.</li>\n<li>File tidak berformat MP3 atau M4A.</li>\n<li>iPhone belum memakai iOS 26 – gunakan GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Berapa panjang maksimal nada dering di iPhone?",
+      "answer": "Nada dering buatan sendiri dari file audio maksimal 30 detik."
+    },
+    {
+      "question": "Format apa yang dibutuhkan untuk nada dering iPhone?",
+      "answer": "Di iOS 26, lewat “Gunakan sebagai Nada Dering” Anda bisa memakai file MP3 atau M4A yang kurang dari 30 detik."
+    },
+    {
+      "question": "Bisakah video langsung dijadikan nada dering?",
+      "answer": "Tidak. Ekstrak dulu audio dari video, lalu jadikan file audionya nada dering."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "kako izrezati zvok iz videa iphone",
+  "title": "Kako izrezati samo del zvoka iz videa na iPhonu",
+  "description": "Potrebujete le 10 sekund zvoka? Obrežite video na iPhonu in shranite samo ta del kot MP3 ali M4A. Oznake, predposlušanje in izvoz – brezplačno, na telefonu.",
+  "h1": "Kako izvleči samo del zvoka iz videa na iPhonu",
+  "eyebrow": "Obrezovanje",
+  "card_title": "Izrežite del zvoka",
+  "card_summary": "Obrezovanje na sekundo natančno.",
+  "quick_answer": "Če želite izrezati del zvoka iz videa na iPhonu, ga odprite v Extract Audio from Video⁺, se dotaknite „Trim Video“, povlecite rumeni oznaki začetka in konca okoli želenega dela, se dotaknite „Save“ in nato „Extract Audio“. Shrani se samo izbrani del kot MP3 ali M4A.",
+  "intro": "<p>Največkrat ne potrebujete celotnega zvočnega posnetka, ampak citat, refren ali zvočni učinek. Če najprej obrežete, dobite majhen in čist izsek.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Odprite aplikacijo in izberite video",
+        "text": "Odprite Extract Audio from Video⁺ in izberite video iz Fotografij ali Datotek. Hitreje: v Fotografijah se pri videu dotaknite Deli in izberite „Extract Audio“.",
+        "image": 2
+      },
+      {
+        "name": "Dotaknite se „Trim Video“",
+        "text": "Na zaslonu za izvlečenje se dotaknite „Trim Video“, da odprete časovnico.",
+        "image": 2
+      },
+      {
+        "name": "Povlecite oznaki",
+        "text": "Povlecite rumeni oznaki na začetek in konec želenega dela. Čas izbire je prikazan poleg njiju. Poslušajte in se dotaknite „Save“.",
+        "image": 3
+      },
+      {
+        "name": "Izvlecite in shranite",
+        "text": "Dotaknite se „Extract Audio“ – izvozi se samo obrezani del. Pošljite ga ali shranite v Datoteke.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Nasveti za natančno obrezovanje",
+      "html": "<ul>\n<li>Pustite pol sekunde pred govorom in po njem, da ne odrežete besed.</li>\n<li>Za zvonjenje izberite največ 30 sekund.</li>\n<li>Potrebujete več delov iz istega videa? Obrezovanje ponovite za vsakega – vse datoteke se shranijo v knjižnico.</li>\n</ul>"
+    },
+    {
+      "heading": "Kaj ljudje najpogosteje izrežejo",
+      "html": "<p>En stavek iz govora, refren pesmi, zvočni učinek za montažo, prve besede otroka ali najpomembnejšo minuto iz dolgega posnetka sestanka.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ali lahko zvok iz videa obrežem na iPhonu?",
+      "answer": "Da. V Extract Audio from Video⁺ obrežite video na želeni del in izvlecite zvok – shrani se samo ta del."
+    },
+    {
+      "question": "Ali obrezovanje spremeni izvirni video?",
+      "answer": "Ne. Izvirnik v Fotografijah ostane nespremenjen; obreže se samo izvožena zvočna datoteka."
+    },
+    {
+      "question": "Ali lahko iz enega videa izrežem več delov?",
+      "answer": "Da. Za vsak del, ki ga potrebujete, znova obrežite in izvlecite zvok."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "izdvojiti zvuk iz videa online",
+  "title": "Izdvojiti zvuk iz videa online ili aplikacijom na iPhoneu?",
+  "description": "Izdvojiti zvuk iz videa online ili aplikacijom? Uspoređujemo privatnost, brzinu, ograničenja i skraćivanje na iPhoneu – i što odabrati kad je video na mobitelu.",
+  "h1": "Izdvojiti zvuk iz videa online ili aplikacijom: što odabrati na iPhoneu",
+  "eyebrow": "Online ili aplikacija",
+  "card_title": "Online ili aplikacija",
+  "card_summary": "Privatnost, brzina i ograničenja – usporedba.",
+  "quick_answer": "Online usluge rade na svakom uređaju, ali traže prijenos cijelog videa, čekanje obrade i preuzimanje rezultata – sporo na mobilnim podacima i nesigurno za osobne snimke. Na iPhoneu je aplikacija poput Izdvoji zvuk iz videa⁺ brža, radi bez interneta, drži video na uređaju i može skratiti zvuk.",
+  "intro": "<p>Pretraga „izdvojiti zvuk iz videa online” vraća desetke besplatnih stranica. Na laptopu s brzim internetom praktične su. Na iPhoneu je slika drukčija.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošaljite video u aplikaciju",
+        "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
+        "image": 2
+      },
+      {
+        "name": "Skratite željeni dio (nije obavezno)",
+        "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Dodirnite „Izdvoji zvuk”",
+        "text": "Dodirnite „Izdvoji zvuk” – zvučni zapis pretvara se izravno na iPhoneu za nekoliko sekundi i ništa se ne šalje na internet.",
+        "image": 2
+      },
+      {
+        "name": "Spremite ili pošaljite datoteku",
+        "text": "Gotova audiodatoteka pojavljuje se u knjižnici. Dodirnite Dijeli da biste je spremili u Datoteke, poslali putem AirDropa ili u bilo koju aplikaciju.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Usporedba",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online usluga</th><th>Izdvoji zvuk iz videa⁺</th></tr></thead><tbody>\n<tr><td>Privatnost</td><td>Video se prenosi na tuđi server</td><td>Ostaje na iPhoneu</td></tr>\n<tr><td>Brzina</td><td>Prijenos + red + preuzimanje</td><td>Sekunde, na uređaju</td></tr>\n<tr><td>Bez interneta</td><td>Ne</td><td>Da</td></tr>\n<tr><td>Ograničenja veličine</td><td>Česta u besplatnim paketima</td><td>Samo prostor na iPhoneu</td></tr>\n<tr><td>Skraćivanje</td><td>Ponekad</td><td>Ugrađena vremenska crta</td></tr>\n<tr><td>Oglasi i skočni prozori</td><td>Često</td><td>Bez web-oglasa</td></tr>\n<tr><td>Cijena</td><td>Besplatno s ograničenjima</td><td>Osnovne funkcije besplatne</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Kada se online usluga isplati",
+      "html": "<p>Ako ste za računalom s Windowsom i video je već ondje, pouzdan online pretvarač je dovoljan. Ne prenosite ništa osobno: obiteljske videozapise, poslovne sastanke ni materijale klijenata.</p>"
+    },
+    {
+      "heading": "Kada je aplikacija bolja",
+      "html": "<p>Kad je video na iPhoneu, aplikacija pobjeđuje: ne morate ga prenositi mobilnom mrežom, čekati ni preuzimati rezultat, a potreban dio možete precizno izrezati.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Je li sigurno izdvajati zvuk iz videa online?",
+      "answer": "Ovisi o stranici. Video se prenosi na server treće strane, pa to kod osobnih snimaka bolje izbjegavajte. Aplikacije koje rade na uređaju ništa ne prenose."
+    },
+    {
+      "question": "Može li se na iPhoneu besplatno izdvojiti zvuk bez prijenosa?",
+      "answer": "Da. Izdvoji zvuk iz videa⁺ besplatno pretvara videozapise izravno na uređaju, a video se nikamo ne šalje."
+    },
+    {
+      "question": "Zašto je online pretvorba na mobitelu tako spora?",
+      "answer": "Najprije se mora prenijeti cijeli video. Videozapisi s mobitela su veliki, a brzina slanja na mobilnoj mreži obično je mnogo niža od brzine preuzimanja."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

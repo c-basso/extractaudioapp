@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-27",
+  "keywords": "mov mp3 çevirme iphone",
+  "title": "iPhone’da MOV’u MP3’e çevirme — kamera videolarının sesi",
+  "description": "iPhone’la çekilen videolar MOV dosyasıdır. MOV’u doğrudan telefonda MP3’e çevir: klibi seç, kırp ve “Sesi Çıkar”a dokun. Ücretsiz ve çevrimdışı.",
+  "h1": "iPhone’da MOV MP3’e nasıl çevrilir?",
+  "eyebrow": "MOV’dan MP3’e",
+  "card_title": "MOV’dan MP3’e",
+  "card_summary": "Kamera kayıtları ses dosyası olsun.",
+  "quick_answer": "iPhone kamerasıyla çekilen her video bir MOV dosyasıdır. MOV’u MP3’e çevirmek için klibi Fotoğraflar’da aç, Paylaş’a dokun, Extract Audio from Video⁺ uygulamasını seç, gerekirse kırp ve “Sesi Çıkar”a dokun. MP3 iPhone’una kaydedilir — bilgisayar gerekmez.",
+  "intro": "<p>MOV, Apple’ın video formatıdır ve kameranın kaydettiği formattır: konserler, konuşmalar, gitar çalan bir arkadaş, saklamak istediğin bir ses. MP3 olunca her yerde dinlersin.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "“Sesi Çıkar”a dokun",
+        "text": "“Sesi Çıkar”a dokun. Ses parçası iPhone’unda saniyeler içinde dönüştürülür — internete hiçbir şey yüklenmez.",
+        "image": 2
+      },
+      {
+        "name": "Ses dosyasını kaydet veya paylaş",
+        "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MOV’u MP3’e çevirmek ne işe yarar",
+      "html": "<ul>\n<li>Çektiğin bir konserin veya gösterinin sesini sakla.</li>\n<li>Bir konuşmayı veya kadeh kaldırmayı sesli anı olarak kaydet.</li>\n<li>Grup provasını devasa bir video dosyası olmadan paylaş.</li>\n<li>Kaydettiğin bir <a href=\"/tr/guides/lecture-video-to-audio-iphone/\">dersi</a> yolda dinle.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K ve Sinematik mod",
+      "html": "<p>HEVC ve 4K kayıtlar da aynı şekilde dönüştürülür. Yalnızca ses işlenir; çok büyük MOV dosyaları bile küçük ses dosyalarına dönüşür.</p>"
+    },
+    {
+      "heading": "Neden bilgisayarda değil?",
+      "html": "<p>Birkaç gigabaytlık bir MOV’u sadece sesini almak için bilgisayara aktarmak, iPhone’da dönüştürmekten daha uzun sürer. Uygulama bunu videonun zaten olduğu yerde yapar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone hangi formatta video çeker?",
+      "answer": "iPhone kamerası MOV dosyaları kaydeder; genellikle HEVC veya H.264 video ve AAC ses ile."
+    },
+    {
+      "question": "MOV’u MP3’e çevirince kalite kaybolur mu?",
+      "answer": "Uygulama orijinal kaydın kalitesini korur — MP3, video oynatılırken duyduğun gibi ses verir."
+    },
+    {
+      "question": "MOV’u M4A’ya çevirebilir miyim?",
+      "answer": "Evet, format olarak M4A’yı seç. Zil sesleri ve Apple uygulamaları için uygundur."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

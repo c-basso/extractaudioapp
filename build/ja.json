@@ -20,11 +20,15 @@
     "geo_region": "JP",
     "geo_placename": "Japan"
   },
+  "header": {
+    "app_name": "動画から音声抽出⁺"
+  },
   "app_info": {
     "name": "動画から音声抽出⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "JPY"
   },
   "nav": {
     "how": "使い方",
@@ -172,7 +176,18 @@
     "title": "動画から音声へ、目的別ガイド",
     "subtitle": "よく検索される疑問に、スクリーンショット付きで手順を解説します。",
     "all_label": "すべてのガイド",
-    "read_label": "ガイドを読む"
+    "read_label": "ガイドを読む",
+    "labels": {
+      "home": "ホーム",
+      "guides": "ガイド",
+      "reading_time": "{n} 分で読めます"
+    },
+    "hub": {
+      "title": "iPhoneで動画から音声を抽出するガイド一覧（MP3・M4A）",
+      "h1": "iPhoneで動画から音声を抽出：ガイド一覧",
+      "subtitle": "やりたいことを選んでください。各ガイドに、かんたんな答え、スクリーンショット付きの手順、よくあるトラブルの解決法をまとめています。",
+      "description": "iPhone向けの手順ガイド。動画から音声を抽出、MP4・MOVをMP3やM4Aに変換、音声のトリミング、音楽の保存、着信音の作り方まで。無料・端末内で完結。"
+    }
   },
   "faq": {
     "eyebrow": "よくある質問",
@@ -257,20 +272,15 @@
     "support_text": "サポート",
     "languages_title": "言語",
     "developer_info": "開発：Vladimir Ivakhnenko（c-basso）",
-    "copyright": "© {year} c-basso. All rights reserved."
+    "copyright": "© {year} c-basso. All rights reserved.",
+    "about_text": "開発者について"
   },
   "floating_cta": {
     "text": "無料でダウンロード"
   },
   "guide_ui": {
-    "lang": "ja",
-    "og_locale": "ja_JP",
-    "locale": "ja-JP",
-    "home": "ホーム",
-    "guides": "ガイド",
     "guide": "ガイド",
     "updated": "更新：",
-    "min_read": "分で読めます",
     "by": "著者：",
     "quick_answer": "かんたんな答え",
     "step_by_step": "手順",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "音声抽出画面",
     "ratings": "件の評価",
     "free": "無料",
-    "iphone_app": "iPhoneアプリ",
-    "step": "ステップ",
-    "hub_title": "iPhoneで動画から音声を抽出するガイド一覧（MP3・M4A）",
-    "hub_description": "iPhone向けの手順ガイド。動画から音声を抽出、MP4・MOVをMP3やM4Aに変換、音声のトリミング、音楽の保存、着信音の作り方まで。無料・端末内で完結。",
-    "hub_h1": "iPhoneで動画から音声を抽出：ガイド一覧",
-    "hub_sub": "やりたいことを選んでください。各ガイドに、かんたんな答え、スクリーンショット付きの手順、よくあるトラブルの解決法をまとめています。",
-    "published": "2026-09-27"
+    "step": "ステップ"
   }
 }

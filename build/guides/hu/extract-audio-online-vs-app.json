@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "hang kinyerése videóból online",
+  "title": "Hang kinyerése videóból online vagy alkalmazással iPhone-on?",
+  "description": "Online nyerje ki a hangot a videóból, vagy alkalmazással? Összehasonlítjuk az adatvédelmet, a sebességet, a korlátokat és a vágást iPhone-on.",
+  "h1": "Hang kinyerése videóból online vagy alkalmazással: mit válasszon iPhone-on",
+  "eyebrow": "Online vagy alkalmazás",
+  "card_title": "Online vagy alkalmazás",
+  "card_summary": "Adatvédelem, sebesség és korlátok – összehasonlítás.",
+  "quick_answer": "Az online szolgáltatások minden eszközön működnek, de fel kell tölteni a teljes videót, meg kell várni a feldolgozást, és le kell tölteni az eredményt – mobilneten lassú, személyes felvételeknél nem biztonságos. iPhone-on egy olyan alkalmazás, mint a(z) Hang kinyerése videóból⁺, gyorsabb, internet nélkül működik, a videót a készüléken tartja, és vágni is tud.",
+  "intro": "<p>A „hang kinyerése videóból online” keresésre tucatnyi ingyenes oldal jön fel. Gyors internettel laptopon kényelmesek. iPhone-on más a helyzet.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Koppintson a „Hang kinyerése” gombra",
+        "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
+        "image": 2
+      },
+      {
+        "name": "Mentse vagy küldje el a fájlt",
+        "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Összehasonlítás",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online szolgáltatás</th><th>Hang kinyerése videóból⁺</th></tr></thead><tbody>\n<tr><td>Adatvédelem</td><td>A videó idegen szerverre kerül</td><td>Az iPhone-on marad</td></tr>\n<tr><td>Sebesség</td><td>Feltöltés + várakozás + letöltés</td><td>Másodpercek, a készüléken</td></tr>\n<tr><td>Internet nélkül</td><td>Nem</td><td>Igen</td></tr>\n<tr><td>Méretkorlát</td><td>Gyakori az ingyenes csomagokban</td><td>Csak az iPhone tárhelye</td></tr>\n<tr><td>Vágás</td><td>Néha</td><td>Beépített idővonal</td></tr>\n<tr><td>Hirdetések és felugrók</td><td>Gyakran</td><td>Nincs webes hirdetés</td></tr>\n<tr><td>Ár</td><td>Ingyenes korlátokkal</td><td>Alapfunkciók ingyen</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Mikor éri meg az online szolgáltatás",
+      "html": "<p>Ha Windowsos számítógépnél ül, és a videó már ott van, egy megbízható online konverter elég. Ne töltsön fel semmi személyeset: családi videókat, munkahelyi megbeszéléseket vagy ügyfélanyagokat.</p>"
+    },
+    {
+      "heading": "Mikor jobb az alkalmazás",
+      "html": "<p>Ha a videó az iPhone-on van, az alkalmazás nyer: nem kell mobilhálózaton feltölteni, várni és letölteni az eredményt, és pontosan kivághatja a kívánt részt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Biztonságos online kinyerni a hangot videóból?",
+      "answer": "Az oldaltól függ. A videó harmadik fél szerverére kerül, ezért személyes felvételeknél jobb elkerülni. A készüléken dolgozó alkalmazások semmit sem töltenek fel."
+    },
+    {
+      "question": "Kinyerhető ingyen a hang iPhone-on feltöltés nélkül?",
+      "answer": "Igen. A(z) Hang kinyerése videóból⁺ ingyen konvertál közvetlenül a készüléken, a videó sehová sem kerül."
+    },
+    {
+      "question": "Miért olyan lassú az online konvertálás telefonon?",
+      "answer": "Előbb a teljes videót fel kell tölteni. A telefonos videók nagyok, és a mobilhálózat feltöltési sebessége általában jóval kisebb a letöltésinél."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

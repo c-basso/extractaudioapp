@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "udtræk musik fra video iphone",
+  "title": "Sådan udtrækker du musik fra video på iPhone (MP3, M4A)",
+  "description": "Gem en sang eller baggrundsmusik fra en video på iPhone som MP3 eller M4A. Beskær præcist efter nummeret, lyt offline, del. Kort guide med skærmbilleder.",
+  "h1": "Sådan udtrækker du musik fra en video på iPhone",
+  "eyebrow": "Musik",
+  "card_title": "Udtræk musik fra video",
+  "card_summary": "Behold sangen, drop billedet.",
+  "quick_answer": "For at udtrække musik fra en video på iPhone skal du åbne videoen i Fotos, trykke på Del → »Udtræk lyd«, markere sangen med markørerne og trykke på »Udtræk lyd« i Udtræk lyd fra video⁺. Musikken gemmes som MP3 eller M4A – lyt offline i Filer, eller send den til en hvilken som helst app.",
+  "intro": "<p>Sangen fra brylluppet, en vens cover, musikken fra din egen redigering – nogle gange er lyden det mest værdifulde i en video. Sådan gemmer du den som en separat musikfil.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åbn videoen i Fotos eller Filer, tryk på Del, og vælg »Udtræk lyd«. Appen åbner med videoen allerede indlæst.",
+        "image": 2
+      },
+      {
+        "name": "Markér sangen",
+        "text": "Tryk på »Beskær video«, og træk de gule markører, så kun sangen er tilbage. Lyt til starten og slutningen.",
+        "image": 3
+      },
+      {
+        "name": "Tryk på »Udtræk lyd«",
+        "text": "Tryk på »Udtræk lyd« – lydsporet konverteres direkte på iPhone på få sekunder, og intet uploades til internettet.",
+        "image": 2
+      },
+      {
+        "name": "Gem eller send filen",
+        "text": "Den færdige lydfil vises i biblioteket. Tryk på Del for at gemme den i Filer, sende den med AirDrop eller til en hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sådan får du den bedste lyd",
+      "html": "<ul>\n<li>Klip snak og klapsalver af i starten og slutningen.</li>\n<li>MP3 til bilen og ældre afspillere, M4A til Apple-enheder.</li>\n<li>Omdøb filen i Filer (hold fingeren på den → »Omdøb«), så du nemt finder den igen.</li>\n</ul>"
+    },
+    {
+      "heading": "Om ophavsret",
+      "html": "<p>Gem musik fra dine egne videoer eller videoer, du har rettigheder til. Kommercielle sange er beskyttet af ophavsret: en privat kopi af din egen optagelse er i orden, at offentliggøre andres musik er ikke.</p>"
+    },
+    {
+      "heading": "Brug den som ringetone",
+      "html": "<p>Har du fundet dine yndlings-30 sekunder? <a href=\"/da/guides/video-to-ringtone-iphone/\">Lav dem til en ringetone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hvordan får man en sang ud af en video på iPhone?",
+      "answer": "Send videoen til Udtræk lyd fra video⁺, markér sangen ved beskæringen, og tryk på »Udtræk lyd«. Sangen gemmes som lydfil."
+    },
+    {
+      "question": "Kan man føje den udtrukne sang til Apple Music?",
+      "answer": "Appen Musik på iPhone importerer ikke lokale filer direkte. Behold filen i Filer, eller synkroniser via Mac eller pc."
+    },
+    {
+      "question": "Kan man udtrække musik fra en video fra Messenger eller Beskeder?",
+      "answer": "Ja. Gem først videoen i Fotos eller Filer, og udtræk så lyden."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

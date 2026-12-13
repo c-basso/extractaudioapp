@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "video m4a çevirme iphone",
+  "title": "iPhone’da videoyu M4A’ya çevirme — MP4 ve MOV’dan M4A’ya",
+  "description": "Videolarının sesini zil sesleri, GarageBand ve Apple uygulamaları için M4A olarak kaydet. Ücretsiz, cihazda, kırpmalı. MP4 veya MOV’dan M4A’ya 4 dokunuşta.",
+  "h1": "iPhone’da video M4A’ya nasıl çevrilir?",
+  "eyebrow": "Videodan M4A’ya",
+  "card_title": "Videodan M4A’ya",
+  "card_summary": "Zil sesleri ve GarageBand için Apple formatı.",
+  "quick_answer": "iPhone’da bir videoyu M4A’ya çevirmek için Fotoğraflar’dan veya Dosyalar’dan Paylaş ile Extract Audio from Video⁺ uygulamasına gönder, istersen kırp, “Sesi Çıkar”a dokun ve M4A’yı seç. GarageBand, iMovie, ses oynatıcılar ve zil sesi olarak kullanılabilen bir M4A (AAC) dosyası elde edersin.",
+  "intro": "<p>M4A, Apple’ın ses formatıdır. Benzer kalitede MP3’ten küçüktür — ve iPhone’un zil sesleri ve GarageBand projeleri için beklediği format tam olarak budur.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "M4A olarak çıkar",
+        "text": "“Sesi Çıkar”a dokun ve M4A’yı seç.",
+        "image": 2
+      },
+      {
+        "name": "Ses dosyasını kaydet veya paylaş",
+        "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A mı MP3 mü — ne zaman M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>En uygun</td><td>iPhone, Mac, zil sesleri, GarageBand</td><td>Geri kalan her şey: Windows, Android, araba</td></tr>\n<tr><td>Dosya boyutu</td><td>Aynı kalitede daha küçük</td><td>Biraz daha büyük</td></tr>\n<tr><td>Uyumluluk</td><td>Çok iyi</td><td>Evrensel</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "M4A’yı zil sesi yap",
+      "html": "<p>iOS 26’da 30 saniyeden kısa bir M4A doğrudan Dosyalar’dan zil sesi yapılabilir. Tam rehber: <a href=\"/tr/guides/video-to-ringtone-iphone/\">videodan zil sesi yapma</a>.</p>"
+    },
+    {
+      "heading": "GarageBand veya iMovie’de aç",
+      "html": "<p>M4A’yı Dosyalar’a kaydet ve GarageBand ya da iMovie’nin dosya tarayıcısından fon müziği, dış ses veya ses efekti olarak içe aktar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "M4A, MP3’ten daha mı iyi?",
+      "answer": "Aynı bit hızında M4A (AAC) genellikle aynı veya daha iyi ses verir ve daha az yer kaplar. MP3 daha fazla cihazda çalışır."
+    },
+    {
+      "question": "Kestirmeler ile M4A oluşturabilir miyim?",
+      "answer": "Evet, “Yalnızca Ses” açıkken “Ortamı Kodla” eylemi M4A üretir. Ama kırpamaz ve MP3 dışa aktaramaz — uygulama ikisini de yapar."
+    },
+    {
+      "question": "M4A’ya çevirmek ücretsiz mi?",
+      "answer": "Evet, Extract Audio from Video⁺ içindeki temel ses çıkarma, M4A dışa aktarma dahil ücretsizdir."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

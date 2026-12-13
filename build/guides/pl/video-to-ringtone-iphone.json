@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "dzwonek z filmu iphone",
+  "title": "Jak zrobić dzwonek z filmu na iPhonie (iOS 26)",
+  "description": "Zrób z dowolnego filmu dzwonek na iPhone’a: przytnij dźwięk do 30 s, zachowaj w Plikach i stuknij Udostępnij → „Użyj jako dzwonka”. iOS 26 i GarageBand.",
+  "h1": "Jak zrobić dzwonek z filmu na iPhonie",
+  "eyebrow": "Dzwonki",
+  "card_title": "Dzwonek z filmu",
+  "card_summary": "„Użyj jako dzwonka” w iOS 26 w 4 krokach.",
+  "quick_answer": "Aby zrobić dzwonek z filmu, otwórz go w Extract Audio from Video⁺, przytnij do maksymalnie 30 sekund, wyodrębnij jako M4A lub MP3 i zachowaj w Plikach. W iOS 26 przytrzymaj plik w Plikach, stuknij Udostępnij i wybierz „Użyj jako dzwonka”. W starszych wersjach iOS zaimportuj dźwięk do GarageBand i wyeksportuj jako dzwonek.",
+  "intro": "<p>Śmiech, piosenka z imprezy, szczekanie psa — każdy dźwięk z Twoich filmów może zostać dzwonkiem. W iOS 26 to proste, gdy tylko masz plik audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Wyślij film do aplikacji",
+        "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij do 30 sekund",
+        "text": "Stuknij „Przytnij wideo” i zaznacz maksymalnie 30 sekund — to limit dla dzwonków.",
+        "image": 3
+      },
+      {
+        "name": "Wyodrębnij i zachowaj w Plikach",
+        "text": "Stuknij „Wyodrębnij audio” (M4A lub MP3), a potem Udostępnij → Zachowaj w Plikach.",
+        "image": 4
+      },
+      {
+        "name": "Użyj jako dzwonka",
+        "text": "W Plikach przytrzymaj plik audio, stuknij Udostępnij → „Użyj jako dzwonka” (iOS 26). Sprawdź w Ustawienia → Dźwięki i haptyka → Dzwonek.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "W iOS 18: sposób z GarageBand",
+      "html": "<ol>\n<li>Wyodrębnij i przytnij dźwięk jak wyżej, a potem zachowaj w Plikach.</li>\n<li>Otwórz GarageBand, utwórz projekt „Rejestrator audio” i przełącz na widok ścieżek.</li>\n<li>Otwórz przeglądarkę pętli → „Pliki” → „Przeglądaj rzeczy z aplikacji Pliki” i przeciągnij audio na ścieżkę.</li>\n<li>Wróć do „Moje utwory”, przytrzymaj projekt → Udostępnij → Dzwonek → Eksportuj.</li>\n</ol>"
+    },
+    {
+      "heading": "Dlaczego nie ma „Użyj jako dzwonka”",
+      "html": "<ul>\n<li>Plik jest dłuższy niż 30 sekund — przytnij go ponownie.</li>\n<li>Plik nie jest w formacie MP3 ani M4A.</li>\n<li>Twój iPhone nie ma jeszcze iOS 26 — użyj GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Jak długi może być dzwonek na iPhonie?",
+      "answer": "Własne dzwonki z plików audio mogą mieć do 30 sekund."
+    },
+    {
+      "question": "Jakiego formatu potrzebuje dzwonek na iPhone’a?",
+      "answer": "W iOS 26 pliki MP3 lub M4A krótsze niż 30 sekund można ustawić przez „Użyj jako dzwonka”."
+    },
+    {
+      "question": "Czy mogę użyć filmu bezpośrednio jako dzwonka?",
+      "answer": "Nie. Najpierw wyciągnij dźwięk z filmu, a potem ustaw plik audio jako dzwonek."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

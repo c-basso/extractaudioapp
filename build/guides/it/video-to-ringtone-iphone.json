@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "suoneria da video iphone",
+  "title": "Come creare una suoneria da un video su iPhone (iOS 26)",
+  "description": "Trasforma un video in suoneria per iPhone: taglia l’audio a 30 s, salvalo su File e tocca Condividi → «Usa come suoneria». iOS 26, con GarageBand per iOS 18.",
+  "h1": "Come creare una suoneria da un video su iPhone",
+  "eyebrow": "Suonerie",
+  "card_title": "Suoneria da un video",
+  "card_summary": "«Usa come suoneria» su iOS 26, in 4 passaggi.",
+  "quick_answer": "Per creare una suoneria da un video, aprilo in Estrarre Audio da Video⁺, taglia a massimo 30 secondi, estrai in M4A o MP3 e salva su File. Con iOS 26, tieni premuto il file in File, tocca Condividi e scegli «Usa come suoneria». Nelle versioni precedenti di iOS importa l’audio in GarageBand ed esportalo come suoneria.",
+  "intro": "<p>Una risata, una canzone di una festa, l’abbaiare del tuo cane: qualsiasi suono dei tuoi video può diventare la tua suoneria. Con iOS 26 è semplicissimo, appena hai un file audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Invia il video all’app",
+        "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
+        "image": 2
+      },
+      {
+        "name": "Taglia a 30 secondi",
+        "text": "Tocca «Taglia video» e seleziona al massimo 30 secondi: è il limite per le suonerie.",
+        "image": 3
+      },
+      {
+        "name": "Estrai e salva su File",
+        "text": "Tocca «Estrai audio» (M4A o MP3), poi Condividi → Salva su File.",
+        "image": 4
+      },
+      {
+        "name": "Usa come suoneria",
+        "text": "In File tieni premuto il file audio, tocca Condividi → «Usa come suoneria» (iOS 26). Controlla in Impostazioni → Suoni e feedback aptico → Suoneria.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Con iOS 18: il metodo GarageBand",
+      "html": "<ol>\n<li>Estrai e taglia l’audio come sopra e salvalo su File.</li>\n<li>Apri GarageBand, crea un progetto «Registratore audio» e passa alla vista Tracce.</li>\n<li>Apri il browser dei loop → «File» → «Sfoglia gli elementi dall’app File» e trascina l’audio su una traccia.</li>\n<li>Torna a «I miei brani», tieni premuto il progetto → Condividi → Suoneria → Esporta.</li>\n</ol>"
+    },
+    {
+      "heading": "Perché non compare «Usa come suoneria»",
+      "html": "<ul>\n<li>Il file dura più di 30 secondi: taglialo di nuovo.</li>\n<li>Il file non è né MP3 né M4A.</li>\n<li>Il tuo iPhone non ha ancora iOS 26: usa GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto può durare una suoneria per iPhone?",
+      "answer": "Fino a 30 secondi per le suonerie personalizzate create da file audio."
+    },
+    {
+      "question": "Che formato serve per una suoneria iPhone?",
+      "answer": "Con iOS 26 puoi impostare file MP3 o M4A di meno di 30 secondi con «Usa come suoneria»."
+    },
+    {
+      "question": "Posso usare direttamente un video come suoneria?",
+      "answer": "No. Prima estrai l’audio dal video, poi imposta il file audio come suoneria."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

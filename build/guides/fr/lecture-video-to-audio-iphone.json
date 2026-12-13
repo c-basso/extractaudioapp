@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "convertir un cours vidéo en audio",
+  "title": "Convertir un cours vidéo en audio sur iPhone (MP3)",
+  "description": "Transformez cours filmés, webinaires et conférences en MP3 sur iPhone pour réviser partout. Fichiers légers, écoute hors ligne, partage facile. Guide pas à pas.",
+  "h1": "Comment convertir un cours vidéo en audio sur iPhone",
+  "eyebrow": "Études",
+  "card_title": "Cours vidéo en audio",
+  "card_summary": "Révisez partout avec des MP3 légers.",
+  "quick_answer": "Pour convertir un cours vidéo en audio, ouvrez l’enregistrement dans Photos ou Fichiers, touchez Partager, choisissez Extraire Audio de Vidéo⁺ puis touchez « Extraire l’audio ». Enregistrez le MP3 dans Fichiers et écoutez-le hors ligne — dans les transports, à la salle de sport ou écran éteint — en prenant une fraction de l’espace.",
+  "intro": "<p>Dans un cours, c’est ce qui est dit qui compte, pas ce qu’on voit. En audio, le cours devient un podcast à réécouter n’importe où.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envoyez la vidéo à l’app",
+        "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
+        "image": 2
+      },
+      {
+        "name": "Retirez l’attente et les pauses (facultatif)",
+        "text": "Touchez « Couper la vidéo » pour enlever l’attente avant le début et les questions dont vous n’avez pas besoin.",
+        "image": 3
+      },
+      {
+        "name": "Touchez « Extraire l’audio »",
+        "text": "Touchez « Extraire l’audio ». La piste son est convertie sur votre iPhone en quelques secondes — rien n’est envoyé en ligne.",
+        "image": 2
+      },
+      {
+        "name": "Rangez-le dans un dossier Cours",
+        "text": "Touchez Partager → Enregistrer dans Fichiers et créez un dossier par matière pour tout retrouver facilement.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pourquoi réviser en audio",
+      "html": "<ul>\n<li><strong>Fichiers légers :</strong> une heure d’audio prend une fraction de l’espace d’une heure de vidéo.</li>\n<li><strong>Écran éteint :</strong> écoutez téléphone verrouillé et économisez la batterie.</li>\n<li><strong>Partout :</strong> transports, balade, salle de sport — sans Wi-Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Transformez-le en notes",
+      "html": "<p>Besoin de texte ? Importez l’audio dans l’app de transcription que vous utilisez déjà et faites des recherches dans la transcription.</p>"
+    },
+    {
+      "heading": "Vérifiez le règlement",
+      "html": "<p>Beaucoup d’universités autorisent l’enregistrement pour usage personnel, mais pas sa diffusion. Vérifiez les règles de votre cours avant d’enregistrer ou de partager.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on écouter une vidéo sur iPhone écran éteint ?",
+      "answer": "La plupart des lecteurs vidéo se mettent en pause au verrouillage. Convertie en MP3, la vidéo s’écoute écran éteint dans Fichiers ou n’importe quel lecteur audio."
+    },
+    {
+      "question": "Un cours d’une heure, ça marche ?",
+      "answer": "Oui. Les longs enregistrements fonctionnent pareil, c’est juste un peu plus long."
+    },
+    {
+      "question": "Peut-on convertir des enregistrements Zoom ou de webinaires ?",
+      "answer": "Oui, dès que l’enregistrement MP4 est dans Photos ou Fichiers sur votre iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "paano gumawa ng ringtone mula sa video iphone",
+  "title": "Paano gumawa ng ringtone mula sa video sa iPhone (iOS 26)",
+  "description": "Gawing ringtone ng iPhone ang kahit anong video: i-trim ang audio sa 30 segundo, i-save sa Files at i-tap ang Share → “Use as Ringtone”. iOS 26 at GarageBand.",
+  "h1": "Paano gumawa ng ringtone mula sa video sa iPhone",
+  "eyebrow": "Ringtone",
+  "card_title": "Ringtone mula sa video",
+  "card_summary": "“Use as Ringtone” sa iOS 26 – apat na hakbang.",
+  "quick_answer": "Para gumawa ng ringtone mula sa video, buksan ito sa Extract Audio from Video⁺, i-trim hanggang 30 segundo, i-extract ang audio bilang M4A o MP3 at i-save sa Files. Sa iOS 26, i-long press ang file sa Files at i-tap ang Share → “Use as Ringtone”. Sa mas lumang iOS, i-import ang audio sa GarageBand at i-export bilang ringtone.",
+  "intro": "<p>Tawa, kanta sa party, tahol ng aso – puwedeng maging ringtone ang kahit anong tunog sa mga video mo. Madali ito sa iOS 26 kung may audio file ka.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "I-trim sa 30 segundo",
+        "text": "I-tap ang “Trim Video” at pumili ng hanggang 30 segundo – iyon ang limit para sa ringtone.",
+        "image": 3
+      },
+      {
+        "name": "I-extract at i-save sa Files",
+        "text": "I-tap ang “Extract Audio” (M4A o MP3), tapos Share → Save to Files.",
+        "image": 4
+      },
+      {
+        "name": "Use as Ringtone",
+        "text": "Sa Files, i-long press ang audio file at i-tap ang Share → “Use as Ringtone” (iOS 26). Tingnan sa Settings → Sounds & Haptics → Ringtone.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sa iOS 18: gamit ang GarageBand",
+      "html": "<ol>\n<li>I-extract at i-trim ang audio gaya ng nasa itaas, at i-save ito sa Files.</li>\n<li>Buksan ang GarageBand, gumawa ng “Audio Recorder” project at lumipat sa tracks view.</li>\n<li>Buksan ang loop browser → Files → “Browse items from the Files app” at i-drag ang audio sa track.</li>\n<li>Bumalik sa “My Songs”, i-long press ang project → Share → Ringtone → Export.</li>\n</ol>"
+    },
+    {
+      "heading": "Bakit wala ang “Use as Ringtone”",
+      "html": "<ul>\n<li>Mas mahaba sa 30 segundo ang file – i-trim ulit.</li>\n<li>Hindi MP3 o M4A ang format ng file.</li>\n<li>Wala pang iOS 26 ang iPhone – gamitin ang GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Gaano kahaba ang puwedeng ringtone sa iPhone?",
+      "answer": "Hanggang 30 segundo ang custom na ringtone mula sa audio file."
+    },
+    {
+      "question": "Anong format ang kailangan ng ringtone sa iPhone?",
+      "answer": "Sa iOS 26, puwedeng gawing ringtone gamit ang “Use as Ringtone” ang MP3 o M4A na mas maikli sa 30 segundo."
+    },
+    {
+      "question": "Puwede bang gawing ringtone agad ang video?",
+      "answer": "Hindi. Kunin muna ang audio sa video, tapos gawing ringtone ang audio file."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

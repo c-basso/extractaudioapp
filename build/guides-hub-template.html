@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
+<head>
+{{> head-guide}}
+    <script type="application/ld+json">{{seo.structured_data.collection|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.item_list|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+    <script type="application/ld+json">{{meta.organization_ld|json}}</script>
+</head>
+<body class="lp guide-page">
+{{> site-header}}
+
+    <main id="main">
+        <div class="wrap">
+            <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{nav.home_url}}">{{guides.labels.home|attr}}</a></li><li aria-current="page">{{guides.labels.guides|attr}}</li></ol></nav>
+        </div>
+
+        <section class="hub-hero guides">
+            <div class="wrap">
+                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{guides.labels.guides|attr}}</p>
+                <h1>{{guides.hub.h1|attr}}</h1>
+                <p class="section-sub">{{guides.hub.subtitle|attr}}</p>
+                <ul class="guide-grid">
+{{#each guides.items as |card|}}                {{> guide-card item="card"}}
+{{/each}}                </ul>
+            </div>
+        </section>
+{{> final-cta}}
+    </main>
+
+{{> site-footer}}
+</body>
+</html>

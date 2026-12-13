@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video v m4a iphone",
+  "title": "Video v M4A na iPhonu – MP4 in MOV v M4A brezplačno",
+  "description": "Shranite zvok iz videa kot M4A na iPhonu za zvonjenja, GarageBand in Applove aplikacije. Brezplačno, v napravi, z obrezovanjem – s štirimi dotiki.",
+  "h1": "Kako shraniti zvok iz videa kot M4A na iPhonu",
+  "eyebrow": "Video v M4A",
+  "card_title": "Video v M4A",
+  "card_summary": "Applov format za zvonjenja in GarageBand.",
+  "quick_answer": "Če želite pretvoriti video v M4A na iPhonu, ga iz Fotografij ali Datotek pošljite v „Extract Audio“, po želji obrežite, se dotaknite „Extract Audio“ in izberite M4A. Extract Audio from Video⁺ shrani datoteko M4A (AAC), primerno za GarageBand, iMovie, predvajalnike in zvonjenja.",
+  "intro": "<p>M4A je Applov lastni zvočni format. Pri podobni kakovosti je manjši od MP3 in prav ta format iPhone pričakuje za zvonjenja in projekte GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošljite video v aplikacijo",
+        "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
+        "image": 2
+      },
+      {
+        "name": "Obrežite želeni del (neobvezno)",
+        "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
+        "image": 3
+      },
+      {
+        "name": "Izvlecite v M4A",
+        "text": "Dotaknite se „Extract Audio“ in izberite format M4A.",
+        "image": 2
+      },
+      {
+        "name": "Shranite ali pošljite datoteko",
+        "text": "Končana zvočna datoteka se prikaže v knjižnici. Dotaknite se Deli, da jo shranite v Datoteke, pošljete prek AirDropa ali v katero koli aplikacijo.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A ali MP3 – kdaj izbrati M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Najboljše za</td><td>iPhone, Mac, zvonjenja, GarageBand</td><td>Vse ostalo – Windows, Android, avto</td></tr>\n<tr><td>Velikost datoteke</td><td>Manjša pri enaki kakovosti</td><td>Nekoliko večja</td></tr>\n<tr><td>Združljivost</td><td>Zelo dobra</td><td>Univerzalna</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Nastavite M4A kot zvonjenje",
+      "html": "<p>V iOS 26 lahko datoteko M4A, krajšo od 30 sekund, nastavite kot zvonjenje neposredno iz Datotek. Podrobno: <a href=\"/sl/guides/video-to-ringtone-iphone/\">kako narediti zvonjenje iz videa</a>.</p>"
+    },
+    {
+      "heading": "Odprite v GarageBandu ali iMovieju",
+      "html": "<p>Shranite M4A v Datoteke, nato ga uvozite prek brskalnika datotek v GarageBandu ali iMovieju – kot glasbeno podlago, pripoved ali zvočni učinek.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ali je M4A boljši od MP3?",
+      "answer": "Pri enaki bitni hitrosti M4A (AAC) običajno zveni enako dobro ali bolje in zasede manj prostora. MP3 je združljiv z več napravami."
+    },
+    {
+      "question": "Ali lahko M4A ustvarim z Bližnjicami?",
+      "answer": "Da, dejanje „Kodiraj predstavnost“ z možnostjo „Samo zvok“ ustvari M4A. A tako ne morete obrezati zvoka ali shraniti MP3 – v aplikaciji lahko."
+    },
+    {
+      "question": "Ali je shranjevanje kot M4A brezplačno?",
+      "answer": "Da, osnovni izvlek v Extract Audio from Video⁺ je brezplačen, vključno z izvozom v M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "trekk ut lyd fra video iphone uten app",
+  "title": "Slik trekker du ut lyd fra video på iPhone uten app",
+  "description": "Lyden fra en video på iPhone kan hentes ut uten app – med Snarveier og handlingen «Kod medier». Komplett oppsett, begrensninger og et raskere alternativ.",
+  "h1": "Slik trekker du ut lyd fra video på iPhone uten app",
+  "eyebrow": "Snarveier eller app",
+  "card_title": "Uten app (Snarveier)",
+  "card_summary": "Den gratis oppskriften og begrensningene.",
+  "quick_answer": "Uten tredjepartsapper kan lyden trekkes ut med Snarveier: legg til handlingen «Kod medier», slå på «Kun lyd», legg til «Arkiver fil» og slå på visning i Del-menyen. Send deretter videoen til snarveien. Resultatet blir bare M4A og uten klipping; for MP3 og korte klipp er appen raskere.",
+  "intro": "<p>Apples gratis app Snarveier kan skille lyden fra videoen. Oppsettet tar noen minutter. Her er den nøyaktige oppskriften – og begrensningene.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lag en ny snarvei",
+        "text": "Åpne Snarveier, trykk på + og kall snarveien «Lyd fra video».",
+        "image": 2
+      },
+      {
+        "name": "Legg til «Kod medier»",
+        "text": "Trykk på «Legg til handling», søk etter «Kod medier», legg den til, åpne valgene med pilen og slå på «Kun lyd».",
+        "image": 2
+      },
+      {
+        "name": "Legg til «Arkiver fil»",
+        "text": "Legg til handlingen «Arkiver fil», slik at resultatet havner i Filer.",
+        "image": 4
+      },
+      {
+        "name": "Vis i Del-menyen",
+        "text": "Åpne detaljene for snarveien (i-ikonet), slå på «Vis i delingsark» og tillat typen «Medier». Send nå en video fra Bilder og velg snarveien.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Begrensninger ved Snarveier-metoden",
+      "html": "<ul>\n<li><strong>Bare M4A</strong> – du får ikke MP3.</li>\n<li><strong>Ingen klipping</strong> – hele lydsporet lagres alltid.</li>\n<li><strong>Intet bibliotek</strong> – filene havner i Filer og må finnes og gis nytt navn manuelt.</li>\n<li>Ved lange videoer kan snarveien stoppe uten en forståelig feilmelding.</li>\n</ul>"
+    },
+    {
+      "heading": "Alternativet med ett trykk",
+      "html": "<p>Trekk ut lyd fra video⁺ gjør det samme, men med klipping, valg mellom MP3 og M4A og et bibliotek med alle uttrukne filer. Appen ligger også rett i Del-menyen, så det er ikke tregere – og du trenger ikke bygge noe.</p>"
+    },
+    {
+      "heading": "Andre metoder uten app",
+      "html": "<p>Du kan også skille ut lyden i iMovie eller GarageBand, men det krever flere trinn og gir færre eksportformater. Nettsteder fungerer også, men da må videoen lastes opp – se <a href=\"/no/guides/extract-audio-online-vs-app/\">på nett eller app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Har iPhone en innebygd måte å trekke ut lyd på?",
+      "answer": "Bilder har ingen egen knapp. Det nærmeste innebygde valget er handlingen «Kod medier» med «Kun lyd» i appen Snarveier."
+    },
+    {
+      "question": "Hvilket format lagrer snarveien lyden i?",
+      "answer": "M4A. Det er ikke mulig å lagre som MP3 med Snarveier."
+    },
+    {
+      "question": "Kan man klippe lyden med en snarvei?",
+      "answer": "Ikke på en enkel måte. Bruk en app med tidslinje til klipping, for eksempel Trekk ut lyd fra video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

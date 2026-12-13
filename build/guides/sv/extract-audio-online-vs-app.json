@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "extrahera ljud från video online",
+  "title": "Extrahera ljud från video online eller med app på iPhone?",
+  "description": "Extrahera ljud från video online eller med en app? Vi jämför integritet, hastighet, begränsningar och trimning på iPhone – och vad du ska välja.",
+  "h1": "Extrahera ljud från video online eller med app: vad väljer du på iPhone",
+  "eyebrow": "Online eller app",
+  "card_title": "Online eller app",
+  "card_summary": "Integritet, hastighet och gränser – jämförelse.",
+  "quick_answer": "Onlinetjänster fungerar på alla enheter men kräver att du laddar upp hela videon, väntar på bearbetningen och laddar ner resultatet – långsamt på mobildata och osäkert för privata inspelningar. På iPhone är en app som Extrahera ljud från video⁺ snabbare, fungerar offline, behåller videon på enheten och kan trimma ljudet.",
+  "intro": "<p>Söker du på ”extrahera ljud från video online” hittar du dussintals gratiswebbplatser. På en laptop med snabbt internet är de smidiga. På iPhone ser det annorlunda ut.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Trimma önskad del (valfritt)",
+        "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Tryck på ”Extrahera ljud”",
+        "text": "Tryck på ”Extrahera ljud” – ljudspåret konverteras direkt på iPhone på några sekunder och inget laddas upp till internet.",
+        "image": 2
+      },
+      {
+        "name": "Spara eller skicka filen",
+        "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Jämförelse",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Onlinetjänst</th><th>Extrahera ljud från video⁺</th></tr></thead><tbody>\n<tr><td>Integritet</td><td>Videon laddas upp till någon annans server</td><td>Stannar på iPhone</td></tr>\n<tr><td>Hastighet</td><td>Uppladdning + kö + nedladdning</td><td>Sekunder, på enheten</td></tr>\n<tr><td>Utan internet</td><td>Nej</td><td>Ja</td></tr>\n<tr><td>Storleksgränser</td><td>Vanliga på gratisnivåer</td><td>Bara iPhones lagring</td></tr>\n<tr><td>Trimning</td><td>Ibland</td><td>Inbyggd tidslinje</td></tr>\n<tr><td>Annonser och popup-fönster</td><td>Ofta</td><td>Inga webbannonser</td></tr>\n<tr><td>Pris</td><td>Gratis med begränsningar</td><td>Grundfunktioner gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "När en onlinetjänst är rimlig",
+      "html": "<p>Sitter du vid en Windows-dator och videon redan ligger där räcker en pålitlig onlinekonverterare. Ladda inte upp något privat: familjevideor, jobbmöten eller kundmaterial.</p>"
+    },
+    {
+      "heading": "När appen är bättre",
+      "html": "<p>När videon ligger på iPhone vinner appen: du slipper ladda upp den via mobilnätet, vänta och ladda ner resultatet, och du kan klippa ut precis den del du behöver.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Är det säkert att extrahera ljud från video online?",
+      "answer": "Det beror på webbplatsen. Videon laddas upp till en tredjepartsserver, så undvik det för privata inspelningar. Appar som arbetar på enheten laddar inte upp något."
+    },
+    {
+      "question": "Kan man extrahera ljud gratis på iPhone utan uppladdning?",
+      "answer": "Ja. Extrahera ljud från video⁺ konverterar videor gratis direkt på enheten, och videon skickas ingenstans."
+    },
+    {
+      "question": "Varför är onlinekonvertering på mobilen så långsam?",
+      "answer": "Hela videon måste laddas upp först. Videor från mobilen är stora och uppladdningshastigheten i mobilnätet är oftast mycket lägre än nedladdningshastigheten."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "extract audio from video iphone without app",
+  "title": "Extract Audio on iPhone Without an App (Shortcuts Method)",
+  "description": "Yes, you can extract audio on iPhone without an app using the Shortcuts Encode Media action. Full setup, its limits (M4A only, no trim), a faster option.",
+  "h1": "How to Extract Audio from Video on iPhone Without an App",
+  "eyebrow": "Shortcuts vs app",
+  "card_title": "Without an app (Shortcuts)",
+  "card_summary": "The free Shortcuts recipe — and its limits.",
+  "quick_answer": "You can extract audio without an app by building an Apple Shortcut: add the Encode Media action, turn on Audio Only, add Save File, and enable Show in Share Sheet. Then share a video to the shortcut. It exports M4A only and cannot trim — an audio extractor app is faster for MP3 or short clips.",
+  "intro": "<p>Apple’s free Shortcuts app can strip the audio from a video. It takes about two minutes to set up. Here is the exact recipe — and where it falls short.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Create a new shortcut",
+        "text": "Open the Shortcuts app, tap +, and name it Extract Audio.",
+        "image": 2
+      },
+      {
+        "name": "Add Encode Media with Audio Only",
+        "text": "Tap Add Action, search for Encode Media, add it, tap the arrow on the action and switch on Audio Only.",
+        "image": 2
+      },
+      {
+        "name": "Add Save File",
+        "text": "Add the Save File action so the result is saved to the Files app.",
+        "image": 4
+      },
+      {
+        "name": "Show it in the Share Sheet",
+        "text": "Open the shortcut settings (the i icon), turn on Show in Share Sheet and accept Media as input. Now share a video from Photos and pick the shortcut.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Limits of the Shortcuts method",
+      "html": "<ul>\n<li><strong>M4A only</strong> — no MP3 output.</li>\n<li><strong>No trimming</strong> — you always get the full soundtrack.</li>\n<li><strong>No library</strong> — files land in Files; you have to find and rename them yourself.</li>\n<li>Long videos can make the shortcut stop without a clear error.</li>\n</ul>"
+    },
+    {
+      "heading": "The one-tap alternative",
+      "html": "<p>Extract Audio from Video⁺ does the same job with trimming, MP3 or M4A output, and a library of every file you extracted. It also lives in the Share Sheet, so it is just as fast — and there is nothing to build.</p>"
+    },
+    {
+      "heading": "Other no-app options",
+      "html": "<p>iMovie and GarageBand can both separate audio, but they take several more steps and still export in limited formats. Websites work too, but you have to upload your video — see <a href=\"/guides/extract-audio-online-vs-app/\">online vs app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does iPhone have a built-in audio extractor?",
+      "answer": "Not as a button in Photos. The closest built-in option is the Encode Media action in the Shortcuts app with Audio Only enabled."
+    },
+    {
+      "question": "What format does the Shortcuts method create?",
+      "answer": "An M4A audio file. Shortcuts cannot export MP3."
+    },
+    {
+      "question": "Can the shortcut trim the audio?",
+      "answer": "Not easily. For trimming, use an app with a timeline trimmer such as Extract Audio from Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

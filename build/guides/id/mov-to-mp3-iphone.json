@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov ke mp3 iphone",
+  "title": "MOV ke MP3 di iPhone – suara dari video kamera iPhone",
+  "description": "Video dari kamera iPhone adalah file MOV. Ubah MOV ke MP3 langsung di ponsel: pilih video, potong, lalu ketuk “Ekstrak Audio”. Gratis dan bisa dipakai offline.",
+  "h1": "Cara mengubah MOV ke MP3 di iPhone",
+  "eyebrow": "MOV ke MP3",
+  "card_title": "MOV ke MP3",
+  "card_summary": "Suara dari video kamera iPhone.",
+  "quick_answer": "Semua video dari kamera iPhone disimpan dalam format MOV. Untuk mendapatkan MP3, buka video di Foto, ketuk Bagikan → “Ekstrak Audio”, potong jika perlu, lalu ketuk “Ekstrak Audio” di Ekstrak Audio dari Video⁺. MP3 tersimpan di iPhone – tidak perlu komputer.",
+  "intro": "<p>MOV adalah format video Apple yang dipakai kamera iPhone: konser, pidato, teman yang main gitar, suara yang ingin Anda simpan. Sebagai MP3, suara itu bisa didengarkan di mana saja.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kirim video ke aplikasi",
+        "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
+        "image": 2
+      },
+      {
+        "name": "Potong bagian yang diinginkan (opsional)",
+        "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ketuk “Ekstrak Audio”",
+        "text": "Ketuk “Ekstrak Audio” – trek audio dikonversi langsung di iPhone dalam hitungan detik, tanpa ada yang diunggah ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau kirim file",
+        "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kapan MOV ke MP3 berguna",
+      "html": "<ul>\n<li>Menyimpan suara konser atau pertunjukan yang Anda rekam.</li>\n<li>Menjadikan ucapan atau pidato sebagai kenangan dalam bentuk audio.</li>\n<li>Mengirim rekaman latihan ke band tanpa video yang besar.</li>\n<li>Mendengarkan <a href=\"/id/guides/lecture-video-to-audio-iphone/\">rekaman kuliah</a> di perjalanan.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K, dan mode Sinematik",
+      "html": "<p>Video HEVC dan 4K diproses dengan cara yang sama. Hanya audionya yang dikonversi, jadi file MOV yang sangat besar pun menghasilkan file audio yang kecil.</p>"
+    },
+    {
+      "heading": "Kenapa tidak perlu komputer",
+      "html": "<p>Memindahkan MOV berukuran beberapa gigabyte ke komputer hanya demi audionya lebih lama daripada mengonversinya di ponsel. Aplikasi melakukannya di tempat video sudah berada.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dalam format apa iPhone merekam video?",
+      "answer": "Kamera iPhone merekam file MOV, biasanya dengan video HEVC atau H.264 dan audio AAC."
+    },
+    {
+      "question": "Bisakah MOV diubah ke MP3 tanpa kehilangan kualitas?",
+      "answer": "Aplikasi mempertahankan kualitas rekaman asli: MP3 terdengar sama seperti saat video diputar."
+    },
+    {
+      "question": "Bisakah MOV disimpan sebagai M4A?",
+      "answer": "Bisa, pilih format M4A. Praktis untuk nada dering dan aplikasi Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

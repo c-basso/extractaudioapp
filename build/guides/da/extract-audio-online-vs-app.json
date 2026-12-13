@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "udtræk lyd fra video online",
+  "title": "Udtræk lyd fra video online eller med en app på iPhone?",
+  "description": "Udtræk lyd fra video online eller med en app? Vi sammenligner privatliv, hastighed, grænser og beskæring på iPhone – og hvad du vælger, når videoen er på telefonen.",
+  "h1": "Udtræk lyd fra video online eller med en app: hvad skal du vælge på iPhone",
+  "eyebrow": "Online eller app",
+  "card_title": "Online eller app",
+  "card_summary": "Privatliv, hastighed og grænser – sammenlignet.",
+  "quick_answer": "Onlinetjenester virker på alle enheder, men kræver, at du uploader hele videoen, venter på behandlingen og henter resultatet – langsomt på mobildata og usikkert for private optagelser. På iPhone er en app som Udtræk lyd fra video⁺ hurtigere, virker offline, beholder videoen på enheden og kan beskære lyden.",
+  "intro": "<p>Søger du på »udtræk lyd fra video online«, finder du snesevis af gratis websites. På en bærbar med hurtigt internet er de praktiske. På iPhone ser det anderledes ud.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åbn videoen i Fotos eller Filer, tryk på Del, og vælg »Udtræk lyd«. Appen åbner med videoen allerede indlæst.",
+        "image": 2
+      },
+      {
+        "name": "Beskær det ønskede stykke (valgfrit)",
+        "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
+        "image": 3
+      },
+      {
+        "name": "Tryk på »Udtræk lyd«",
+        "text": "Tryk på »Udtræk lyd« – lydsporet konverteres direkte på iPhone på få sekunder, og intet uploades til internettet.",
+        "image": 2
+      },
+      {
+        "name": "Gem eller send filen",
+        "text": "Den færdige lydfil vises i biblioteket. Tryk på Del for at gemme den i Filer, sende den med AirDrop eller til en hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sammenligning",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Onlinetjeneste</th><th>Udtræk lyd fra video⁺</th></tr></thead><tbody>\n<tr><td>Privatliv</td><td>Videoen uploades til en fremmed server</td><td>Bliver på iPhone</td></tr>\n<tr><td>Hastighed</td><td>Upload + kø + download</td><td>Sekunder, på enheden</td></tr>\n<tr><td>Uden internet</td><td>Nej</td><td>Ja</td></tr>\n<tr><td>Størrelsesgrænser</td><td>Ofte på gratisplaner</td><td>Kun iPhones lagerplads</td></tr>\n<tr><td>Beskæring</td><td>Nogle gange</td><td>Indbygget tidslinje</td></tr>\n<tr><td>Reklamer og pop op-vinduer</td><td>Ofte</td><td>Ingen webreklamer</td></tr>\n<tr><td>Pris</td><td>Gratis med begrænsninger</td><td>Grundfunktioner gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Hvornår en onlinetjeneste giver mening",
+      "html": "<p>Sidder du ved en Windows-computer, og videoen allerede ligger der, er en pålidelig onlinekonverter fin. Upload ikke noget privat: familievideoer, arbejdsmøder eller kundemateriale.</p>"
+    },
+    {
+      "heading": "Hvornår appen er bedre",
+      "html": "<p>Når videoen ligger på iPhone, vinder appen: Du skal ikke uploade den over mobilnettet, vente og hente resultatet, og du kan klippe præcis det stykke ud, du skal bruge.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Er det sikkert at udtrække lyd fra video online?",
+      "answer": "Det afhænger af websitet. Videoen uploades til en tredjepartsserver, så undgå det med private optagelser. Apps, der arbejder på enheden, uploader ingenting."
+    },
+    {
+      "question": "Kan man udtrække lyd gratis på iPhone uden at uploade?",
+      "answer": "Ja. Udtræk lyd fra video⁺ konverterer videoer gratis direkte på enheden, og videoen sendes ingen steder hen."
+    },
+    {
+      "question": "Hvorfor er onlinekonvertering på telefonen så langsom?",
+      "answer": "Hele videoen skal uploades først. Videoer fra telefonen er store, og uploadhastigheden på mobilnettet er typisk meget lavere end downloadhastigheden."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "film na m4a iphone",
+  "title": "Jak zamienić film na M4A na iPhonie — MP4 i MOV na M4A",
+  "description": "Zapisz dźwięk z filmów jako M4A na dzwonki, do GarageBand i aplikacji Apple. Za darmo, na urządzeniu, z przycinaniem. Z MP4 lub MOV na M4A w 4 stuknięciach.",
+  "h1": "Jak zamienić film na M4A na iPhonie",
+  "eyebrow": "Film na M4A",
+  "card_title": "Film na M4A",
+  "card_summary": "Format Apple na dzwonki i do GarageBand.",
+  "quick_answer": "Aby zamienić film na M4A na iPhonie, wyślij go ze Zdjęć lub Plików przez Udostępnij do Extract Audio from Video⁺, w razie potrzeby przytnij, stuknij „Wyodrębnij audio” i wybierz M4A. Otrzymasz plik M4A (AAC), który działa w GarageBand, iMovie, odtwarzaczach audio i jako dzwonek.",
+  "intro": "<p>M4A to format audio Apple. Przy podobnej jakości jest mniejszy niż MP3 — i właśnie takiego formatu iPhone oczekuje przy dzwonkach i projektach GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Wyślij film do aplikacji",
+        "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij potrzebny fragment (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Wyodrębnij jako M4A",
+        "text": "Stuknij „Wyodrębnij audio” i wybierz M4A.",
+        "image": 2
+      },
+      {
+        "name": "Zachowaj lub udostępnij plik audio",
+        "text": "Nowy plik audio pojawi się w bibliotece. Stuknij Udostępnij, aby zachować go w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A czy MP3 — kiedy wybrać M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Najlepszy do</td><td>iPhone, Mac, dzwonki, GarageBand</td><td>Wszystkiego innego: Windows, Android, auto</td></tr>\n<tr><td>Rozmiar pliku</td><td>Mniejszy przy tej samej jakości</td><td>Nieco większy</td></tr>\n<tr><td>Zgodność</td><td>Bardzo dobra</td><td>Uniwersalna</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Ustaw M4A jako dzwonek",
+      "html": "<p>W iOS 26 plik M4A krótszy niż 30 sekund można ustawić jako dzwonek prosto z Plików. Pełny poradnik: <a href=\"/pl/guides/video-to-ringtone-iphone/\">dzwonek z filmu</a>.</p>"
+    },
+    {
+      "heading": "Otwórz w GarageBand lub iMovie",
+      "html": "<p>Zachowaj M4A w Plikach i zaimportuj go przez przeglądarkę plików w GarageBand lub iMovie jako podkład, lektora albo efekt dźwiękowy.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy M4A jest lepszy niż MP3?",
+      "answer": "Przy tym samym bitrate M4A (AAC) zwykle brzmi tak samo lub lepiej i zajmuje mniej miejsca. MP3 obsługuje więcej urządzeń."
+    },
+    {
+      "question": "Czy mogę zrobić M4A w Skrótach?",
+      "answer": "Tak, akcja „Koduj multimedia” z opcją „Tylko audio” tworzy M4A. Nie przytnie jednak dźwięku i nie zapisze MP3 — aplikacja to potrafi."
+    },
+    {
+      "question": "Czy konwersja na M4A jest darmowa?",
+      "answer": "Tak, podstawowe wyodrębnianie w Extract Audio from Video⁺ jest darmowe, łącznie z eksportem do M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

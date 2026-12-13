@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "audio uit video halen iphone",
+  "title": "Audio uit een video halen op je iPhone (handleiding 2026)",
+  "description": "Haal in 4 tikken het geluid uit elke video op je iPhone: kies de video, snijd bij, tik op ‘Audio extraheren’ en bewaar als MP3 of M4A. Gratis, zonder upload.",
+  "h1": "Zo haal je audio uit een video op je iPhone",
+  "eyebrow": "Basis",
+  "card_title": "Audio uit video halen op iPhone",
+  "card_summary": "De methode in 4 tikken, vanuit Foto’s of Deel.",
+  "quick_answer": "Om audio uit een video te halen op je iPhone, open je Audio uit Video naar MP3⁺, kies je de video in Foto’s, snijd je hem eventueel bij en tik je op ‘Audio extraheren’. De app bewaart het geluidsspoor binnen seconden als MP3 of M4A op je iPhone. Gratis om te beginnen, werkt offline en er wordt niets geüpload.",
+  "intro": "<p>In de Foto’s-app zit geen knop ‘alleen geluid bewaren’. Je kunt een opdracht maken (zie <a href=\"/nl/guides/extract-audio-without-app-iphone/\">de methode zonder app</a>) of de video naar een website uploaden, maar allebei is dat omslachtig als je alleen het geluid wilt. Dit is de snelste manier: een gratis app die direct vanuit Deel werkt.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open de app en kies een video",
+        "text": "Start Audio uit Video naar MP3⁺ en kies een video uit Foto’s of Bestanden. Sneller: tik in Foto’s bij de video op Deel en kies de app.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Tik op ‘Audio extraheren’",
+        "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar of deel het audiobestand",
+        "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Wat heb je nodig",
+      "html": "<ul>\n<li>Een iPhone met iOS 18.6 of nieuwer.</li>\n<li>Audio uit Video naar MP3⁺, gratis in de App Store (ongeveer 23 MB).</li>\n<li>Een video met geluid: camera-opnamen (MOV), downloads (MP4), schermopnamen of video’s uit Berichten.</li>\n</ul>"
+    },
+    {
+      "heading": "Het snelst: via Deel",
+      "html": "<p>Je hoeft de app niet eens te openen. Open de video in <strong>Foto’s</strong> of <strong>Bestanden</strong>, tik op <strong>Deel</strong>, scrol door de rij apps en kies de app. Zie je hem niet? Tik op ‘Meer’ en voeg hem één keer toe aan je favorieten — dan staat hij voortaan klaar.</p>"
+    },
+    {
+      "heading": "MP3 of M4A: wat kies je?",
+      "html": "<p><strong>MP3</strong> speelt overal af: Windows, Android, autoradio, websites en montageprogramma’s. <strong>M4A</strong> (AAC) is Apples eigen formaat: kleiner bij dezelfde kwaliteit en ideaal voor beltonen, GarageBand en iMovie. Twijfel je, kies dan MP3. Meer in <a href=\"/nl/guides/convert-video-to-mp3-iphone/\">video naar MP3</a> en <a href=\"/nl/guides/video-to-m4a-iphone/\">video naar M4A</a>.</p>"
+    },
+    {
+      "heading": "Waar komt het audiobestand terecht?",
+      "html": "<p>Elk bestand verschijnt met duur, grootte en datum in de bibliotheek van de app. Tik daar op <strong>Deel → Bewaar in Bestanden</strong> om het in iCloud Drive of ‘Op mijn iPhone’ te zetten, of stuur het naar WhatsApp, Mail, Notities, GarageBand of via AirDrop naar je Mac.</p>"
+    },
+    {
+      "heading": "Problemen oplossen",
+      "html": "<ul>\n<li><strong>Het bestand is stil.</strong> De video heeft zelf geen geluidsspoor — vaak bij schermopnamen zonder microfoon. Speel de video eerst af in Foto’s.</li>\n<li><strong>De video staat in iCloud.</strong> Foto’s downloadt eerst het origineel; wacht tot het voortgangsrondje klaar is.</li>\n<li><strong>Ik heb maar 20 seconden nodig.</strong> Snijd eerst bij — zie <a href=\"/nl/guides/trim-audio-from-video-iphone/\">een deel van het geluid extraheren</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is audio uit een video halen op iPhone gratis?",
+      "answer": "Ja. Audio uit Video naar MP3⁺ is gratis te downloaden en de basisfunctie is gratis. Optionele in-app aankopen ontgrendelen extra functies."
+    },
+    {
+      "question": "Gaat de kwaliteit achteruit bij het extraheren?",
+      "answer": "De app zet het bestaande geluidsspoor om naar een MP3 of M4A van hoge kwaliteit. Beter dan het origineel wordt het niet, maar het klinkt zoals wanneer je de video afspeelt."
+    },
+    {
+      "question": "Werkt het ook met lange video’s?",
+      "answer": "Ja. Colleges, concerten en vergaderingen werken hetzelfde, het duurt alleen iets langer. Heb je maar een stuk nodig, snijd dan eerst bij."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

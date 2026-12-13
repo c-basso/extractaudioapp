@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "cara ekstrak audio daripada video di iphone tanpa apl",
+  "title": "Cara ekstrak audio daripada video di iPhone tanpa apl",
+  "description": "Audio video di iPhone boleh diambil tanpa apl – dengan Pintasan dan tindakan “Kodkan Media”. Tetapan lengkap, had kaedah ini dan alternatif yang lebih pantas.",
+  "h1": "Cara ekstrak audio daripada video di iPhone tanpa apl",
+  "eyebrow": "Pintasan atau apl",
+  "card_title": "Tanpa apl (Pintasan)",
+  "card_summary": "Resipi percuma dan hadnya.",
+  "quick_answer": "Tanpa apl pihak ketiga, audio boleh diambil dengan Pintasan: tambah tindakan “Kodkan Media”, hidupkan “Audio Sahaja”, tambah “Simpan Fail” dan hidupkan paparan dalam menu Kongsi. Kemudian hantar video ke pintasan itu. Hasilnya hanya M4A dan tanpa potongan; untuk MP3 dan klip pendek, apl lebih pantas.",
+  "intro": "<p>Apl Pintasan percuma daripada Apple boleh mengasingkan bunyi daripada video. Tetapannya hanya beberapa minit. Berikut resipi tepatnya – dan hadnya.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Cipta pintasan baharu",
+        "text": "Buka Pintasan, ketik + dan namakan pintasan “Audio daripada video”.",
+        "image": 2
+      },
+      {
+        "name": "Tambah “Kodkan Media”",
+        "text": "Ketik “Tambah Tindakan”, cari “Kodkan Media”, tambahkannya, kembangkan pilihan dengan anak panah dan hidupkan “Audio Sahaja”.",
+        "image": 2
+      },
+      {
+        "name": "Tambah “Simpan Fail”",
+        "text": "Tambah tindakan “Simpan Fail” supaya hasilnya masuk ke Fail.",
+        "image": 4
+      },
+      {
+        "name": "Papar dalam menu Kongsi",
+        "text": "Buka butiran pintasan (ikon i), hidupkan “Tunjukkan dalam Helaian Kongsi” dan benarkan jenis “Media”. Sekarang hantar video dari Foto dan pilih pintasan tersebut.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Had kaedah Pintasan",
+      "html": "<ul>\n<li><strong>Hanya M4A</strong> – tidak boleh MP3.</li>\n<li><strong>Tiada potongan</strong> – sentiasa menyimpan keseluruhan trek audio.</li>\n<li><strong>Tiada pustaka</strong> – fail masuk ke Fail dan perlu dicari serta dinamakan semula secara manual.</li>\n<li>Untuk video panjang, pintasan boleh berhenti tanpa mesej ralat yang jelas.</li>\n</ul>"
+    },
+    {
+      "heading": "Pilihan satu ketikan",
+      "html": "<p>Ekstrak Audio daripada Video⁺ melakukan perkara yang sama, tetapi dengan potongan, pilihan MP3 atau M4A dan pustaka semua fail yang diekstrak. Apl ini juga ada dalam menu Kongsi, jadi ia tidak lebih perlahan – dan tiada apa-apa yang perlu dibina.</p>"
+    },
+    {
+      "heading": "Cara lain tanpa apl",
+      "html": "<p>Bunyi juga boleh diasingkan dalam iMovie atau GarageBand, tetapi langkahnya lebih banyak dan format eksportnya terhad. Laman web juga boleh digunakan, tetapi video perlu dimuat naik ke internet – lihat <a href=\"/ms/guides/extract-audio-online-vs-app/\">online atau apl</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Adakah iPhone mempunyai cara terbina dalam untuk ekstrak audio?",
+      "answer": "Foto tiada butang khas. Pilihan terbina dalam yang paling hampir ialah tindakan “Kodkan Media” dengan “Audio Sahaja” dalam apl Pintasan."
+    },
+    {
+      "question": "Dalam format apa pintasan menyimpan audio?",
+      "answer": "M4A. Tidak boleh menyimpan MP3 melalui Pintasan."
+    },
+    {
+      "question": "Bolehkah audio dipotong dengan pintasan?",
+      "answer": "Tidak dengan mudah. Untuk memotong, gunakan apl dengan garis masa, contohnya Ekstrak Audio daripada Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

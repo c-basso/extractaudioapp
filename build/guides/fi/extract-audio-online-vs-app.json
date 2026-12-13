@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "irrota ääni videosta netissä",
+  "title": "Irrota ääni videosta netissä vai sovelluksella iPhonella?",
+  "description": "Irrotatko äänen videosta netissä vai sovelluksella? Vertailemme yksityisyyttä, nopeutta, rajoja ja rajausta iPhonella – ja mitä valita, kun video on puhelimessa.",
+  "h1": "Irrota ääni videosta netissä vai sovelluksella: kumpi iPhonella",
+  "eyebrow": "Verkossa vai sovelluksella",
+  "card_title": "Verkossa vai sovelluksella",
+  "card_summary": "Yksityisyys, nopeus ja rajat – vertailu.",
+  "quick_answer": "Verkkopalvelut toimivat millä tahansa laitteella, mutta vaativat koko videon lataamisen, käsittelyn odottamisen ja tuloksen noutamisen – hidasta mobiilidatalla ja turvatonta henkilökohtaisille tallenteille. iPhonella Irrota ääni videosta⁺ kaltainen sovellus on nopeampi, toimii ilman verkkoa, pitää videon laitteella ja osaa rajata äänen.",
+  "intro": "<p>Haulla ”irrota ääni videosta netissä” löytyy kymmeniä ilmaisia sivustoja. Nopealla yhteydellä kannettavalla ne ovat käteviä. iPhonella tilanne on toinen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lähetä video sovellukseen",
+        "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Napauta ”Irrota ääni”",
+        "text": "Napauta ”Irrota ääni” – ääniraita muunnetaan suoraan iPhonella sekunneissa, eikä mitään ladata internetiin.",
+        "image": 2
+      },
+      {
+        "name": "Tallenna tai lähetä tiedosto",
+        "text": "Valmis äänitiedosto näkyy kirjastossa. Napauta Jaa tallentaaksesi sen Tiedostoihin, lähettääksesi AirDropilla tai mihin tahansa sovellukseen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Vertailu",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Verkkopalvelu</th><th>Irrota ääni videosta⁺</th></tr></thead><tbody>\n<tr><td>Yksityisyys</td><td>Video ladataan vieraalle palvelimelle</td><td>Pysyy iPhonella</td></tr>\n<tr><td>Nopeus</td><td>Lataus + jono + nouto</td><td>Sekunteja, laitteella</td></tr>\n<tr><td>Ilman internetiä</td><td>Ei</td><td>Kyllä</td></tr>\n<tr><td>Kokorajoitukset</td><td>Usein ilmaisversioissa</td><td>Vain iPhonen tallennustila</td></tr>\n<tr><td>Rajaus</td><td>Joskus</td><td>Sisäänrakennettu aikajana</td></tr>\n<tr><td>Mainokset ja ponnahdusikkunat</td><td>Usein</td><td>Ei verkkomainoksia</td></tr>\n<tr><td>Hinta</td><td>Ilmainen rajoituksin</td><td>Perustoiminnot ilmaisia</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Milloin verkkopalvelu kannattaa",
+      "html": "<p>Jos istut Windows-koneella ja video on jo siellä, luotettava verkkomuunnin riittää. Älä lataa sinne mitään henkilökohtaista: perhevideoita, työpalavereja tai asiakasmateriaalia.</p>"
+    },
+    {
+      "heading": "Milloin sovellus on parempi",
+      "html": "<p>Kun video on iPhonella, sovellus voittaa: sitä ei tarvitse ladata mobiiliverkossa, odottaa eikä noutaa tulosta, ja tarvittavan kohdan voi leikata tarkasti.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Onko äänen irrottaminen videosta netissä turvallista?",
+      "answer": "Riippuu sivustosta. Video ladataan kolmannen osapuolen palvelimelle, joten henkilökohtaisten tallenteiden kanssa se kannattaa välttää. Laitteella toimivat sovellukset eivät lataa mitään."
+    },
+    {
+      "question": "Voiko iPhonella irrottaa äänen ilmaiseksi lataamatta mitään nettiin?",
+      "answer": "Kyllä. Irrota ääni videosta⁺ muuntaa videot ilmaiseksi suoraan laitteella, eikä videota lähetetä minnekään."
+    },
+    {
+      "question": "Miksi verkkomuunnos puhelimella on niin hidas?",
+      "answer": "Koko video pitää ensin ladata palvelimelle. Puhelimen videot ovat suuria, ja mobiiliverkon lähetysnopeus on yleensä paljon latausnopeutta hitaampi."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

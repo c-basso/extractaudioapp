@@ -20,11 +20,15 @@
     "geo_region": "ES",
     "geo_placename": "Spain"
   },
+  "header": {
+    "app_name": "Extraer Audio de Video⁺"
+  },
   "app_info": {
     "name": "Extraer Audio de Video⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Cómo funciona",
@@ -172,7 +176,18 @@
     "title": "Guías para cada tarea de vídeo a audio",
     "subtitle": "Respuestas paso a paso a las preguntas más buscadas, con capturas.",
     "all_label": "Todas las guías",
-    "read_label": "Leer guía"
+    "read_label": "Leer guía",
+    "labels": {
+      "home": "Inicio",
+      "guides": "Guías",
+      "reading_time": "{n} min de lectura"
+    },
+    "hub": {
+      "title": "Guías para extraer audio de vídeo en iPhone (MP3, M4A)",
+      "h1": "Extraer audio de vídeo en iPhone: todas las guías",
+      "subtitle": "Elige lo que quieres hacer. Cada guía incluye una respuesta rápida, los pasos exactos con capturas y soluciones a los problemas habituales.",
+      "description": "Guías paso a paso para iPhone: extraer audio de vídeo, pasar MP4 y MOV a MP3 o M4A, recortar audio, guardar música y crear tonos. Gratis y sin nube."
+    }
   },
   "faq": {
     "eyebrow": "Preguntas",
@@ -257,20 +272,15 @@
     "support_text": "Soporte",
     "languages_title": "Idiomas",
     "developer_info": "Desarrollado por Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Todos los derechos reservados."
+    "copyright": "© {year} c-basso. Todos los derechos reservados.",
+    "about_text": "Acerca de"
   },
   "floating_cta": {
     "text": "Descargar gratis"
   },
   "guide_ui": {
-    "lang": "es",
-    "og_locale": "es_ES",
-    "locale": "es-ES",
-    "home": "Inicio",
-    "guides": "Guías",
     "guide": "Guía",
     "updated": "Actualizado:",
-    "min_read": "min de lectura",
     "by": "por",
     "quick_answer": "Respuesta rápida",
     "step_by_step": "Paso a paso",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "pantalla de extracción de audio",
     "ratings": "valoraciones",
     "free": "Gratis",
-    "iphone_app": "app para iPhone",
-    "step": "Paso",
-    "hub_title": "Guías para extraer audio de vídeo en iPhone (MP3, M4A)",
-    "hub_description": "Guías paso a paso para iPhone: extraer audio de vídeo, pasar MP4 y MOV a MP3 o M4A, recortar audio, guardar música y crear tonos. Gratis y sin nube.",
-    "hub_h1": "Extraer audio de vídeo en iPhone: todas las guías",
-    "hub_sub": "Elige lo que quieres hacer. Cada guía incluye una respuesta rápida, los pasos exactos con capturas y soluciones a los problemas habituales.",
-    "published": "2026-09-27"
+    "step": "Paso"
   }
 }

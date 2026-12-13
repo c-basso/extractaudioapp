@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "àudio de gravació de pantalla iphone",
+  "title": "Com desar l’àudio d’una gravació de pantalla a l’iPhone",
+  "description": "Converteix una gravació de pantalla de l’iPhone en un arxiu MP3 o M4A. Per què no té so, com retallar la part justa i desar l’àudio. Passos senzills.",
+  "h1": "Com desar l’àudio d’una gravació de pantalla a l’iPhone",
+  "eyebrow": "Gravació de pantalla",
+  "card_title": "Àudio d’una gravació de pantalla",
+  "card_summary": "Desa el so i descobreix per què falta.",
+  "quick_answer": "Les gravacions de pantalla de l’iPhone es desen a Fotos com a vídeos. Per obtenir-ne l’àudio, obre la gravació, toca Compartir → «Extract Audio», retalla si cal i, a Extract Audio from Video⁺, toca «Extract Audio». Si l’arxiu no té so, és que no es va gravar – activa el micròfon abans de gravar.",
+  "intro": "<p>Gravar la pantalla és una manera habitual de desar un missatge de veu, una trucada amb altaveu o un fragment d’una app. Així et quedes només amb el so.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Troba la gravació a Fotos",
+        "text": "Les gravacions de pantalla són a Fotos → Tipus de multimèdia → Gravacions de pantalla.",
+        "image": 2
+      },
+      {
+        "name": "Envia-la a «Extract Audio»",
+        "text": "Obre la gravació, toca Compartir i tria «Extract Audio».",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Extreu i desa",
+        "text": "Toca «Extract Audio» i desa l’MP3 o l’M4A a Arxius.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Per què la gravació de pantalla no té so?",
+      "html": "<ul>\n<li><strong>Micròfon desactivat:</strong> al Centre de control, mantén premut el botó Gravació de pantalla i activa «Micròfon» perquè es gravi la teva veu.</li>\n<li><strong>Mode silenci:</strong> algunes apps silencien els seus sons en mode silenci.</li>\n<li><strong>Contingut protegit:</strong> molts serveis de streaming bloquegen l’àudio en gravar la pantalla – és una limitació que no es pot evitar.</li>\n</ul>"
+    },
+    {
+      "heading": "Respecta la privacitat",
+      "html": "<p>Grava i desa trucades i converses només amb el consentiment de tots els participants i d’acord amb les lleis del teu país.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puc convertir una gravació de pantalla a MP3?",
+      "answer": "Sí. Una gravació de pantalla és un vídeo normal, així que en pots desar l’àudio com a MP3 o M4A."
+    },
+    {
+      "question": "On són les gravacions de pantalla a l’iPhone?",
+      "answer": "A Fotos, a Tipus de multimèdia → Gravacions de pantalla."
+    },
+    {
+      "question": "Per què la gravació de pantalla no té so?",
+      "answer": "El micròfon estava desactivat o l’app bloqueja la gravació d’àudio. Abans d’extreure, comprova que la gravació es reprodueix amb so."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

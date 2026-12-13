@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video till m4a iphone",
+  "title": "Video till M4A på iPhone – MP4 och MOV till M4A gratis",
+  "description": "Spara ljudet från en video som M4A på iPhone för ringsignaler, GarageBand och Apples appar. Gratis, på enheten, med trimning – MP4 eller MOV till M4A.",
+  "h1": "Så sparar du ljudet från en video som M4A på iPhone",
+  "eyebrow": "Video till M4A",
+  "card_title": "Video till M4A",
+  "card_summary": "Apples format för ringsignaler och GarageBand.",
+  "quick_answer": "För att konvertera video till M4A på iPhone skickar du videon från Bilder eller Filer till ”Extrahera ljud”, trimmar om du vill, trycker på ”Extrahera ljud” och väljer M4A. Extrahera ljud från video⁺ sparar en M4A-fil (AAC) som passar för GarageBand, iMovie, musikspelare och ringsignaler.",
+  "intro": "<p>M4A är Apples eget ljudformat. Vid liknande kvalitet är det mindre än MP3, och det är just det format iPhone förväntar sig för ringsignaler och GarageBand-projekt.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Trimma önskad del (valfritt)",
+        "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Extrahera som M4A",
+        "text": "Tryck på ”Extrahera ljud” och välj formatet M4A.",
+        "image": 2
+      },
+      {
+        "name": "Spara eller skicka filen",
+        "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A eller MP3 – när du ska välja M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Bäst för</td><td>iPhone, Mac, ringsignaler, GarageBand</td><td>Allt annat – Windows, Android, bil</td></tr>\n<tr><td>Filstorlek</td><td>Mindre vid samma kvalitet</td><td>Lite större</td></tr>\n<tr><td>Kompatibilitet</td><td>Mycket bra</td><td>Universell</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Använd M4A som ringsignal",
+      "html": "<p>I iOS 26 kan en M4A-fil på under 30 sekunder ställas in som ringsignal direkt från Filer. Läs mer: <a href=\"/sv/guides/video-to-ringtone-iphone/\">så gör du en ringsignal från en video</a>.</p>"
+    },
+    {
+      "heading": "Öppna i GarageBand eller iMovie",
+      "html": "<p>Spara M4A-filen i Filer och importera den via filbläddraren i GarageBand eller iMovie – som bakgrundsmusik, speakerröst eller ljudeffekt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Är M4A bättre än MP3?",
+      "answer": "Vid samma bithastighet låter M4A (AAC) oftast lika bra eller bättre och tar mindre plats. MP3 är kompatibelt med fler enheter."
+    },
+    {
+      "question": "Kan man skapa M4A med Genvägar?",
+      "answer": "Ja, åtgärden ”Koda media” med alternativet ”Endast ljud” skapar M4A. Men då kan man inte trimma ljudet eller spara som MP3 – det kan appen."
+    },
+    {
+      "question": "Är det gratis att spara som M4A?",
+      "answer": "Ja, den grundläggande extraheringen i Extrahera ljud från video⁺ är gratis, inklusive export till M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

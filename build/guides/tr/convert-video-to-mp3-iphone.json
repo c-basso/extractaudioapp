@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "iphone video mp3 çevirme",
+  "title": "iPhone’da video MP3’e nasıl çevrilir? Hızlı ve ücretsiz",
+  "description": "iPhone’daki her videoyu ücretsiz dönüştürücüyle saniyeler içinde MP3’e çevir. Doğrudan Fotoğraflar’dan, yükleme olmadan, kırpma desteğiyle. Adımlar burada.",
+  "h1": "iPhone’da video MP3’e nasıl çevrilir?",
+  "eyebrow": "Videodan MP3’e",
+  "card_title": "Videoyu MP3’e çevirme",
+  "card_summary": "iPhone’daki her video evrensel bir MP3 olsun.",
+  "quick_answer": "Videoyu Fotoğraflar’da aç, Paylaş’a dokun ve Extract Audio from Video⁺ uygulamasını seç. Gerekirse kırp, “Sesi Çıkar”a dokun ve MP3 olarak dışa aktar. MP3 iPhone’unda kalır; Dosyalar’a kaydedebilir, AirDrop ile ya da herhangi bir uygulamaya gönderebilirsin. Bilgisayar, yükleme veya hesap gerekmez.",
+  "intro": "<p>MP3 en uyumlu ses formatıdır: her arabada, her bilgisayarda ve her programda çalar. Telefonu elinden bırakmadan iPhone’daki her videoyu MP3’e çevirmenin yolu şu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "MP3 olarak çıkar",
+        "text": "“Sesi Çıkar”a dokun ve MP3’ü seç. Dönüştürme iPhone’unda yapılır.",
+        "image": 2
+      },
+      {
+        "name": "Ses dosyasını kaydet veya paylaş",
+        "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Neden online dönüştürücü değil de uygulama?",
+      "html": "<p>Online dönüştürücüler tüm videoyu yüklemeni, beklemeni ve MP3’ü tekrar indirmeni ister — mobil veride yavaş ve özel videolar için riskli. Uygulama çevrimdışı çalışır, dosyayı cihazda tutar ve dönüştürmeden önce kırpar. Karşılaştırma: <a href=\"/tr/guides/extract-audio-online-vs-app/\">online mı uygulama mı</a>.</p>"
+    },
+    {
+      "heading": "Hangi videolar MP3’e çevrilebilir?",
+      "html": "<p>iPhone’un oynatabildiği her şey: kamera kayıtları (<a href=\"/tr/guides/mov-to-mp3-iphone/\">MOV</a>), indirilen klipler (<a href=\"/tr/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/tr/guides/screen-recording-to-audio-iphone/\">ekran kayıtları</a> ve Mesajlar, WhatsApp ya da AirDrop ile gelen videolar.</p>"
+    },
+    {
+      "heading": "MP3 ile neler yapabilirsin",
+      "html": "<ul>\n<li><strong>Dosyalar</strong>’a kaydedip çevrimdışı dinle.</li>\n<li><strong>AirDrop</strong> ile Mac’ine gönder.</li>\n<li>30 saniyesinden <a href=\"/tr/guides/video-to-ringtone-iphone/\">zil sesi</a> yap.</li>\n<li>GarageBand, CapCut veya bir podcast düzenleyicisine aktar.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone uygulamasız video MP3’e çevirebilir mi?",
+      "answer": "Doğrudan hayır. Kestirmeler sesi yalnızca M4A olarak kaydeder, MP3 olarak değil. iPhone’da MP3 için bir dönüştürücü uygulamaya veya web sitesine ihtiyacın var."
+    },
+    {
+      "question": "MP3’e çevirmek ücretsiz mi?",
+      "answer": "Evet, Extract Audio from Video⁺ içindeki temel dönüştürme ücretsizdir. Uygulama içi satın alımlar ekstra özellikler ekler."
+    },
+    {
+      "question": "Videoyu MP3’e çevirmek için Wi-Fi gerekir mi?",
+      "answer": "Hayır. Dönüştürme iPhone’da yapılır ve çevrimdışı çalışır. Sadece iCloud’daki videoların önce indirilmesi gerekir."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

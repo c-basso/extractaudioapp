@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "extrage doar o parte din sunetul unui video iphone",
+  "title": "Cum extragi doar o parte din sunetul unui video pe iPhone",
+  "description": "Ai nevoie doar de 10 secunde de sunet? Decupează videoclipul pe iPhone și extrage doar acea porțiune ca MP3 sau M4A. Trage marcajele, ascultă, exportă. Gratuit.",
+  "h1": "Cum extragi doar o parte din sunetul unui video pe iPhone",
+  "eyebrow": "Decupare",
+  "card_title": "Doar o parte din sunet",
+  "card_summary": "Decupare la secundă.",
+  "quick_answer": "Ca să extragi doar o parte din sunetul unui video, deschide-l în Extract Audio from Video⁺, atinge „Decupează video”, trage marcajele galbene de început și sfârșit în jurul porțiunii dorite, atinge „Salvează” și apoi „Extrage audio”. Se exportă doar partea selectată, ca MP3 sau M4A.",
+  "intro": "<p>De obicei nu ai nevoie de toată pista — doar de un citat, un refren sau un efect sonor. Dacă decupezi întâi, obții un fișier mic și curat.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Deschide aplicația și alege un video",
+        "text": "Pornește Extract Audio from Video⁺ și alege un video din Poze sau Fișiere. Mai rapid: în Poze, atinge Partajează la videoclip și alege aplicația.",
+        "image": 2
+      },
+      {
+        "name": "Atinge „Decupează video”",
+        "text": "Pe ecranul de extragere, atinge „Decupează video” ca să deschizi cronologia.",
+        "image": 2
+      },
+      {
+        "name": "Trage marcajele",
+        "text": "Mută marcajul galben din stânga la început și pe cel din dreapta la sfârșit. Timpii afișați arată selecția exactă. Ascultă și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Extrage și salvează fragmentul",
+        "text": "Atinge „Extrage audio”. Se exportă doar partea decupată — partajeaz-o sau salveaz-o în Fișiere.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sfaturi pentru o decupare precisă",
+      "html": "<ul>\n<li>Lasă o jumătate de secundă înainte și după vorbire, ca să nu tai cuvinte.</li>\n<li>Pentru un ton de apel selectează cel mult 30 de secunde.</li>\n<li>Mai multe fragmente din același video? Repetă decuparea pentru fiecare — totul rămâne în bibliotecă.</li>\n</ul>"
+    },
+    {
+      "heading": "Ce se decupează cel mai des",
+      "html": "<p>O frază dintr-un discurs, refrenul unei melodii, un efect pentru montaj, primele cuvinte ale copilului tău sau acel minut important dintr-o ședință lungă.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pot tăia sunetul unui video pe iPhone?",
+      "answer": "Da. Decupează videoclipul în Extract Audio from Video⁺ la porțiunea de care ai nevoie și extrage — se salvează ca audio doar acea parte."
+    },
+    {
+      "question": "Decuparea modifică videoclipul original?",
+      "answer": "Nu. Originalul din Poze rămâne neschimbat; se decupează doar fișierul audio exportat."
+    },
+    {
+      "question": "Pot extrage mai multe părți din același video?",
+      "answer": "Da. Decupează și extrage din nou pentru fiecare parte."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

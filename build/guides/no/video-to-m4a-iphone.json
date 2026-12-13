@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video til m4a iphone",
+  "title": "Video til M4A på iPhone – MP4 og MOV til M4A gratis",
+  "description": "Lagre lyden fra en video som M4A på iPhone for ringetoner, GarageBand og Apples apper. Gratis, på enheten, med klipping. MP4 eller MOV til M4A med fire trykk.",
+  "h1": "Slik lagrer du lyden fra en video som M4A på iPhone",
+  "eyebrow": "Video til M4A",
+  "card_title": "Video til M4A",
+  "card_summary": "Apples format for ringetoner og GarageBand.",
+  "quick_answer": "For å konvertere video til M4A på iPhone sender du videoen fra Bilder eller Filer til «Trekk ut lyd», klipper om du vil, trykker på «Trekk ut lyd» og velger M4A. Trekk ut lyd fra video⁺ lagrer en M4A-fil (AAC) som passer til GarageBand, iMovie, musikkspillere og ringetoner.",
+  "intro": "<p>M4A er Apples eget lydformat. Ved lignende kvalitet er det mindre enn MP3, og det er nettopp formatet iPhone forventer for ringetoner og GarageBand-prosjekter.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
+        "image": 2
+      },
+      {
+        "name": "Klipp ut ønsket del (valgfritt)",
+        "text": "Trykk på «Klipp video», dra de gule markørene til start og slutt på delen du vil ha, lytt og trykk på «Lagre».",
+        "image": 3
+      },
+      {
+        "name": "Trekk ut som M4A",
+        "text": "Trykk på «Trekk ut lyd» og velg formatet M4A.",
+        "image": 2
+      },
+      {
+        "name": "Arkiver eller send filen",
+        "text": "Den ferdige lydfilen vises i biblioteket. Trykk på Del for å arkivere den i Filer, sende den med AirDrop eller til hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A eller MP3 – når du bør velge M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Best til</td><td>iPhone, Mac, ringetoner, GarageBand</td><td>Alt annet – Windows, Android, bil</td></tr>\n<tr><td>Filstørrelse</td><td>Mindre ved samme kvalitet</td><td>Litt større</td></tr>\n<tr><td>Kompatibilitet</td><td>Svært god</td><td>Universell</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Bruk M4A som ringetone",
+      "html": "<p>I iOS 26 kan en M4A-fil på under 30 sekunder settes som ringetone rett fra Filer. Les mer: <a href=\"/no/guides/video-to-ringtone-iphone/\">slik lager du en ringetone fra en video</a>.</p>"
+    },
+    {
+      "heading": "Åpne i GarageBand eller iMovie",
+      "html": "<p>Arkiver M4A-filen i Filer og importer den via filnavigeringen i GarageBand eller iMovie – som bakgrunnsmusikk, voiceover eller lydeffekt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Er M4A bedre enn MP3?",
+      "answer": "Ved samme bitrate høres M4A (AAC) som regel like bra eller bedre ut og tar mindre plass. MP3 er kompatibelt med flere enheter."
+    },
+    {
+      "question": "Kan man lage M4A med Snarveier?",
+      "answer": "Ja, handlingen «Kod medier» med valget «Kun lyd» lager M4A. Men da kan man ikke klippe lyden eller lagre som MP3 – det kan appen."
+    },
+    {
+      "question": "Er det gratis å lagre som M4A?",
+      "answer": "Ja, det grunnleggende uttrekket i Trekk ut lyd fra video⁺ er gratis, inkludert eksport til M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

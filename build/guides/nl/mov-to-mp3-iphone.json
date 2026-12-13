@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-27",
+  "keywords": "mov naar mp3 iphone",
+  "title": "MOV naar MP3 op je iPhone — geluid uit je camera-video’s",
+  "description": "Video’s van je iPhone-camera zijn MOV-bestanden. Zet MOV direct op je telefoon om naar MP3: kies de clip, snijd bij, tik op ‘Audio extraheren’. Gratis, offline.",
+  "h1": "Zo zet je MOV om naar MP3 op je iPhone",
+  "eyebrow": "MOV naar MP3",
+  "card_title": "MOV naar MP3",
+  "card_summary": "Camera-opnamen omgezet naar audio.",
+  "quick_answer": "Elke video die je met de iPhone-camera maakt, is een MOV-bestand. Om MOV naar MP3 om te zetten, open je de clip in Foto’s, tik je op Deel, kies je Audio uit Video naar MP3⁺, snijd je eventueel bij en tik je op ‘Audio extraheren’. De MP3 staat daarna op je iPhone — geen computer nodig.",
+  "intro": "<p>MOV is Apples videoformaat en het formaat van je camera: concerten, speeches, een vriend met een gitaar, een stem die je wilt bewaren. Als MP3 luister je het overal.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Tik op ‘Audio extraheren’",
+        "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar of deel het audiobestand",
+        "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Waarvoor MOV naar MP3 handig is",
+      "html": "<ul>\n<li>Het geluid van een gefilmd concert of optreden bewaren.</li>\n<li>Een gefilmde speech of toost als audioherinnering bewaren.</li>\n<li>Een bandrepetitie delen zonder enorm videobestand.</li>\n<li>Een opgenomen <a href=\"/nl/guides/lecture-video-to-audio-iphone/\">college</a> onderweg luisteren.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K en filmmodus",
+      "html": "<p>HEVC- en 4K-opnamen worden op dezelfde manier omgezet. Alleen het geluid wordt verwerkt, dus zelfs enorme MOV-bestanden leveren kleine audiobestanden op.</p>"
+    },
+    {
+      "heading": "Waarom niet op de computer?",
+      "html": "<p>Een MOV van een paar gigabyte naar je computer kopiëren alleen om het geluid eraf te halen, duurt langer dan omzetten op je iPhone. De app doet het waar de video al staat.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "In welk formaat filmt de iPhone?",
+      "answer": "De iPhone-camera maakt MOV-bestanden, meestal met HEVC- of H.264-video en AAC-audio."
+    },
+    {
+      "question": "Kan ik MOV zonder kwaliteitsverlies naar MP3 omzetten?",
+      "answer": "De app behoudt de kwaliteit van de opname: de MP3 klinkt zoals de video bij het afspelen."
+    },
+    {
+      "question": "Kan ik MOV ook naar M4A omzetten?",
+      "answer": "Ja, kies M4A als formaat. Handig voor beltonen en Apple-apps."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

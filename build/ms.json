@@ -20,11 +20,15 @@
     "geo_region": "MY",
     "geo_placename": "Malaysia"
   },
+  "header": {
+    "app_name": "Ekstrak Audio daripada Video⁺"
+  },
   "app_info": {
     "name": "Ekstrak Audio daripada Video⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "MYR"
   },
   "nav": {
     "how": "Cara ia berfungsi",
@@ -172,7 +176,18 @@
     "title": "Panduan untuk setiap keperluan “video ke audio”",
     "subtitle": "Jawapan langkah demi langkah untuk soalan paling lazim – dengan tangkapan skrin.",
     "all_label": "Semua panduan",
-    "read_label": "Baca"
+    "read_label": "Baca",
+    "labels": {
+      "home": "Utama",
+      "guides": "Panduan",
+      "reading_time": "{n} minit bacaan"
+    },
+    "hub": {
+      "title": "Panduan: ekstrak audio daripada video di iPhone (MP3, M4A)",
+      "h1": "Cara ekstrak audio daripada video di iPhone: semua panduan",
+      "subtitle": "Pilih tugas anda. Setiap panduan mengandungi jawapan ringkas, langkah tepat dengan tangkapan skrin dan penyelesaian masalah lazim.",
+      "description": "Panduan langkah demi langkah untuk iPhone: audio daripada video, MP4 dan MOV ke MP3 atau M4A, potong audio, lagu dari video, nada dering. Percuma, tanpa awan."
+    }
   },
   "faq": {
     "eyebrow": "Soalan",
@@ -257,20 +272,15 @@
     "support_text": "Sokongan",
     "languages_title": "Bahasa",
     "developer_info": "Dibangunkan oleh Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Hak cipta terpelihara."
+    "copyright": "© {year} c-basso. Hak cipta terpelihara.",
+    "about_text": "Tentang"
   },
   "floating_cta": {
     "text": "Muat turun percuma"
   },
   "guide_ui": {
-    "lang": "ms",
-    "og_locale": "ms_MY",
-    "locale": "ms-MY",
-    "home": "Utama",
-    "guides": "Panduan",
     "guide": "Panduan",
     "updated": "Dikemas kini:",
-    "min_read": "minit bacaan",
     "by": "oleh",
     "quick_answer": "Jawapan ringkas",
     "step_by_step": "Langkah demi langkah",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "skrin ekstrak audio",
     "ratings": "penilaian",
     "free": "Percuma",
-    "iphone_app": "apl iPhone",
-    "step": "Langkah",
-    "hub_title": "Panduan: ekstrak audio daripada video di iPhone (MP3, M4A)",
-    "hub_description": "Panduan langkah demi langkah untuk iPhone: audio daripada video, MP4 dan MOV ke MP3 atau M4A, potong audio, lagu dari video, nada dering. Percuma, tanpa awan.",
-    "hub_h1": "Cara ekstrak audio daripada video di iPhone: semua panduan",
-    "hub_sub": "Pilih tugas anda. Setiap panduan mengandungi jawapan ringkas, langkah tepat dengan tangkapan skrin dan penyelesaian masalah lazim.",
-    "published": "2026-09-28"
+    "step": "Langkah"
   }
 }

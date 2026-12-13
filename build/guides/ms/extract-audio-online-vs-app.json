@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "ekstrak audio video online",
+  "title": "Ekstrak audio video secara online atau dengan apl iPhone?",
+  "description": "Ekstrak audio daripada video secara online atau dengan apl? Kami bandingkan privasi, kelajuan, had dan potongan di iPhone – dan pilihan terbaik untuk anda.",
+  "h1": "Ekstrak audio video secara online atau dengan apl: mana satu di iPhone",
+  "eyebrow": "Online atau apl",
+  "card_title": "Online atau apl",
+  "card_summary": "Privasi, kelajuan dan had – perbandingan.",
+  "quick_answer": "Perkhidmatan online boleh digunakan pada mana-mana peranti, tetapi anda perlu memuat naik seluruh video, menunggu pemprosesan dan memuat turun hasilnya – perlahan dengan data mudah alih dan tidak selamat untuk rakaman peribadi. Di iPhone, apl seperti Ekstrak Audio daripada Video⁺ lebih pantas, berfungsi di luar talian, menyimpan video pada peranti dan boleh memotong audio.",
+  "intro": "<p>Carian “ekstrak audio video online” memaparkan berpuluh-puluh laman percuma. Pada komputer riba dengan internet laju, ia mudah. Di iPhone, ceritanya berbeza.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hantar video ke apl",
+        "text": "Buka video dalam Foto atau Fail, ketik Kongsi dan pilih “Ekstrak Audio”. Apl dibuka dengan video yang sudah dimuatkan.",
+        "image": 2
+      },
+      {
+        "name": "Potong bahagian yang dikehendaki (pilihan)",
+        "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ketik “Ekstrak Audio”",
+        "text": "Ketik “Ekstrak Audio” – trek audio ditukar terus di iPhone dalam beberapa saat, dan tiada apa-apa dimuat naik ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau hantar fail",
+        "text": "Fail audio yang siap muncul dalam pustaka. Ketik Kongsi untuk menyimpannya ke Fail, menghantarnya melalui AirDrop atau ke mana-mana apl.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perbandingan",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Perkhidmatan online</th><th>Ekstrak Audio daripada Video⁺</th></tr></thead><tbody>\n<tr><td>Privasi</td><td>Video dimuat naik ke pelayan orang lain</td><td>Kekal di iPhone</td></tr>\n<tr><td>Kelajuan</td><td>Muat naik + giliran + muat turun</td><td>Saat, pada peranti</td></tr>\n<tr><td>Tanpa internet</td><td>Tidak</td><td>Ya</td></tr>\n<tr><td>Had saiz</td><td>Kerap pada pelan percuma</td><td>Hanya storan iPhone</td></tr>\n<tr><td>Potongan</td><td>Kadang-kadang</td><td>Garis masa terbina dalam</td></tr>\n<tr><td>Iklan dan tetingkap timbul</td><td>Kerap</td><td>Tiada iklan web</td></tr>\n<tr><td>Harga</td><td>Percuma dengan had</td><td>Ciri asas percuma</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Bila perkhidmatan online masuk akal",
+      "html": "<p>Jika anda menggunakan komputer Windows dan video sudah ada di situ, penukar online yang dipercayai sudah memadai. Jangan muat naik perkara peribadi: video keluarga, mesyuarat kerja atau bahan pelanggan.</p>"
+    },
+    {
+      "heading": "Bila apl lebih baik",
+      "html": "<p>Jika video ada di iPhone, apl menang: tidak perlu memuat naik melalui rangkaian mudah alih, menunggu dan memuat turun hasil, dan bahagian yang diperlukan boleh dipotong dengan tepat.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Adakah selamat ekstrak audio video secara online?",
+      "answer": "Bergantung pada laman. Video dimuat naik ke pelayan pihak ketiga, jadi elakkan untuk rakaman peribadi. Apl yang berfungsi pada peranti tidak memuat naik apa-apa."
+    },
+    {
+      "question": "Bolehkah ekstrak audio secara percuma di iPhone tanpa muat naik?",
+      "answer": "Boleh. Ekstrak Audio daripada Video⁺ menukar video secara percuma terus pada peranti, dan video tidak dihantar ke mana-mana."
+    },
+    {
+      "question": "Kenapa penukaran online di telefon begitu perlahan?",
+      "answer": "Seluruh video perlu dimuat naik dahulu. Video daripada telefon bersaiz besar, dan kelajuan muat naik rangkaian mudah alih biasanya jauh lebih rendah daripada kelajuan muat turun."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

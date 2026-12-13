@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "retallar àudio de vídeo iphone",
+  "title": "Com retallar només una part de l’àudio d’un vídeo a l’iPhone",
+  "description": "Només necessites 10 segons de so? Retalla el vídeo a l’iPhone i desa només aquesta part com a MP3 o M4A. Marcadors, previsualització i exportació – gratis.",
+  "h1": "Com extreure només una part de l’àudio d’un vídeo a l’iPhone",
+  "eyebrow": "Retallada",
+  "card_title": "Retalla una part de l’àudio",
+  "card_summary": "Retallada precisa al segon.",
+  "quick_answer": "Per retallar una part de l’àudio d’un vídeo a l’iPhone, obre’l a Extract Audio from Video⁺, toca «Trim Video», arrossega els marcadors grocs d’inici i final al voltant de la part que vols, toca «Save» i després «Extract Audio». Només es desa la part triada, com a MP3 o M4A.",
+  "intro": "<p>Sovint no necessites tota la pista d’àudio, sinó una cita, una tornada o un efecte de so. Si retalles primer, obtens un fragment petit i net.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Obre l’app i tria un vídeo",
+        "text": "Obre Extract Audio from Video⁺ i tria un vídeo de Fotos o Arxius. Més ràpid: a Fotos, toca Compartir en un vídeo i tria «Extract Audio».",
+        "image": 2
+      },
+      {
+        "name": "Toca «Trim Video»",
+        "text": "A la pantalla d’extracció, toca «Trim Video» per obrir la línia de temps.",
+        "image": 2
+      },
+      {
+        "name": "Arrossega els marcadors",
+        "text": "Arrossega els marcadors grocs a l’inici i al final de la part que vols. El temps seleccionat apareix al costat. Escolta-ho i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Extreu i desa",
+        "text": "Toca «Extract Audio» – només s’exporta la part retallada. Envia-la o desa-la a Arxius.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Consells per retallar amb precisió",
+      "html": "<ul>\n<li>Deixa mig segon abans i després de la veu perquè no talles paraules.</li>\n<li>Per a un to de trucada, tria 30 segons com a màxim.</li>\n<li>Necessites diverses parts del mateix vídeo? Repeteix la retallada per a cadascuna – tots els arxius es desen a la biblioteca.</li>\n</ul>"
+    },
+    {
+      "heading": "Què es retalla més sovint",
+      "html": "<p>Una frase d’un discurs, la tornada d’una cançó, un efecte de so per a un muntatge, les primeres paraules d’un nadó o el minut clau d’una reunió llarga.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puc retallar l’àudio d’un vídeo a l’iPhone?",
+      "answer": "Sí. A Extract Audio from Video⁺, retalla el vídeo a la part que vols i extreu-ne l’àudio – només es desa aquesta part."
+    },
+    {
+      "question": "La retallada canvia el vídeo original?",
+      "answer": "No. L’original de Fotos no canvia; només es retalla l’arxiu d’àudio exportat."
+    },
+    {
+      "question": "Puc retallar diverses parts d’un mateix vídeo?",
+      "answer": "Sí. Retalla i extreu l’àudio de nou per a cada part que necessitis."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

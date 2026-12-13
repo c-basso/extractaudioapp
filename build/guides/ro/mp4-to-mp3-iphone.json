@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 în mp3 iphone",
+  "title": "Cum convertești MP4 în MP3 pe iPhone — gratuit, fără upload",
+  "description": "Convertește gratuit MP4 în MP3 pe iPhone: deschide fișierul în Fișiere sau Poze, atinge Partajează și alege aplicația. Offline, cu decupare, în 4 pași.",
+  "h1": "Cum convertești MP4 în MP3 pe iPhone",
+  "eyebrow": "MP4 în MP3",
+  "card_title": "MP4 în MP3",
+  "card_summary": "MP4 descărcate din Fișiere sau Poze în MP3.",
+  "quick_answer": "Ca să convertești MP4 în MP3 pe iPhone, deschide fișierul în Fișiere sau Poze, atinge Partajează și alege Extract Audio from Video⁺. Decupează dacă vrei, atinge „Extrage audio”, alege MP3 și salvează. Gratuit, pe dispozitiv și fără internet.",
+  "intro": "<p>Fișierele MP4 vin de obicei ca descărcări, atașamente de e-mail sau prin AirDrop, așa că stau adesea în aplicația <strong>Fișiere</strong>, nu în Poze. Aplicația lucrează cu ambele.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Găsește fișierul MP4",
+        "text": "Deschide Fișiere (Descărcări, iCloud Drive sau „Pe iPhone”) sau Poze și găsește MP4-ul.",
+        "image": 2
+      },
+      {
+        "name": "Trimite-l în aplicație",
+        "text": "Ține apăsat pe fișier, atinge Partajează și alege aplicația. MP4-ul se deschide în ea.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Salvează ca MP3",
+        "text": "Atinge „Extrage audio”, alege MP3, apoi Partajează → Salvează în Fișiere ca să pui MP3-ul lângă MP4-ul original.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4 și MP3 într-o propoziție",
+      "html": "<p>MP4 este un container cu imagine <em>și</em> sunet; MP3 conține doar sunet. La conversie rămâne pista audio și dispare imaginea — fișierul devine mult mai mic și merge în orice player.</p>"
+    },
+    {
+      "heading": "MP4 din WhatsApp, Telegram și e-mail",
+      "html": "<p>Salvează mai întâi atașamentul: în conversație deschide videoclipul → Partajează → „Salvează video” (în Poze) sau „Salvează în Fișiere”. Apoi urmează pașii de mai sus. Convertește doar videoclipuri care îți aparțin sau la care ai drepturi.</p>"
+    },
+    {
+      "heading": "Preferi M4A?",
+      "html": "<p>Pentru tonuri de apel și aplicații Apple, M4A e alegerea mai bună. Vezi <a href=\"/ro/guides/video-to-m4a-iphone/\">cum transformi un video în M4A pe iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pot converti gratuit MP4 în MP3 pe iPhone?",
+      "answer": "Da. Extract Audio from Video⁺ convertește gratuit MP4 în MP3 direct pe dispozitiv. Achizițiile din aplicație deblochează funcții extra."
+    },
+    {
+      "question": "Va fi MP3-ul mai mic decât MP4-ul?",
+      "answer": "Da, de obicei mult mai mic, pentru că pista video este eliminată și rămâne doar sunetul."
+    },
+    {
+      "question": "Pot converti mai multe fișiere MP4?",
+      "answer": "Da. Convertește-le pe rând — fiecare MP3 rămâne în biblioteca aplicației."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

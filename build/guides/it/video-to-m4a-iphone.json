@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "convertire video in m4a iphone",
+  "title": "Convertire un video in M4A su iPhone — MP4 e MOV in M4A",
+  "description": "Salva l’audio dei tuoi video in M4A per suonerie, GarageBand e app Apple. Gratis, sul dispositivo e con taglio. Da MP4 o MOV a M4A in 4 tocchi.",
+  "h1": "Come convertire un video in M4A su iPhone",
+  "eyebrow": "Video in M4A",
+  "card_title": "Video in M4A",
+  "card_summary": "Il formato Apple per suonerie e GarageBand.",
+  "quick_answer": "Per convertire un video in M4A su iPhone, invialo da Foto o File con Condividi a Estrarre Audio da Video⁺, taglia se vuoi, tocca «Estrai audio» e scegli M4A. Otterrai un file M4A (AAC) compatibile con GarageBand, iMovie, lettori audio e suonerie.",
+  "intro": "<p>L’M4A è il formato audio di Apple. A parità di qualità è più leggero dell’MP3 ed è proprio il formato che l’iPhone si aspetta per suonerie e progetti GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Invia il video all’app",
+        "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
+        "image": 2
+      },
+      {
+        "name": "Taglia la parte che ti serve (facoltativo)",
+        "text": "Tocca «Taglia video», trascina i marcatori gialli all’inizio e alla fine della parte che vuoi, ascoltala e tocca «Salva».",
+        "image": 3
+      },
+      {
+        "name": "Estrai in M4A",
+        "text": "Tocca «Estrai audio» e scegli M4A.",
+        "image": 2
+      },
+      {
+        "name": "Salva o condividi il file audio",
+        "text": "Il nuovo file audio compare nella libreria. Tocca Condividi per salvarlo su File, inviarlo con AirDrop o a qualsiasi app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A o MP3: quando scegliere M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Ideale per</td><td>iPhone, Mac, suonerie, GarageBand</td><td>Tutto il resto: Windows, Android, auto</td></tr>\n<tr><td>Dimensioni</td><td>Più leggero a parità di qualità</td><td>Un po’ più pesante</td></tr>\n<tr><td>Compatibilità</td><td>Ottima</td><td>Universale</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Usa l’M4A come suoneria",
+      "html": "<p>Con iOS 26 un M4A di meno di 30 secondi può diventare suoneria direttamente da File. Guida completa: <a href=\"/it/guides/video-to-ringtone-iphone/\">creare una suoneria da un video</a>.</p>"
+    },
+    {
+      "heading": "Aprilo in GarageBand o iMovie",
+      "html": "<p>Salva l’M4A su File e importalo dal browser file di GarageBand o iMovie come base musicale, voce fuori campo o effetto sonoro.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’M4A è meglio dell’MP3?",
+      "answer": "A parità di bitrate l’M4A (AAC) suona in genere uguale o meglio e occupa meno spazio. L’MP3 è compatibile con più dispositivi."
+    },
+    {
+      "question": "Posso ottenere un M4A con Comandi?",
+      "answer": "Sì, l’azione «Codifica contenuto multimediale» con «Solo audio» produce un M4A. Ma non taglia e non esporta in MP3: l’app sì."
+    },
+    {
+      "question": "La conversione in M4A è gratuita?",
+      "answer": "Sì, l’estrazione di base di Estrarre Audio da Video⁺ è gratuita, esportazione M4A inclusa."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

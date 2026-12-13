@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-27",
+  "keywords": "mov în mp3 iphone",
+  "title": "MOV în MP3 pe iPhone — sunetul din filmările cu camera",
+  "description": "Videoclipurile filmate cu iPhone-ul sunt fișiere MOV. Convertește MOV în MP3 direct pe telefon: alege clipul, decupează, atinge „Extrage audio”. Gratuit.",
+  "h1": "Cum convertești MOV în MP3 pe iPhone",
+  "eyebrow": "MOV în MP3",
+  "card_title": "MOV în MP3",
+  "card_summary": "Filmările cu camera, transformate în audio.",
+  "quick_answer": "Orice video filmat cu camera iPhone-ului este un fișier MOV. Ca să-l convertești în MP3, deschide clipul în Poze, atinge Partajează, alege Extract Audio from Video⁺, decupează dacă e nevoie și atinge „Extrage audio”. MP3-ul se salvează pe iPhone — fără calculator.",
+  "intro": "<p>MOV este formatul video Apple și cel în care filmează camera ta: concerte, discursuri, un prieten la chitară, o voce pe care vrei s-o păstrezi. Ca MP3 îl asculți oriunde.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Atinge „Extrage audio”",
+        "text": "Atinge „Extrage audio”. Pista audio este convertită pe iPhone în câteva secunde — nu se încarcă nimic pe internet.",
+        "image": 2
+      },
+      {
+        "name": "Salvează sau partajează fișierul audio",
+        "text": "Noul fișier audio apare în bibliotecă. Atinge Partajează pentru a-l salva în Fișiere, a-l trimite prin AirDrop sau în orice aplicație.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "La ce e bun MOV în MP3",
+      "html": "<ul>\n<li>Păstrezi sunetul unui concert sau spectacol pe care l-ai filmat.</li>\n<li>Salvezi un discurs sau un toast ca amintire audio.</li>\n<li>Trimiți o repetiție trupei fără un fișier video uriaș.</li>\n<li>Asculți un <a href=\"/ro/guides/lecture-video-to-audio-iphone/\">curs înregistrat</a> pe drum.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K și modul Cinematic",
+      "html": "<p>Înregistrările HEVC și 4K se convertesc la fel. Se procesează doar sunetul, așa că și fișierele MOV foarte mari devin fișiere audio mici.</p>"
+    },
+    {
+      "heading": "De ce nu pe calculator?",
+      "html": "<p>Să muți un MOV de câțiva gigabytes pe calculator doar ca să-i scoți sunetul durează mai mult decât conversia pe iPhone. Aplicația o face acolo unde e deja videoclipul.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "În ce format filmează iPhone-ul?",
+      "answer": "Camera iPhone-ului salvează fișiere MOV, de obicei cu video HEVC sau H.264 și audio AAC."
+    },
+    {
+      "question": "Pierd calitate când convertesc MOV în MP3?",
+      "answer": "Aplicația păstrează calitatea înregistrării originale — MP3-ul sună ca videoclipul la redare."
+    },
+    {
+      "question": "Pot converti MOV în M4A?",
+      "answer": "Da, alege formatul M4A. E potrivit pentru tonuri de apel și aplicații Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

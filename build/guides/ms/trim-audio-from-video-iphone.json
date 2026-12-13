@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "cara potong audio daripada video di iphone",
+  "title": "Cara potong sebahagian audio daripada video di iPhone",
+  "description": "Hanya perlukan 10 saat audio? Potong video di iPhone dan simpan bahagian itu sahaja sebagai MP3 atau M4A. Penanda, pratonton dan eksport – percuma.",
+  "h1": "Cara ambil sebahagian sahaja audio daripada video di iPhone",
+  "eyebrow": "Potong",
+  "card_title": "Potong sebahagian audio",
+  "card_summary": "Potongan tepat sehingga ke saat.",
+  "quick_answer": "Untuk memotong sebahagian audio daripada video di iPhone, buka video dalam Ekstrak Audio daripada Video⁺, ketik “Potong Video”, seret penanda kuning mula dan akhir di sekitar bahagian yang dikehendaki, ketik “Simpan”, kemudian “Ekstrak Audio”. Hanya bahagian yang dipilih disimpan sebagai MP3 atau M4A.",
+  "intro": "<p>Selalunya yang diperlukan bukan seluruh trek audio, tetapi satu petikan, korus atau kesan bunyi. Dengan memotong dahulu, anda mendapat klip yang kecil dan bersih.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka apl dan pilih video",
+        "text": "Buka Ekstrak Audio daripada Video⁺ dan pilih video dari Foto atau Fail. Lebih pantas: dalam Foto, ketik Kongsi pada video dan pilih “Ekstrak Audio”.",
+        "image": 2
+      },
+      {
+        "name": "Ketik “Potong Video”",
+        "text": "Pada skrin ekstrak, ketik “Potong Video” untuk membuka garis masa.",
+        "image": 2
+      },
+      {
+        "name": "Seret penanda",
+        "text": "Seret penanda kuning kiri ke titik mula dan kanan ke titik akhir. Masa pilihan dipaparkan di sebelahnya. Dengar, kemudian ketik “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ekstrak dan simpan",
+        "text": "Ketik “Ekstrak Audio” – hanya bahagian yang dipotong dieksport. Hantar atau simpan ke Fail.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Petua memotong dengan tepat",
+      "html": "<ul>\n<li>Tinggalkan setengah saat sebelum dan selepas percakapan supaya perkataan tidak terpotong.</li>\n<li>Untuk nada dering, pilih maksimum 30 saat.</li>\n<li>Perlukan beberapa bahagian daripada video yang sama? Ulang potongan untuk setiap bahagian – semua fail disimpan dalam pustaka.</li>\n</ul>"
+    },
+    {
+      "heading": "Apa yang biasanya dipotong",
+      "html": "<p>Satu ayat daripada ucapan, korus lagu, kesan bunyi untuk suntingan, perkataan pertama anak atau satu minit paling penting daripada rakaman mesyuarat yang panjang.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bolehkah memotong audio daripada video di iPhone?",
+      "answer": "Boleh. Potong video kepada bahagian yang dikehendaki dalam Ekstrak Audio daripada Video⁺ dan ekstrak audionya – hanya bahagian itu disimpan."
+    },
+    {
+      "question": "Adakah potongan mengubah video asal?",
+      "answer": "Tidak. Video asal dalam Foto kekal sama; hanya fail audio yang dieksport dipotong."
+    },
+    {
+      "question": "Bolehkah memotong beberapa bahagian daripada satu video?",
+      "answer": "Boleh. Potong dan ekstrak semula untuk setiap bahagian yang diperlukan."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

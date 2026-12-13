@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "video in mp3 umwandeln online",
+  "title": "Video in MP3 umwandeln online oder per App? iPhone-Vergleich",
+  "description": "Video online in MP3 umwandeln oder per App? Datenschutz, Tempo, Limits und Zuschneiden auf dem iPhone im Vergleich – und warum die App auf dem Handy gewinnt.",
+  "h1": "Video in MP3 umwandeln: online oder per App auf dem iPhone?",
+  "eyebrow": "Online vs. App",
+  "card_title": "Online oder App",
+  "card_summary": "Datenschutz, Tempo und Limits im Vergleich.",
+  "quick_answer": "Online-Konverter funktionieren auf jedem Gerät, verlangen aber, dass Sie das ganze Video hochladen, warten und das Ergebnis herunterladen – langsam im Mobilfunknetz und nicht privat. Auf dem iPhone ist eine App wie Audio aus Video – MP3 & M4A schneller, arbeitet offline, behält Videos auf dem Gerät und schneidet vor dem Export zu.",
+  "intro": "<p>Wer „Video in MP3 umwandeln online“ sucht, findet Dutzende kostenlose Websites. Am Laptop mit schnellem Internet sind sie praktisch. Auf dem iPhone sieht die Rechnung anders aus.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video an die App senden",
+        "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
+        "image": 2
+      },
+      {
+        "name": "Gewünschten Teil zuschneiden (optional)",
+        "text": "Tippen Sie auf „Video zuschneiden“, ziehen Sie die gelben Marker an Anfang und Ende des gewünschten Teils, hören Sie kurz rein und tippen Sie auf „Sichern“.",
+        "image": 3
+      },
+      {
+        "name": "Auf „Audio extrahieren“ tippen",
+        "text": "Tippen Sie auf „Audio extrahieren“. Die Tonspur wird in Sekunden direkt auf dem iPhone umgewandelt – nichts wird hochgeladen.",
+        "image": 2
+      },
+      {
+        "name": "Audiodatei sichern oder teilen",
+        "text": "Die neue Audiodatei erscheint in der Mediathek. Tippen Sie auf „Teilen“, um sie in Dateien zu sichern, per AirDrop zu senden oder an jede App weiterzugeben.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Direkter Vergleich",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online-Konverter</th><th>Audio aus Video – MP3 & M4A</th></tr></thead><tbody>\n<tr><td>Datenschutz</td><td>Video wird auf fremden Server geladen</td><td>Bleibt auf dem iPhone</td></tr>\n<tr><td>Tempo</td><td>Upload + Warteschlange + Download</td><td>Sekunden, auf dem Gerät</td></tr>\n<tr><td>Offline</td><td>Nein</td><td>Ja</td></tr>\n<tr><td>Größenlimits</td><td>Bei Gratis-Tarifen üblich</td><td>Nur durch Speicher begrenzt</td></tr>\n<tr><td>Zuschneiden</td><td>Manchmal</td><td>Eingebaute Zeitleiste</td></tr>\n<tr><td>Werbung &amp; Pop-ups</td><td>Häufig</td><td>Keine Web-Pop-ups</td></tr>\n<tr><td>Preis</td><td>Gratis mit Limits</td><td>Grundfunktion gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Wann ein Online-Tool sinnvoll ist",
+      "html": "<p>Sitzen Sie am Windows-PC und liegt das Video schon dort, ist ein seriöser Web-Konverter in Ordnung. Laden Sie aber nichts Privates hoch – Familienvideos, Meetings, Kundenmaterial.</p>"
+    },
+    {
+      "heading": "Wann die App besser ist",
+      "html": "<p>Liegt das Video auf dem iPhone, gewinnt die App: kein Upload übers Mobilfunknetz, kein Warten, kein Download – und Sie schneiden genau den Teil zu, den Sie brauchen.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist es sicher, Videos online in MP3 umzuwandeln?",
+      "answer": "Das hängt von der Website ab. Ihr Video landet auf einem fremden Server – für private Inhalte besser vermeiden. Apps, die auf dem Gerät arbeiten, laden nichts hoch."
+    },
+    {
+      "question": "Gibt es eine kostenlose Möglichkeit ohne Upload auf dem iPhone?",
+      "answer": "Ja. Audio aus Video – MP3 & M4A ist kostenlos und wandelt direkt auf dem Gerät um – Ihr Video wird nie hochgeladen."
+    },
+    {
+      "question": "Warum ist die Online-Umwandlung auf dem Handy so langsam?",
+      "answer": "Weil zuerst das ganze Video hochgeladen werden muss. Handyvideos sind groß, und der Upload im Mobilfunknetz ist meist viel langsamer als der Download."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

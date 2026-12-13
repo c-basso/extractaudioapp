@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "konverter video til mp3 iphone",
+  "title": "Sådan konverterer du video til MP3 på iPhone – gratis",
+  "description": "Konverter enhver video fra iPhone til MP3 på få sekunder. Virker fra Fotos, filerne bliver på enheden, og du kan beskære før eksport. Trin-for-trin-guide.",
+  "h1": "Sådan konverterer du video til MP3 på iPhone",
+  "eyebrow": "Video til MP3",
+  "card_title": "Video til MP3 på iPhone",
+  "card_summary": "Enhver video til universel MP3.",
+  "quick_answer": "Åbn videoen i Fotos, tryk på Del, og vælg »Udtræk lyd« (Udtræk lyd fra video⁺). Beskær efter behov, tryk på »Udtræk lyd«, og gem som MP3. Filen bliver på iPhone – du kan sende den til Filer, med AirDrop eller til en hvilken som helst app. Ingen computer eller konto er nødvendig.",
+  "intro": "<p>MP3 er det mest kompatible lydformat: det afspilles i enhver bil, på enhver computer og i ethvert redigeringsprogram. Sådan konverterer du video til MP3 uden at slippe iPhone.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åbn videoen i Fotos eller Filer, tryk på Del, og vælg »Udtræk lyd«. Appen åbner med videoen allerede indlæst.",
+        "image": 2
+      },
+      {
+        "name": "Beskær det ønskede stykke (valgfrit)",
+        "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
+        "image": 3
+      },
+      {
+        "name": "Udtræk som MP3",
+        "text": "Tryk på »Udtræk lyd«, og vælg formatet MP3. Konverteringen fra video til MP3 sker direkte på iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Gem eller send filen",
+        "text": "Den færdige lydfil vises i biblioteket. Tryk på Del for at gemme den i Filer, sende den med AirDrop eller til en hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Hvorfor en app og ikke en onlinekonverter?",
+      "html": "<p>Onlinekonvertere kræver, at du uploader hele videoen, venter i kø og henter MP3-filen igen – langsomt på mobildata og risikabelt for private videoer. Appen virker offline, beholder filen på enheden og lader dig beskære optagelsen før konvertering. Detaljeret sammenligning: <a href=\"/da/guides/extract-audio-online-vs-app/\">online eller app</a>.</p>"
+    },
+    {
+      "heading": "Hvilke videoer kan konverteres til MP3?",
+      "html": "<p>Alt, som iPhone kan afspille: optagelser fra kameraet (<a href=\"/da/guides/mov-to-mp3-iphone/\">MOV</a>), hentede videoer (<a href=\"/da/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/da/guides/screen-recording-to-audio-iphone/\">skærmoptagelser</a> og videoer fra Beskeder, Messenger, WhatsApp og AirDrop.</p>"
+    },
+    {
+      "heading": "Hvad du kan gøre med MP3-filen",
+      "html": "<ul>\n<li>Gemme den i <strong>Filer</strong> og lytte offline.</li>\n<li>Sende den til computeren med <strong>AirDrop</strong>.</li>\n<li>Lave 30 sekunder om til en <a href=\"/da/guides/video-to-ringtone-iphone/\">ringetone</a>.</li>\n<li>Føje den til GarageBand, CapCut eller et podcastprogram.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan iPhone konvertere video til MP3 uden en app?",
+      "answer": "Ikke direkte. Genveje kan kun gemme lyd som M4A. Til MP3 på iPhone skal du bruge en app eller et website."
+    },
+    {
+      "question": "Er konvertering til MP3 gratis?",
+      "answer": "Ja, den grundlæggende konvertering i Udtræk lyd fra video⁺ er gratis. Ekstra funktioner fås via køb i appen."
+    },
+    {
+      "question": "Skal man have internet for at konvertere video til MP3?",
+      "answer": "Nej. Konverteringen sker på iPhone og virker offline. Kun videoer, der ligger i iCloud, skal hentes først."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

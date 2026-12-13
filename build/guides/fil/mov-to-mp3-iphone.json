@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov to mp3 iphone",
+  "title": "MOV to MP3 sa iPhone – audio mula sa video ng camera",
+  "description": "MOV file ang mga video mula sa camera ng iPhone. I-convert ang MOV to MP3 sa phone mismo: pumili ng video, i-trim at i-tap ang “Extract Audio”. Libre.",
+  "h1": "Paano i-convert ang MOV to MP3 sa iPhone",
+  "eyebrow": "MOV to MP3",
+  "card_title": "MOV to MP3",
+  "card_summary": "Audio mula sa video ng camera ng iPhone.",
+  "quick_answer": "Sa MOV format sine-save ang lahat ng video mula sa camera ng iPhone. Para magkaroon ng MP3, buksan ang video sa Photos, i-tap ang Share → “Extract Audio”, i-trim kung kailangan at i-tap ang “Extract Audio” sa Extract Audio from Video⁺. Mase-save ang MP3 sa iPhone – hindi kailangan ng computer.",
+  "intro": "<p>Ang MOV ay video format ng Apple na ginagamit ng camera ng iPhone: concert, talumpati, kaibigang nag-gigitara, boses na gusto mong itago. Bilang MP3, mapapakinggan mo ang tunog kahit saan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-tap ang “Extract Audio”",
+        "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
+        "image": 2
+      },
+      {
+        "name": "I-save o ipadala ang file",
+        "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kailan kapaki-pakinabang ang MOV to MP3",
+      "html": "<ul>\n<li>Itago ang audio ng concert o performance na kinunan mo.</li>\n<li>Gawing alaala ang toast o talumpati bilang audio.</li>\n<li>Ipadala ang recording ng practice sa banda nang walang napakalaking video.</li>\n<li>Pakinggan ang <a href=\"/fil/guides/lecture-video-to-audio-iphone/\">na-record na lecture</a> habang bumibiyahe.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K at Cinematic mode",
+      "html": "<p>Parehong proseso para sa HEVC at 4K na video. Audio lang ang kino-convert, kaya kahit napakalaking MOV ay nagiging maliit na audio file.</p>"
+    },
+    {
+      "heading": "Bakit hindi na kailangan ng computer",
+      "html": "<p>Mas matagal ilipat sa computer ang MOV na ilang gigabyte para lang sa audio kaysa i-convert ito sa phone. Ginagawa ito ng app kung nasaan na ang video.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Anong format nagre-record ng video ang iPhone?",
+      "answer": "MOV file ang nire-record ng camera ng iPhone, kadalasan may HEVC o H.264 na video at AAC na audio."
+    },
+    {
+      "question": "Puwede bang i-convert ang MOV to MP3 nang walang bawas sa kalidad?",
+      "answer": "Pinapanatili ng app ang kalidad ng original na recording: kapareho ng tunog ng video ang MP3."
+    },
+    {
+      "question": "Puwede bang i-save ang MOV bilang M4A?",
+      "answer": "Oo, piliin ang M4A. Bagay ito sa ringtone at mga app ng Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

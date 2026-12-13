@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "extreure música de vídeo iphone",
+  "title": "Com extreure la música d’un vídeo a l’iPhone (MP3 o M4A)",
+  "description": "Desa una cançó o la música de fons d’un vídeo a l’iPhone com a MP3 o M4A. Retalla just la cançó, escolta-la sense connexió i comparteix-la. Guia amb imatges.",
+  "h1": "Com extreure la música d’un vídeo a l’iPhone",
+  "eyebrow": "Música",
+  "card_title": "Música d’un vídeo",
+  "card_summary": "Queda’t la cançó, sense la imatge.",
+  "quick_answer": "Per extreure la música d’un vídeo a l’iPhone, obre el vídeo a Fotos, toca Compartir → «Extract Audio», tria la cançó amb els marcadors i, a Extract Audio from Video⁺, toca «Extract Audio». La música es desa com a MP3 o M4A – escolta-la sense connexió a Arxius o envia-la a qualsevol app.",
+  "intro": "<p>La cançó d’un casament, la versió d’un amic, la música del teu muntatge – de vegades el so és el més valuós d’un vídeo. Així el desas com a arxiu de música a part.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envia el vídeo a l’app",
+        "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
+        "image": 2
+      },
+      {
+        "name": "Tria la cançó",
+        "text": "Toca «Trim Video» i arrossega els marcadors grocs perquè quedi només la cançó. Escolta’n l’inici i el final.",
+        "image": 3
+      },
+      {
+        "name": "Toca «Extract Audio»",
+        "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
+        "image": 2
+      },
+      {
+        "name": "Desa o comparteix l’arxiu",
+        "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Com aconseguir el millor so",
+      "html": "<ul>\n<li>Talla les converses i els aplaudiments del principi i del final.</li>\n<li>MP3 per al cotxe i reproductors antics, M4A per a dispositius d’Apple.</li>\n<li>Canvia el nom de l’arxiu a Arxius (mantén premut → «Canviar el nom») per trobar-lo fàcilment.</li>\n</ul>"
+    },
+    {
+      "heading": "Sobre els drets d’autor",
+      "html": "<p>Desa música dels teus vídeos o d’aquells sobre els quals tens drets. Les cançons comercials estan protegides per drets d’autor: una còpia personal de la teva gravació és correcta; publicar música d’altres, no.</p>"
+    },
+    {
+      "heading": "Fes-ne un to de trucada",
+      "html": "<p>Has trobat els teus 30 segons preferits? <a href=\"/ca/guides/video-to-ringtone-iphone/\">Converteix-los en un to de trucada</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Com trec una cançó d’un vídeo a l’iPhone?",
+      "answer": "Envia el vídeo a Extract Audio from Video⁺, tria la cançó en retallar i toca «Extract Audio». La cançó es desa com a arxiu d’àudio."
+    },
+    {
+      "question": "Puc afegir la cançó extreta a Apple Music?",
+      "answer": "L’app Música de l’iPhone no importa arxius locals directament. Guarda l’arxiu a Arxius o sincronitza’l des d’un Mac o un ordinador."
+    },
+    {
+      "question": "Puc extreure música d’un vídeo de WhatsApp o Missatges?",
+      "answer": "Sí. Primer desa el vídeo a Fotos o Arxius i després extreu-ne l’àudio."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

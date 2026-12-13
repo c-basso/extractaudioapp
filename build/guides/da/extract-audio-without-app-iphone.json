@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "udtræk lyd fra video iphone uden app",
+  "title": "Sådan udtrækker du lyd fra video på iPhone uden en app",
+  "description": "Lyd fra video på iPhone kan fås uden app – via Genveje og handlingen »Indkod medie«. Komplet opsætning, metodens begrænsninger og et hurtigere alternativ.",
+  "h1": "Sådan udtrækker du lyd fra video på iPhone uden en app",
+  "eyebrow": "Genveje eller app",
+  "card_title": "Uden app (Genveje)",
+  "card_summary": "Den gratis opskrift og dens grænser.",
+  "quick_answer": "Uden tredjepartsapps kan lyden udtrækkes med Genveje: tilføj handlingen »Indkod medie«, slå »Kun lyd« til, tilføj »Gem fil«, og slå visning i Del-menuen til. Send derefter videoen til genvejen. Resultatet er kun M4A og uden beskæring; til MP3 og korte klip er appen hurtigere.",
+  "intro": "<p>Apples gratis app Genveje kan skille lyden fra videoen. Opsætningen tager et par minutter. Her er den præcise opskrift – og dens begrænsninger.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Opret en ny genvej",
+        "text": "Åbn Genveje, tryk på +, og kald genvejen »Lyd fra video«.",
+        "image": 2
+      },
+      {
+        "name": "Tilføj »Indkod medie«",
+        "text": "Tryk på »Tilføj handling«, søg efter »Indkod medie«, tilføj den, fold indstillingerne ud med pilen, og slå »Kun lyd« til.",
+        "image": 2
+      },
+      {
+        "name": "Tilføj »Gem fil«",
+        "text": "Tilføj handlingen »Gem fil«, så resultatet havner i Filer.",
+        "image": 4
+      },
+      {
+        "name": "Vis i Del-menuen",
+        "text": "Åbn genvejens detaljer (i-ikonet), slå »Vis på delingsark« til, og tillad typen »Medier«. Send nu en video fra Fotos, og vælg genvejen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Begrænsninger ved metoden med Genveje",
+      "html": "<ul>\n<li><strong>Kun M4A</strong> – du kan ikke få MP3.</li>\n<li><strong>Ingen beskæring</strong> – hele lydsporet gemmes altid.</li>\n<li><strong>Intet bibliotek</strong> – filerne havner i Filer og skal findes og omdøbes manuelt.</li>\n<li>Ved lange videoer kan genvejen stoppe uden en forståelig fejl.</li>\n</ul>"
+    },
+    {
+      "heading": "Alternativet med ét tryk",
+      "html": "<p>Udtræk lyd fra video⁺ gør det samme, men med beskæring, valg mellem MP3 og M4A og et bibliotek med alle udtrukne filer. Appen ligger også direkte i Del-menuen, så det er ikke langsommere – og du skal ikke bygge noget.</p>"
+    },
+    {
+      "heading": "Andre metoder uden app",
+      "html": "<p>Du kan også skille lyden fra i iMovie eller GarageBand, men der er flere trin og færre eksportformater. Websites virker også, men så skal videoen uploades – se <a href=\"/da/guides/extract-audio-online-vs-app/\">online eller app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Har iPhone en indbygget måde at udtrække lyd på?",
+      "answer": "Fotos har ingen særskilt knap. Den nærmeste indbyggede mulighed er handlingen »Indkod medie« med indstillingen »Kun lyd« i appen Genveje."
+    },
+    {
+      "question": "Hvilket format gemmer genvejen lyden i?",
+      "answer": "M4A. Det er ikke muligt at gemme som MP3 med Genveje."
+    },
+    {
+      "question": "Kan man beskære lyden med en genvej?",
+      "answer": "Ikke på en nem måde. Brug en app med tidslinje til beskæring, for eksempel Udtræk lyd fra video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

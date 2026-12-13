@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video u m4a iphone",
+  "title": "Video u M4A na iPhoneu – MP4 i MOV u M4A besplatno",
+  "description": "Spremite zvuk iz videa kao M4A na iPhoneu za melodije zvona, GarageBand i Appleove aplikacije. Besplatno, na uređaju, sa skraćivanjem – u četiri dodira.",
+  "h1": "Kako spremiti zvuk iz videa kao M4A na iPhoneu",
+  "eyebrow": "Video u M4A",
+  "card_title": "Video u M4A",
+  "card_summary": "Appleov format za melodije zvona i GarageBand.",
+  "quick_answer": "Da biste pretvorili video u M4A na iPhoneu, pošaljite video iz aplikacije Foto ili Datoteke u „Izdvoji zvuk”, skratite ako želite, dodirnite „Izdvoji zvuk” i odaberite M4A. Izdvoji zvuk iz videa⁺ sprema M4A (AAC) datoteku prikladnu za GarageBand, iMovie, playere i melodije zvona.",
+  "intro": "<p>M4A je Appleov vlastiti audioformat. Uz sličnu kvalitetu manji je od MP3-a i upravo ga iPhone očekuje za melodije zvona i GarageBand projekte.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošaljite video u aplikaciju",
+        "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
+        "image": 2
+      },
+      {
+        "name": "Skratite željeni dio (nije obavezno)",
+        "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Izdvojite u M4A",
+        "text": "Dodirnite „Izdvoji zvuk” i odaberite format M4A.",
+        "image": 2
+      },
+      {
+        "name": "Spremite ili pošaljite datoteku",
+        "text": "Gotova audiodatoteka pojavljuje se u knjižnici. Dodirnite Dijeli da biste je spremili u Datoteke, poslali putem AirDropa ili u bilo koju aplikaciju.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A ili MP3 – kada odabrati M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Najbolje za</td><td>iPhone, Mac, melodije zvona, GarageBand</td><td>Sve ostalo – Windows, Android, auto</td></tr>\n<tr><td>Veličina datoteke</td><td>Manja uz istu kvalitetu</td><td>Nešto veća</td></tr>\n<tr><td>Kompatibilnost</td><td>Vrlo dobra</td><td>Univerzalna</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Postavite M4A kao melodiju zvona",
+      "html": "<p>U iOS‑u 26 M4A datoteka kraća od 30 sekundi može se postaviti kao melodija zvona izravno iz Datoteka. Detaljno: <a href=\"/hr/guides/video-to-ringtone-iphone/\">kako napraviti melodiju zvona iz videa</a>.</p>"
+    },
+    {
+      "heading": "Otvorite u GarageBandu ili iMovieju",
+      "html": "<p>Spremite M4A u Datoteke, a zatim ga uvezite putem preglednika datoteka u GarageBandu ili iMovieju – kao pozadinsku glazbu, naraciju ili zvučni efekt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Je li M4A bolji od MP3-a?",
+      "answer": "Uz istu brzinu prijenosa M4A (AAC) obično zvuči jednako dobro ili bolje i zauzima manje prostora. MP3 je kompatibilan s više uređaja."
+    },
+    {
+      "question": "Može li se M4A napraviti Prečacima?",
+      "answer": "Da, radnja „Kodiraj medij” s opcijom „Samo zvuk” stvara M4A. No tako ne možete skratiti zvuk ni spremiti MP3 – u aplikaciji možete."
+    },
+    {
+      "question": "Je li spremanje kao M4A besplatno?",
+      "answer": "Da, osnovno izdvajanje u aplikaciji Izdvoji zvuk iz videa⁺ je besplatno, uključujući izvoz u M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

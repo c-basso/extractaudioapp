@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "extract part of audio from video iphone",
+  "title": "Extract Part of the Audio from a Video on iPhone (Trim)",
+  "description": "Need only 10 seconds of sound? Trim a video on iPhone and extract just that part as MP3 or M4A. Drag the handles, preview, export. Free on-device cutter.",
+  "h1": "How to Extract Only Part of the Audio from a Video on iPhone",
+  "eyebrow": "Trim",
+  "card_title": "Extract only part of the audio",
+  "card_summary": "Trim to the exact seconds you need.",
+  "quick_answer": "To extract part of the audio from a video on iPhone, open it in Extract Audio from Video⁺, tap Trim Video, drag the yellow start and end handles around the part you want, tap Save, then tap Extract Audio. Only the selected section is exported as MP3 or M4A.",
+  "intro": "<p>Most of the time you don’t need the whole soundtrack — just a quote, a chorus or a sound effect. Trimming first gives you a small, clean clip.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open the app and pick a video",
+        "text": "Launch Extract Audio from Video⁺ and choose a video from your Photos library or the Files app. Shortcut: in Photos, tap Share on the video and choose Extract Audio.",
+        "image": 2
+      },
+      {
+        "name": "Tap Trim Video",
+        "text": "On the Audio Extraction screen tap Trim Video to open the timeline.",
+        "image": 2
+      },
+      {
+        "name": "Drag the handles",
+        "text": "Drag the yellow left handle to the start and the right handle to the end. The time labels show the exact selection. Tap play to preview, then Save.",
+        "image": 3
+      },
+      {
+        "name": "Extract and save the clip",
+        "text": "Tap Extract Audio. Only the trimmed part is exported. Share it or save it to Files.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Precision tips",
+      "html": "<ul>\n<li>Leave half a second before and after speech so words are not cut.</li>\n<li>For ringtones keep the selection under 30 seconds.</li>\n<li>Need several clips from one video? Repeat the trim for each part — every export is stored in your library.</li>\n</ul>"
+    },
+    {
+      "heading": "Good things to trim out",
+      "html": "<p>A single line from a speech, the chorus of a song, a sound effect for an edit, your child’s first words, or the one important minute of a long meeting recording.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I cut the audio from a video on iPhone?",
+      "answer": "Yes. Trim the video to the section you need in Extract Audio from Video⁺, then extract; only that section is saved as audio."
+    },
+    {
+      "question": "Does trimming change my original video?",
+      "answer": "No. The original video in Photos stays untouched; only the exported audio is trimmed."
+    },
+    {
+      "question": "Can I extract several parts from one video?",
+      "answer": "Yes. Trim and extract again for each part you need."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

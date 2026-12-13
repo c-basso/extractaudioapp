@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "cara mengambil audio dari video di iphone",
+  "title": "Cara mengambil audio dari video di iPhone – panduan lengkap",
+  "description": "Ambil audio dari video apa pun di iPhone dengan empat ketukan: pilih video, potong, ketuk “Ekstrak Audio”, lalu simpan sebagai MP3 atau M4A. Gratis.",
+  "h1": "Cara mengambil audio dari video di iPhone",
+  "eyebrow": "Dasar",
+  "card_title": "Mengambil audio dari video di iPhone",
+  "card_summary": "Cara empat ketukan – dari Foto atau lewat Bagikan.",
+  "quick_answer": "Untuk mengambil audio dari video di iPhone, buka Ekstrak Audio dari Video⁺, pilih video dari Foto, potong jika perlu, lalu ketuk “Ekstrak Audio”. Aplikasi menyimpan trek audio sebagai MP3 atau M4A di iPhone dalam hitungan detik. Gratis dan bisa dipakai tanpa internet.",
+  "intro": "<p>Aplikasi Foto di iPhone tidak punya tombol “simpan audionya saja”. Anda bisa membuat pintasan (lihat <a href=\"/id/guides/extract-audio-without-app-iphone/\">cara tanpa aplikasi</a>) atau mengunggah video ke situs web, tapi keduanya lambat kalau yang dibutuhkan hanya audionya. Berikut cara tercepat: aplikasi gratis yang bekerja langsung dari menu Bagikan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka aplikasi dan pilih video",
+        "text": "Buka Ekstrak Audio dari Video⁺ dan pilih video dari Foto atau File. Lebih cepat: di Foto, ketuk Bagikan pada video lalu pilih “Ekstrak Audio”.",
+        "image": 2
+      },
+      {
+        "name": "Potong bagian yang diinginkan (opsional)",
+        "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ketuk “Ekstrak Audio”",
+        "text": "Ketuk “Ekstrak Audio” – trek audio dikonversi langsung di iPhone dalam hitungan detik, tanpa ada yang diunggah ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau kirim file",
+        "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Yang Anda perlukan",
+      "html": "<ul>\n<li>iPhone dengan iOS 18.6 atau lebih baru.</li>\n<li>Ekstrak Audio dari Video⁺ – gratis di App Store (sekitar 23 MB).</li>\n<li>Video bersuara: rekaman kamera (MOV), video unduhan (MP4), rekaman layar, video dari Pesan atau WhatsApp.</li>\n</ul>"
+    },
+    {
+      "heading": "Cara tercepat – lewat Bagikan",
+      "html": "<p>Anda bahkan tidak perlu membuka aplikasinya. Di <strong>Foto</strong> atau <strong>File</strong>, buka video, ketuk <strong>Bagikan</strong>, geser deretan aplikasi, lalu pilih <strong>“Ekstrak Audio”</strong>. Jika tidak terlihat, ketuk “Lainnya” dan tambahkan ke favorit – setelah itu selalu siap dipakai.</p>"
+    },
+    {
+      "heading": "MP3 atau M4A – pilih yang mana?",
+      "html": "<p><strong>MP3</strong> bisa diputar di mana saja: Windows, Android, audio mobil, situs web, dan editor video. <strong>M4A</strong> (AAC) adalah format bawaan Apple: lebih kecil dengan kualitas yang sama, ideal untuk nada dering, GarageBand, dan iMovie. Kalau ragu, pilih MP3. Selengkapnya: <a href=\"/id/guides/convert-video-to-mp3-iphone/\">video ke MP3</a> dan <a href=\"/id/guides/video-to-m4a-iphone/\">video ke M4A</a>.</p>"
+    },
+    {
+      "heading": "Di mana audio disimpan?",
+      "html": "<p>Setiap file hasil ekstrak muncul di pustaka aplikasi beserta durasi, ukuran, dan tanggalnya. Dari sana ketuk <strong>Bagikan → Simpan ke File</strong> untuk menyimpannya di iCloud Drive atau “Di iPhone Saya”, atau kirim ke WhatsApp, Telegram, Catatan, GarageBand, atau lewat AirDrop ke komputer.</p>"
+    },
+    {
+      "heading": "Jika ada masalah",
+      "html": "<ul>\n<li><strong>File tidak ada suaranya.</strong> Video itu sendiri tidak punya trek audio – ini terjadi pada rekaman layar tanpa mikrofon. Periksa dulu videonya di Foto.</li>\n<li><strong>Video ada di iCloud.</strong> Foto akan mengunduh aslinya dulu – tunggu sampai selesai.</li>\n<li><strong>Hanya butuh 20 detik.</strong> Potong sebelum mengekstrak – lihat <a href=\"/id/guides/trim-audio-from-video-iphone/\">cara memotong sebagian audio</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bisakah mengambil audio dari video di iPhone secara gratis?",
+      "answer": "Bisa. Ekstrak Audio dari Video⁺ gratis diunduh, dan ekstrak audio dasar juga gratis. Fitur tambahan tersedia lewat pembelian di dalam aplikasi."
+    },
+    {
+      "question": "Apakah kualitas turun saat audio diambil?",
+      "answer": "Aplikasi menyimpan trek audio video sebagai MP3 atau M4A berkualitas tinggi. Suaranya tidak akan lebih baik dari aslinya, tapi sama seperti saat video diputar."
+    },
+    {
+      "question": "Bisakah mengambil audio dari video yang panjang?",
+      "answer": "Bisa. Kuliah, konser, dan rapat diproses dengan cara yang sama, hanya sedikit lebih lama. Jika hanya perlu sebagian, potong dulu."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

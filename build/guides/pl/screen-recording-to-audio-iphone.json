@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "dźwięk z nagrania ekranu iphone",
+  "title": "Jak wyciągnąć dźwięk z nagrania ekranu na iPhonie",
+  "description": "Zamień nagranie ekranu z iPhone’a na plik MP3 lub M4A. Sprawdź, dlaczego nagranie jest ciche, przytnij właściwy fragment i zachowaj dźwięk. Proste kroki.",
+  "h1": "Jak wyciągnąć dźwięk z nagrania ekranu na iPhonie",
+  "eyebrow": "Nagrywanie ekranu",
+  "card_title": "Dźwięk z nagrania ekranu",
+  "card_summary": "Zachowaj dźwięk i sprawdź, czemu go brak.",
+  "quick_answer": "Nagrania ekranu z iPhone’a zapisują się jako filmy w Zdjęciach. Aby wyciągnąć dźwięk, otwórz nagranie, stuknij Udostępnij, wybierz Extract Audio from Video⁺, w razie potrzeby przytnij i stuknij „Wyodrębnij audio”. Jeśli plik jest cichy, nagranie nie zarejestrowało dźwięku — włącz mikrofon przed nagrywaniem.",
+  "intro": "<p>Nagrywanie ekranu to popularny sposób na zapisanie wiadomości głosowej, rozmowy na głośniku czy fragmentu z aplikacji. Oto jak zostawić sam dźwięk.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Znajdź nagranie w Zdjęciach",
+        "text": "Nagrania ekranu są w Zdjęciach → „Typy multimediów” → „Nagrania ekranu”.",
+        "image": 2
+      },
+      {
+        "name": "Wyślij je do aplikacji",
+        "text": "Otwórz nagranie, stuknij Udostępnij i wybierz aplikację.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij potrzebny fragment (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Wyodrębnij i zachowaj",
+        "text": "Stuknij „Wyodrębnij audio” i zachowaj MP3 lub M4A w Plikach.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dlaczego moje nagranie ekranu jest ciche?",
+      "html": "<ul>\n<li><strong>Wyłączony mikrofon:</strong> w Centrum sterowania przytrzymaj przycisk nagrywania ekranu i włącz „Mikrofon”, aby nagrać swój głos.</li>\n<li><strong>Tryb cichy:</strong> niektóre aplikacje nie wydają dźwięku w trybie cichym.</li>\n<li><strong>Chronione treści:</strong> wiele aplikacji streamingowych blokuje dźwięk w nagraniach ekranu — to celowe i nie da się tego obejść.</li>\n</ul>"
+    },
+    {
+      "heading": "Szanuj prywatność",
+      "html": "<p>Nagrywaj i zachowuj rozmowy wyłącznie za zgodą wszystkich uczestników i zgodnie z prawem obowiązującym w Twoim kraju.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy mogę zamienić nagranie ekranu na MP3?",
+      "answer": "Tak. Nagrania ekranu to zwykłe filmy, więc ich dźwięk można zapisać jako MP3 lub M4A."
+    },
+    {
+      "question": "Gdzie iPhone zapisuje nagrania ekranu?",
+      "answer": "W aplikacji Zdjęcia, w „Typy multimediów” → „Nagrania ekranu”."
+    },
+    {
+      "question": "Dlaczego w moim nagraniu ekranu nic nie słychać?",
+      "answer": "Mikrofon był wyłączony albo nagrywana aplikacja blokuje dźwięk. Przed wyodrębnieniem sprawdź, czy nagranie odtwarza się z dźwiękiem."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

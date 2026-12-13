@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov a mp3 iphone",
+  "title": "MOV a MP3 a l’iPhone – l’àudio dels vídeos de la càmera",
+  "description": "Els vídeos gravats amb la càmera de l’iPhone són arxius MOV. Converteix MOV a MP3 al mateix mòbil: tria el vídeo, retalla i toca «Extract Audio». Gratis.",
+  "h1": "Com convertir MOV a MP3 a l’iPhone",
+  "eyebrow": "MOV a MP3",
+  "card_title": "MOV a MP3",
+  "card_summary": "L’àudio dels vídeos gravats amb l’iPhone.",
+  "quick_answer": "Tots els vídeos gravats amb la càmera de l’iPhone es desen en format MOV. Per obtenir un MP3, obre el vídeo a Fotos, toca Compartir → «Extract Audio», retalla si cal i, a Extract Audio from Video⁺, toca «Extract Audio». L’MP3 es desa a l’iPhone – no cal ordinador.",
+  "intro": "<p>El MOV és el format de vídeo d’Apple amb què grava la càmera de l’iPhone: concerts, discursos, un amic amb la guitarra, una veu que vols conservar. Com a MP3, aquest so el pots escoltar a qualsevol lloc.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envia el vídeo a l’app",
+        "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Toca «Extract Audio»",
+        "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
+        "image": 2
+      },
+      {
+        "name": "Desa o comparteix l’arxiu",
+        "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Quan és útil passar de MOV a MP3",
+      "html": "<ul>\n<li>Conservar el so d’un concert o una actuació que has gravat.</li>\n<li>Convertir un brindis o un discurs en un record sonor.</li>\n<li>Enviar la gravació d’un assaig al grup sense un vídeo enorme.</li>\n<li>Escoltar <a href=\"/ca/guides/lecture-video-to-audio-iphone/\">una classe gravada</a> mentre et desplaces.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K i mode Cinema",
+      "html": "<p>Els vídeos en HEVC i 4K es processen igual. Només es converteix el so, de manera que fins i tot els MOV molt grans donen arxius d’àudio petits.</p>"
+    },
+    {
+      "heading": "Per què no necessites ordinador",
+      "html": "<p>Passar un MOV de diversos gigues a l’ordinador per treure’n el so triga més que convertir-lo al mòbil. L’app ho fa allà on ja és el vídeo.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "En quin format grava vídeo l’iPhone?",
+      "answer": "La càmera de l’iPhone grava arxius MOV, normalment amb vídeo HEVC o H.264 i àudio AAC."
+    },
+    {
+      "question": "Puc convertir MOV a MP3 sense perdre qualitat?",
+      "answer": "L’app manté la qualitat de la pista original: l’MP3 sona igual que el vídeo en reproduir-lo."
+    },
+    {
+      "question": "Puc desar un MOV com a M4A?",
+      "answer": "Sí, tria el format M4A. És ideal per a tons de trucada i apps d’Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

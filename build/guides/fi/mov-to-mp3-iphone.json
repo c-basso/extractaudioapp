@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov mp3 iphone",
+  "title": "MOV MP3:ksi iPhonella – ääni iPhonen kameran videoista",
+  "description": "iPhonen kameran videot ovat MOV-tiedostoja. Muunna MOV MP3:ksi suoraan puhelimessa: valitse video, rajaa ja napauta ”Irrota ääni”. Ilmainen ja offline.",
+  "h1": "Näin muunnat MOV:n MP3:ksi iPhonella",
+  "eyebrow": "MOV MP3:ksi",
+  "card_title": "MOV MP3:ksi",
+  "card_summary": "Ääni iPhonen kameran videoista.",
+  "quick_answer": "Kaikki iPhonen kameran videot tallentuvat MOV-muodossa. Saadaksesi MP3:n avaa video Kuvissa, napauta Jaa → ”Irrota ääni”, rajaa tarvittaessa ja napauta ”Irrota ääni” Irrota ääni videosta⁺-sovelluksessa. MP3 tallentuu iPhonelle – tietokonetta ei tarvita.",
+  "intro": "<p>MOV on Applen videomuoto, jolla iPhonen kamera tallentaa: konsertit, puheet, ystävä kitaran kanssa, ääni jonka haluat säilyttää. MP3:na kuuntelet äänen missä tahansa.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lähetä video sovellukseen",
+        "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Napauta ”Irrota ääni”",
+        "text": "Napauta ”Irrota ääni” – ääniraita muunnetaan suoraan iPhonella sekunneissa, eikä mitään ladata internetiin.",
+        "image": 2
+      },
+      {
+        "name": "Tallenna tai lähetä tiedosto",
+        "text": "Valmis äänitiedosto näkyy kirjastossa. Napauta Jaa tallentaaksesi sen Tiedostoihin, lähettääksesi AirDropilla tai mihin tahansa sovellukseen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Milloin MOV MP3:ksi on hyödyllinen",
+      "html": "<ul>\n<li>Säilytä kuvaamasi konsertin tai esityksen ääni.</li>\n<li>Tee maljapuheesta tai puheesta äänimuisto.</li>\n<li>Lähetä treeninauhoitus bändille ilman valtavaa videota.</li>\n<li>Kuuntele <a href=\"/fi/guides/lecture-video-to-audio-iphone/\">tallennettua luentoa</a> liikkeellä.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K ja Elokuvatila",
+      "html": "<p>HEVC- ja 4K-videot käsitellään samoin. Vain ääni muunnetaan, joten hyvin suuristakin MOV-tiedostoista tulee pieniä äänitiedostoja.</p>"
+    },
+    {
+      "heading": "Miksi tietokonetta ei tarvita",
+      "html": "<p>Usean gigatavun MOV-tiedoston siirtäminen tietokoneelle äänen takia kestää kauemmin kuin muuntaminen puhelimessa. Sovellus tekee sen siellä, missä video jo on.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Missä muodossa iPhone tallentaa videota?",
+      "answer": "iPhonen kamera tallentaa MOV-tiedostoja, yleensä HEVC- tai H.264-videolla ja AAC-äänellä."
+    },
+    {
+      "question": "Voiko MOV:n muuntaa MP3:ksi laadun kärsimättä?",
+      "answer": "Sovellus säilyttää alkuperäisen tallenteen laadun: MP3 kuulostaa samalta kuin video toistettaessa."
+    },
+    {
+      "question": "Voiko MOV:n tallentaa M4A:na?",
+      "answer": "Kyllä, valitse M4A-muoto. Se on kätevä soittoääniin ja Applen sovelluksiin."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

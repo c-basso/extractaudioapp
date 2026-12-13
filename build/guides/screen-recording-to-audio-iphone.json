@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "get audio from screen recording iphone",
+  "title": "How to Get Audio from a Screen Recording on iPhone",
+  "description": "Turn an iPhone screen recording into an MP3 or M4A audio file. Fix silent recordings, trim the part you need, and save the sound. Simple steps with screenshots.",
+  "h1": "How to Get the Audio from a Screen Recording on iPhone",
+  "eyebrow": "Screen recordings",
+  "card_title": "Screen recording to audio",
+  "card_summary": "Keep the sound, fix silent recordings.",
+  "quick_answer": "iPhone screen recordings are saved as videos in Photos. To get the audio, open the recording, tap Share → Extract Audio, trim if needed and tap Extract Audio in Extract Audio from Video⁺. If the file is silent, the recording itself captured no sound — turn the microphone on before recording.",
+  "intro": "<p>Screen recordings are a common way to capture a voice message, a call on speaker, or a clip from an app. Here is how to keep just the audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Find the recording in Photos",
+        "text": "Screen recordings appear in Photos → Media Types → Screen Recordings.",
+        "image": 2
+      },
+      {
+        "name": "Share to Extract Audio",
+        "text": "Open the recording, tap Share and choose Extract Audio.",
+        "image": 2
+      },
+      {
+        "name": "Trim to the part you need (optional)",
+        "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
+        "image": 3
+      },
+      {
+        "name": "Extract and save",
+        "text": "Tap Extract Audio and save the MP3 or M4A to Files.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Why is my screen recording silent?",
+      "html": "<ul>\n<li><strong>Microphone off:</strong> in Control Center, long-press the Screen Recording button and tap <em>Microphone</em> to record your voice.</li>\n<li><strong>Silent mode:</strong> some app sounds are muted when the phone is in silent mode.</li>\n<li><strong>Protected content:</strong> many streaming apps block audio in screen recordings — that is by design and cannot be bypassed.</li>\n</ul>"
+    },
+    {
+      "heading": "Respect privacy",
+      "html": "<p>Only record and save calls or conversations with the consent of everyone involved, and follow the recording laws where you live.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I convert a screen recording to MP3?",
+      "answer": "Yes. Screen recordings are regular videos, so you can extract their audio as MP3 or M4A."
+    },
+    {
+      "question": "Where are screen recordings saved on iPhone?",
+      "answer": "In the Photos app, under Media Types → Screen Recordings."
+    },
+    {
+      "question": "Why can I not hear audio in my screen recording?",
+      "answer": "The microphone was off or the app you recorded blocks audio capture. Check that the recording plays with sound before extracting."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

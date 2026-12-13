@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-27",
+  "keywords": "mov para mp3 iphone",
+  "title": "MOV para MP3 no iPhone: tire o som dos vídeos da câmera",
+  "description": "Os vídeos gravados com o iPhone são MOV. Converta em MP3 direto no celular: escolha o clipe, corte e toque em «Extrair áudio». Grátis e offline.",
+  "h1": "Como converter vídeo MOV para MP3 no iPhone",
+  "eyebrow": "MOV para MP3",
+  "card_title": "MOV para MP3",
+  "card_summary": "Vídeos da câmera transformados em áudio.",
+  "quick_answer": "Todo vídeo gravado com a câmera do iPhone é um arquivo MOV. Para converter MOV em MP3, abra o clipe em Fotos, toque em Compartilhar, escolha o Extrair Áudio de Vídeo⁺, corte se precisar e toque em «Extrair áudio». O MP3 fica salvo no seu iPhone, sem computador.",
+  "intro": "<p>MOV é o formato de vídeo da Apple e o que a sua câmera usa: shows, discursos, um amigo no violão, uma voz que você quer guardar. Em MP3, você ouve em qualquer lugar.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envie o vídeo para o app",
+        "text": "Abra o vídeo em Fotos ou Arquivos, toque em Compartilhar e escolha o app. Ele abre com o vídeo já carregado.",
+        "image": 2
+      },
+      {
+        "name": "Corte o trecho que você precisa (opcional)",
+        "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
+        "image": 3
+      },
+      {
+        "name": "Toque em «Extrair áudio»",
+        "text": "Toque em «Extrair áudio». A faixa de som é convertida no seu iPhone em segundos — nada é enviado para a internet.",
+        "image": 2
+      },
+      {
+        "name": "Salve ou compartilhe o áudio",
+        "text": "O novo arquivo de áudio aparece na biblioteca. Toque em Compartilhar para salvar em Arquivos, enviar por AirDrop ou para qualquer app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Para que serve converter MOV em MP3",
+      "html": "<ul>\n<li>Guardar o som de um show ou apresentação que você filmou.</li>\n<li>Guardar um discurso ou brinde como lembrança em áudio.</li>\n<li>Mandar um ensaio para a banda sem um vídeo enorme.</li>\n<li>Ouvir uma <a href=\"/pt/guides/lecture-video-to-audio-iphone/\">aula gravada</a> no caminho.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K e modo Cinema",
+      "html": "<p>Vídeos HEVC e 4K são convertidos do mesmo jeito. Só o som é processado, então até MOVs enormes viram arquivos de áudio pequenos.</p>"
+    },
+    {
+      "heading": "Por que não no computador?",
+      "html": "<p>Passar um MOV de vários gigas para o computador só para tirar o som demora mais do que converter no iPhone. O app faz isso onde o vídeo já está.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Em que formato o iPhone grava vídeo?",
+      "answer": "A câmera do iPhone grava arquivos MOV, normalmente com vídeo HEVC ou H.264 e áudio AAC."
+    },
+    {
+      "question": "Perde qualidade ao converter MOV em MP3?",
+      "answer": "O app mantém a qualidade da gravação original: o MP3 soa igual ao vídeo na reprodução."
+    },
+    {
+      "question": "Posso converter MOV em M4A?",
+      "answer": "Sim, escolha o formato M4A. É uma boa opção para toques e apps da Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

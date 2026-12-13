@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video to m4a iphone",
+  "title": "Video to M4A sa iPhone – MP4 at MOV to M4A nang libre",
+  "description": "I-save bilang M4A ang audio ng video sa iPhone para sa ringtone, GarageBand at mga app ng Apple. Libre, sa device, may trim. MP4 o MOV to M4A sa apat na tap.",
+  "h1": "Paano i-save bilang M4A ang audio ng video sa iPhone",
+  "eyebrow": "Video to M4A",
+  "card_title": "Video to M4A",
+  "card_summary": "Format ng Apple para sa ringtone at GarageBand.",
+  "quick_answer": "Para gawing M4A ang video sa iPhone, ipadala ang video mula sa Photos o Files sa “Extract Audio”, i-trim kung gusto, i-tap ang “Extract Audio” at piliin ang M4A. Sine-save ng Extract Audio from Video⁺ ang M4A (AAC) file na bagay sa GarageBand, iMovie, music player at ringtone.",
+  "intro": "<p>Ang M4A ay sariling audio format ng Apple. Sa halos parehong kalidad, mas maliit ito sa MP3, at ito mismo ang hinahanap ng iPhone para sa ringtone at GarageBand project.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-extract bilang M4A",
+        "text": "I-tap ang “Extract Audio” at piliin ang M4A.",
+        "image": 2
+      },
+      {
+        "name": "I-save o ipadala ang file",
+        "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A o MP3 – kailan pipiliin ang M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Pinakabagay sa</td><td>iPhone, Mac, ringtone, GarageBand</td><td>Lahat ng iba – Windows, Android, kotse</td></tr>\n<tr><td>Laki ng file</td><td>Mas maliit sa parehong kalidad</td><td>Medyo mas malaki</td></tr>\n<tr><td>Compatibility</td><td>Napakahusay</td><td>Universal</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Gawing ringtone ang M4A",
+      "html": "<p>Sa iOS 26, puwedeng gawing ringtone direkta mula sa Files ang M4A na mas maikli sa 30 segundo. Detalye: <a href=\"/fil/guides/video-to-ringtone-iphone/\">paano gumawa ng ringtone mula sa video</a>.</p>"
+    },
+    {
+      "heading": "Buksan sa GarageBand o iMovie",
+      "html": "<p>I-save ang M4A sa Files, tapos i-import ito gamit ang file browser ng GarageBand o iMovie – bilang background music, voice-over o sound effect.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Mas maganda ba ang M4A kaysa MP3?",
+      "answer": "Sa parehong bitrate, kadalasan kasing-ganda o mas maganda ang tunog ng M4A (AAC) at mas maliit ang file. Mas maraming device ang compatible sa MP3."
+    },
+    {
+      "question": "Puwede bang gumawa ng M4A gamit ang Shortcuts?",
+      "answer": "Oo, gumagawa ng M4A ang action na “Encode Media” na may “Audio Only”. Pero hindi mo ma-trim ang audio o ma-save bilang MP3 sa ganoong paraan – sa app, puwede."
+    },
+    {
+      "question": "Libre ba ang pag-save bilang M4A?",
+      "answer": "Oo, libre ang basic na pagkuha sa Extract Audio from Video⁺, kasama ang pag-export sa M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

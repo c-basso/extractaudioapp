@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 mp3 iphone",
+  "title": "MP4 MP3:ksi iPhonella: ilmainen muunnin ilman lataamista",
+  "description": "Muunna MP4 MP3:ksi iPhonella ilmaiseksi: avaa tiedosto Tiedostoissa tai Kuvissa ja napauta Jaa → ”Irrota ääni”. Toimii ilman verkkoa, rajauksella.",
+  "h1": "Näin muunnat MP4:n MP3:ksi iPhonella",
+  "eyebrow": "MP4 MP3:ksi",
+  "card_title": "MP4 MP3:ksi iPhonella",
+  "card_summary": "Ladatut MP4:t Tiedostoista ja Kuvista MP3:ksi.",
+  "quick_answer": "Muuntaaksesi MP4:n MP3:ksi iPhonella avaa tiedosto Tiedostoissa tai Kuvissa, napauta Jaa ja valitse ”Irrota ääni”. Rajaa halutessasi Irrota ääni videosta⁺-sovelluksessa, napauta ”Irrota ääni”, valitse MP3 ja tallenna. Ilmainen, laitteella, ilman internetiä.",
+  "intro": "<p>MP4-tiedostot tulevat yleensä latauksina, sähköpostin liitteinä tai AirDropilla, joten ne ovat usein <strong>Tiedostot</strong>-sovelluksessa eivätkä Kuvissa. Sovellus toimii molempien kanssa.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Etsi MP4-tiedosto",
+        "text": "Avaa Tiedostot (Lataukset, iCloud Drive tai ”iPhonessa”) tai Kuvat ja etsi MP4.",
+        "image": 2
+      },
+      {
+        "name": "Lähetä ”Irrota ääni” -sovellukseen",
+        "text": "Paina tiedostoa pitkään ja valitse Jaa → ”Irrota ääni”. MP4 avautuu sovelluksessa.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Tallenna MP3:na",
+        "text": "Napauta ”Irrota ääni”, valitse MP3 ja sitten Jaa → Tallenna Tiedostoihin, jolloin MP3 on alkuperäisen MP4:n vieressä.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4:n ja MP3:n ero",
+      "html": "<p>MP4 on säiliö, jossa on sekä kuva että ääni; MP3 sisältää vain äänen. Kun MP4 muunnetaan MP3:ksi, ääniraita säilyy ja kuva poistetaan: tiedosto pienenee huomattavasti ja soi missä tahansa soittimessa.</p>"
+    },
+    {
+      "heading": "MP4 WhatsAppista, Messengeristä ja sähköpostista",
+      "html": "<p>Tallenna ensin liite: avaa video keskustelussa → Jaa → ”Tallenna video” (Kuviin) tai ”Tallenna Tiedostoihin”. Noudata sitten yllä olevia vaiheita. Muunna vain omia videoitasi tai videoita, joihin sinulla on oikeudet.</p>"
+    },
+    {
+      "heading": "Tarvitsetko M4A:n?",
+      "html": "<p>Soittoääniin ja Applen sovelluksiin M4A sopii paremmin. Katso <a href=\"/fi/guides/video-to-m4a-iphone/\">miten tallennat videon M4A:na iPhonella</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voiko MP4:n muuntaa MP3:ksi ilmaiseksi iPhonella?",
+      "answer": "Kyllä. Irrota ääni videosta⁺ muuntaa MP4:n MP3:ksi ilmaiseksi suoraan laitteella. Sovelluksen sisäiset ostot avaavat lisäominaisuuksia."
+    },
+    {
+      "question": "Onko MP3 pienempi kuin MP4?",
+      "answer": "Kyllä, yleensä paljon pienempi: videoraita poistetaan ja vain ääni jää."
+    },
+    {
+      "question": "Voiko useita MP4-tiedostoja muuntaa?",
+      "answer": "Kyllä. Muunna ne yksi kerrallaan – kaikki MP3:t tallentuvat sovelluksen kirjastoon."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

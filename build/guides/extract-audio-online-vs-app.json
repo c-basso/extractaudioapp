@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "extract audio from video online free",
+  "title": "Extract Audio from Video Online Free vs an iPhone App",
+  "description": "Should you extract audio online or with an app? Compare privacy, speed, file limits and trimming on iPhone, and see why on-device conversion wins on mobile.",
+  "h1": "Extract Audio from Video Online (Free) vs an iPhone App",
+  "eyebrow": "Online vs app",
+  "card_title": "Online vs app",
+  "card_summary": "Privacy, speed and limits compared.",
+  "quick_answer": "Online audio extractors work on any device but require uploading your whole video, waiting, and downloading the result — slow on mobile data and not private. On iPhone, an on-device app like Extract Audio from Video⁺ is faster, works offline, keeps videos private, and lets you trim before exporting MP3 or M4A.",
+  "intro": "<p>Search for “extract audio from video online” and you get dozens of free web tools. They are great on a laptop with a fast connection. On an iPhone, the trade-offs look different.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Share the video to the app",
+        "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
+        "image": 2
+      },
+      {
+        "name": "Trim to the part you need (optional)",
+        "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
+        "image": 3
+      },
+      {
+        "name": "Tap Extract Audio",
+        "text": "Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.",
+        "image": 2
+      },
+      {
+        "name": "Save or share the audio file",
+        "text": "The new audio file appears in your library. Tap Share to save it to Files, AirDrop it, or send it to any app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Side-by-side comparison",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online converter</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Privacy</td><td>Video uploaded to someone else’s server</td><td>Stays on your iPhone</td></tr>\n<tr><td>Speed</td><td>Upload + queue + download</td><td>Seconds, on device</td></tr>\n<tr><td>Works offline</td><td>No</td><td>Yes</td></tr>\n<tr><td>File size limits</td><td>Common on free tiers</td><td>Limited only by storage</td></tr>\n<tr><td>Trimming</td><td>Sometimes</td><td>Built-in timeline trimmer</td></tr>\n<tr><td>Ads / pop-ups</td><td>Frequent</td><td>No web pop-ups</td></tr>\n<tr><td>Cost</td><td>Free with limits</td><td>Free core features, optional upgrades</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "When an online tool makes sense",
+      "html": "<p>If you are on a Windows or Chromebook computer and the video is already there, a reputable web converter is fine. Avoid uploading anything personal — family videos, meetings or client work.</p>"
+    },
+    {
+      "heading": "When the app is the better choice",
+      "html": "<p>If the video is on your iPhone, the app wins: no upload over mobile data, no waiting, no download step, and you can trim to the exact part you need.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is it safe to extract audio from video online?",
+      "answer": "It depends on the site. You upload your video to a third-party server, so avoid it for private content. On-device apps avoid uploading entirely."
+    },
+    {
+      "question": "Is there a free way to extract audio on iPhone without uploading?",
+      "answer": "Yes. Extract Audio from Video⁺ is free to start and converts on the device, so your video is never uploaded."
+    },
+    {
+      "question": "Why is online conversion slow on my phone?",
+      "answer": "Because the whole video has to upload first. Phone videos are large, and mobile upload speeds are usually much slower than download speeds."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

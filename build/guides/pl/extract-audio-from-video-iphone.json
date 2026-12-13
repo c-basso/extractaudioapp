@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "jak wyciągnąć dźwięk z filmu na iphonie",
+  "title": "Jak wyciągnąć dźwięk z filmu na iPhonie (poradnik 2026)",
+  "description": "Wyciągnij dźwięk z dowolnego filmu na iPhonie w 4 stuknięciach: wybierz film, przytnij, stuknij „Wyodrębnij audio” i zachowaj jako MP3 lub M4A. Za darmo.",
+  "h1": "Jak wyciągnąć dźwięk z filmu na iPhonie",
+  "eyebrow": "Podstawy",
+  "card_title": "Dźwięk z filmu na iPhonie",
+  "card_summary": "Metoda w 4 stuknięciach — ze Zdjęć lub Udostępnij.",
+  "quick_answer": "Aby wyciągnąć dźwięk z filmu na iPhonie, otwórz Extract Audio from Video⁺, wybierz film ze Zdjęć, w razie potrzeby go przytnij i stuknij „Wyodrębnij audio”. Aplikacja w kilka sekund zapisze ścieżkę dźwiękową jako MP3 lub M4A na iPhonie. Na start za darmo, działa offline i niczego nie wysyła.",
+  "intro": "<p>W aplikacji Zdjęcia nie ma przycisku „zapisz tylko dźwięk”. Możesz zbudować skrót (zobacz <a href=\"/pl/guides/extract-audio-without-app-iphone/\">metodę bez aplikacji</a>) albo wysłać film na stronę internetową, ale oba sposoby są uciążliwe, gdy potrzebujesz tylko dźwięku. Oto najszybsza droga: darmowa aplikacja działająca prosto z menu Udostępnij.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otwórz aplikację i wybierz film",
+        "text": "Uruchom Extract Audio from Video⁺ i wybierz film ze Zdjęć lub Plików. Szybciej: w Zdjęciach stuknij Udostępnij przy filmie i wybierz aplikację.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij potrzebny fragment (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Stuknij „Wyodrębnij audio”",
+        "text": "Stuknij „Wyodrębnij audio”. Ścieżka dźwiękowa zostanie przekonwertowana na iPhonie w kilka sekund — nic nie jest wysyłane do sieci.",
+        "image": 2
+      },
+      {
+        "name": "Zachowaj lub udostępnij plik audio",
+        "text": "Nowy plik audio pojawi się w bibliotece. Stuknij Udostępnij, aby zachować go w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Czego potrzebujesz",
+      "html": "<ul>\n<li>iPhone’a z iOS 18.6 lub nowszym.</li>\n<li>Extract Audio from Video⁺ — za darmo w App Store (ok. 23 MB).</li>\n<li>Film z dźwiękiem: nagrania z aparatu (MOV), pobrane pliki (MP4), nagrania ekranu lub filmy z Wiadomości.</li>\n</ul>"
+    },
+    {
+      "heading": "Najszybciej: z menu Udostępnij",
+      "html": "<p>Nie musisz nawet otwierać aplikacji. W <strong>Zdjęciach</strong> lub <strong>Plikach</strong> otwórz film, stuknij <strong>Udostępnij</strong>, przewiń rząd aplikacji i wybierz aplikację. Jeśli jej nie widać, stuknij „Więcej” i raz dodaj ją do ulubionych — od tej pory będzie zawsze pod ręką.</p>"
+    },
+    {
+      "heading": "MP3 czy M4A?",
+      "html": "<p><strong>MP3</strong> odtworzysz wszędzie: Windows, Android, radio w aucie, strony internetowe i programy do montażu. <strong>M4A</strong> (AAC) to format Apple — mniejszy przy tej samej jakości, idealny na dzwonki, do GarageBand i iMovie. W razie wątpliwości wybierz MP3. Więcej w poradnikach <a href=\"/pl/guides/convert-video-to-mp3-iphone/\">film na MP3</a> i <a href=\"/pl/guides/video-to-m4a-iphone/\">film na M4A</a>.</p>"
+    },
+    {
+      "heading": "Gdzie trafia plik audio?",
+      "html": "<p>Każdy wyodrębniony plik pojawia się w bibliotece aplikacji z długością, rozmiarem i datą. Stamtąd stuknij <strong>Udostępnij → Zachowaj w Plikach</strong>, aby zapisać go na iCloud Drive lub „Na moim iPhonie”, albo wyślij do WhatsAppa, Messengera, Notatek, GarageBand czy przez AirDrop na Maca.</p>"
+    },
+    {
+      "heading": "Rozwiązywanie problemów",
+      "html": "<ul>\n<li><strong>Plik jest cichy.</strong> Film nie ma ścieżki dźwiękowej — typowe dla nagrań ekranu bez mikrofonu. Najpierw odtwórz film w Zdjęciach.</li>\n<li><strong>Film jest w iCloud.</strong> Zdjęcia najpierw pobierają oryginał — poczekaj, aż kółko postępu się zapełni.</li>\n<li><strong>Potrzebuję tylko 20 sekund.</strong> Przytnij przed wyodrębnieniem — zobacz <a href=\"/pl/guides/trim-audio-from-video-iphone/\">jak wyciągnąć tylko fragment dźwięku</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy wyciąganie dźwięku z filmu na iPhonie jest darmowe?",
+      "answer": "Tak. Extract Audio from Video⁺ można pobrać za darmo, a podstawowe wyodrębnianie jest bezpłatne. Opcjonalne zakupy w aplikacji odblokowują dodatki."
+    },
+    {
+      "question": "Czy jakość dźwięku spada?",
+      "answer": "Aplikacja konwertuje ścieżkę dźwiękową filmu do wysokiej jakości MP3 lub M4A. Nie zabrzmi lepiej niż oryginał, ale tak samo jak podczas odtwarzania filmu."
+    },
+    {
+      "question": "Czy to działa z długimi filmami?",
+      "answer": "Tak. Wykłady, koncerty i spotkania działają tak samo, trwa to tylko trochę dłużej. Jeśli potrzebujesz fragmentu, najpierw przytnij."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

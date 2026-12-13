@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "jak vyjmout zvuk z videa na iphonu bez aplikace",
+  "title": "Jak vyjmout zvuk z videa na iPhonu bez aplikace",
+  "description": "Zvuk z videa na iPhonu získáte i bez aplikace – přes Zkratky a akci „Kódovat média“. Kompletní nastavení, omezení tohoto postupu a rychlejší alternativa.",
+  "h1": "Jak vyjmout zvuk z videa na iPhonu bez aplikace",
+  "eyebrow": "Zkratky, nebo aplikace",
+  "card_title": "Bez aplikace (Zkratky)",
+  "card_summary": "Bezplatný recept a jeho omezení.",
+  "quick_answer": "Bez aplikací třetích stran se zvuk dá vyjmout přes Zkratky: přidejte akci „Kódovat média“, zapněte „Pouze zvuk“, přidejte „Uložit soubor“ a zapněte zobrazení v nabídce Sdílet. Pak do zkratky pošlete video. Výsledek je jen M4A a bez ořezu; pro MP3 a krátké úseky je aplikace rychlejší.",
+  "intro": "<p>Bezplatná aplikace Zkratky od Applu umí oddělit zvuk od videa. Nastavení zabere pár minut. Tady je přesný recept – i jeho omezení.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Vytvořte novou zkratku",
+        "text": "Otevřete Zkratky, klepněte na + a pojmenujte zkratku „Zvuk z videa“.",
+        "image": 2
+      },
+      {
+        "name": "Přidejte „Kódovat média“",
+        "text": "Klepněte na „Přidat akci“, vyhledejte „Kódovat média“, přidejte ji, rozbalte volby šipkou a zapněte „Pouze zvuk“.",
+        "image": 2
+      },
+      {
+        "name": "Přidejte „Uložit soubor“",
+        "text": "Přidejte akci „Uložit soubor“, aby se výsledek ukládal do Souborů.",
+        "image": 4
+      },
+      {
+        "name": "Zapněte zobrazení ve Sdílet",
+        "text": "Otevřete podrobnosti zkratky (ikona i), zapněte „Zobrazit v listu sdílení“ a povolte typ „Média“. Teď pošlete video z Fotek a zvolte zkratku.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Omezení postupu se Zkratkami",
+      "html": "<ul>\n<li><strong>Jen M4A</strong> – MP3 nezískáte.</li>\n<li><strong>Bez ořezu</strong> – vždy se uloží celá zvuková stopa.</li>\n<li><strong>Žádná knihovna</strong> – soubory končí v Souborech a hledat či přejmenovávat je musíte ručně.</li>\n<li>U dlouhých videí se zkratka může zastavit bez srozumitelné chyby.</li>\n</ul>"
+    },
+    {
+      "heading": "Varianta na jedno klepnutí",
+      "html": "<p>Extrahovat zvuk z videa⁺ dělá totéž, ale s ořezem, volbou MP3 nebo M4A a knihovnou všech extrahovaných souborů. Aplikace je také přímo v nabídce Sdílet, takže to není pomalejší – a nic nemusíte sestavovat.</p>"
+    },
+    {
+      "heading": "Další způsoby bez aplikací",
+      "html": "<p>Zvuk lze oddělit i v iMovie nebo GarageBandu, ale kroků je víc a formáty exportu jsou omezené. Fungují i weby, ale video musíte nahrát na internet – viz <a href=\"/cs/guides/extract-audio-online-vs-app/\">online, nebo aplikace</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Má iPhone vestavěný způsob, jak extrahovat zvuk?",
+      "answer": "Fotky samostatné tlačítko nemají. Nejbližší vestavěná možnost je akce „Kódovat média“ s volbou „Pouze zvuk“ v aplikaci Zkratky."
+    },
+    {
+      "question": "V jakém formátu zkratka ukládá zvuk?",
+      "answer": "V M4A. Uložit MP3 přes Zkratky nejde."
+    },
+    {
+      "question": "Dá se zvuk oříznout zkratkou?",
+      "answer": "Pohodlně ne. Pro ořez použijte aplikaci s časovou osou, například Extrahovat zvuk z videa⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

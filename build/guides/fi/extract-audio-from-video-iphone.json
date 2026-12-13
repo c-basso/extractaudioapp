@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "irrota ääni videosta iphone",
+  "title": "Näin irrotat äänen videosta iPhonella – vaihe vaiheelta",
+  "description": "Irrota ääni mistä tahansa videosta iPhonella neljällä napautuksella: valitse video, rajaa, napauta ”Irrota ääni” ja tallenna MP3:na tai M4A:na. Ilmainen.",
+  "h1": "Näin irrotat äänen videosta iPhonella",
+  "eyebrow": "Perusteet",
+  "card_title": "Irrota ääni videosta iPhonella",
+  "card_summary": "Neljän napautuksen tapa – Kuvista tai Jaa-valikosta.",
+  "quick_answer": "Irrottaaksesi äänen videosta iPhonella avaa Irrota ääni videosta⁺, valitse video Kuvista, rajaa tarvittaessa ja napauta ”Irrota ääni”. Sovellus tallentaa ääniraidan MP3- tai M4A-muodossa iPhonelle sekunneissa. Se on ilmaista ja toimii ilman internetiä.",
+  "intro": "<p>iPhonen Kuvissa ei ole painiketta ”tallenna vain ääni”. Voit tehdä pikakomennon (katso <a href=\"/fi/guides/extract-audio-without-app-iphone/\">tapa ilman sovellusta</a>) tai ladata videon verkkosivulle, mutta molemmat ovat hitaita, kun tarvitset vain äänen. Tässä nopein tapa: ilmainen sovellus, joka toimii suoraan Jaa-valikosta.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Avaa sovellus ja valitse video",
+        "text": "Avaa Irrota ääni videosta⁺ ja valitse video Kuvista tai Tiedostoista. Nopeammin: napauta Kuvissa videon Jaa-painiketta ja valitse ”Irrota ääni”.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Napauta ”Irrota ääni”",
+        "text": "Napauta ”Irrota ääni” – ääniraita muunnetaan suoraan iPhonella sekunneissa, eikä mitään ladata internetiin.",
+        "image": 2
+      },
+      {
+        "name": "Tallenna tai lähetä tiedosto",
+        "text": "Valmis äänitiedosto näkyy kirjastossa. Napauta Jaa tallentaaksesi sen Tiedostoihin, lähettääksesi AirDropilla tai mihin tahansa sovellukseen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Mitä tarvitset",
+      "html": "<ul>\n<li>iPhonen, jossa on iOS 18.6 tai uudempi.</li>\n<li>Irrota ääni videosta⁺ – ilmainen App Storessa (noin 23 Mt).</li>\n<li>Videon, jossa on ääni: kameran tallenteet (MOV), ladatut videot (MP4), näyttötallenteet, videot Viesteistä.</li>\n</ul>"
+    },
+    {
+      "heading": "Nopein tapa – Jaa-valikosta",
+      "html": "<p>Sovellusta ei tarvitse edes avata. Avaa video <strong>Kuvissa</strong> tai <strong>Tiedostoissa</strong>, napauta <strong>Jaa</strong>, selaa sovellusriviä ja valitse <strong>”Irrota ääni”</strong>. Jos et näe sitä, napauta ”Lisää” ja lisää se suosikkeihin – silloin se on aina käsillä.</p>"
+    },
+    {
+      "heading": "MP3 vai M4A – kumpi valita?",
+      "html": "<p><strong>MP3</strong> soi kaikkialla: Windows, Android, autostereot, verkkosivut ja videoeditorit. <strong>M4A</strong> (AAC) on Applen oma muoto: pienempi samalla laadulla, ihanteellinen soittoääniin, GarageBandiin ja iMovieen. Jos epäröit, valitse MP3. Lisää: <a href=\"/fi/guides/convert-video-to-mp3-iphone/\">video MP3:ksi</a> ja <a href=\"/fi/guides/video-to-m4a-iphone/\">video M4A:ksi</a>.</p>"
+    },
+    {
+      "heading": "Mihin ääni tallentuu?",
+      "html": "<p>Jokainen irrotettu tiedosto näkyy sovelluksen kirjastossa kestoineen, kokoineen ja päivämäärineen. Napauta siellä <strong>Jaa → Tallenna Tiedostoihin</strong> tallentaaksesi sen iCloud Driveen tai ”iPhonessa”-kansioon, tai lähetä se WhatsAppiin, Messengeriin, Muistiinpanoihin, GarageBandiin tai AirDropilla tietokoneelle.</p>"
+    },
+    {
+      "heading": "Jos jokin menee pieleen",
+      "html": "<ul>\n<li><strong>Tiedostossa ei ole ääntä.</strong> Videossa itsessään ei ole ääniraitaa – näin käy näyttötallenteissa ilman mikrofonia. Tarkista video ensin Kuvissa.</li>\n<li><strong>Video on iCloudissa.</strong> Kuvat lataa ensin alkuperäisen – odota, että lataus valmistuu.</li>\n<li><strong>Tarvitset vain 20 sekuntia.</strong> Rajaa ennen irrotusta – katso <a href=\"/fi/guides/trim-audio-from-video-iphone/\">miten leikkaat osan äänestä</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voiko äänen irrottaa videosta iPhonella ilmaiseksi?",
+      "answer": "Kyllä. Irrota ääni videosta⁺ on ilmainen ladata, ja perusirrotus on myös ilmainen. Lisäominaisuudet saa sovelluksen sisäisillä ostoilla."
+    },
+    {
+      "question": "Heikkeneekö laatu irrotuksessa?",
+      "answer": "Sovellus tallentaa videon ääniraidan laadukkaana MP3- tai M4A-tiedostona. Ääni ei parane alkuperäisestä, mutta kuulostaa samalta kuin videota toistettaessa."
+    },
+    {
+      "question": "Voiko äänen irrottaa pitkästä videosta?",
+      "answer": "Kyllä. Luennot, konsertit ja kokoukset käsitellään samalla tavalla, vain hieman hitaammin. Jos tarvitset vain osan, rajaa ensin."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

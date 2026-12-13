@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "klingelton aus video iphone",
+  "title": "Klingelton aus Video erstellen auf dem iPhone (iOS 26 & 18)",
+  "description": "Jedes Video als iPhone-Klingelton: Ton auf 30 Sekunden kürzen, in Dateien sichern, „Teilen“ → „Als Klingelton verwenden“. iOS 26, plus GarageBand für iOS 18.",
+  "h1": "Klingelton aus einem Video erstellen auf dem iPhone",
+  "eyebrow": "Klingeltöne",
+  "card_title": "Klingelton aus Video",
+  "card_summary": "„Als Klingelton verwenden“ in iOS 26 – in 4 Schritten.",
+  "quick_answer": "Für einen Klingelton aus einem Video öffnen Sie es in Audio aus Video – MP3 & M4A, kürzen auf höchstens 30 Sekunden, extrahieren als M4A oder MP3 und sichern in Dateien. Unter iOS 26 halten Sie die Datei in Dateien gedrückt, tippen auf „Teilen“ und wählen „Als Klingelton verwenden“. Unter älteren iOS-Versionen geht es über GarageBand.",
+  "intro": "<p>Ein Lachen, ein Song von der Party, das Bellen Ihres Hundes – jeder Ton aus Ihren Videos kann Ihr Klingelton werden. Mit iOS 26 ist das einfach geworden, sobald Sie eine Audiodatei haben.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video an die App senden",
+        "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
+        "image": 2
+      },
+      {
+        "name": "Auf 30 Sekunden kürzen",
+        "text": "Tippen Sie auf „Video zuschneiden“ und wählen Sie höchstens 30 Sekunden – das Limit für Klingeltöne.",
+        "image": 3
+      },
+      {
+        "name": "Extrahieren und in Dateien sichern",
+        "text": "Tippen Sie auf „Audio extrahieren“ (M4A oder MP3), dann „Teilen“ → „In Dateien sichern“.",
+        "image": 4
+      },
+      {
+        "name": "Als Klingelton verwenden",
+        "text": "Halten Sie die Audiodatei in Dateien gedrückt, tippen Sie auf „Teilen“ → „Als Klingelton verwenden“ (iOS 26). Prüfen unter Einstellungen → Töne & Haptik → Klingelton.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Unter iOS 18: der Weg über GarageBand",
+      "html": "<ol>\n<li>Ton wie oben extrahieren, zuschneiden und in Dateien sichern.</li>\n<li>GarageBand öffnen, ein Projekt mit „Audio-Recorder“ starten und zur Spurenansicht wechseln.</li>\n<li>Loop-Browser → „Dateien“ → „Objekte aus der App ‚Dateien‘ durchsuchen“ und das Audio auf eine Spur ziehen.</li>\n<li>Zurück zu „Meine Songs“, Projekt gedrückt halten → „Teilen“ → „Klingelton“ → „Exportieren“.</li>\n</ol>"
+    },
+    {
+      "heading": "Warum „Als Klingelton verwenden“ fehlt",
+      "html": "<ul>\n<li>Die Datei ist länger als 30 Sekunden – erneut zuschneiden.</li>\n<li>Die Datei ist kein MP3 oder M4A.</li>\n<li>Ihr iPhone hat noch nicht iOS 26 – nutzen Sie GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie lang darf ein iPhone-Klingelton sein?",
+      "answer": "Eigene Klingeltöne aus Audiodateien dürfen bis zu 30 Sekunden lang sein."
+    },
+    {
+      "question": "Welches Format braucht ein iPhone-Klingelton?",
+      "answer": "Unter iOS 26 lassen sich MP3- oder M4A-Dateien unter 30 Sekunden mit „Als Klingelton verwenden“ festlegen."
+    },
+    {
+      "question": "Kann ich ein Video direkt als Klingelton nutzen?",
+      "answer": "Nein. Extrahieren Sie zuerst den Ton aus dem Video und legen Sie dann die Audiodatei als Klingelton fest."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

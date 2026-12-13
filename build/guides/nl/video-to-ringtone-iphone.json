@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "beltoon van video maken iphone",
+  "title": "Een beltoon maken van een video op je iPhone (iOS 26)",
+  "description": "Maak van elke video een iPhone-beltoon: snijd het geluid bij tot 30 sec, bewaar het in Bestanden en tik op Deel → ‘Gebruik als beltoon’. Ook iOS 18.",
+  "h1": "Zo maak je een beltoon van een video op je iPhone",
+  "eyebrow": "Beltonen",
+  "card_title": "Beltoon van een video",
+  "card_summary": "‘Gebruik als beltoon’ in iOS 26, in 4 stappen.",
+  "quick_answer": "Om een beltoon van een video te maken, open je hem in Audio uit Video naar MP3⁺, snijd je hem bij tot maximaal 30 seconden, extraheer je als M4A of MP3 en bewaar je in Bestanden. In iOS 26 houd je het bestand in Bestanden ingedrukt, tik je op Deel en kies je ‘Gebruik als beltoon’. In oudere iOS-versies importeer je het geluid in GarageBand en exporteer je het als beltoon.",
+  "intro": "<p>Een lach, een nummer van een feestje, het blaffen van je hond — elk geluid uit je video’s kan je beltoon worden. Met iOS 26 is dat makkelijk zodra je een audiobestand hebt.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Snijd bij tot 30 seconden",
+        "text": "Tik op ‘Video bijsnijden’ en kies maximaal 30 seconden — de limiet voor beltonen.",
+        "image": 3
+      },
+      {
+        "name": "Extraheer en bewaar in Bestanden",
+        "text": "Tik op ‘Audio extraheren’ (M4A of MP3) en daarna op Deel → Bewaar in Bestanden.",
+        "image": 4
+      },
+      {
+        "name": "Gebruik als beltoon",
+        "text": "Houd in Bestanden het audiobestand ingedrukt, tik op Deel → ‘Gebruik als beltoon’ (iOS 26). Controleer in Instellingen → Horen en voelen → Beltoon.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "In iOS 18: via GarageBand",
+      "html": "<ol>\n<li>Extraheer en snijd het geluid bij zoals hierboven en bewaar het in Bestanden.</li>\n<li>Open GarageBand, start een project met ‘Audiorecorder’ en schakel naar de sporenweergave.</li>\n<li>Open de loopbrowser → ‘Bestanden’ → ‘Blader door onderdelen in de Bestanden-app’ en sleep de audio naar een spoor.</li>\n<li>Ga terug naar ‘Mijn nummers’, houd het project ingedrukt → Deel → Beltoon → Exporteer.</li>\n</ol>"
+    },
+    {
+      "heading": "Waarom ‘Gebruik als beltoon’ ontbreekt",
+      "html": "<ul>\n<li>Het bestand is langer dan 30 seconden — snijd opnieuw bij.</li>\n<li>Het bestand is geen MP3 of M4A.</li>\n<li>Je iPhone heeft nog geen iOS 26 — gebruik GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe lang mag een iPhone-beltoon zijn?",
+      "answer": "Eigen beltonen uit audiobestanden mogen maximaal 30 seconden duren."
+    },
+    {
+      "question": "Welk formaat heeft een iPhone-beltoon nodig?",
+      "answer": "In iOS 26 kun je MP3- of M4A-bestanden van minder dan 30 seconden instellen met ‘Gebruik als beltoon’."
+    },
+    {
+      "question": "Kan ik een video direct als beltoon gebruiken?",
+      "answer": "Nee. Haal eerst het geluid uit de video en stel dan het audiobestand in als beltoon."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

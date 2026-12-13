@@ -20,11 +20,15 @@
     "geo_region": "SK",
     "geo_placename": "Slovakia"
   },
+  "header": {
+    "app_name": "Extrahovať zvuk z videa⁺"
+  },
   "app_info": {
     "name": "Extrahovať zvuk z videa⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Ako to funguje",
@@ -172,7 +176,18 @@
     "title": "Návody na každú úlohu „video na zvuk“",
     "subtitle": "Odpovede krok za krokom na najčastejšie otázky – so snímkami obrazovky.",
     "all_label": "Všetky návody",
-    "read_label": "Čítať"
+    "read_label": "Čítať",
+    "labels": {
+      "home": "Domov",
+      "guides": "Návody",
+      "reading_time": "{n} min čítania"
+    },
+    "hub": {
+      "title": "Návody: ako vytiahnuť zvuk z videa na iPhone (MP3, M4A)",
+      "h1": "Ako vytiahnuť zvuk z videa na iPhone: všetky návody",
+      "subtitle": "Vyberte úlohu. Každý návod má stručnú odpoveď, presné kroky so snímkami obrazovky a riešenia častých problémov.",
+      "description": "Návody krok za krokom pre iPhone: zvuk z videa, MP4 a MOV do MP3 či M4A, orezanie zvuku, hudba z videa, zvonenie z videa. Zadarmo a bez cloudu."
+    }
   },
   "faq": {
     "eyebrow": "Otázky",
@@ -257,20 +272,15 @@
     "support_text": "Podpora",
     "languages_title": "Jazyky",
     "developer_info": "Vyvinul Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Všetky práva vyhradené."
+    "copyright": "© {year} c-basso. Všetky práva vyhradené.",
+    "about_text": "O nás"
   },
   "floating_cta": {
     "text": "Stiahnuť zadarmo"
   },
   "guide_ui": {
-    "lang": "sk",
-    "og_locale": "sk_SK",
-    "locale": "sk-SK",
-    "home": "Domov",
-    "guides": "Návody",
     "guide": "Návod",
     "updated": "Aktualizované:",
-    "min_read": "min čítania",
     "by": "autor:",
     "quick_answer": "Stručne",
     "step_by_step": "Krok za krokom",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "obrazovka extrakcie zvuku",
     "ratings": "hodnotení",
     "free": "Zadarmo",
-    "iphone_app": "aplikácia pre iPhone",
-    "step": "Krok",
-    "hub_title": "Návody: ako vytiahnuť zvuk z videa na iPhone (MP3, M4A)",
-    "hub_description": "Návody krok za krokom pre iPhone: zvuk z videa, MP4 a MOV do MP3 či M4A, orezanie zvuku, hudba z videa, zvonenie z videa. Zadarmo a bez cloudu.",
-    "hub_h1": "Ako vytiahnuť zvuk z videa na iPhone: všetky návody",
-    "hub_sub": "Vyberte úlohu. Každý návod má stručnú odpoveď, presné kroky so snímkami obrazovky a riešenia častých problémov.",
-    "published": "2026-09-28"
+    "step": "Krok"
   }
 }

@@ -20,11 +20,15 @@
     "geo_region": "FI",
     "geo_placename": "Finland"
   },
+  "header": {
+    "app_name": "Irrota ääni videosta⁺"
+  },
   "app_info": {
     "name": "Irrota ääni videosta⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Näin se toimii",
@@ -172,7 +176,18 @@
     "title": "Oppaat jokaiseen ”video ääneksi” -tarpeeseen",
     "subtitle": "Vaiheittaiset vastaukset yleisimpiin kysymyksiin – näyttökuvien kanssa.",
     "all_label": "Kaikki oppaat",
-    "read_label": "Lue"
+    "read_label": "Lue",
+    "labels": {
+      "home": "Etusivu",
+      "guides": "Oppaat",
+      "reading_time": "{n} min lukuaika"
+    },
+    "hub": {
+      "title": "Oppaat: irrota ääni videosta iPhonella (MP3, M4A)",
+      "h1": "Näin irrotat äänen videosta iPhonella: kaikki oppaat",
+      "subtitle": "Valitse tehtäväsi. Jokaisessa oppaassa on lyhyt vastaus, tarkat vaiheet näyttökuvineen ja ratkaisut yleisiin ongelmiin.",
+      "description": "Vaiheittaiset oppaat iPhonelle: ääni videosta, MP4 ja MOV MP3- tai M4A-muotoon, äänen rajaus, musiikki videosta, soittoäänet. Ilmainen, ilman pilveä."
+    }
   },
   "faq": {
     "eyebrow": "Kysymykset",
@@ -257,20 +272,15 @@
     "support_text": "Tuki",
     "languages_title": "Kielet",
     "developer_info": "Kehittäjä: Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Kaikki oikeudet pidätetään."
+    "copyright": "© {year} c-basso. Kaikki oikeudet pidätetään.",
+    "about_text": "Tietoa"
   },
   "floating_cta": {
     "text": "Lataa ilmaiseksi"
   },
   "guide_ui": {
-    "lang": "fi",
-    "og_locale": "fi_FI",
-    "locale": "fi-FI",
-    "home": "Etusivu",
-    "guides": "Oppaat",
     "guide": "Opas",
     "updated": "Päivitetty:",
-    "min_read": "min lukuaika",
     "by": "kirjoittaja:",
     "quick_answer": "Lyhyesti",
     "step_by_step": "Vaihe vaiheelta",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "äänen irrotusnäkymä",
     "ratings": "arviota",
     "free": "Ilmainen",
-    "iphone_app": "iPhone-sovellus",
-    "step": "Vaihe",
-    "hub_title": "Oppaat: irrota ääni videosta iPhonella (MP3, M4A)",
-    "hub_description": "Vaiheittaiset oppaat iPhonelle: ääni videosta, MP4 ja MOV MP3- tai M4A-muotoon, äänen rajaus, musiikki videosta, soittoäänet. Ilmainen, ilman pilveä.",
-    "hub_h1": "Näin irrotat äänen videosta iPhonella: kaikki oppaat",
-    "hub_sub": "Valitse tehtäväsi. Jokaisessa oppaassa on lyhyt vastaus, tarkat vaiheet näyttökuvineen ja ratkaisut yleisiin ongelmiin.",
-    "published": "2026-09-28"
+    "step": "Vaihe"
   }
 }

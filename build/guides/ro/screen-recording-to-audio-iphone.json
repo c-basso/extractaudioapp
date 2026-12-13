@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "sunet din înregistrare ecran iphone",
+  "title": "Cum scoți sunetul dintr-o înregistrare de ecran pe iPhone",
+  "description": "Transformă o înregistrare de ecran de pe iPhone într-un fișier MP3 sau M4A. Află de ce e mută, decupează porțiunea potrivită și salvează sunetul. Pași simpli.",
+  "h1": "Cum scoți sunetul dintr-o înregistrare de ecran pe iPhone",
+  "eyebrow": "Înregistrare ecran",
+  "card_title": "Sunet din înregistrare ecran",
+  "card_summary": "Salvează sunetul și află de ce lipsește.",
+  "quick_answer": "Înregistrările de ecran de pe iPhone se salvează ca videoclipuri în Poze. Ca să scoți sunetul, deschide înregistrarea, atinge Partajează, alege Extract Audio from Video⁺, decupează dacă e nevoie și atinge „Extrage audio”. Dacă fișierul e mut, înregistrarea nu a prins sunet — pornește microfonul înainte de înregistrare.",
+  "intro": "<p>Înregistrarea ecranului e o metodă des folosită pentru a păstra un mesaj vocal, un apel pe difuzor sau un fragment dintr-o aplicație. Iată cum păstrezi doar sunetul.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Găsește înregistrarea în Poze",
+        "text": "Înregistrările de ecran sunt în Poze → „Tipuri de media” → „Înregistrări ecran”.",
+        "image": 2
+      },
+      {
+        "name": "Trimite-o în aplicație",
+        "text": "Deschide înregistrarea, atinge Partajează și alege aplicația.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Extrage și salvează",
+        "text": "Atinge „Extrage audio” și salvează MP3-ul sau M4A-ul în Fișiere.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "De ce e mută înregistrarea mea de ecran?",
+      "html": "<ul>\n<li><strong>Microfon oprit:</strong> în Centrul de control ține apăsat butonul de înregistrare a ecranului și activează „Microfon” ca să-ți înregistrezi vocea.</li>\n<li><strong>Modul silențios:</strong> unele aplicații nu scot sunet în modul silențios.</li>\n<li><strong>Conținut protejat:</strong> multe aplicații de streaming blochează sunetul în înregistrările de ecran — e intenționat și nu poate fi ocolit.</li>\n</ul>"
+    },
+    {
+      "heading": "Respectă confidențialitatea",
+      "html": "<p>Înregistrează și păstrează apeluri sau conversații doar cu acordul tuturor participanților și respectând legea din țara ta.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pot transforma o înregistrare de ecran în MP3?",
+      "answer": "Da. Înregistrările de ecran sunt videoclipuri obișnuite, așa că sunetul lor poate fi salvat ca MP3 sau M4A."
+    },
+    {
+      "question": "Unde salvează iPhone-ul înregistrările de ecran?",
+      "answer": "În aplicația Poze, la „Tipuri de media” → „Înregistrări ecran”."
+    },
+    {
+      "question": "De ce nu se aude nimic în înregistrarea mea de ecran?",
+      "answer": "Microfonul era oprit sau aplicația înregistrată blochează sunetul. Verifică înainte de extragere că înregistrarea are sunet."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

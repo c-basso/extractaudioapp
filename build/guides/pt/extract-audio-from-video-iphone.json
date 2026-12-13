@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "como extrair áudio de vídeo no iphone",
+  "title": "Como extrair o áudio de um vídeo no iPhone (guia 2026)",
+  "description": "Extraia o áudio de qualquer vídeo no iPhone em 4 toques: escolha o vídeo, corte, toque em «Extrair áudio» e salve em MP3 ou M4A. Grátis e sem upload.",
+  "h1": "Como extrair o áudio de um vídeo no iPhone",
+  "eyebrow": "Guia básico",
+  "card_title": "Extrair áudio de vídeo no iPhone",
+  "card_summary": "O método em 4 toques, por Fotos ou Compartilhar.",
+  "quick_answer": "Para extrair o áudio de um vídeo no iPhone, abra o Extrair Áudio de Vídeo⁺, escolha o vídeo em Fotos, corte se quiser e toque em «Extrair áudio». O app salva a faixa de som em MP3 ou M4A no seu iPhone em segundos. É grátis para começar e funciona offline: nada é enviado.",
+  "intro": "<p>O app Fotos não tem um botão de «salvar só o som». Dá para criar um atalho (veja <a href=\"/pt/guides/extract-audio-without-app-iphone/\">o método sem app</a>) ou subir o vídeo num site, mas as duas opções são lentas quando você só quer o áudio. Aqui está o jeito mais rápido: um app grátis que funciona direto pelo Compartilhar.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Abra o app e escolha um vídeo",
+        "text": "Abra o Extrair Áudio de Vídeo⁺ e escolha um vídeo de Fotos ou de Arquivos. Mais rápido: em Fotos, toque em Compartilhar no vídeo e escolha o app.",
+        "image": 2
+      },
+      {
+        "name": "Corte o trecho que você precisa (opcional)",
+        "text": "Toque em «Cortar vídeo», arraste os marcadores amarelos para o início e o fim do trecho, ouça e toque em «Salvar».",
+        "image": 3
+      },
+      {
+        "name": "Toque em «Extrair áudio»",
+        "text": "Toque em «Extrair áudio». A faixa de som é convertida no seu iPhone em segundos — nada é enviado para a internet.",
+        "image": 2
+      },
+      {
+        "name": "Salve ou compartilhe o áudio",
+        "text": "O novo arquivo de áudio aparece na biblioteca. Toque em Compartilhar para salvar em Arquivos, enviar por AirDrop ou para qualquer app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "O que você precisa",
+      "html": "<ul>\n<li>Um iPhone com iOS 18.6 ou mais recente.</li>\n<li>Extrair Áudio de Vídeo⁺, grátis na App Store (cerca de 23 MB).</li>\n<li>Um vídeo com som: gravações da câmera (MOV), downloads (MP4), gravações de tela ou vídeos recebidos no Mensagens.</li>\n</ul>"
+    },
+    {
+      "heading": "O jeito mais rápido: pelo Compartilhar",
+      "html": "<p>Você nem precisa abrir o app. Em <strong>Fotos</strong> ou <strong>Arquivos</strong>, abra o vídeo, toque em <strong>Compartilhar</strong>, deslize a fileira de apps e escolha o app. Se ele não aparecer, toque em «Mais» e adicione aos favoritos uma vez — a partir daí ele fica sempre à mão.</p>"
+    },
+    {
+      "heading": "MP3 ou M4A: qual escolher?",
+      "html": "<p><strong>MP3</strong> toca em tudo: Windows, Android, som do carro, sites e editores. <strong>M4A</strong> (AAC) é o formato da Apple: mais leve com a mesma qualidade, ideal para toques, GarageBand e iMovie. Na dúvida, escolha MP3. Mais em <a href=\"/pt/guides/convert-video-to-mp3-iphone/\">vídeo em MP3</a> e <a href=\"/pt/guides/video-to-m4a-iphone/\">vídeo em M4A</a>.</p>"
+    },
+    {
+      "heading": "Onde o áudio fica salvo?",
+      "html": "<p>Cada arquivo extraído aparece na biblioteca do app com duração, tamanho e data. De lá, toque em <strong>Compartilhar → Salvar em Arquivos</strong> para guardar no iCloud Drive ou «No iPhone», ou envie para WhatsApp, Mail, Notas, GarageBand ou para o Mac por AirDrop.</p>"
+    },
+    {
+      "heading": "Se algo der errado",
+      "html": "<ul>\n<li><strong>O áudio saiu mudo.</strong> O vídeo não tem faixa de som — comum em gravações de tela sem microfone. Reproduza o vídeo em Fotos antes.</li>\n<li><strong>O vídeo está no iCloud.</strong> O Fotos baixa o original primeiro: espere o círculo de progresso terminar.</li>\n<li><strong>Só preciso de 20 segundos.</strong> Corte antes de extrair — veja <a href=\"/pt/guides/trim-audio-from-video-iphone/\">extrair só uma parte do áudio</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "É grátis extrair o áudio de um vídeo no iPhone?",
+      "answer": "Sim. O Extrair Áudio de Vídeo⁺ é grátis para baixar e a extração básica é gratuita. Compras no app opcionais liberam recursos extras."
+    },
+    {
+      "question": "Extrair o áudio perde qualidade?",
+      "answer": "O app converte a faixa de som do vídeo em um MP3 ou M4A de alta qualidade. Não vai soar melhor que o original, mas igual ao que você ouve ao reproduzir o vídeo."
+    },
+    {
+      "question": "Dá para extrair o áudio de um vídeo longo?",
+      "answer": "Sim. Aulas, shows e reuniões funcionam do mesmo jeito, só demoram um pouco mais. Se precisar de um trecho, corte antes."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "convert lecture video to audio",
+  "title": "Convert a Lecture Video to Audio on iPhone (MP3 Guide)",
+  "description": "Turn recorded lectures, webinars and talks into MP3 audio on iPhone so you can study on the go. Smaller files, offline listening, easy sharing. Full guide.",
+  "h1": "How to Convert a Lecture Video to Audio on iPhone",
+  "eyebrow": "Study",
+  "card_title": "Lecture video to audio",
+  "card_summary": "Study on the go with small MP3 files.",
+  "quick_answer": "To turn a lecture video into audio, open the recording in Photos or Files, tap Share → Extract Audio, and tap Extract Audio in Extract Audio from Video⁺. Save the MP3 to Files and listen offline on your commute, at the gym or with the screen off — using a fraction of the storage.",
+  "intro": "<p>Most lectures are about what is said, not what is shown. Converting a lecture video to audio turns it into a podcast you can replay anywhere.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Share the video to the app",
+        "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
+        "image": 2
+      },
+      {
+        "name": "Trim the intro and breaks (optional)",
+        "text": "Tap Trim Video to cut the waiting time before the lecture starts and any Q&A you don’t need.",
+        "image": 3
+      },
+      {
+        "name": "Tap Extract Audio",
+        "text": "Tap Extract Audio. The soundtrack is converted on your iPhone in seconds — nothing is uploaded.",
+        "image": 2
+      },
+      {
+        "name": "Save to a Lectures folder",
+        "text": "Tap Share → Save to Files and keep a folder per course so every lecture is easy to find.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Why study with audio",
+      "html": "<ul>\n<li><strong>Tiny files:</strong> an hour of audio takes a fraction of the space of an hour of video.</li>\n<li><strong>Screen off:</strong> listen with the phone locked, saving battery.</li>\n<li><strong>Anywhere:</strong> commute, walk, gym — no Wi-Fi needed.</li>\n</ul>"
+    },
+    {
+      "heading": "Turn it into notes",
+      "html": "<p>Want text? Import the audio into the transcription app you already use and search the transcript later.</p>"
+    },
+    {
+      "heading": "Check the rules first",
+      "html": "<p>Many universities allow personal recordings but not sharing them. Check your course policy before recording or distributing a lecture.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I listen to a video with the screen off on iPhone?",
+      "answer": "Most video players pause when the screen locks. Converting the video to MP3 lets you listen with the screen off in Files or any audio player."
+    },
+    {
+      "question": "Does an hour-long lecture work?",
+      "answer": "Yes. Long recordings work the same way; they just take a little longer to convert."
+    },
+    {
+      "question": "Can I convert Zoom or webinar recordings?",
+      "answer": "Yes, once the MP4 recording is in Photos or Files on your iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

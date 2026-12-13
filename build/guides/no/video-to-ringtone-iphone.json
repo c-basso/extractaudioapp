@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "ringetone fra video iphone",
+  "title": "Slik lager du en ringetone fra en video på iPhone (iOS 26)",
+  "description": "Gjør hvilken som helst video om til ringetone på iPhone: klipp lyden til 30 sekunder, arkiver i Filer og trykk på Del → «Bruk som ringetone». iOS 26.",
+  "h1": "Slik lager du en ringetone fra en video på iPhone",
+  "eyebrow": "Ringetoner",
+  "card_title": "Ringetone fra video",
+  "card_summary": "«Bruk som ringetone» i iOS 26 – i fire trinn.",
+  "quick_answer": "For å lage en ringetone fra en video åpner du den i Trekk ut lyd fra video⁺, klipper til maks 30 sekunder, trekker ut lyden som M4A eller MP3 og arkiverer den i Filer. I iOS 26 holder du fingeren på filen i Filer og trykker på Del → «Bruk som ringetone». På eldre iOS-versjoner importerer du lyden i GarageBand og eksporterer den som ringetone.",
+  "intro": "<p>Latter, en sang fra festen, en hund som bjeffer – hvilken som helst lyd fra videoene dine kan bli en ringetone. I iOS 26 er det enkelt når du har en lydfil.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
+        "image": 2
+      },
+      {
+        "name": "Klipp til 30 sekunder",
+        "text": "Trykk på «Klipp video» og velg maks 30 sekunder – det er grensen for en ringetone.",
+        "image": 3
+      },
+      {
+        "name": "Trekk ut og arkiver i Filer",
+        "text": "Trykk på «Trekk ut lyd» (M4A eller MP3), og deretter Del → Arkiver i Filer.",
+        "image": 4
+      },
+      {
+        "name": "Bruk som ringetone",
+        "text": "Hold fingeren på lydfilen i Filer og trykk på Del → «Bruk som ringetone» (iOS 26). Sjekk i Innstillinger → Lyder og haptikk → Ringetone.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "På iOS 18: metoden med GarageBand",
+      "html": "<ol>\n<li>Trekk ut og klipp lyden som beskrevet ovenfor, og arkiver den i Filer.</li>\n<li>Åpne GarageBand, lag et prosjekt med «Lydopptaker» og bytt til sporvisning.</li>\n<li>Åpne loop-oversikten → Filer → «Bla gjennom objekter fra Filer-appen», og dra lyden inn på sporet.</li>\n<li>Gå tilbake til «Mine sanger», hold fingeren på prosjektet → Del → Ringetone → Eksporter.</li>\n</ol>"
+    },
+    {
+      "heading": "Hvorfor «Bruk som ringetone» mangler",
+      "html": "<ul>\n<li>Filen er lengre enn 30 sekunder – klipp den igjen.</li>\n<li>Filen er ikke i MP3- eller M4A-format.</li>\n<li>iPhonen har ikke iOS 26 ennå – bruk GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hvor lang kan en ringetone på iPhone være?",
+      "answer": "Egne ringetoner fra lydfiler kan vare maks 30 sekunder."
+    },
+    {
+      "question": "Hvilket format må en ringetone på iPhone ha?",
+      "answer": "I iOS 26 kan MP3- eller M4A-filer på under 30 sekunder settes som ringetone via «Bruk som ringetone»."
+    },
+    {
+      "question": "Kan man sette en video direkte som ringetone?",
+      "answer": "Nei. Trekk først ut lyden fra videoen, og sett deretter lydfilen som ringetone."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

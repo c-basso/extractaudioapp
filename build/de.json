@@ -20,11 +20,15 @@
     "geo_region": "DE",
     "geo_placename": "Germany"
   },
+  "header": {
+    "app_name": "Audio aus Video – MP3 & M4A"
+  },
   "app_info": {
     "name": "Audio aus Video – MP3 & M4A",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "So funktioniert’s",
@@ -172,7 +176,18 @@
     "title": "Anleitungen für jede Video-zu-Audio-Aufgabe",
     "subtitle": "Schritt-für-Schritt-Antworten auf die häufigsten Fragen – mit Screenshots.",
     "all_label": "Alle Anleitungen",
-    "read_label": "Anleitung lesen"
+    "read_label": "Anleitung lesen",
+    "labels": {
+      "home": "Startseite",
+      "guides": "Anleitungen",
+      "reading_time": "{n} Min. Lesezeit"
+    },
+    "hub": {
+      "title": "Anleitungen: Video in MP3 umwandeln auf dem iPhone",
+      "h1": "Audio aus Video auf dem iPhone: alle Anleitungen",
+      "subtitle": "Wählen Sie Ihre Aufgabe. Jede Anleitung bietet eine kurze Antwort, die genauen Schritte mit Screenshots und Lösungen für typische Probleme.",
+      "description": "Schritt-für-Schritt-Anleitungen fürs iPhone: Audio aus Video extrahieren, MP4 und MOV in MP3 oder M4A umwandeln, zuschneiden, Klingelton erstellen. Kostenlos."
+    }
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -257,20 +272,15 @@
     "support_text": "Support",
     "languages_title": "Sprachen",
     "developer_info": "Entwickelt von Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Alle Rechte vorbehalten."
+    "copyright": "© {year} c-basso. Alle Rechte vorbehalten.",
+    "about_text": "Über uns"
   },
   "floating_cta": {
     "text": "Kostenlos laden"
   },
   "guide_ui": {
-    "lang": "de",
-    "og_locale": "de_DE",
-    "locale": "de-DE",
-    "home": "Startseite",
-    "guides": "Anleitungen",
     "guide": "Anleitung",
     "updated": "Aktualisiert:",
-    "min_read": "Min. Lesezeit",
     "by": "von",
     "quick_answer": "Kurze Antwort",
     "step_by_step": "Schritt für Schritt",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "Bildschirm zum Extrahieren",
     "ratings": "Bewertungen",
     "free": "Gratis",
-    "iphone_app": "iPhone-App",
-    "step": "Schritt",
-    "hub_title": "Anleitungen: Video in MP3 umwandeln auf dem iPhone",
-    "hub_description": "Schritt-für-Schritt-Anleitungen fürs iPhone: Audio aus Video extrahieren, MP4 und MOV in MP3 oder M4A umwandeln, zuschneiden, Klingelton erstellen. Kostenlos.",
-    "hub_h1": "Audio aus Video auf dem iPhone: alle Anleitungen",
-    "hub_sub": "Wählen Sie Ihre Aufgabe. Jede Anleitung bietet eine kurze Antwort, die genauen Schritte mit Screenshots und Lösungen für typische Probleme.",
-    "published": "2026-09-27"
+    "step": "Schritt"
   }
 }

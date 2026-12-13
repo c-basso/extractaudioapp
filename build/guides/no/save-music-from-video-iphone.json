@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "hente musikk fra video iphone",
+  "title": "Slik henter du musikk fra en video på iPhone (MP3, M4A)",
+  "description": "Lagre en sang eller bakgrunnsmusikk fra en video på iPhone som MP3 eller M4A. Klipp nøyaktig etter låten, lytt uten nett og del. Kort guide med skjermbilder.",
+  "h1": "Slik henter du musikk fra en video på iPhone",
+  "eyebrow": "Musikk",
+  "card_title": "Hent musikk fra video",
+  "card_summary": "Behold sangen, dropp bildet.",
+  "quick_answer": "For å hente musikk fra en video på iPhone åpner du videoen i Bilder, trykker på Del → «Trekk ut lyd», markerer sangen med markørene og trykker på «Trekk ut lyd» i Trekk ut lyd fra video⁺. Musikken lagres som MP3 eller M4A – lytt uten nett i Filer, eller send den til hvilken som helst app.",
+  "intro": "<p>Sangen fra bryllupet, en venns coverlåt, musikken fra din egen redigering – noen ganger er lyden det mest verdifulle i en video. Slik lagrer du den som en egen musikkfil.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
+        "image": 2
+      },
+      {
+        "name": "Marker sangen",
+        "text": "Trykk på «Klipp video» og dra de gule markørene så bare sangen står igjen. Lytt til starten og slutten.",
+        "image": 3
+      },
+      {
+        "name": "Trykk på «Trekk ut lyd»",
+        "text": "Trykk på «Trekk ut lyd» – lydsporet konverteres rett på iPhone på sekunder, og ingenting lastes opp til internett.",
+        "image": 2
+      },
+      {
+        "name": "Arkiver eller send filen",
+        "text": "Den ferdige lydfilen vises i biblioteket. Trykk på Del for å arkivere den i Filer, sende den med AirDrop eller til hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Slik får du den beste lyden",
+      "html": "<ul>\n<li>Klipp bort prat og applaus i starten og slutten.</li>\n<li>MP3 til bilen og eldre spillere, M4A til Apple-enheter.</li>\n<li>Gi filen nytt navn i Filer (hold fingeren på den → «Endre navn»), så finner du den lett igjen.</li>\n</ul>"
+    },
+    {
+      "heading": "Om opphavsrett",
+      "html": "<p>Lagre musikk fra dine egne videoer eller videoer du har rettigheter til. Kommersielle sanger er beskyttet av opphavsrett: en privat kopi av ditt eget opptak er greit, å publisere andres musikk er det ikke.</p>"
+    },
+    {
+      "heading": "Bruk den som ringetone",
+      "html": "<p>Har du funnet favoritt-30-sekundene dine? <a href=\"/no/guides/video-to-ringtone-iphone/\">Gjør dem til en ringetone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hvordan får man en sang ut av en video på iPhone?",
+      "answer": "Send videoen til Trekk ut lyd fra video⁺, marker sangen ved klipping og trykk på «Trekk ut lyd». Sangen lagres som lydfil."
+    },
+    {
+      "question": "Kan man legge den uttrukne sangen til i Apple Music?",
+      "answer": "Musikk-appen på iPhone importerer ikke lokale filer direkte. Behold filen i Filer, eller synkroniser via Mac eller PC."
+    },
+    {
+      "question": "Kan man hente musikk fra en video fra Snapchat eller Meldinger?",
+      "answer": "Ja. Lagre først videoen i Bilder eller Filer, og trekk deretter ut lyden."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

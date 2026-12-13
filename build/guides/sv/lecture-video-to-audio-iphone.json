@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "föreläsning video till ljud",
+  "title": "Så gör du om en videoföreläsning till ljud (MP3) på iPhone",
+  "description": "Gör om inspelade föreläsningar, webbinarier och föredrag till MP3 på iPhone och plugga på språng. Små filer, lyssning offline och enkel delning.",
+  "h1": "Så gör du om en videoföreläsning till ljud på iPhone",
+  "eyebrow": "Studier",
+  "card_title": "Videoföreläsning till ljud",
+  "card_summary": "Plugga på språng med kompakta MP3-filer.",
+  "quick_answer": "För att göra om en videoföreläsning till ljud öppnar du inspelningen i Bilder eller Filer, trycker på Dela → ”Extrahera ljud” och sedan på ”Extrahera ljud” i Extrahera ljud från video⁺. Spara MP3-filen i Filer och lyssna offline – på resan, på gymmet eller med skärmen avstängd, med en mycket mindre fil.",
+  "intro": "<p>På en föreläsning är det viktigaste vad som sägs, inte vad som visas. Gör du om föreläsningsvideon till ljud får du en podd som du kan lyssna på igen var som helst.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Ta bort intro och pauser (valfritt)",
+        "text": "Tryck på ”Trimma video” för att ta bort väntan före starten och frågestunden du inte behöver.",
+        "image": 3
+      },
+      {
+        "name": "Tryck på ”Extrahera ljud”",
+        "text": "Tryck på ”Extrahera ljud” – ljudspåret konverteras direkt på iPhone på några sekunder och inget laddas upp till internet.",
+        "image": 2
+      },
+      {
+        "name": "Spara i mappen ”Föreläsningar”",
+        "text": "Tryck på Dela → Spara i Filer och skapa en mapp för varje kurs så hittar du inspelningarna snabbt.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Varför det är smidigt att plugga med ljud",
+      "html": "<ul>\n<li><strong>Små filer:</strong> en timme ljud tar mycket mindre plats än en timme video.</li>\n<li><strong>Skärmen av:</strong> lyssna med låst telefon och spara batteri.</li>\n<li><strong>Var som helst:</strong> på tunnelbanan, på promenaden, på gymmet – inget wifi behövs.</li>\n</ul>"
+    },
+    {
+      "heading": "Gör om det till anteckningar",
+      "html": "<p>Behöver du text? Importera ljudet i den transkriberingsapp du redan använder och sök i texten.</p>"
+    },
+    {
+      "heading": "Kontrollera reglerna",
+      "html": "<p>Många lärosäten tillåter att föreläsningar spelas in för eget bruk men inte att de sprids. Kontrollera kursens regler innan du spelar in eller delar en föreläsning.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man lyssna på video på iPhone med skärmen avstängd?",
+      "answer": "De flesta videospelare pausar när telefonen låses. Konverterar du videon till MP3 kan du lyssna med skärmen avstängd i Filer eller i valfri ljudspelare."
+    },
+    {
+      "question": "Fungerar det med en föreläsning på en timme?",
+      "answer": "Ja. Långa inspelningar hanteras på samma sätt, det tar bara lite längre tid."
+    },
+    {
+      "question": "Kan man konvertera inspelningar från Zoom och webbinarier?",
+      "answer": "Ja, så snart MP4-inspelningen ligger i Bilder eller Filer på iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

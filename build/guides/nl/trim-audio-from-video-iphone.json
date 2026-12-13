@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "deel van geluid uit video halen iphone",
+  "title": "Alleen een deel van het geluid uit een video halen (iPhone)",
+  "description": "Heb je maar 10 seconden geluid nodig? Snijd de video op je iPhone bij en haal alleen dat stuk eruit als MP3 of M4A. Sleep de markeringen en exporteer. Gratis.",
+  "h1": "Zo haal je alleen een deel van het geluid uit een video op je iPhone",
+  "eyebrow": "Bijsnijden",
+  "card_title": "Alleen een deel extraheren",
+  "card_summary": "Knip tot op de seconde.",
+  "quick_answer": "Om maar een deel van het geluid uit een video te halen, open je hem in Audio uit Video naar MP3⁺, tik je op ‘Video bijsnijden’, sleep je de gele begin- en eindmarkering rond het stuk dat je wilt, tik je op ‘Bewaar’ en daarna op ‘Audio extraheren’. Alleen het geselecteerde deel wordt geëxporteerd als MP3 of M4A.",
+  "intro": "<p>Meestal heb je niet het hele geluidsspoor nodig — alleen een quote, een refrein of een geluidseffect. Wie eerst bijsnijdt, krijgt een klein en schoon bestand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Open de app en kies een video",
+        "text": "Start Audio uit Video naar MP3⁺ en kies een video uit Foto’s of Bestanden. Sneller: tik in Foto’s bij de video op Deel en kies de app.",
+        "image": 2
+      },
+      {
+        "name": "Tik op ‘Video bijsnijden’",
+        "text": "Tik in het extractiescherm op ‘Video bijsnijden’ om de tijdlijn te openen.",
+        "image": 2
+      },
+      {
+        "name": "Sleep de markeringen",
+        "text": "Sleep de linker gele markering naar het begin en de rechter naar het einde. De tijden tonen de exacte selectie. Luister en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Extraheer en bewaar het fragment",
+        "text": "Tik op ‘Audio extraheren’. Alleen het bijgesneden deel wordt geëxporteerd — deel het of bewaar het in Bestanden.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tips voor precies bijsnijden",
+      "html": "<ul>\n<li>Laat een halve seconde ruimte voor en na spraak, zodat je geen woorden afkapt.</li>\n<li>Voor een beltoon kies je maximaal 30 seconden.</li>\n<li>Meerdere stukken uit één video? Herhaal het bijsnijden per stuk — alles blijft in de bibliotheek.</li>\n</ul>"
+    },
+    {
+      "heading": "Wat mensen vaak bijsnijden",
+      "html": "<p>Eén zin uit een speech, het refrein van een nummer, een geluidseffect voor een montage, de eerste woordjes van je kind of die ene belangrijke minuut uit een lange vergadering.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik het geluid van een video knippen op mijn iPhone?",
+      "answer": "Ja. Snijd de video in Audio uit Video naar MP3⁺ bij tot het stuk dat je nodig hebt en extraheer — alleen dat deel wordt als audio bewaard."
+    },
+    {
+      "question": "Verandert bijsnijden mijn originele video?",
+      "answer": "Nee. Het origineel in Foto’s blijft onveranderd; alleen het geëxporteerde audiobestand wordt bijgesneden."
+    },
+    {
+      "question": "Kan ik meerdere stukken uit één video halen?",
+      "answer": "Ja. Snijd bij en extraheer opnieuw voor elk stuk."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

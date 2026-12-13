@@ -1,0 +1,72 @@
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="{{nav.home_url}}"><img src="/images/logo.webp" alt="" width="36" height="36" loading="lazy"><span>{{app_info.name}}</span></a>
+                <p>{{footer.tagline}}</p>
+                {{> store-badge place="footer" width="150" height="50"}}
+            </div>
+            <nav aria-label="{{footer.guides_title}}">
+                <h2>{{footer.guides_title}}</h2>
+                <ul>{{#each footer.guides as |link|}}<li><a href="{{link.url}}">{{link.title|attr}}</a></li>{{/each}}</ul>
+            </nav>
+            <nav aria-label="{{footer.app_title}}">
+                <h2>{{footer.app_title}}</h2>
+                <ul>
+                    <li><a href="{{nav.home_url}}">{{guides.labels.home|attr}}</a></li>
+                    <li><a href="{{nav.home_url}}#how-it-works">{{nav.how}}</a></li>
+                    <li><a href="{{footer.guides_hub_url}}">{{guides.all_label}}</a></li>
+                    <li><a href="{{nav.home_url}}#faq">{{nav.faq}}</a></li>
+                    <li><a href="{{header.download_url}}">App Store</a></li>
+                </ul>
+                <h2>{{footer.legal_title}}</h2>
+                <ul>
+                    <li><a href="/privacy.html">{{footer.privacy_text}}</a></li>
+                    <li><a href="/terms.html">{{footer.terms_text}}</a></li>
+                    <li><a href="{{meta.about_url}}">{{footer.about_text}}</a></li>
+                    <li><a href="mailto:c-basso@ya.ru">{{footer.support_text}}</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="wrap footer-bottom">
+            <p><a href="{{meta.about_url}}">{{footer.developer_info}}</a> · {{footer.copyright}} · <time datetime="{{footer.last_updated_iso}}">{{guide_ui.updated|attr}} {{footer.last_updated_label_date}}</time></p>
+        </div>
+    </footer>
+
+    <a class="floating-cta" href="{{header.download_url}}" data-cta="floating">
+        <img src="/images/logo.webp" alt="" width="28" height="28"> {{floating_cta.text}}
+    </a>
+
+    <script>
+    (function () {
+        var cta = document.querySelector('.floating-cta');
+        var top = document.querySelector('.guide-hero, .hub-hero');
+        var finalCta = document.querySelector('.cta');
+        if (!('IntersectionObserver' in window) || !cta || !top) return;
+        var seen = { top: true, cta: false };
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { seen[e.target === top ? 'top' : 'cta'] = e.isIntersecting; });
+            cta.classList.toggle('show', !seen.top && !seen.cta);
+        });
+        io.observe(top);
+        if (finalCta) io.observe(finalCta);
+    })();
+    document.querySelectorAll('a[data-cta]').forEach(function (a) {
+        a.addEventListener('click', function () {
+            if (window.ym instanceof Function) window.ym(103201708, 'reachGoal', 'app_store_click', { place: a.getAttribute('data-cta'), page: location.pathname });
+        });
+    });
+    </script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js', 'ym');
+
+    ym(103201708, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103201708" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->

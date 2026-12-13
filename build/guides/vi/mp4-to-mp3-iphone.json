@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "chuyển mp4 sang mp3 trên iphone",
+  "title": "Chuyển MP4 sang MP3 trên iPhone: miễn phí, không tải lên",
+  "description": "Chuyển MP4 sang MP3 trên iPhone miễn phí: mở tệp trong Tệp hoặc Ảnh, chạm Chia sẻ → “Tách âm thanh”. Ngoại tuyến, có cắt đoạn. Chỉ 4 bước đơn giản.",
+  "h1": "Cách chuyển MP4 sang MP3 trên iPhone",
+  "eyebrow": "MP4 sang MP3",
+  "card_title": "MP4 sang MP3 trên iPhone",
+  "card_summary": "MP4 tải về từ Tệp và Ảnh — thành MP3.",
+  "quick_answer": "Để chuyển MP4 sang MP3 trên iPhone, mở tệp trong Tệp hoặc Ảnh, chạm Chia sẻ và chọn “Tách âm thanh”. Trong Tách âm thanh từ video⁺, cắt nếu muốn, chạm “Tách âm thanh”, chọn MP3 và lưu. Miễn phí, trên máy, không cần internet.",
+  "intro": "<p>Tệp MP4 thường đến từ tải về, tệp đính kèm email hoặc AirDrop, nên hay nằm trong ứng dụng <strong>Tệp</strong> thay vì Ảnh. Ứng dụng làm việc được với cả hai.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Tìm tệp MP4",
+        "text": "Mở Tệp (Tải về, iCloud Drive hoặc “Trên iPhone”) hoặc Ảnh và tìm tệp MP4.",
+        "image": 2
+      },
+      {
+        "name": "Gửi vào “Tách âm thanh”",
+        "text": "Chạm và giữ tệp, chọn Chia sẻ → “Tách âm thanh”. Tệp MP4 mở ra trong ứng dụng.",
+        "image": 2
+      },
+      {
+        "name": "Cắt đoạn cần lấy (tùy chọn)",
+        "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
+        "image": 3
+      },
+      {
+        "name": "Lưu thành MP3",
+        "text": "Chạm “Tách âm thanh”, chọn MP3, rồi Chia sẻ → Lưu vào Tệp để đặt MP3 cạnh tệp MP4 gốc.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4 và MP3 khác nhau thế nào",
+      "html": "<p>MP4 là định dạng chứa cả hình và tiếng; MP3 chỉ có tiếng. Khi chuyển MP4 sang MP3, rãnh âm thanh được giữ lại và phần hình bị bỏ đi: tệp nhẹ hơn nhiều và phát được trên mọi trình phát.</p>"
+    },
+    {
+      "heading": "MP4 từ Zalo, Messenger và email",
+      "html": "<p>Trước tiên hãy lưu tệp đính kèm: trong đoạn chat, mở video → Chia sẻ → “Lưu video” (vào Ảnh) hoặc “Lưu vào Tệp”. Sau đó làm theo các bước trên. Chỉ chuyển đổi video của bạn hoặc video bạn có quyền sử dụng.</p>"
+    },
+    {
+      "heading": "Cần M4A?",
+      "html": "<p>Với nhạc chuông và ứng dụng của Apple, M4A phù hợp hơn. Xem <a href=\"/vi/guides/video-to-m4a-iphone/\">cách lưu video thành M4A trên iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Có thể chuyển MP4 sang MP3 miễn phí trên iPhone không?",
+      "answer": "Có. Tách âm thanh từ video⁺ chuyển MP4 sang MP3 miễn phí ngay trên máy. Mua trong ứng dụng mở thêm tính năng bổ sung."
+    },
+    {
+      "question": "MP3 có nhẹ hơn MP4 không?",
+      "answer": "Có, thường nhẹ hơn rất nhiều: phần hình bị loại bỏ, chỉ còn lại âm thanh."
+    },
+    {
+      "question": "Có thể chuyển nhiều tệp MP4 không?",
+      "answer": "Có. Chuyển lần lượt từng tệp — mọi MP3 đều được lưu trong thư viện của ứng dụng."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

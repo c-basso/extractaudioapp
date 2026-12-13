@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "trekk ut lyd fra video iphone",
+  "title": "Slik trekker du ut lyd fra video på iPhone – trinn for trinn",
+  "description": "Trekk ut lyden fra hvilken som helst video på iPhone med fire trykk: velg video, klipp, trykk på «Trekk ut lyd» og lagre som MP3 eller M4A. Gratis, uten sky.",
+  "h1": "Slik trekker du ut lyd fra video på iPhone",
+  "eyebrow": "Grunnleggende",
+  "card_title": "Trekk ut lyd fra video på iPhone",
+  "card_summary": "Metoden med fire trykk – fra Bilder eller via Del.",
+  "quick_answer": "For å trekke ut lyd fra en video på iPhone åpner du Trekk ut lyd fra video⁺, velger videoen fra Bilder, klipper ved behov og trykker på «Trekk ut lyd». Appen lagrer lydsporet som MP3 eller M4A på iPhone på sekunder. Det er gratis og fungerer uten internett.",
+  "intro": "<p>Bilder på iPhone har ingen knapp for «lagre bare lyden». Du kan lage en snarvei (se <a href=\"/no/guides/extract-audio-without-app-iphone/\">metoden uten app</a>) eller laste opp videoen til et nettsted, men begge deler er tregt når du bare trenger lyden. Her er den raskeste veien: en gratis app som virker rett fra Del-menyen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Åpne appen og velg en video",
+        "text": "Åpne Trekk ut lyd fra video⁺ og velg en video fra Bilder eller Filer. Raskere: I Bilder trykker du på Del på videoen og velger «Trekk ut lyd».",
+        "image": 2
+      },
+      {
+        "name": "Klipp ut ønsket del (valgfritt)",
+        "text": "Trykk på «Klipp video», dra de gule markørene til start og slutt på delen du vil ha, lytt og trykk på «Lagre».",
+        "image": 3
+      },
+      {
+        "name": "Trykk på «Trekk ut lyd»",
+        "text": "Trykk på «Trekk ut lyd» – lydsporet konverteres rett på iPhone på sekunder, og ingenting lastes opp til internett.",
+        "image": 2
+      },
+      {
+        "name": "Arkiver eller send filen",
+        "text": "Den ferdige lydfilen vises i biblioteket. Trykk på Del for å arkivere den i Filer, sende den med AirDrop eller til hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dette trenger du",
+      "html": "<ul>\n<li>En iPhone med iOS 18.6 eller nyere.</li>\n<li>Trekk ut lyd fra video⁺ – gratis i App Store (ca. 23 MB).</li>\n<li>En video med lyd: kameraopptak (MOV), nedlastede videoer (MP4), skjermopptak, videoer fra Meldinger.</li>\n</ul>"
+    },
+    {
+      "heading": "Den raskeste måten – via Del",
+      "html": "<p>Du trenger ikke engang åpne appen. Åpne videoen i <strong>Bilder</strong> eller <strong>Filer</strong>, trykk på <strong>Del</strong>, bla gjennom raden med apper og velg <strong>«Trekk ut lyd»</strong>. Ser du den ikke, trykker du på «Mer» og legger den til i favoritter – da er den alltid for hånden.</p>"
+    },
+    {
+      "heading": "MP3 eller M4A – hva skal du velge?",
+      "html": "<p><strong>MP3</strong> spilles av overalt: Windows, Android, bilstereo, nettsteder og videoredigering. <strong>M4A</strong> (AAC) er Apples eget format: mindre ved samme kvalitet og ideelt for ringetoner, GarageBand og iMovie. Er du i tvil, velg MP3. Les mer: <a href=\"/no/guides/convert-video-to-mp3-iphone/\">video til MP3</a> og <a href=\"/no/guides/video-to-m4a-iphone/\">video til M4A</a>.</p>"
+    },
+    {
+      "heading": "Hvor lagres lyden?",
+      "html": "<p>Hver uttrukne fil vises i appens bibliotek med lengde, størrelse og dato. Derfra trykker du på <strong>Del → Arkiver i Filer</strong> for å legge den i iCloud Drive eller «På min iPhone», eller sender den til Messenger, Snapchat, Notater, GarageBand eller med AirDrop til datamaskinen.</p>"
+    },
+    {
+      "heading": "Hvis noe går galt",
+      "html": "<ul>\n<li><strong>Filen har ingen lyd.</strong> Selve videoen har ikke noe lydspor – det skjer med skjermopptak uten mikrofon. Sjekk videoen i Bilder først.</li>\n<li><strong>Videoen ligger i iCloud.</strong> Bilder laster ned originalen først – vent til det er ferdig.</li>\n<li><strong>Du trenger bare 20 sekunder.</strong> Klipp før uttrekk – se <a href=\"/no/guides/trim-audio-from-video-iphone/\">slik klipper du ut en del av lyden</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man trekke ut lyd fra video på iPhone gratis?",
+      "answer": "Ja. Trekk ut lyd fra video⁺ er gratis å laste ned, og det grunnleggende lyduttrekket er også gratis. Ekstra funksjoner får du via kjøp i appen."
+    },
+    {
+      "question": "Mister man kvalitet når lyden trekkes ut?",
+      "answer": "Appen lagrer videoens lydspor som MP3 eller M4A i høy kvalitet. Lyden blir ikke bedre enn originalen, men den høres ut som når du spiller av videoen."
+    },
+    {
+      "question": "Kan man trekke ut lyd fra en lang video?",
+      "answer": "Ja. Forelesninger, konserter og møter behandles på samme måte, det tar bare litt lenger tid. Trenger du bare en del, klipper du først."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

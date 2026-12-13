@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "wyciągnąć dźwięk z filmu online",
+  "title": "Dźwięk z filmu online za darmo czy aplikacja na iPhone’a?",
+  "description": "Wyciągać dźwięk z filmu online czy aplikacją? Porównujemy prywatność, szybkość, limity i przycinanie na iPhonie — i co wygrywa na telefonie.",
+  "h1": "Dźwięk z filmu online (za darmo) czy aplikacja na iPhone’a",
+  "eyebrow": "Online czy aplikacja",
+  "card_title": "Online czy aplikacja",
+  "card_summary": "Prywatność, szybkość i limity w porównaniu.",
+  "quick_answer": "Serwisy online działają na każdym urządzeniu, ale wymagają wysłania całego filmu, czekania i pobrania wyniku — wolno na danych komórkowych i mało prywatnie. Na iPhonie aplikacja taka jak Extract Audio from Video⁺ jest szybsza, działa offline, zostawia filmy na urządzeniu i przycina przed eksportem.",
+  "intro": "<p>Kto wpisze „wyciągnąć dźwięk z filmu online”, znajdzie dziesiątki darmowych stron. Na laptopie z szybkim internetem są wygodne. Na iPhonie rachunek wygląda inaczej.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Wyślij film do aplikacji",
+        "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij potrzebny fragment (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Stuknij „Wyodrębnij audio”",
+        "text": "Stuknij „Wyodrębnij audio”. Ścieżka dźwiękowa zostanie przekonwertowana na iPhonie w kilka sekund — nic nie jest wysyłane do sieci.",
+        "image": 2
+      },
+      {
+        "name": "Zachowaj lub udostępnij plik audio",
+        "text": "Nowy plik audio pojawi się w bibliotece. Stuknij Udostępnij, aby zachować go w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Porównanie",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Serwis online</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Prywatność</td><td>Film trafia na cudzy serwer</td><td>Zostaje na iPhonie</td></tr>\n<tr><td>Szybkość</td><td>Wysyłanie + kolejka + pobieranie</td><td>Sekundy, na urządzeniu</td></tr>\n<tr><td>Offline</td><td>Nie</td><td>Tak</td></tr>\n<tr><td>Limit rozmiaru</td><td>Częsty w darmowych planach</td><td>Tylko pamięć telefonu</td></tr>\n<tr><td>Przycinanie</td><td>Czasem</td><td>Wbudowana oś czasu</td></tr>\n<tr><td>Reklamy i wyskakujące okna</td><td>Częste</td><td>Brak okien z sieci</td></tr>\n<tr><td>Cena</td><td>Za darmo z limitami</td><td>Podstawowe funkcje za darmo</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Kiedy serwis online ma sens",
+      "html": "<p>Jeśli siedzisz przy komputerze z Windows, a film już tam jest, wiarygodna strona wystarczy. Nie wysyłaj jednak niczego prywatnego: filmów rodzinnych, spotkań czy materiałów klientów.</p>"
+    },
+    {
+      "heading": "Kiedy lepsza jest aplikacja",
+      "html": "<p>Jeśli film jest na iPhonie, wygrywa aplikacja: bez wysyłania przez dane komórkowe, bez czekania i pobierania — a do tego przytniesz dokładnie potrzebny fragment.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy wyciąganie dźwięku z filmu online jest bezpieczne?",
+      "answer": "To zależy od strony. Film trafia na serwer firmy trzeciej, więc przy prywatnych nagraniach lepiej tego unikać. Aplikacje działające na urządzeniu niczego nie wysyłają."
+    },
+    {
+      "question": "Czy jest darmowy sposób na iPhonie bez wysyłania filmu?",
+      "answer": "Tak. Extract Audio from Video⁺ jest darmowy na start i konwertuje na urządzeniu — Twój film nigdy nie jest wysyłany."
+    },
+    {
+      "question": "Dlaczego konwersja online na telefonie jest taka wolna?",
+      "answer": "Bo najpierw trzeba wysłać cały film. Filmy z telefonu są duże, a wysyłanie przez dane komórkowe jest zwykle dużo wolniejsze niż pobieranie."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

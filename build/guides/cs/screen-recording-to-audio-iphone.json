@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "jak uložit zvuk ze záznamu obrazovky na iphonu",
+  "title": "Jak uložit zvuk ze záznamu obrazovky na iPhonu (MP3, M4A)",
+  "description": "Proměňte záznam obrazovky iPhonu ve zvukový soubor MP3 nebo M4A. Proč je záznam bez zvuku, jak vystřihnout potřebnou část a uložit zvuk. Jednoduché kroky.",
+  "h1": "Jak uložit zvuk ze záznamu obrazovky na iPhonu",
+  "eyebrow": "Záznam obrazovky",
+  "card_title": "Zvuk ze záznamu obrazovky",
+  "card_summary": "Uložte zvuk a zjistěte, proč chybí.",
+  "quick_answer": "Záznamy obrazovky iPhonu se ukládají do Fotek jako videa. Pro zvuk záznam otevřete, klepněte na Sdílet → „Extrahovat zvuk“, podle potřeby ořízněte a klepněte na „Extrahovat zvuk“ v Extrahovat zvuk z videa⁺. Pokud je soubor bez zvuku, zvuk se vůbec nenahrál – před nahráváním zapněte mikrofon.",
+  "intro": "<p>Záznam obrazovky je častý způsob, jak uchovat hlasovou zprávu, hovor na hlasitý odposlech nebo úryvek z aplikace. Takhle z něj necháte jen zvuk.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Najděte záznam ve Fotkách",
+        "text": "Záznamy obrazovky najdete ve Fotkách → Typy médií → Záznamy obrazovky.",
+        "image": 2
+      },
+      {
+        "name": "Pošlete do „Extrahovat zvuk“",
+        "text": "Otevřete záznam, klepněte na Sdílet a zvolte „Extrahovat zvuk“.",
+        "image": 2
+      },
+      {
+        "name": "Ořízněte potřebný úsek (volitelné)",
+        "text": "Klepněte na „Oříznout video“, posuňte žluté značky na začátek a konec potřebné části, poslechněte si ji a klepněte na „Uložit“.",
+        "image": 3
+      },
+      {
+        "name": "Extrahujte a uložte",
+        "text": "Klepněte na „Extrahovat zvuk“ a uložte MP3 nebo M4A do Souborů.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Proč je záznam obrazovky bez zvuku?",
+      "html": "<ul>\n<li><strong>Vypnutý mikrofon:</strong> v Ovládacím centru podržte tlačítko Nahrávání obrazovky a zapněte „Mikrofon“, aby se nahrával váš hlas.</li>\n<li><strong>Tichý režim:</strong> zvuky některých aplikací se v tichém režimu vypínají.</li>\n<li><strong>Chráněný obsah:</strong> mnoho streamovacích služeb při nahrávání obrazovky blokuje zvuk – je to omezení a obejít ho nelze.</li>\n</ul>"
+    },
+    {
+      "heading": "Respektujte soukromí",
+      "html": "<p>Hovory a rozhovory nahrávejte a ukládejte jen se souhlasem všech účastníků a v souladu se zákony vaší země.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá se záznam obrazovky převést na MP3?",
+      "answer": "Ano. Záznam obrazovky je běžné video, takže jeho zvuk lze uložit jako MP3 nebo M4A."
+    },
+    {
+      "question": "Kde jsou záznamy obrazovky na iPhonu?",
+      "answer": "V aplikaci Fotky, v sekci Typy médií → Záznamy obrazovky."
+    },
+    {
+      "question": "Proč záznam obrazovky nemá zvuk?",
+      "answer": "Byl vypnutý mikrofon nebo aplikace blokuje nahrávání zvuku. Před extrakcí ověřte, že se záznam přehrává se zvukem."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

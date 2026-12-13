@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "képernyőfelvétel hangja iphone",
+  "title": "Hogyan menthető a képernyőfelvétel hangja iPhone-on",
+  "description": "Alakítsa az iPhone képernyőfelvételét MP3- vagy M4A-fájllá. Miért néma a felvétel, hogyan vághatja ki a megfelelő részt és mentheti a hangot. Egyszerű lépések.",
+  "h1": "Hogyan menthető a képernyőfelvétel hangja iPhone-on",
+  "eyebrow": "Képernyőfelvétel",
+  "card_title": "Képernyőfelvétel hangja",
+  "card_summary": "Mentse a hangot, és derítse ki, miért hiányzik.",
+  "quick_answer": "Az iPhone képernyőfelvételei videóként kerülnek a Fotókba. A hanghoz nyissa meg a felvételt, koppintson a Megosztás → „Hang kinyerése” lehetőségre, szükség esetén vágja meg, és koppintson a „Hang kinyerése” gombra a(z) Hang kinyerése videóból⁺ alkalmazásban. Ha a fájl néma, a hang eleve nem lett rögzítve – kapcsolja be a mikrofont felvétel előtt.",
+  "intro": "<p>A képernyőfelvétel gyakori módja egy hangüzenet, kihangosított hívás vagy alkalmazásrészlet megőrzésének. Így tarthatja meg csak a hangot.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Keresse meg a felvételt a Fotókban",
+        "text": "A képernyőfelvételek itt vannak: Fotók → Médiatípusok → Képernyőfelvételek.",
+        "image": 2
+      },
+      {
+        "name": "Küldje a „Hang kinyerése” alkalmazásba",
+        "text": "Nyissa meg a felvételt, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Nyerje ki és mentse",
+        "text": "Koppintson a „Hang kinyerése” gombra, és mentse az MP3-at vagy M4A-t a Fájlokba.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Miért néma a képernyőfelvétel?",
+      "html": "<ul>\n<li><strong>Ki van kapcsolva a mikrofon:</strong> a Vezérlőközpontban tartsa lenyomva a Képernyőfelvétel gombot, és kapcsolja be a „Mikrofon” lehetőséget, hogy a hangja is rögzüljön.</li>\n<li><strong>Néma mód:</strong> egyes alkalmazások néma módban elnémítják a hangjukat.</li>\n<li><strong>Védett tartalom:</strong> sok streamingszolgáltatás blokkolja a hangot képernyőfelvételkor – ez korlátozás, amely nem kerülhető meg.</li>\n</ul>"
+    },
+    {
+      "heading": "Tartsa tiszteletben a magánszférát",
+      "html": "<p>Hívásokat és beszélgetéseket csak minden résztvevő beleegyezésével és a helyi jogszabályoknak megfelelően rögzítsen és mentsen.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Átalakítható a képernyőfelvétel MP3-má?",
+      "answer": "Igen. A képernyőfelvétel sima videó, így a hangja MP3-ként vagy M4A-ként menthető."
+    },
+    {
+      "question": "Hol vannak a képernyőfelvételek iPhone-on?",
+      "answer": "A Fotók alkalmazásban, a Médiatípusok → Képernyőfelvételek alatt."
+    },
+    {
+      "question": "Miért nincs hang a képernyőfelvételen?",
+      "answer": "A mikrofon ki volt kapcsolva, vagy az alkalmazás blokkolja a hangrögzítést. Kinyerés előtt ellenőrizze, hogy a felvétel hanggal játszódik-e le."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

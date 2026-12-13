@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "to de trucada d’un vídeo iphone",
+  "title": "Com fer un to de trucada a partir d’un vídeo a l’iPhone (iOS 26)",
+  "description": "Converteix qualsevol vídeo en un to de trucada per a iPhone: retalla l’àudio a 30 segons, desa’l a Arxius i toca Compartir → «Utilitzar com a to de trucada».",
+  "h1": "Com fer un to de trucada a partir d’un vídeo a l’iPhone",
+  "eyebrow": "Tons de trucada",
+  "card_title": "To de trucada d’un vídeo",
+  "card_summary": "«Utilitzar com a to de trucada» a iOS 26 – en quatre passos.",
+  "quick_answer": "Per fer un to de trucada a partir d’un vídeo, obre’l a Extract Audio from Video⁺, retalla’l a 30 segons com a màxim, extreu l’àudio en M4A o MP3 i desa’l a Arxius. A iOS 26, mantén premut l’arxiu a Arxius i toca Compartir → «Utilitzar com a to de trucada». En versions anteriors d’iOS, importa l’àudio a GarageBand i exporta’l com a to de trucada.",
+  "intro": "<p>Una rialla, una cançó d’una festa, el lladruc del gos – qualsevol so dels teus vídeos pot ser un to de trucada. A iOS 26 és senzill si tens l’arxiu d’àudio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envia el vídeo a l’app",
+        "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
+        "image": 2
+      },
+      {
+        "name": "Retalla a 30 segons",
+        "text": "Toca «Trim Video» i tria 30 segons com a màxim – és el límit per a un to de trucada.",
+        "image": 3
+      },
+      {
+        "name": "Extreu i desa a Arxius",
+        "text": "Toca «Extract Audio» (M4A o MP3) i després Compartir → Desar a Arxius.",
+        "image": 4
+      },
+      {
+        "name": "Utilitzar com a to de trucada",
+        "text": "A Arxius, mantén premut l’arxiu d’àudio i toca Compartir → «Utilitzar com a to de trucada» (iOS 26). Comprova-ho a Configuració → Sons i vibracions → To de trucada.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "A iOS 18: el mètode amb GarageBand",
+      "html": "<ol>\n<li>Extreu i retalla l’àudio com s’ha descrit a dalt i desa’l a Arxius.</li>\n<li>Obre GarageBand, crea un projecte «Gravadora d’àudio» i passa a la vista de pistes.</li>\n<li>Obre el navegador de loops → Arxius → «Explorar ítems de l’app Arxius» i arrossega l’àudio a la pista.</li>\n<li>Torna a «Les meves cançons», mantén premut el projecte → Compartir → To de trucada → Exportar.</li>\n</ol>"
+    },
+    {
+      "heading": "Per què no apareix «Utilitzar com a to de trucada»",
+      "html": "<ul>\n<li>L’arxiu dura més de 30 segons – torna’l a retallar.</li>\n<li>L’arxiu no és MP3 ni M4A.</li>\n<li>L’iPhone encara no té iOS 26 – fes servir GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quant pot durar un to de trucada a l’iPhone?",
+      "answer": "Els tons de trucada propis creats a partir d’arxius d’àudio poden durar com a màxim 30 segons."
+    },
+    {
+      "question": "Quin format necessita un to de trucada per a iPhone?",
+      "answer": "A iOS 26, amb «Utilitzar com a to de trucada» pots definir arxius MP3 o M4A de menys de 30 segons."
+    },
+    {
+      "question": "Puc posar un vídeo directament com a to de trucada?",
+      "answer": "No. Primer extreu l’àudio del vídeo i després defineix l’arxiu d’àudio com a to de trucada."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

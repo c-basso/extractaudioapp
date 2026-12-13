@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "com extreure l’àudio d’un vídeo a l’iphone",
+  "title": "Com extreure l’àudio d’un vídeo a l’iPhone – pas a pas",
+  "description": "Extreu l’àudio de qualsevol vídeo a l’iPhone amb quatre tocs: tria el vídeo, retalla, toca «Extract Audio» i desa’l com a MP3 o M4A. Gratis i sense núvol.",
+  "h1": "Com extreure l’àudio d’un vídeo a l’iPhone",
+  "eyebrow": "Bàsic",
+  "card_title": "Àudio d’un vídeo a l’iPhone",
+  "card_summary": "El mètode de quatre tocs – des de Fotos o amb Compartir.",
+  "quick_answer": "Per extreure l’àudio d’un vídeo a l’iPhone, obre Extract Audio from Video⁺, tria el vídeo de Fotos, retalla’l si cal i toca «Extract Audio». En pocs segons l’app desa la pista d’àudio com a MP3 o M4A a l’iPhone. És gratuïta i funciona sense internet.",
+  "intro": "<p>L’app Fotos de l’iPhone no té cap botó per «desar només l’àudio». Pots crear una drecera (vegeu <a href=\"/ca/guides/extract-audio-without-app-iphone/\">el mètode sense app</a>) o pujar el vídeo a una web, però totes dues opcions són lentes si només vols el so. Aquí tens el camí més ràpid: una app gratuïta que funciona directament des del menú Compartir.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Obre l’app i tria un vídeo",
+        "text": "Obre Extract Audio from Video⁺ i tria un vídeo de Fotos o Arxius. Més ràpid: a Fotos, toca Compartir en un vídeo i tria «Extract Audio».",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Toca «Extract Audio»",
+        "text": "Toca «Extract Audio» – la pista d’àudio es converteix en segons directament a l’iPhone i no es puja res a internet.",
+        "image": 2
+      },
+      {
+        "name": "Desa o comparteix l’arxiu",
+        "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Què necessites",
+      "html": "<ul>\n<li>Un iPhone amb iOS 18.6 o posterior.</li>\n<li>Extract Audio from Video⁺ – gratis a l’App Store (uns 23 MB).</li>\n<li>Un vídeo amb so: gravacions de la càmera (MOV), vídeos descarregats (MP4), gravacions de pantalla, vídeos de Missatges.</li>\n</ul>"
+    },
+    {
+      "heading": "La manera més ràpida – amb Compartir",
+      "html": "<p>No cal ni obrir l’app. A <strong>Fotos</strong> o <strong>Arxius</strong>, obre el vídeo, toca <strong>Compartir</strong>, desplaça’t per la fila d’apps i tria <strong>«Extract Audio»</strong>. Si no la veus, toca «Més» i afegeix-la als favorits perquè la tinguis sempre a mà.</p>"
+    },
+    {
+      "heading": "MP3 o M4A – quin tries?",
+      "html": "<p>L’<strong>MP3</strong> es reprodueix a tot arreu: Windows, Android, ràdios de cotxe, webs i editors de vídeo. L’<strong>M4A</strong> (AAC) és el format propi d’Apple: més petit amb la mateixa qualitat, ideal per a tons de trucada, GarageBand i iMovie. Si dubtes, tria MP3. Més informació: <a href=\"/ca/guides/convert-video-to-mp3-iphone/\">vídeo a MP3</a> i <a href=\"/ca/guides/video-to-m4a-iphone/\">vídeo a M4A</a>.</p>"
+    },
+    {
+      "heading": "On es desa l’àudio?",
+      "html": "<p>Cada arxiu extret apareix a la biblioteca de l’app amb la durada, la mida i la data. Des d’allà, toca <strong>Compartir → Desar a Arxius</strong> per guardar-lo a iCloud Drive o «Al meu iPhone», o envia’l a WhatsApp, Telegram, Notes, GarageBand o per AirDrop a l’ordinador.</p>"
+    },
+    {
+      "heading": "Si alguna cosa no funciona",
+      "html": "<ul>\n<li><strong>L’arxiu no té so.</strong> El vídeo mateix no té pista d’àudio – passa amb gravacions de pantalla sense micròfon. Comprova primer el vídeo a Fotos.</li>\n<li><strong>El vídeo és a iCloud.</strong> Fotos primer descarrega l’original – espera que acabi la descàrrega.</li>\n<li><strong>Només necessites 20 segons.</strong> Retalla abans d’extreure – vegeu <a href=\"/ca/guides/trim-audio-from-video-iphone/\">com retallar una part de l’àudio</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puc extreure l’àudio d’un vídeo a l’iPhone gratis?",
+      "answer": "Sí. Extract Audio from Video⁺ és gratuïta per descarregar i l’extracció bàsica d’àudio també és gratuïta. Les funcions extra estan disponibles amb compres dins l’app."
+    },
+    {
+      "question": "Es perd qualitat en extreure l’àudio?",
+      "answer": "L’app desa la pista d’àudio del vídeo com a MP3 o M4A d’alta qualitat. El so no serà millor que l’original, però sonarà igual que en reproduir el vídeo."
+    },
+    {
+      "question": "Puc extreure l’àudio d’un vídeo llarg?",
+      "answer": "Sí. Classes, concerts i reunions es processen igual, només triguen una mica més. Si només en necessites una part, retalla-la primer."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

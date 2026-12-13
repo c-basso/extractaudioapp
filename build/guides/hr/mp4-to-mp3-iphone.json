@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 u mp3 iphone",
+  "title": "MP4 u MP3 na iPhoneu: besplatan pretvarač bez prijenosa",
+  "description": "Pretvorite MP4 u MP3 na iPhoneu besplatno: otvorite datoteku u aplikaciji Datoteke ili Foto i dodirnite Dijeli → „Izdvoji zvuk”. Bez interneta, sa skraćivanjem.",
+  "h1": "Kako pretvoriti MP4 u MP3 na iPhoneu",
+  "eyebrow": "MP4 u MP3",
+  "card_title": "MP4 u MP3 na iPhoneu",
+  "card_summary": "Preuzeti MP4 iz Datoteka i aplikacije Foto u MP3.",
+  "quick_answer": "Da biste pretvorili MP4 u MP3 na iPhoneu, otvorite datoteku u aplikaciji Datoteke ili Foto, dodirnite Dijeli i odaberite „Izdvoji zvuk”. U aplikaciji Izdvoji zvuk iz videa⁺ skratite ako želite, dodirnite „Izdvoji zvuk”, odaberite MP3 i spremite. Besplatno, na uređaju, bez interneta.",
+  "intro": "<p>MP4 datoteke obično stižu kao preuzimanja, privitci e-pošte ili putem AirDropa, pa se često nalaze u aplikaciji <strong>Datoteke</strong>, a ne u aplikaciji Foto. Aplikacija radi s obje.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pronađite MP4 datoteku",
+        "text": "Otvorite Datoteke (Preuzimanja, iCloud Drive ili „Na mom iPhoneu”) ili Foto i pronađite MP4.",
+        "image": 2
+      },
+      {
+        "name": "Pošaljite u „Izdvoji zvuk”",
+        "text": "Dugo pritisnite datoteku i odaberite Dijeli → „Izdvoji zvuk”. MP4 se otvara u aplikaciji.",
+        "image": 2
+      },
+      {
+        "name": "Skratite željeni dio (nije obavezno)",
+        "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Spremite kao MP3",
+        "text": "Dodirnite „Izdvoji zvuk”, odaberite MP3, a zatim Dijeli → Spremi u Datoteke kako bi MP3 bio pokraj izvornog MP4-a.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Razlika između MP4 i MP3",
+      "html": "<p>MP4 je spremnik sa slikom i zvukom; MP3 sadrži samo zvuk. Pri pretvorbi MP4 u MP3 zvučni zapis ostaje, a slika se uklanja: datoteka postaje mnogo manja i reproducira se u bilo kojem playeru.</p>"
+    },
+    {
+      "heading": "MP4 iz WhatsAppa, Vibera i e-pošte",
+      "html": "<p>Najprije spremite privitak: u razgovoru otvorite video → Dijeli → „Spremi video” (u Foto) ili „Spremi u Datoteke”. Zatim slijedite korake iznad. Pretvarajte samo svoje videozapise ili one za koje imate prava.</p>"
+    },
+    {
+      "heading": "Treba vam M4A?",
+      "html": "<p>Za melodije zvona i Appleove aplikacije bolji je M4A. Pogledajte <a href=\"/hr/guides/video-to-m4a-iphone/\">kako spremiti video kao M4A na iPhoneu</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Može li se MP4 besplatno pretvoriti u MP3 na iPhoneu?",
+      "answer": "Da. Izdvoji zvuk iz videa⁺ besplatno pretvara MP4 u MP3 izravno na uređaju. Kupnje unutar aplikacije otključavaju dodatne funkcije."
+    },
+    {
+      "question": "Hoće li MP3 biti manji od MP4-a?",
+      "answer": "Da, obično mnogo manji: video zapis se uklanja i ostaje samo zvuk."
+    },
+    {
+      "question": "Može li se pretvoriti više MP4 datoteka?",
+      "answer": "Da. Pretvarajte ih jednu po jednu – svi MP3-i spremaju se u knjižnicu aplikacije."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

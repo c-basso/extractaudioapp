@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "videó mp3 konvertálás iphone",
+  "title": "Videó konvertálása MP3-ba iPhone-on – gyorsan és ingyen",
+  "description": "Alakítson bármely iPhone-videót MP3-má másodpercek alatt. A Fotókból indítható, a fájlok a készüléken maradnak, és exportálás előtt vághat. Lépésről lépésre.",
+  "h1": "Hogyan lehet videót MP3-ba konvertálni iPhone-on",
+  "eyebrow": "Videó MP3-ba",
+  "card_title": "Videó MP3-ba iPhone-on",
+  "card_summary": "Bármely videóból univerzális MP3.",
+  "quick_answer": "Nyissa meg a videót a Fotókban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget (Hang kinyerése videóból⁺). Vágja meg szükség szerint, koppintson a „Hang kinyerése” gombra, és mentse MP3-ként. A fájl az iPhone-on marad – elküldheti a Fájlokba, AirDroppal vagy bármely alkalmazásba. Nincs szükség számítógépre vagy fiókra.",
+  "intro": "<p>Az MP3 a legkompatibilisebb hangformátum: minden autóban, számítógépen és szerkesztőben lejátszható. Így alakíthatja a videót MP3-má anélkül, hogy letenné az iPhone-t.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Kinyerés MP3-ba",
+        "text": "Koppintson a „Hang kinyerése” gombra, és válassza az MP3 formátumot. A videó MP3-má alakítása közvetlenül az iPhone-on történik.",
+        "image": 2
+      },
+      {
+        "name": "Mentse vagy küldje el a fájlt",
+        "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Miért alkalmazás, és miért nem online konverter?",
+      "html": "<p>Az online konvertereknél fel kell tölteni a teljes videót, sorban kell állni, majd újra letölteni az MP3-at – mobilneten lassú, személyes videóknál kockázatos. Az alkalmazás internet nélkül működik, a fájlt a készüléken tartja, és konvertálás előtt vághat. Részletes összehasonlítás: <a href=\"/hu/guides/extract-audio-online-vs-app/\">online vagy alkalmazás</a>.</p>"
+    },
+    {
+      "heading": "Milyen videók alakíthatók MP3-má?",
+      "html": "<p>Minden, amit az iPhone lejátszik: kamerás felvételek (<a href=\"/hu/guides/mov-to-mp3-iphone/\">MOV</a>), letöltött videók (<a href=\"/hu/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/hu/guides/screen-recording-to-audio-iphone/\">képernyőfelvételek</a>, valamint videók az Üzenetekből, Messengerből, Viberről és AirDropból.</p>"
+    },
+    {
+      "heading": "Mit kezdhet az MP3-mal",
+      "html": "<ul>\n<li>Mentse a <strong>Fájlokba</strong>, és hallgassa internet nélkül.</li>\n<li>Küldje a számítógépre <strong>AirDroppal</strong>.</li>\n<li>Készítsen 30 másodpercből <a href=\"/hu/guides/video-to-ringtone-iphone/\">csengőhangot</a>.</li>\n<li>Adja hozzá GarageBandhez, CapCuthoz vagy podcastszerkesztőhöz.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Tud az iPhone videót MP3-ba konvertálni alkalmazás nélkül?",
+      "answer": "Közvetlenül nem. A Parancsok csak M4A-ként mentik a hangot. MP3-hoz iPhone-on alkalmazás vagy weboldal kell."
+    },
+    {
+      "question": "Ingyenes az MP3-konvertálás?",
+      "answer": "Igen, a(z) Hang kinyerése videóból⁺ alapszintű konvertálása ingyenes. További funkciók alkalmazáson belüli vásárlással."
+    },
+    {
+      "question": "Kell internet a videó MP3-má alakításához?",
+      "answer": "Nem. A konvertálás az iPhone-on történik, és internet nélkül is működik. Csak az iCloudban tárolt videókat kell előbb letölteni."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

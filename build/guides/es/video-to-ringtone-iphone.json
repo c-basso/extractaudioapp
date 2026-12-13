@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "poner un video de tono de llamada iphone",
+  "title": "Crear un tono de llamada con un vídeo en iPhone (iOS 26)",
+  "description": "Convierte un vídeo en tono de iPhone: recorta a 30 s, guárdalo en Archivos y toca «Compartir» → «Usar como tono de llamada». iOS 26 y GarageBand.",
+  "h1": "Cómo crear un tono de llamada con un vídeo en iPhone",
+  "eyebrow": "Tonos",
+  "card_title": "Tono de llamada con un vídeo",
+  "card_summary": "«Usar como tono de llamada» en iOS 26, en 4 pasos.",
+  "quick_answer": "Para crear un tono con un vídeo, ábrelo en Extraer Audio de Video⁺, recórtalo a 30 segundos como máximo, extrae el audio en M4A o MP3 y guárdalo en Archivos. En iOS 26, mantén pulsado el archivo en Archivos, toca «Compartir» y elige «Usar como tono de llamada». En versiones anteriores de iOS, impórtalo en GarageBand y expórtalo como tono.",
+  "intro": "<p>Una risa, una canción de una fiesta, el ladrido de tu perro: cualquier sonido de tus vídeos puede ser tu tono de llamada. Con iOS 26 es muy sencillo en cuanto tienes el archivo de audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envía el vídeo a la app",
+        "text": "Abre el vídeo en Fotos o Archivos, toca «Compartir» y elige la app. Se abrirá con el vídeo ya cargado.",
+        "image": 2
+      },
+      {
+        "name": "Recorta a 30 segundos",
+        "text": "Toca «Recortar vídeo» y selecciona 30 segundos como máximo: es el límite para tonos.",
+        "image": 3
+      },
+      {
+        "name": "Extrae y guarda en Archivos",
+        "text": "Toca «Extraer audio» (M4A o MP3) y luego «Compartir» → «Guardar en Archivos».",
+        "image": 4
+      },
+      {
+        "name": "Usar como tono de llamada",
+        "text": "En Archivos, mantén pulsado el audio, toca «Compartir» → «Usar como tono de llamada» (iOS 26). Compruébalo en Ajustes → Sonidos y vibraciones → Tono de llamada.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "En iOS 18: el método con GarageBand",
+      "html": "<ol>\n<li>Extrae y recorta el audio como arriba y guárdalo en Archivos.</li>\n<li>Abre GarageBand, crea un proyecto con «Grabadora de audio» y pasa a la vista de pistas.</li>\n<li>Abre el explorador de loops → «Archivos» → «Explorar ítems de la app Archivos» y arrastra el audio a una pista.</li>\n<li>Vuelve a «Mis canciones», mantén pulsado el proyecto → «Compartir» → «Tono» → «Exportar».</li>\n</ol>"
+    },
+    {
+      "heading": "Por qué no aparece «Usar como tono de llamada»",
+      "html": "<ul>\n<li>El archivo dura más de 30 segundos: recórtalo otra vez.</li>\n<li>El archivo no es MP3 ni M4A.</li>\n<li>Tu iPhone todavía no tiene iOS 26: usa GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto puede durar un tono de iPhone?",
+      "answer": "Hasta 30 segundos para tonos personalizados creados a partir de archivos de audio."
+    },
+    {
+      "question": "¿Qué formato necesita un tono de iPhone?",
+      "answer": "En iOS 26 se pueden poner archivos MP3 o M4A de menos de 30 segundos con «Usar como tono de llamada»."
+    },
+    {
+      "question": "¿Puedo poner un vídeo directamente como tono?",
+      "answer": "No. Primero extrae el audio del vídeo y luego pon el archivo de audio como tono."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

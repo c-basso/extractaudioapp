@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "tagliare audio di un video iphone",
+  "title": "Estrarre solo una parte dell’audio di un video su iPhone",
+  "description": "Ti servono solo 10 secondi di audio? Taglia il video su iPhone ed estrai solo quel tratto in MP3 o M4A. Trascina i marcatori, ascolta, esporta. Gratis.",
+  "h1": "Come estrarre solo una parte dell’audio di un video su iPhone",
+  "eyebrow": "Taglio",
+  "card_title": "Estrarre solo una parte",
+  "card_summary": "Taglia al secondo esatto.",
+  "quick_answer": "Per estrarre solo una parte dell’audio di un video su iPhone, aprilo in Estrarre Audio da Video⁺, tocca «Taglia video», trascina i marcatori gialli di inizio e fine attorno al tratto che vuoi, tocca «Salva» e poi «Estrai audio». Viene esportata solo la parte selezionata, in MP3 o M4A.",
+  "intro": "<p>Quasi mai serve l’intera traccia: basta una frase, un ritornello o un effetto sonoro. Tagliando prima ottieni un file piccolo e pulito.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Apri l’app e scegli un video",
+        "text": "Avvia Estrarre Audio da Video⁺ e scegli un video da Foto o da File. Più veloce: in Foto tocca Condividi sul video e scegli l’app.",
+        "image": 2
+      },
+      {
+        "name": "Tocca «Taglia video»",
+        "text": "Nella schermata di estrazione tocca «Taglia video» per aprire la timeline.",
+        "image": 2
+      },
+      {
+        "name": "Trascina i marcatori",
+        "text": "Porta il marcatore giallo di sinistra all’inizio e quello di destra alla fine. I tempi mostrano la selezione esatta. Ascolta e tocca «Salva».",
+        "image": 3
+      },
+      {
+        "name": "Estrai e salva il frammento",
+        "text": "Tocca «Estrai audio». Viene esportata solo la parte tagliata: condividila o salvala su File.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Consigli per un taglio preciso",
+      "html": "<ul>\n<li>Lascia mezzo secondo prima e dopo la voce per non tagliare le parole.</li>\n<li>Per una suoneria seleziona al massimo 30 secondi.</li>\n<li>Più frammenti dallo stesso video? Ripeti il taglio per ognuno: tutto resta nella libreria.</li>\n</ul>"
+    },
+    {
+      "heading": "Cosa si taglia più spesso",
+      "html": "<p>Una frase di un discorso, il ritornello di una canzone, un effetto per un montaggio, le prime parole di tuo figlio o il minuto importante di una lunga riunione.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Si può tagliare l’audio di un video su iPhone?",
+      "answer": "Sì. Taglia il video al tratto che ti serve in Estrarre Audio da Video⁺ ed estrai: viene salvata come audio solo quella parte."
+    },
+    {
+      "question": "Il taglio modifica il video originale?",
+      "answer": "No. L’originale in Foto resta intatto; viene tagliato solo il file audio esportato."
+    },
+    {
+      "question": "Posso estrarre più parti dallo stesso video?",
+      "answer": "Sì. Taglia ed estrai di nuovo per ogni parte."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

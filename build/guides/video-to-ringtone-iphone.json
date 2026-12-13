@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "make a ringtone from a video on iphone",
+  "title": "How to Make a Ringtone from a Video on iPhone (iOS 26)",
+  "description": "Turn any video into an iPhone ringtone: trim the audio to 30 seconds, save to Files, tap Share → Use as Ringtone. Works on iOS 26, with a GarageBand fallback.",
+  "h1": "How to Make a Ringtone from a Video on iPhone",
+  "eyebrow": "Ringtones",
+  "card_title": "Video to ringtone",
+  "card_summary": "iOS 26 Use as Ringtone — in 4 steps.",
+  "quick_answer": "To make a ringtone from a video, open it in Extract Audio from Video⁺, trim to 30 seconds or less, extract as M4A or MP3 and save to Files. On iOS 26, long-press the file in Files, tap Share and choose Use as Ringtone. On older iOS versions, import the audio into GarageBand and export it as a ringtone.",
+  "intro": "<p>A laugh, a song from a party, a pet’s bark — any sound from your videos can become your ringtone. iOS 26 made this easy once you have an audio file.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Share the video to the app",
+        "text": "Open the video in Photos or Files, tap the Share button and choose Extract Audio. The app opens with the video already loaded.",
+        "image": 2
+      },
+      {
+        "name": "Trim to 30 seconds or less",
+        "text": "Tap Trim Video and select up to 30 seconds — the ringtone limit.",
+        "image": 3
+      },
+      {
+        "name": "Extract and save to Files",
+        "text": "Tap Extract Audio (M4A or MP3), then Share → Save to Files.",
+        "image": 4
+      },
+      {
+        "name": "Use as Ringtone",
+        "text": "In the Files app, long-press the audio file, tap Share and choose Use as Ringtone (iOS 26). Confirm in Settings → Sounds & Haptics → Ringtone.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "On iOS 18: the GarageBand method",
+      "html": "<ol>\n<li>Extract and trim the audio as above and save it to Files.</li>\n<li>Open GarageBand, start an Audio Recorder project and switch to Tracks view.</li>\n<li>Tap the Loop Browser → Files → Browse items from the Files app, and drag your audio into a track.</li>\n<li>Go back to My Songs, long-press the project → Share → Ringtone → Export.</li>\n</ol>"
+    },
+    {
+      "heading": "Why Use as Ringtone is missing",
+      "html": "<ul>\n<li>The file is longer than 30 seconds — trim it again.</li>\n<li>The file is not MP3 or M4A.</li>\n<li>Your iPhone is not on iOS 26 yet — use the GarageBand method.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long can an iPhone ringtone be?",
+      "answer": "Up to 30 seconds for custom ringtones set from audio files."
+    },
+    {
+      "question": "Which format do I need for an iPhone ringtone?",
+      "answer": "On iOS 26, MP3 or M4A files under 30 seconds can be set with Use as Ringtone."
+    },
+    {
+      "question": "Can I set a video as a ringtone directly?",
+      "answer": "No. Extract the audio from the video first, then set the audio file as the ringtone."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

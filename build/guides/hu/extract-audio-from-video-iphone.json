@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "hang kinyerése videóból iphone",
+  "title": "Hang kinyerése videóból iPhone-on – lépésről lépésre",
+  "description": "Nyerje ki a hangot bármely videóból iPhone-on négy koppintással: válasszon videót, vágja meg, koppintson a „Hang kinyerése” gombra, és mentse MP3-ként.",
+  "h1": "Hogyan lehet hangot kinyerni videóból iPhone-on",
+  "eyebrow": "Alapok",
+  "card_title": "Hang kinyerése videóból iPhone-on",
+  "card_summary": "Négy koppintásos módszer – a Fotókból vagy a Megosztásból.",
+  "quick_answer": "A hang videóból való kinyeréséhez iPhone-on nyissa meg a(z) Hang kinyerése videóból⁺ alkalmazást, válassza ki a videót a Fotókból, szükség esetén vágja meg, és koppintson a „Hang kinyerése” gombra. Az alkalmazás másodpercek alatt MP3-ként vagy M4A-ként menti a hangsávot az iPhone-ra. Ingyenes, és internet nélkül is működik.",
+  "intro": "<p>Az iPhone Fotók alkalmazásában nincs „csak a hang mentése” gomb. Készíthet parancsot (lásd <a href=\"/hu/guides/extract-audio-without-app-iphone/\">az alkalmazás nélküli módszert</a>), vagy feltöltheti a videót egy weboldalra, de mindkettő lassú, ha csak a hangra van szüksége. Íme a leggyorsabb út: egy ingyenes alkalmazás, amely közvetlenül a Megosztás menüből működik.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Nyissa meg az alkalmazást, és válasszon videót",
+        "text": "Indítsa el a(z) Hang kinyerése videóból⁺ alkalmazást, és válasszon videót a Fotókból vagy a Fájlokból. Gyorsabban: a Fotókban koppintson a videón a Megosztásra, és válassza a „Hang kinyerése” lehetőséget.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Koppintson a „Hang kinyerése” gombra",
+        "text": "Koppintson a „Hang kinyerése” gombra – a hangsáv közvetlenül az iPhone-on konvertálódik másodpercek alatt, és semmi sem kerül fel az internetre.",
+        "image": 2
+      },
+      {
+        "name": "Mentse vagy küldje el a fájlt",
+        "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Amire szüksége lesz",
+      "html": "<ul>\n<li>iPhone iOS 18.6 vagy újabb rendszerrel.</li>\n<li>Hang kinyerése videóból⁺ – ingyenes az App Store-ban (kb. 23 MB).</li>\n<li>Hangos videó: kamerás felvételek (MOV), letöltött videók (MP4), képernyőfelvételek, videók az Üzenetekből.</li>\n</ul>"
+    },
+    {
+      "heading": "A leggyorsabb mód – a Megosztáson keresztül",
+      "html": "<p>Még meg sem kell nyitnia az alkalmazást. A <strong>Fotókban</strong> vagy a <strong>Fájlokban</strong> nyissa meg a videót, koppintson a <strong>Megosztásra</strong>, görgesse az alkalmazások sorát, és válassza a <strong>„Hang kinyerése”</strong> lehetőséget. Ha nem látja, koppintson a „Továbbiak” elemre, és adja hozzá a kedvencekhez – így mindig kéznél lesz.</p>"
+    },
+    {
+      "heading": "MP3 vagy M4A – melyiket válassza?",
+      "html": "<p>Az <strong>MP3</strong> mindenhol lejátszható: Windows, Android, autórádiók, weboldalak és videószerkesztők. Az <strong>M4A</strong> (AAC) az Apple saját formátuma: azonos minőségben kisebb, ideális csengőhangokhoz, GarageBandhez és iMovie-hoz. Ha bizonytalan, válassza az MP3-at. Bővebben: <a href=\"/hu/guides/convert-video-to-mp3-iphone/\">videó MP3-ba</a> és <a href=\"/hu/guides/video-to-m4a-iphone/\">videó M4A-ba</a>.</p>"
+    },
+    {
+      "heading": "Hová kerül a hang?",
+      "html": "<p>Minden kinyert fájl megjelenik az alkalmazás könyvtárában hosszal, mérettel és dátummal. Innen koppintson a <strong>Megosztás → Mentés a Fájlokba</strong> lehetőségre, hogy az iCloud Drive-ra vagy az „iPhone-omon” mappába mentse, vagy küldje Messengerre, Viberre, a Jegyzetekbe, GarageBandbe vagy AirDroppal a számítógépre.</p>"
+    },
+    {
+      "heading": "Ha valami nem működik",
+      "html": "<ul>\n<li><strong>A fájl néma.</strong> Magának a videónak nincs hangsávja – ez mikrofon nélküli képernyőfelvételeknél fordul elő. Először ellenőrizze a videót a Fotókban.</li>\n<li><strong>A videó az iCloudban van.</strong> A Fotók először letölti az eredetit – várja meg, amíg végez.</li>\n<li><strong>Csak 20 másodpercre van szüksége.</strong> Vágja meg kinyerés előtt – lásd <a href=\"/hu/guides/trim-audio-from-video-iphone/\">hogyan vághat ki egy részt a hangból</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ingyen kinyerhető a hang videóból iPhone-on?",
+      "answer": "Igen. A(z) Hang kinyerése videóból⁺ ingyenesen letölthető, és az alapszintű hangkinyerés is ingyenes. További funkciók alkalmazáson belüli vásárlással érhetők el."
+    },
+    {
+      "question": "Romlik a minőség a kinyeréskor?",
+      "answer": "Az alkalmazás a videó hangsávját jó minőségű MP3-ként vagy M4A-ként menti. A hang nem lesz jobb az eredetinél, de ugyanúgy szól, mint a videó lejátszásakor."
+    },
+    {
+      "question": "Hosszú videóból is kinyerhető a hang?",
+      "answer": "Igen. Az előadások, koncertek és megbeszélések ugyanígy dolgozhatók fel, csak kicsit tovább tart. Ha csak egy részre van szüksége, előbb vágja meg."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

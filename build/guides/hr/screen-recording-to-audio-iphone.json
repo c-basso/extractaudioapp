@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "zvuk iz snimke zaslona iphone",
+  "title": "Kako spremiti zvuk iz snimke zaslona na iPhoneu",
+  "description": "Pretvorite snimku zaslona s iPhonea u MP3 ili M4A datoteku. Zašto snimka nema zvuka, kako izrezati pravi dio i spremiti zvuk. Jednostavni koraci.",
+  "h1": "Kako spremiti zvuk iz snimke zaslona na iPhoneu",
+  "eyebrow": "Snimanje zaslona",
+  "card_title": "Zvuk iz snimke zaslona",
+  "card_summary": "Spremite zvuk i saznajte zašto nedostaje.",
+  "quick_answer": "Snimanja zaslona na iPhoneu spremaju se u aplikaciju Foto kao videozapisi. Za zvuk otvorite snimku, dodirnite Dijeli → „Izdvoji zvuk”, skratite po potrebi i dodirnite „Izdvoji zvuk” u aplikaciji Izdvoji zvuk iz videa⁺. Ako datoteka nema zvuka, zvuk uopće nije snimljen – uključite mikrofon prije snimanja.",
+  "intro": "<p>Snimanje zaslona čest je način za spremanje glasovne poruke, poziva na zvučniku ili isječka iz aplikacije. Evo kako zadržati samo zvuk.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pronađite snimku u aplikaciji Foto",
+        "text": "Snimanja zaslona nalaze se u Foto → Vrste medija → Snimanja zaslona.",
+        "image": 2
+      },
+      {
+        "name": "Pošaljite u „Izdvoji zvuk”",
+        "text": "Otvorite snimku, dodirnite Dijeli i odaberite „Izdvoji zvuk”.",
+        "image": 2
+      },
+      {
+        "name": "Skratite željeni dio (nije obavezno)",
+        "text": "Dodirnite „Skrati video”, povucite žute oznake na početak i kraj željenog dijela, preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Izdvojite i spremite",
+        "text": "Dodirnite „Izdvoji zvuk” i spremite MP3 ili M4A u Datoteke.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Zašto snimka zaslona nema zvuka?",
+      "html": "<ul>\n<li><strong>Mikrofon je isključen:</strong> u Kontrolnom centru dugo pritisnite tipku Snimanje zaslona i uključite „Mikrofon” kako bi se snimao vaš glas.</li>\n<li><strong>Utišani način:</strong> neke aplikacije isključuju svoje zvukove u utišanom načinu.</li>\n<li><strong>Zaštićeni sadržaj:</strong> mnoge usluge za streaming blokiraju zvuk pri snimanju zaslona – to je ograničenje koje se ne može zaobići.</li>\n</ul>"
+    },
+    {
+      "heading": "Poštujte privatnost",
+      "html": "<p>Snimajte i spremajte pozive i razgovore samo uz pristanak svih sudionika i u skladu sa zakonima svoje zemlje.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Može li se snimka zaslona pretvoriti u MP3?",
+      "answer": "Da. Snimka zaslona je običan video, pa se njezin zvuk može spremiti kao MP3 ili M4A."
+    },
+    {
+      "question": "Gdje su snimanja zaslona na iPhoneu?",
+      "answer": "U aplikaciji Foto, pod Vrste medija → Snimanja zaslona."
+    },
+    {
+      "question": "Zašto snimka zaslona nema zvuka?",
+      "answer": "Mikrofon je bio isključen ili aplikacija blokira snimanje zvuka. Prije izdvajanja provjerite reproducira li se snimka sa zvukom."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

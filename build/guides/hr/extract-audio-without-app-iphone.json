@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "izdvojiti zvuk iz videa iphone bez aplikacije",
+  "title": "Kako izdvojiti zvuk iz videa na iPhoneu bez aplikacije",
+  "description": "Zvuk iz videa na iPhoneu možete dobiti i bez aplikacije – pomoću Prečaca i radnje „Kodiraj medij”. Potpuno postavljanje, ograničenja i brža alternativa.",
+  "h1": "Kako izdvojiti zvuk iz videa na iPhoneu bez aplikacije",
+  "eyebrow": "Prečaci ili aplikacija",
+  "card_title": "Bez aplikacije (Prečaci)",
+  "card_summary": "Besplatni recept i njegova ograničenja.",
+  "quick_answer": "Bez aplikacija trećih strana zvuk se izdvaja Prečacima: dodajte radnju „Kodiraj medij”, uključite „Samo zvuk”, dodajte „Spremi datoteku” i uključite prikaz u izborniku Dijeli. Zatim pošaljite video u prečac. Rezultat je samo M4A i bez skraćivanja; za MP3 i kratke isječke aplikacija je brža.",
+  "intro": "<p>Appleova besplatna aplikacija Prečaci može odvojiti zvuk od videa. Postavljanje traje nekoliko minuta. Evo točnog recepta – i njegovih ograničenja.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Napravite novi prečac",
+        "text": "Otvorite Prečace, dodirnite + i nazovite prečac „Zvuk iz videa”.",
+        "image": 2
+      },
+      {
+        "name": "Dodajte „Kodiraj medij”",
+        "text": "Dodirnite „Dodaj radnju”, potražite „Kodiraj medij”, dodajte je, proširite opcije strelicom i uključite „Samo zvuk”.",
+        "image": 2
+      },
+      {
+        "name": "Dodajte „Spremi datoteku”",
+        "text": "Dodajte radnju „Spremi datoteku” kako bi rezultat završio u Datotekama.",
+        "image": 4
+      },
+      {
+        "name": "Prikaz u izborniku Dijeli",
+        "text": "Otvorite pojedinosti prečaca (ikona i), uključite „Prikaži u listu za dijeljenje” i dopustite vrstu „Mediji”. Sada pošaljite video iz aplikacije Foto i odaberite prečac.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Ograničenja načina s Prečacima",
+      "html": "<ul>\n<li><strong>Samo M4A</strong> – MP3 nije moguć.</li>\n<li><strong>Bez skraćivanja</strong> – uvijek se sprema cijeli zvučni zapis.</li>\n<li><strong>Bez knjižnice</strong> – datoteke završavaju u Datotekama i morate ih ručno pronaći i preimenovati.</li>\n<li>Kod dugih videa prečac se može zaustaviti bez jasne pogreške.</li>\n</ul>"
+    },
+    {
+      "heading": "Rješenje jednim dodirom",
+      "html": "<p>Izdvoji zvuk iz videa⁺ radi isto, ali sa skraćivanjem, izborom između MP3 i M4A te knjižnicom svih izdvojenih datoteka. Aplikacija je također u izborniku Dijeli, pa nije sporija – i ništa ne morate slagati.</p>"
+    },
+    {
+      "heading": "Drugi načini bez aplikacije",
+      "html": "<p>Zvuk možete odvojiti i u iMovieju ili GarageBandu, ali uz više koraka i manje formata izvoza. Rade i web-stranice, ali video morate prenijeti na internet – vidi <a href=\"/hr/guides/extract-audio-online-vs-app/\">online ili aplikacija</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ima li iPhone ugrađen način za izdvajanje zvuka?",
+      "answer": "Foto nema posebnu tipku. Najbliža ugrađena mogućnost je radnja „Kodiraj medij” s opcijom „Samo zvuk” u aplikaciji Prečaci."
+    },
+    {
+      "question": "U kojem formatu prečac sprema zvuk?",
+      "answer": "U M4A. Spremanje u MP3 putem Prečaca nije moguće."
+    },
+    {
+      "question": "Može li se zvuk skratiti prečacem?",
+      "answer": "Ne na jednostavan način. Za skraćivanje koristite aplikaciju s vremenskom crtom, primjerice Izdvoji zvuk iz videa⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

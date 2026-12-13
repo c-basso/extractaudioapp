@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "extraire le son d’une vidéo iphone sans application",
+  "title": "Extraire le son d’une vidéo iPhone sans application",
+  "description": "Extrayez le son d’une vidéo sur iPhone sans rien installer, avec Raccourcis et « Encoder le contenu multimédia ». Réglages, limites et alternative.",
+  "h1": "Comment extraire le son d’une vidéo sur iPhone sans application",
+  "eyebrow": "Raccourcis ou app",
+  "card_title": "Sans application (Raccourcis)",
+  "card_summary": "La recette gratuite de Raccourcis et ses limites.",
+  "quick_answer": "Sans app supplémentaire, on passe par un raccourci : ajoutez l’action « Encoder le contenu multimédia », activez « Audio uniquement », ajoutez « Enregistrer le fichier » et activez « Afficher dans la feuille de partage ». Partagez ensuite la vidéo vers ce raccourci. Résultat : M4A uniquement, sans coupe — pour du MP3 ou un extrait, une app est plus rapide.",
+  "intro": "<p>L’app gratuite Raccourcis d’Apple sait séparer le son d’une vidéo. La configuration prend environ deux minutes. Voici la recette exacte — et ses limites.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Créez un nouveau raccourci",
+        "text": "Ouvrez Raccourcis, touchez + et nommez-le « Son de la vidéo ».",
+        "image": 2
+      },
+      {
+        "name": "Ajoutez « Encoder le contenu multimédia »",
+        "text": "Touchez « Ajouter une action », cherchez « Encoder le contenu multimédia », ajoutez-la, dépliez ses options et activez « Audio uniquement ».",
+        "image": 2
+      },
+      {
+        "name": "Ajoutez « Enregistrer le fichier »",
+        "text": "Ajoutez l’action « Enregistrer le fichier » pour que le résultat aille dans Fichiers.",
+        "image": 4
+      },
+      {
+        "name": "Affichez-le dans Partager",
+        "text": "Ouvrez les réglages du raccourci (icône i), activez « Afficher dans la feuille de partage » et autorisez « Contenu multimédia ». Partagez ensuite une vidéo depuis Photos et choisissez le raccourci.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Les limites de la méthode Raccourcis",
+      "html": "<ul>\n<li><strong>M4A uniquement</strong> — pas de MP3.</li>\n<li><strong>Pas de coupe</strong> — toute la piste son est enregistrée.</li>\n<li><strong>Pas de bibliothèque</strong> — les fichiers vont dans Fichiers, à retrouver et renommer à la main.</li>\n<li>Sur les longues vidéos, le raccourci peut s’arrêter sans message clair.</li>\n</ul>"
+    },
+    {
+      "heading": "L’alternative en une touche",
+      "html": "<p>Extraire Audio de Vidéo⁺ fait la même chose avec la coupe, le choix MP3 ou M4A et une bibliothèque de tous vos fichiers extraits. L’app est aussi dans le menu Partager : c’est aussi rapide, et il n’y a rien à configurer.</p>"
+    },
+    {
+      "heading": "Autres solutions sans application",
+      "html": "<p>iMovie et GarageBand peuvent aussi séparer le son, mais avec plus d’étapes et des formats d’export limités. Les sites web fonctionnent, mais il faut envoyer la vidéo — voir <a href=\"/fr/guides/extract-audio-online-vs-app/\">en ligne ou app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’iPhone a-t-il un extracteur audio intégré ?",
+      "answer": "Pas sous forme de bouton dans Photos. Le plus proche est l’action « Encoder le contenu multimédia » avec « Audio uniquement » dans l’app Raccourcis."
+    },
+    {
+      "question": "Dans quel format le raccourci enregistre-t-il ?",
+      "answer": "En M4A. Raccourcis ne peut pas enregistrer en MP3."
+    },
+    {
+      "question": "Le raccourci peut-il couper le son ?",
+      "answer": "Pas facilement. Pour couper, utilisez une app avec une timeline comme Extraire Audio de Vidéo⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

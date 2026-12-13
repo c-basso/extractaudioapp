@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "zvonenie z videa iphone",
+  "title": "Ako urobiť zvonenie z videa na iPhone (iOS 26 a 18)",
+  "description": "Z akéhokoľvek videa zvonenie pre iPhone: orežte zvuk na 30 sekúnd, uložte do Súborov a ťuknite na Zdieľať → „Použiť ako zvonenie“. iOS 26 aj GarageBand.",
+  "h1": "Ako urobiť zvonenie z videa na iPhone",
+  "eyebrow": "Zvonenia",
+  "card_title": "Zvonenie z videa",
+  "card_summary": "„Použiť ako zvonenie“ v iOS 26 – v 4 krokoch.",
+  "quick_answer": "Ak chcete urobiť zvonenie z videa, otvorte ho v Extrahovať zvuk z videa⁺, orežte na najviac 30 sekúnd, extrahujte zvuk do M4A alebo MP3 a uložte do Súborov. V iOS 26 súbor v Súboroch podržte a ťuknite na Zdieľať → „Použiť ako zvonenie“. V starších verziách iOS importujte zvuk do GarageBandu a exportujte ho ako zvonenie.",
+  "intro": "<p>Smiech, pieseň z večierka, štekot psa – akýkoľvek zvuk z vašich videí môže byť zvonením. V iOS 26 je to jednoduché, ak máte zvukový súbor.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlite video do aplikácie",
+        "text": "Otvorte video vo Fotkách alebo Súboroch, ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“. Aplikácia sa otvorí s už načítaným videom.",
+        "image": 2
+      },
+      {
+        "name": "Orežte na 30 sekúnd",
+        "text": "Ťuknite na „Orezať video“ a vyberte najviac 30 sekúnd – to je limit pre zvonenie.",
+        "image": 3
+      },
+      {
+        "name": "Extrahujte a uložte do Súborov",
+        "text": "Ťuknite na „Extrahovať zvuk“ (M4A alebo MP3) a potom Zdieľať → Uložiť do Súborov.",
+        "image": 4
+      },
+      {
+        "name": "Použiť ako zvonenie",
+        "text": "V Súboroch podržte zvukový súbor a ťuknite na Zdieľať → „Použiť ako zvonenie“ (iOS 26). Skontrolujte v Nastaveniach → Zvuky a haptika → Zvonenie.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "V iOS 18: postup cez GarageBand",
+      "html": "<ol>\n<li>Extrahujte a orežte zvuk podľa postupu vyššie a uložte ho do Súborov.</li>\n<li>Otvorte GarageBand, vytvorte projekt „Záznamník zvuku“ a prepnite do zobrazenia stôp.</li>\n<li>Otvorte prehliadač slučiek → Súbory → „Prehľadávať položky z aplikácie Súbory“ a potiahnite zvuk na stopu.</li>\n<li>Vráťte sa do „Mojich skladieb“, podržte projekt → Zdieľať → Zvonenie → Exportovať.</li>\n</ol>"
+    },
+    {
+      "heading": "Prečo chýba „Použiť ako zvonenie“",
+      "html": "<ul>\n<li>Súbor je dlhší ako 30 sekúnd – orežte ho znova.</li>\n<li>Súbor nie je vo formáte MP3 alebo M4A.</li>\n<li>iPhone ešte nemá iOS 26 – použite GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Aké dlhé môže byť zvonenie na iPhone?",
+      "answer": "Vlastné zvonenia zo zvukových súborov môžu mať najviac 30 sekúnd."
+    },
+    {
+      "question": "Aký formát potrebuje zvonenie na iPhone?",
+      "answer": "V iOS 26 sa cez „Použiť ako zvonenie“ dajú nastaviť súbory MP3 alebo M4A kratšie ako 30 sekúnd."
+    },
+    {
+      "question": "Dá sa video nastaviť ako zvonenie priamo?",
+      "answer": "Nie. Najprv z videa extrahujte zvuk a potom zvukový súbor nastavte ako zvonenie."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

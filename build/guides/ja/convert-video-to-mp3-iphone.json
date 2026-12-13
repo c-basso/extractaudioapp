@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "iPhone 動画 MP3 変換",
+  "title": "iPhoneで動画をMP3に変換する方法｜無料・すぐできる",
+  "description": "iPhoneの動画を無料の変換アプリで数秒のうちにMP3へ。写真アプリから直接使え、アップロード不要、書き出し前のトリミングにも対応。手順をわかりやすく解説します。",
+  "h1": "iPhoneで動画をMP3に変換する方法",
+  "eyebrow": "動画をMP3に",
+  "card_title": "動画をMP3に変換",
+  "card_summary": "iPhoneのどんな動画も汎用のMP3に。",
+  "quick_answer": "写真で動画を開き、「共有」をタップして動画から音声抽出⁺を選びます。必要ならトリミングし、「音声を抽出」をタップしてMP3で書き出します。MP3はiPhoneに保存され、「ファイル」への保存やAirDrop、他のアプリへの送信ができます。パソコンもアップロードも登録も不要です。",
+  "intro": "<p>MP3はもっとも互換性の高い音声形式で、車でもパソコンでも編集ソフトでも再生できます。iPhoneだけで動画をMP3に変換する方法を紹介します。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "動画をアプリに送る",
+        "text": "写真または「ファイル」で動画を開き、「共有」をタップしてアプリを選びます。動画が読み込まれた状態でアプリが開きます。",
+        "image": 2
+      },
+      {
+        "name": "必要な部分をトリミング（任意）",
+        "text": "「動画をトリミング」をタップし、黄色のマーカーを必要な部分の始まりと終わりにドラッグ。再生して確認し「保存」をタップします。",
+        "image": 3
+      },
+      {
+        "name": "MP3で抽出",
+        "text": "「音声を抽出」をタップしてMP3を選びます。変換はiPhone上で行われます。",
+        "image": 2
+      },
+      {
+        "name": "音声ファイルを保存・共有",
+        "text": "新しい音声ファイルがライブラリに表示されます。「共有」から「ファイル」に保存したり、AirDropや他のアプリに送ったりできます。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "オンライン変換サイトではなくアプリを使う理由",
+      "html": "<p>オンライン変換サイトでは、動画を丸ごとアップロードして待ち、MP3を再ダウンロードする必要があります。モバイル回線では時間がかかり、プライベートな動画にはリスクもあります。アプリならオフラインで動作し、ファイルは端末内にとどまり、変換前にトリミングもできます。比較は<a href=\"/ja/guides/extract-audio-online-vs-app/\">オンラインとアプリの比較</a>へ。</p>"
+    },
+    {
+      "heading": "MP3に変換できる動画",
+      "html": "<p>iPhoneで再生できる動画ならすべて対応：カメラで撮った動画（<a href=\"/ja/guides/mov-to-mp3-iphone/\">MOV</a>）、ダウンロードした動画（<a href=\"/ja/guides/mp4-to-mp3-iphone/\">MP4</a>）、<a href=\"/ja/guides/screen-recording-to-audio-iphone/\">画面収録</a>、メッセージ・LINE・AirDropで受け取った動画など。</p>"
+    },
+    {
+      "heading": "MP3の活用法",
+      "html": "<ul>\n<li><strong>「ファイル」</strong>に保存してオフラインで聴く。</li>\n<li><strong>AirDrop</strong>でMacに送る。</li>\n<li>30秒だけ切り出して<a href=\"/ja/guides/video-to-ringtone-iphone/\">着信音</a>にする。</li>\n<li>GarageBandやCapCut、ポッドキャスト編集アプリに読み込む。</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhoneはアプリなしで動画をMP3に変換できますか？",
+      "answer": "直接はできません。ショートカットで保存できる音声はM4Aのみで、MP3にはなりません。iPhoneでMP3を作るには変換アプリかWebサイトが必要です。"
+    },
+    {
+      "question": "MP3への変換は無料ですか？",
+      "answer": "はい、動画から音声抽出⁺の基本の変換は無料です。App内課金で追加機能を利用できます。"
+    },
+    {
+      "question": "動画をMP3に変換するのにWi-Fiは必要ですか？",
+      "answer": "不要です。変換はiPhone上で行われ、オフラインでも動作します。iCloudに保存された動画だけは先にダウンロードが必要です。"
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

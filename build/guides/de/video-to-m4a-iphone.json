@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "video in m4a umwandeln iphone",
+  "title": "Video in M4A umwandeln auf dem iPhone – MP4 & MOV zu M4A",
+  "description": "Ton aus Videos als M4A speichern – für Klingeltöne, GarageBand und Apple-Apps. Kostenlos, auf dem Gerät, mit Zuschneiden. MP4 oder MOV zu M4A in 4 Tipps.",
+  "h1": "Video in M4A umwandeln auf dem iPhone",
+  "eyebrow": "Video in M4A",
+  "card_title": "Video in M4A",
+  "card_summary": "Apple-Format für Klingeltöne und GarageBand.",
+  "quick_answer": "Um ein Video auf dem iPhone in M4A umzuwandeln, senden Sie es aus Fotos oder Dateien über „Teilen“ an Audio aus Video – MP3 & M4A, schneiden bei Bedarf zu, tippen auf „Audio extrahieren“ und wählen M4A. Die M4A-Datei (AAC) funktioniert in GarageBand, iMovie, Audio-Playern und als Klingelton.",
+  "intro": "<p>M4A ist Apples eigenes Audioformat. Es ist bei ähnlicher Qualität kleiner als MP3 – und genau das Format, das das iPhone für Klingeltöne und GarageBand erwartet.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video an die App senden",
+        "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
+        "image": 2
+      },
+      {
+        "name": "Gewünschten Teil zuschneiden (optional)",
+        "text": "Tippen Sie auf „Video zuschneiden“, ziehen Sie die gelben Marker an Anfang und Ende des gewünschten Teils, hören Sie kurz rein und tippen Sie auf „Sichern“.",
+        "image": 3
+      },
+      {
+        "name": "Als M4A extrahieren",
+        "text": "Tippen Sie auf „Audio extrahieren“ und wählen Sie M4A.",
+        "image": 2
+      },
+      {
+        "name": "Audiodatei sichern oder teilen",
+        "text": "Die neue Audiodatei erscheint in der Mediathek. Tippen Sie auf „Teilen“, um sie in Dateien zu sichern, per AirDrop zu senden oder an jede App weiterzugeben.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A oder MP3 – wann M4A?",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Ideal für</td><td>iPhone, Mac, Klingeltöne, GarageBand</td><td>Alles andere – Windows, Android, Auto</td></tr>\n<tr><td>Dateigröße</td><td>Kleiner bei gleicher Qualität</td><td>Etwas größer</td></tr>\n<tr><td>Kompatibilität</td><td>Sehr gut</td><td>Universell</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "M4A als Klingelton",
+      "html": "<p>Unter iOS 26 lässt sich eine M4A unter 30 Sekunden direkt aus Dateien als Klingelton festlegen. Ausführlich: <a href=\"/de/guides/video-to-ringtone-iphone/\">Klingelton aus Video erstellen</a>.</p>"
+    },
+    {
+      "heading": "In GarageBand oder iMovie öffnen",
+      "html": "<p>Sichern Sie die M4A in Dateien und importieren Sie sie in GarageBand oder iMovie über den Dateibrowser – als Hintergrundmusik, Sprecherstimme oder Soundeffekt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ist M4A besser als MP3?",
+      "answer": "Bei gleicher Bitrate klingt M4A (AAC) meist gleich gut oder besser und ist kleiner. MP3 ist dafür auf mehr Geräten kompatibel."
+    },
+    {
+      "question": "Kann ich M4A auch mit Kurzbefehlen erstellen?",
+      "answer": "Ja, die Aktion „Medien codieren“ mit „Nur Audio“ erzeugt M4A. Zuschneiden oder MP3 geht damit aber nicht – mit der App schon."
+    },
+    {
+      "question": "Ist die Umwandlung in M4A kostenlos?",
+      "answer": "Ja, die Grundfunktion von Audio aus Video – MP3 & M4A ist kostenlos, inklusive M4A-Export."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

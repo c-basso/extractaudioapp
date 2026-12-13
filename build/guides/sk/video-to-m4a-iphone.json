@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video na m4a iphone",
+  "title": "Video na M4A na iPhone – MP4 a MOV na M4A zadarmo",
+  "description": "Uložte zvuk z videa ako M4A na iPhone pre zvonenia, GarageBand a aplikácie Apple. Zadarmo, v zariadení, s orezaním – MP4 alebo MOV na M4A štyrmi ťuknutiami.",
+  "h1": "Ako uložiť zvuk z videa ako M4A na iPhone",
+  "eyebrow": "Video na M4A",
+  "card_title": "Video na M4A",
+  "card_summary": "Formát Apple na zvonenia a GarageBand.",
+  "quick_answer": "Ak chcete previesť video na M4A na iPhone, pošlite ho z Fotiek alebo Súborov do „Extrahovať zvuk“, prípadne orežte, ťuknite na „Extrahovať zvuk“ a zvoľte M4A. Extrahovať zvuk z videa⁺ uloží súbor M4A (AAC) vhodný pre GarageBand, iMovie, prehrávače aj zvonenia.",
+  "intro": "<p>M4A je vlastný zvukový formát Apple. Pri porovnateľnej kvalite je menší ako MP3 a práve ten iPhone očakáva pri zvoneniach a projektoch GarageBandu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlite video do aplikácie",
+        "text": "Otvorte video vo Fotkách alebo Súboroch, ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“. Aplikácia sa otvorí s už načítaným videom.",
+        "image": 2
+      },
+      {
+        "name": "Orežte potrebný úsek (nepovinné)",
+        "text": "Ťuknite na „Orezať video“, posuňte žlté značky na začiatok a koniec požadovanej časti, vypočujte si ju a ťuknite na „Uložiť“.",
+        "image": 3
+      },
+      {
+        "name": "Extrahujte do M4A",
+        "text": "Ťuknite na „Extrahovať zvuk“ a zvoľte formát M4A.",
+        "image": 2
+      },
+      {
+        "name": "Uložte alebo pošlite súbor",
+        "text": "Hotový zvukový súbor sa zobrazí v knižnici. Ťuknutím na Zdieľať ho uložíte do Súborov, pošlete cez AirDrop alebo do ľubovoľnej aplikácie.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A, alebo MP3 – kedy zvoliť M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Najlepšie pre</td><td>iPhone, Mac, zvonenia, GarageBand</td><td>Všetko ostatné – Windows, Android, auto</td></tr>\n<tr><td>Veľkosť súboru</td><td>Menší pri rovnakej kvalite</td><td>O niečo väčší</td></tr>\n<tr><td>Kompatibilita</td><td>Veľmi dobrá</td><td>Univerzálna</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Nastavte M4A ako zvonenie",
+      "html": "<p>V iOS 26 sa dá súbor M4A kratší ako 30 sekúnd nastaviť ako zvonenie priamo zo Súborov. Podrobne: <a href=\"/sk/guides/video-to-ringtone-iphone/\">ako urobiť zvonenie z videa</a>.</p>"
+    },
+    {
+      "heading": "Otvorte v GarageBande alebo iMovie",
+      "html": "<p>Uložte M4A do Súborov a potom ho importujte cez prehliadač súborov v GarageBande alebo iMovie – ako podkres, komentár alebo zvukový efekt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Je M4A lepšie ako MP3?",
+      "answer": "Pri rovnakom dátovom toku znie M4A (AAC) zvyčajne rovnako dobre alebo lepšie a zaberie menej miesta. MP3 je kompatibilné s viacerými zariadeniami."
+    },
+    {
+      "question": "Dá sa M4A vytvoriť cez Skratky?",
+      "answer": "Áno, akcia „Kódovať médiá“ s voľbou „Iba zvuk“ vytvorí M4A. Orezať zvuk ani uložiť MP3 sa však takto nedá – v aplikácii áno."
+    },
+    {
+      "question": "Je uloženie ako M4A zadarmo?",
+      "answer": "Áno, základná extrakcia v Extrahovať zvuk z videa⁺ je zadarmo vrátane exportu do M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

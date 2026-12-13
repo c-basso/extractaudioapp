@@ -20,11 +20,15 @@
     "geo_region": "PL",
     "geo_placename": "Poland"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Dźwięk z filmu — MP3 i M4A",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "PLN"
   },
   "nav": {
     "how": "Jak to działa",
@@ -172,7 +176,18 @@
     "title": "Poradniki do każdego zadania „film na audio”",
     "subtitle": "Odpowiedzi krok po kroku na najczęściej wyszukiwane pytania — ze zrzutami ekranu.",
     "all_label": "Wszystkie poradniki",
-    "read_label": "Czytaj poradnik"
+    "read_label": "Czytaj poradnik",
+    "labels": {
+      "home": "Strona główna",
+      "guides": "Poradniki",
+      "reading_time": "{n} min czytania"
+    },
+    "hub": {
+      "title": "Poradniki: jak wyciągnąć dźwięk z filmu na iPhonie",
+      "h1": "Dźwięk z filmu na iPhonie: wszystkie poradniki",
+      "subtitle": "Wybierz, co chcesz zrobić. Każdy poradnik ma krótką odpowiedź, dokładne kroki ze zrzutami ekranu i rozwiązania typowych problemów.",
+      "description": "Poradniki krok po kroku na iPhone’a: dźwięk z filmu, MP4 i MOV na MP3 lub M4A, przycinanie audio, zapisywanie muzyki, dzwonki. Za darmo, bez chmury."
+    }
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -257,20 +272,15 @@
     "support_text": "Wsparcie",
     "languages_title": "Języki",
     "developer_info": "Autor: Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Wszelkie prawa zastrzeżone."
+    "copyright": "© {year} c-basso. Wszelkie prawa zastrzeżone.",
+    "about_text": "O nas"
   },
   "floating_cta": {
     "text": "Pobierz za darmo"
   },
   "guide_ui": {
-    "lang": "pl",
-    "og_locale": "pl_PL",
-    "locale": "pl-PL",
-    "home": "Strona główna",
-    "guides": "Poradniki",
     "guide": "Poradnik",
     "updated": "Aktualizacja:",
-    "min_read": "min czytania",
     "by": "autor:",
     "quick_answer": "Krótka odpowiedź",
     "step_by_step": "Krok po kroku",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "ekran wyodrębniania audio",
     "ratings": "ocen",
     "free": "Za darmo",
-    "iphone_app": "aplikacja na iPhone’a",
-    "step": "Krok",
-    "hub_title": "Poradniki: jak wyciągnąć dźwięk z filmu na iPhonie",
-    "hub_description": "Poradniki krok po kroku na iPhone’a: dźwięk z filmu, MP4 i MOV na MP3 lub M4A, przycinanie audio, zapisywanie muzyki, dzwonki. Za darmo, bez chmury.",
-    "hub_h1": "Dźwięk z filmu na iPhonie: wszystkie poradniki",
-    "hub_sub": "Wybierz, co chcesz zrobić. Każdy poradnik ma krótką odpowiedź, dokładne kroki ze zrzutami ekranu i rozwiązania typowych problemów.",
-    "published": "2026-09-27"
+    "step": "Krok"
   }
 }

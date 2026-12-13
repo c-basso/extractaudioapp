@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "cara mengambil lagu dari video di iphone",
+  "title": "Cara mengambil lagu dari video di iPhone (MP3 atau M4A)",
+  "description": "Simpan lagu atau musik latar dari video di iPhone sebagai MP3 atau M4A. Potong tepat sesuai lagu, dengarkan offline, dan bagikan. Panduan singkat.",
+  "h1": "Cara mengambil lagu dari video di iPhone",
+  "eyebrow": "Musik",
+  "card_title": "Ambil lagu dari video",
+  "card_summary": "Simpan lagunya, tinggalkan gambarnya.",
+  "quick_answer": "Untuk mengambil lagu dari video di iPhone, buka video di Foto, ketuk Bagikan → “Ekstrak Audio”, tandai lagunya dengan penanda, lalu ketuk “Ekstrak Audio” di Ekstrak Audio dari Video⁺. Musik tersimpan sebagai MP3 atau M4A – dengarkan offline di File atau kirim ke aplikasi apa pun.",
+  "intro": "<p>Lagu dari pernikahan, cover teman, musik dari hasil edit Anda – terkadang bagian paling berharga dari video adalah suaranya. Berikut cara menyimpannya sebagai file musik terpisah.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kirim video ke aplikasi",
+        "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
+        "image": 2
+      },
+      {
+        "name": "Tandai lagunya",
+        "text": "Ketuk “Potong Video” lalu geser penanda kuning agar hanya lagu yang tersisa. Dengarkan awal dan akhirnya.",
+        "image": 3
+      },
+      {
+        "name": "Ketuk “Ekstrak Audio”",
+        "text": "Ketuk “Ekstrak Audio” – trek audio dikonversi langsung di iPhone dalam hitungan detik, tanpa ada yang diunggah ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau kirim file",
+        "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Cara mendapat suara terbaik",
+      "html": "<ul>\n<li>Buang obrolan dan tepuk tangan di awal dan akhir.</li>\n<li>MP3 untuk mobil dan pemutar lama, M4A untuk perangkat Apple.</li>\n<li>Ganti nama file di File (tekan lama → “Ubah Nama”) agar mudah ditemukan nanti.</li>\n</ul>"
+    },
+    {
+      "heading": "Tentang hak cipta",
+      "html": "<p>Simpan musik dari video Anda sendiri atau video yang Anda punya haknya. Lagu komersial dilindungi hak cipta: salinan pribadi dari rekaman Anda boleh, menyebarkan musik orang lain tidak.</p>"
+    },
+    {
+      "heading": "Jadikan nada dering",
+      "html": "<p>Sudah menemukan 30 detik favorit? <a href=\"/id/guides/video-to-ringtone-iphone/\">Jadikan nada dering</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bagaimana cara mengambil lagu dari video di iPhone?",
+      "answer": "Kirim video ke Ekstrak Audio dari Video⁺, tandai lagunya saat memotong, lalu ketuk “Ekstrak Audio”. Lagu tersimpan sebagai file audio."
+    },
+    {
+      "question": "Bisakah lagu hasil ekstrak ditambahkan ke Apple Music?",
+      "answer": "Aplikasi Musik di iPhone tidak bisa mengimpor file lokal secara langsung. Simpan file di File atau sinkronkan lewat Mac atau PC."
+    },
+    {
+      "question": "Bisakah mengambil musik dari video WhatsApp atau Pesan?",
+      "answer": "Bisa. Simpan dulu videonya ke Foto atau File, lalu ekstrak audionya."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

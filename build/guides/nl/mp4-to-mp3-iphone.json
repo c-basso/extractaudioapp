@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 naar mp3 iphone",
+  "title": "MP4 naar MP3 op je iPhone — gratis en zonder upload",
+  "description": "Zet een MP4 gratis om naar MP3 op je iPhone: open het bestand in Bestanden of Foto’s, tik op Deel en kies de app. Offline, met bijsnijden, in 4 stappen.",
+  "h1": "Zo zet je MP4 om naar MP3 op je iPhone",
+  "eyebrow": "MP4 naar MP3",
+  "card_title": "MP4 naar MP3",
+  "card_summary": "Gedownloade MP4’s uit Bestanden of Foto’s.",
+  "quick_answer": "Om MP4 naar MP3 om te zetten op je iPhone, open je het bestand in Bestanden of Foto’s, tik je op Deel en kies je Audio uit Video naar MP3⁺. Snijd eventueel bij, tik op ‘Audio extraheren’, kies MP3 en bewaar. Gratis, op je toestel en zonder internet.",
+  "intro": "<p>MP4-bestanden komen meestal binnen als download, e-mailbijlage of via AirDrop, en staan daarom vaak in de app <strong>Bestanden</strong> in plaats van in Foto’s. De app werkt met allebei.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Zoek het MP4-bestand",
+        "text": "Open Bestanden (Downloads, iCloud Drive of ‘Op mijn iPhone’) of Foto’s en zoek de MP4.",
+        "image": 2
+      },
+      {
+        "name": "Stuur hem naar de app",
+        "text": "Houd het bestand ingedrukt, tik op Deel en kies de app. De MP4 opent in de app.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Bewaar als MP3",
+        "text": "Tik op ‘Audio extraheren’, kies MP3 en daarna Deel → Bewaar in Bestanden om de MP3 naast de originele MP4 te zetten.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4 en MP3 in één zin",
+      "html": "<p>MP4 is een container met beeld <em>én</em> geluid; MP3 bevat alleen geluid. Bij het omzetten blijft het geluidsspoor over en verdwijnt het beeld — het bestand wordt veel kleiner en speelt in elke speler.</p>"
+    },
+    {
+      "heading": "MP4 uit WhatsApp, Telegram en e-mail",
+      "html": "<p>Bewaar eerst de bijlage: open in de chat de video → Deel → ‘Bewaar video’ (naar Foto’s) of ‘Bewaar in Bestanden’. Volg daarna de stappen hierboven. Zet alleen video’s om die van jou zijn of waarvan je de rechten hebt.</p>"
+    },
+    {
+      "heading": "Liever M4A?",
+      "html": "<p>Voor beltonen en Apple-apps is M4A de betere keuze. Zie <a href=\"/nl/guides/video-to-m4a-iphone/\">video naar M4A op je iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik MP4 gratis naar MP3 omzetten op mijn iPhone?",
+      "answer": "Ja. Audio uit Video naar MP3⁺ zet MP4 gratis om naar MP3, direct op je toestel. In-app aankopen ontgrendelen extra’s."
+    },
+    {
+      "question": "Wordt de MP3 kleiner dan de MP4?",
+      "answer": "Ja, meestal veel kleiner, omdat het beeldspoor wegvalt en alleen het geluid overblijft."
+    },
+    {
+      "question": "Kan ik meerdere MP4’s omzetten?",
+      "answer": "Ja. Zet ze een voor een om — elke MP3 blijft in de bibliotheek van de app."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

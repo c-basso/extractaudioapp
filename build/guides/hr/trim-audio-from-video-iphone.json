@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "izrezati zvuk iz videa iphone",
+  "title": "Kako izrezati samo dio zvuka iz videa na iPhoneu",
+  "description": "Treba vam samo 10 sekundi zvuka? Skratite video na iPhoneu i spremite samo taj dio kao MP3 ili M4A. Oznake, preslušavanje i izvoz – besplatno, na telefonu.",
+  "h1": "Kako izdvojiti samo dio zvuka iz videa na iPhoneu",
+  "eyebrow": "Skraćivanje",
+  "card_title": "Izrežite dio zvuka",
+  "card_summary": "Skraćivanje s točnošću od sekunde.",
+  "quick_answer": "Da biste izrezali dio zvuka iz videa na iPhoneu, otvorite ga u aplikaciji Izdvoji zvuk iz videa⁺, dodirnite „Skrati video”, povucite žute oznake početka i kraja oko željenog dijela, dodirnite „Spremi”, a zatim „Izdvoji zvuk”. Samo odabrani dio sprema se kao MP3 ili M4A.",
+  "intro": "<p>Najčešće vam ne treba cijeli zvučni zapis nego citat, refren ili zvučni efekt. Ako najprije skratite, dobit ćete mali i čist isječak.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorite aplikaciju i odaberite video",
+        "text": "Otvorite Izdvoji zvuk iz videa⁺ i odaberite video iz aplikacije Foto ili Datoteke. Brže: u aplikaciji Foto dodirnite Dijeli na videu i odaberite „Izdvoji zvuk”.",
+        "image": 2
+      },
+      {
+        "name": "Dodirnite „Skrati video”",
+        "text": "Na zaslonu izdvajanja dodirnite „Skrati video” da otvorite vremensku crtu.",
+        "image": 2
+      },
+      {
+        "name": "Povucite oznake",
+        "text": "Povucite lijevu žutu oznaku na početak, a desnu na kraj. Vrijeme odabira prikazano je pokraj njih. Preslušajte i dodirnite „Spremi”.",
+        "image": 3
+      },
+      {
+        "name": "Izdvojite i spremite",
+        "text": "Dodirnite „Izdvoji zvuk” – izvozi se samo skraćeni dio. Pošaljite ga ili spremite u Datoteke.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Savjeti za precizno skraćivanje",
+      "html": "<ul>\n<li>Ostavite pola sekunde prije i poslije govora kako ne biste odrezali riječi.</li>\n<li>Za melodiju zvona odaberite najviše 30 sekundi.</li>\n<li>Treba vam više dijelova iz istog videa? Ponovite skraćivanje za svaki – sve se datoteke spremaju u knjižnicu.</li>\n</ul>"
+    },
+    {
+      "heading": "Što se obično izrezuje",
+      "html": "<p>Jedna rečenica iz govora, refren pjesme, zvučni efekt za montažu, prve riječi djeteta ili najvažnija minuta iz duge snimke sastanka.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Može li se zvuk iz videa skratiti na iPhoneu?",
+      "answer": "Da. Skratite video na željeni dio u aplikaciji Izdvoji zvuk iz videa⁺ i izdvojite zvuk – sprema se samo taj dio."
+    },
+    {
+      "question": "Mijenja li skraćivanje izvorni video?",
+      "answer": "Ne. Original u aplikaciji Foto ostaje nepromijenjen; skraćuje se samo izvezena audiodatoteka."
+    },
+    {
+      "question": "Može li se iz jednog videa izrezati više dijelova?",
+      "answer": "Da. Skratite i izdvojite zvuk ponovno za svaki dio koji vam treba."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

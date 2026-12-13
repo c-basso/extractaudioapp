@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "iphone视频提取音频",
+  "title": "iPhone怎么从视频中提取音频？详细步骤（2026年版）",
+  "description": "在iPhone上轻点四下就能从任意视频提取音频：选择视频、裁剪、轻点“提取音频”，存储为MP3或M4A。免费使用，全程在设备本地处理，无需上传云端，也无需注册账号。",
+  "h1": "iPhone怎么从视频中提取音频",
+  "eyebrow": "基础",
+  "card_title": "iPhone从视频提取音频",
+  "card_summary": "轻点四下——从“照片”或共享菜单开始。",
+  "quick_answer": "要在iPhone上从视频提取音频，打开从视频提取音频⁺，从“照片”中选择视频，按需裁剪后轻点“提取音频”。应用会在几秒内把音轨存储为MP3或M4A，保存在iPhone上。完全免费，离线也能使用。",
+  "intro": "<p>iPhone的“照片”没有“只保存声音”的按钮。你可以自己创建一个快捷指令（见<a href=\"/zh/guides/extract-audio-without-app-iphone/\">不用App的方法</a>），或者把视频上传到网站，但只想要声音时，这两种方法都比较慢。下面是最快的方式：一款可直接从共享菜单使用的免费应用。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "打开应用并选择视频",
+        "text": "打开从视频提取音频⁺，从“照片”或“文件”中选择视频。更快的方法：在“照片”中打开视频，轻点共享按钮，然后选择“提取音频”。",
+        "image": 2
+      },
+      {
+        "name": "裁剪需要的片段（可选）",
+        "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
+        "image": 3
+      },
+      {
+        "name": "轻点“提取音频”",
+        "text": "轻点“提取音频”，音轨会在iPhone上几秒内完成转换，不会上传到网络。",
+        "image": 2
+      },
+      {
+        "name": "存储或分享文件",
+        "text": "完成的音频文件会出现在资料库中。轻点共享按钮，即可存储到“文件”、通过隔空投送发送，或分享到任意应用。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "需要准备什么",
+      "html": "<ul>\n<li>运行iOS 18.6或更高版本的iPhone。</li>\n<li>从视频提取音频⁺——App Store免费下载（约23 MB）。</li>\n<li>有声音的视频：相机拍摄的视频（MOV）、下载的视频（MP4）、屏幕录制、“信息”中的视频。</li>\n</ul>"
+    },
+    {
+      "heading": "最快的方法：通过共享菜单",
+      "html": "<p>甚至不用打开应用。在<strong>“照片”</strong>或<strong>“文件”</strong>中打开视频，轻点<strong>共享</strong>按钮，滑动应用列表并选择<strong>“提取音频”</strong>。如果看不到，轻点“更多”把它添加到个人收藏，以后随时可用。</p>"
+    },
+    {
+      "heading": "MP3还是M4A？",
+      "html": "<p><strong>MP3</strong>几乎在任何地方都能播放：Windows、安卓、车载音响、网站和视频剪辑软件。<strong>M4A</strong>（AAC）是Apple原生格式：同等音质下文件更小，非常适合做铃声，以及在库乐队和iMovie中使用。拿不准就选MP3。详见：<a href=\"/zh/guides/convert-video-to-mp3-iphone/\">视频转MP3</a>和<a href=\"/zh/guides/video-to-m4a-iphone/\">视频转M4A</a>。</p>"
+    },
+    {
+      "heading": "音频保存在哪里？",
+      "html": "<p>每个提取的文件都会出现在应用的资料库中，并显示时长、大小和日期。在那里轻点<strong>共享 → 存储到“文件”</strong>，即可保存到iCloud云盘或“我的iPhone”；也可以发送到微信、QQ、“备忘录”、库乐队，或通过隔空投送传到电脑。</p>"
+    },
+    {
+      "heading": "遇到问题时",
+      "html": "<ul>\n<li><strong>文件没有声音。</strong>视频本身没有音轨——关闭麦克风的屏幕录制常见这种情况。请先在“照片”中检查视频。</li>\n<li><strong>视频在iCloud中。</strong>“照片”会先下载原片，请等待下载完成。</li>\n<li><strong>只需要20秒。</strong>提取前先裁剪——见<a href=\"/zh/guides/trim-audio-from-video-iphone/\">如何截取一段声音</a>。</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "在iPhone上从视频提取音频是免费的吗？",
+      "answer": "是的。从视频提取音频⁺可免费下载，基础的音频提取功能也免费。更多功能可通过App内购买获得。"
+    },
+    {
+      "question": "提取音频会损失音质吗？",
+      "answer": "应用会把视频的音轨存储为高品质MP3或M4A。声音不会比原片更好，但会和播放视频时一样。"
+    },
+    {
+      "question": "可以从很长的视频中提取音频吗？",
+      "answer": "可以。讲座、演唱会和会议录像的处理方式相同，只是稍微久一点。如果只需要一部分，建议先裁剪。"
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

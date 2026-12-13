@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "izvleči zvok iz videa iphone brez aplikacije",
+  "title": "Kako izvleči zvok iz videa na iPhonu brez aplikacije",
+  "description": "Zvok iz videa na iPhonu lahko dobite tudi brez aplikacije – z Bližnjicami in dejanjem „Kodiraj predstavnost“. Celotna nastavitev, omejitve in hitrejša možnost.",
+  "h1": "Kako izvleči zvok iz videa na iPhonu brez aplikacije",
+  "eyebrow": "Bližnjice ali aplikacija",
+  "card_title": "Brez aplikacije (Bližnjice)",
+  "card_summary": "Brezplačen recept in njegove omejitve.",
+  "quick_answer": "Brez aplikacij tretjih oseb zvok izvlečete z Bližnjicami: dodajte dejanje „Kodiraj predstavnost“, vklopite „Samo zvok“, dodajte „Shrani datoteko“ in vklopite prikaz v meniju Deli. Nato video pošljite bližnjici. Rezultat je samo M4A in brez obrezovanja; za MP3 in kratke odlomke je aplikacija hitrejša.",
+  "intro": "<p>Applova brezplačna aplikacija Bližnjice zna ločiti zvok od videa. Nastavitev traja nekaj minut. Tu je natančen recept – in njegove omejitve.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ustvarite novo bližnjico",
+        "text": "Odprite Bližnjice, se dotaknite + in bližnjico poimenujte „Zvok iz videa“.",
+        "image": 2
+      },
+      {
+        "name": "Dodajte „Kodiraj predstavnost“",
+        "text": "Dotaknite se „Dodaj dejanje“, poiščite „Kodiraj predstavnost“, ga dodajte, s puščico razširite možnosti in vklopite „Samo zvok“.",
+        "image": 2
+      },
+      {
+        "name": "Dodajte „Shrani datoteko“",
+        "text": "Dodajte dejanje „Shrani datoteko“, da rezultat pristane v Datotekah.",
+        "image": 4
+      },
+      {
+        "name": "Prikaz v meniju Deli",
+        "text": "Odprite podrobnosti bližnjice (ikona i), vklopite „Pokaži na listu za deljenje“ in dovolite vrsto „Predstavnost“. Zdaj pošljite video iz Fotografij in izberite bližnjico.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Omejitve načina z Bližnjicami",
+      "html": "<ul>\n<li><strong>Samo M4A</strong> – MP3 ni mogoč.</li>\n<li><strong>Brez obrezovanja</strong> – vedno se shrani celoten zvočni posnetek.</li>\n<li><strong>Brez knjižnice</strong> – datoteke končajo v Datotekah, poiskati in preimenovati jih morate ročno.</li>\n<li>Pri dolgih videih se bližnjica lahko ustavi brez jasne napake.</li>\n</ul>"
+    },
+    {
+      "heading": "Možnost z enim dotikom",
+      "html": "<p>Extract Audio from Video⁺ naredi isto, a z obrezovanjem, izbiro med MP3 in M4A ter knjižnico vseh izvlečenih datotek. Aplikacija je prav tako v meniju Deli, zato ni počasnejša – in ničesar vam ni treba sestavljati.</p>"
+    },
+    {
+      "heading": "Drugi načini brez aplikacije",
+      "html": "<p>Zvok lahko ločite tudi v iMovieju ali GarageBandu, vendar je korakov več, formatov za izvoz pa manj. Delujejo tudi spletne strani, a video morate naložiti na splet – glejte <a href=\"/sl/guides/extract-audio-online-vs-app/\">splet ali aplikacija</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ali ima iPhone vgrajen način za izvlek zvoka?",
+      "answer": "Fotografije nimajo posebnega gumba. Najbližja vgrajena možnost je dejanje „Kodiraj predstavnost“ z možnostjo „Samo zvok“ v aplikaciji Bližnjice."
+    },
+    {
+      "question": "V katerem formatu bližnjica shrani zvok?",
+      "answer": "V M4A. Shranjevanje v MP3 prek Bližnjic ni mogoče."
+    },
+    {
+      "question": "Ali lahko zvok obrežem z bližnjico?",
+      "answer": "Ne na preprost način. Za obrezovanje uporabite aplikacijo s časovnico, na primer Extract Audio from Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

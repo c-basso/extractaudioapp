@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "musik aus video extrahieren iphone",
+  "title": "Musik aus Video extrahieren auf dem iPhone (MP3 oder M4A)",
+  "description": "Song oder Hintergrundmusik aus einem Video auf dem iPhone als MP3 oder M4A speichern. Genau zuschneiden, offline hören, überall teilen. Kurzanleitung.",
+  "h1": "Musik aus Video extrahieren auf dem iPhone",
+  "eyebrow": "Musik",
+  "card_title": "Musik aus Video extrahieren",
+  "card_summary": "Den Song behalten, das Bild weglassen.",
+  "quick_answer": "Um Musik aus einem Video auf dem iPhone zu speichern, öffnen Sie es in Fotos, tippen auf „Teilen“, wählen Audio aus Video – MP3 & M4A, setzen die Zuschneide-Marker um den Song und tippen auf „Audio extrahieren“. Die Musik wird als MP3 oder M4A gesichert – offline in Dateien hörbar oder an jede App teilbar.",
+  "intro": "<p>Ein Lied auf der Hochzeit, das Cover eines Freundes, die Musik aus Ihrem eigenen Schnitt – manchmal ist der Ton das Wichtigste. So sichern Sie ihn als eigene Musikdatei.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video an die App senden",
+        "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
+        "image": 2
+      },
+      {
+        "name": "Um den Song zuschneiden",
+        "text": "Tippen Sie auf „Video zuschneiden“ und ziehen Sie die gelben Marker so, dass nur der Song ausgewählt ist. Anfang und Ende kurz anhören.",
+        "image": 3
+      },
+      {
+        "name": "Auf „Audio extrahieren“ tippen",
+        "text": "Tippen Sie auf „Audio extrahieren“. Die Tonspur wird in Sekunden direkt auf dem iPhone umgewandelt – nichts wird hochgeladen.",
+        "image": 2
+      },
+      {
+        "name": "Audiodatei sichern oder teilen",
+        "text": "Die neue Audiodatei erscheint in der Mediathek. Tippen Sie auf „Teilen“, um sie in Dateien zu sichern, per AirDrop zu senden oder an jede App weiterzugeben.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tipps für den besten Klang",
+      "html": "<ul>\n<li>Gespräche und Applaus am Anfang und Ende wegschneiden.</li>\n<li>MP3 für Autoradio und ältere Player, M4A für Apple-Geräte.</li>\n<li>Datei in Dateien umbenennen (gedrückt halten → „Umbenennen“), damit Sie sie wiederfinden.</li>\n</ul>"
+    },
+    {
+      "heading": "Hinweis zum Urheberrecht",
+      "html": "<p>Speichern Sie Musik aus eigenen Videos oder aus solchen, an denen Sie die Rechte haben. Kommerzielle Songs sind urheberrechtlich geschützt – eine private Kopie Ihrer eigenen Aufnahme ist in Ordnung, fremde Musik zu veröffentlichen nicht.</p>"
+    },
+    {
+      "heading": "Als Klingelton nutzen",
+      "html": "<p>30 Lieblingssekunden gefunden? <a href=\"/de/guides/video-to-ringtone-iphone/\">Machen Sie daraus einen Klingelton</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Wie bekomme ich den Song aus einem Video auf mein iPhone?",
+      "answer": "Senden Sie das Video an Audio aus Video – MP3 & M4A, schneiden Sie um den Song zu und tippen Sie auf „Audio extrahieren“. Der Song wird als Audiodatei gesichert."
+    },
+    {
+      "question": "Kann ich den Song zu Apple Music hinzufügen?",
+      "answer": "Die Musik-App auf dem iPhone importiert keine lokalen Dateien direkt. Behalten Sie die Datei in Dateien oder synchronisieren Sie sie vom Mac oder PC."
+    },
+    {
+      "question": "Geht das auch mit Videos aus WhatsApp oder Nachrichten?",
+      "answer": "Ja. Sichern Sie das Video zuerst in Fotos oder Dateien und extrahieren Sie dann den Ton."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

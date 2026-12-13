@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "jak převést videopřednášku na zvuk",
+  "title": "Jak převést videopřednášku na zvuk MP3 na iPhonu",
+  "description": "Převeďte nahrané přednášky, webináře a projevy na MP3 na iPhonu a učte se na cestách. Malé soubory, poslech offline, snadné sdílení. Návod krok za krokem.",
+  "h1": "Jak převést videopřednášku na zvuk na iPhonu",
+  "eyebrow": "Studium",
+  "card_title": "Videopřednáška na zvuk",
+  "card_summary": "Učte se na cestách s kompaktními MP3.",
+  "quick_answer": "Chcete-li z videopřednášky udělat zvuk, otevřete záznam ve Fotkách nebo Souborech, klepněte na Sdílet → „Extrahovat zvuk“ a pak na „Extrahovat zvuk“ v Extrahovat zvuk z videa⁺. Uložte MP3 do Souborů a poslouchejte offline – na cestách, v posilovně nebo se zhasnutým displejem, a to s mnohem menší velikostí.",
+  "intro": "<p>U přednášky je důležité, co se říká, ne co se ukazuje. Když převedete videopřednášku na zvuk, získáte podcast, který si pustíte znovu kdekoli.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlete video do aplikace",
+        "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
+        "image": 2
+      },
+      {
+        "name": "Odstraňte úvod a přestávky (volitelné)",
+        "text": "Klepněte na „Oříznout video“ a odstraňte čekání před začátkem a nepotřebnou část s dotazy.",
+        "image": 3
+      },
+      {
+        "name": "Klepněte na „Extrahovat zvuk“",
+        "text": "Klepněte na „Extrahovat zvuk“ – zvuková stopa se převede přímo na iPhonu během pár sekund, nic se nenahrává na internet.",
+        "image": 2
+      },
+      {
+        "name": "Uložte do složky „Přednášky“",
+        "text": "Klepněte na Sdílet → Uložit do Souborů a pro každý předmět si založte složku, ať záznamy rychle najdete.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Proč se učit ze zvuku",
+      "html": "<ul>\n<li><strong>Malé soubory:</strong> hodina zvuku zabere mnohem méně než hodina videa.</li>\n<li><strong>Zhasnutý displej:</strong> poslouchejte se zamčeným telefonem a šetřete baterii.</li>\n<li><strong>Kdekoli:</strong> v tramvaji, na procházce, v posilovně – Wi‑Fi není potřeba.</li>\n</ul>"
+    },
+    {
+      "heading": "Udělejte z toho poznámky",
+      "html": "<p>Potřebujete text? Importujte zvuk do aplikace pro přepis, kterou už používáte, a hledejte v textu.</p>"
+    },
+    {
+      "heading": "Ověřte si pravidla",
+      "html": "<p>Mnoho vysokých škol dovoluje nahrávat přednášky pro vlastní potřebu, ale ne je šířit. Před nahráváním nebo sdílením si ověřte pravidla předmětu.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá se na iPhonu poslouchat video se zhasnutým displejem?",
+      "answer": "Většina videopřehrávačů se při zamčení pozastaví. Když video převedete na MP3, můžete ho poslouchat se zhasnutým displejem v Souborech nebo v jakémkoli přehrávači."
+    },
+    {
+      "question": "Zvládne to hodinová přednáška?",
+      "answer": "Ano. Dlouhé záznamy se zpracují stejně, jen o něco déle."
+    },
+    {
+      "question": "Dají se převést záznamy ze Zoomu a webinářů?",
+      "answer": "Ano, jakmile je záznam MP4 ve Fotkách nebo Souborech na iPhonu."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

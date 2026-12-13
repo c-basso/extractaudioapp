@@ -20,11 +20,15 @@
     "geo_region": "PH",
     "geo_placename": "Philippines"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Kunin ang audio mula sa video",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "PHP"
   },
   "nav": {
     "how": "Paano gumagana",
@@ -172,7 +176,18 @@
     "title": "Mga gabay para sa bawat “video to audio” na kailangan",
     "subtitle": "Sunud-sunod na sagot sa mga pinakamadalas na tanong – may mga screenshot.",
     "all_label": "Lahat ng gabay",
-    "read_label": "Basahin"
+    "read_label": "Basahin",
+    "labels": {
+      "home": "Home",
+      "guides": "Mga gabay",
+      "reading_time": "{n} minutong basa"
+    },
+    "hub": {
+      "title": "Mga gabay: kunin ang audio sa video sa iPhone (MP3, M4A)",
+      "h1": "Paano kunin ang audio sa video sa iPhone: lahat ng gabay",
+      "subtitle": "Piliin ang gusto mong gawin. Bawat gabay ay may maikling sagot, eksaktong mga hakbang na may screenshot, at solusyon sa mga karaniwang problema.",
+      "description": "Sunud-sunod na gabay para sa iPhone: audio mula sa video, MP4 at MOV to MP3 o M4A, pag-trim, music mula sa video, ringtone. Libre at walang cloud."
+    }
   },
   "faq": {
     "eyebrow": "Mga tanong",
@@ -257,20 +272,15 @@
     "support_text": "Suporta",
     "languages_title": "Mga wika",
     "developer_info": "Ginawa ni Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Nakalaan ang lahat ng karapatan."
+    "copyright": "© {year} c-basso. Nakalaan ang lahat ng karapatan.",
+    "about_text": "Tungkol sa"
   },
   "floating_cta": {
     "text": "I-download nang libre"
   },
   "guide_ui": {
-    "lang": "fil",
-    "og_locale": "tl_PH",
-    "locale": "fil-PH",
-    "home": "Home",
-    "guides": "Mga gabay",
     "guide": "Gabay",
     "updated": "In-update:",
-    "min_read": "minutong basa",
     "by": "ni",
     "quick_answer": "Maikling sagot",
     "step_by_step": "Sunud-sunod na hakbang",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "screen ng pagkuha ng audio",
     "ratings": "ratings",
     "free": "Libre",
-    "iphone_app": "iPhone app",
-    "step": "Hakbang",
-    "hub_title": "Mga gabay: kunin ang audio sa video sa iPhone (MP3, M4A)",
-    "hub_description": "Sunud-sunod na gabay para sa iPhone: audio mula sa video, MP4 at MOV to MP3 o M4A, pag-trim, music mula sa video, ringtone. Libre at walang cloud.",
-    "hub_h1": "Paano kunin ang audio sa video sa iPhone: lahat ng gabay",
-    "hub_sub": "Piliin ang gusto mong gawin. Bawat gabay ay may maikling sagot, eksaktong mga hakbang na may screenshot, at solusyon sa mga karaniwang problema.",
-    "published": "2026-09-28"
+    "step": "Hakbang"
   }
 }

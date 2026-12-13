@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "tukar video kuliah kepada audio",
+  "title": "Cara tukar video kuliah kepada audio (MP3) di iPhone",
+  "description": "Tukar rakaman kuliah, webinar dan ceramah kepada MP3 di iPhone dan belajar semasa dalam perjalanan. Fail kecil, dengar di luar talian, mudah dikongsi.",
+  "h1": "Cara tukar video kuliah kepada audio di iPhone",
+  "eyebrow": "Pembelajaran",
+  "card_title": "Video kuliah kepada audio",
+  "card_summary": "Belajar dalam perjalanan dengan MP3 yang padat.",
+  "quick_answer": "Untuk menukar video kuliah kepada audio, buka rakaman dalam Foto atau Fail, ketik Kongsi → “Ekstrak Audio”, kemudian ketik “Ekstrak Audio” dalam Ekstrak Audio daripada Video⁺. Simpan MP3 ke Fail dan dengar di luar talian – dalam perjalanan, di gim atau dengan skrin dimatikan, dengan saiz fail yang jauh lebih kecil.",
+  "intro": "<p>Dalam kuliah, yang penting ialah apa yang disampaikan, bukan apa yang ditunjukkan. Dengan menukar video kuliah kepada audio, anda mendapat podcast yang boleh didengar semula di mana-mana.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hantar video ke apl",
+        "text": "Buka video dalam Foto atau Fail, ketik Kongsi dan pilih “Ekstrak Audio”. Apl dibuka dengan video yang sudah dimuatkan.",
+        "image": 2
+      },
+      {
+        "name": "Buang pembukaan dan rehat (pilihan)",
+        "text": "Ketik “Potong Video” untuk membuang masa menunggu sebelum bermula dan sesi soal jawab yang tidak diperlukan.",
+        "image": 3
+      },
+      {
+        "name": "Ketik “Ekstrak Audio”",
+        "text": "Ketik “Ekstrak Audio” – trek audio ditukar terus di iPhone dalam beberapa saat, dan tiada apa-apa dimuat naik ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan ke folder “Kuliah”",
+        "text": "Ketik Kongsi → Simpan ke Fail dan cipta folder untuk setiap kursus supaya rakaman mudah dicari.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kenapa belajar melalui audio lebih praktikal",
+      "html": "<ul>\n<li><strong>Fail kecil:</strong> sejam audio jauh lebih kecil daripada sejam video.</li>\n<li><strong>Skrin dimatikan:</strong> dengar dengan telefon dikunci dan jimatkan bateri.</li>\n<li><strong>Di mana-mana:</strong> dalam LRT, semasa berjalan, di gim – tanpa Wi‑Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Jadikan nota",
+      "html": "<p>Perlukan teks? Import audio ke apl transkripsi yang anda gunakan dan cari dalam teksnya.</p>"
+    },
+    {
+      "heading": "Semak peraturan",
+      "html": "<p>Banyak universiti membenarkan rakaman kuliah untuk kegunaan peribadi tetapi tidak untuk diedarkan. Semak peraturan kursus sebelum merakam atau berkongsi kuliah.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bolehkah mendengar video di iPhone dengan skrin dimatikan?",
+      "answer": "Kebanyakan pemain video berhenti apabila telefon dikunci. Jika video ditukar ke MP3, anda boleh mendengarnya dengan skrin dimatikan dalam Fail atau mana-mana pemain audio."
+    },
+    {
+      "question": "Bolehkah untuk kuliah sejam?",
+      "answer": "Boleh. Rakaman panjang diproses dengan cara yang sama, cuma lebih lama sedikit."
+    },
+    {
+      "question": "Bolehkah menukar rakaman Zoom dan webinar?",
+      "answer": "Boleh, selagi rakaman MP4 sudah berada dalam Foto atau Fail di iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

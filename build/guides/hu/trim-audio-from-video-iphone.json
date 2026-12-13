@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "hang vágása videóból iphone",
+  "title": "Hogyan vágható ki a videó hangjának egy része iPhone-on",
+  "description": "Csak 10 másodpercnyi hangra van szüksége? Vágja meg a videót iPhone-on, és csak azt a részt mentse MP3-ként vagy M4A-ként. Jelölők, előhallgatás, export.",
+  "h1": "Hogyan lehet a videó hangjának csak egy részét kinyerni iPhone-on",
+  "eyebrow": "Vágás",
+  "card_title": "A hang egy részének kivágása",
+  "card_summary": "Vágás másodpercre pontosan.",
+  "quick_answer": "A videó hangjának egy részét úgy vághatja ki iPhone-on, hogy megnyitja a(z) Hang kinyerése videóból⁺ alkalmazásban, koppint a „Videó vágása” gombra, a sárga kezdő- és végjelölőt a kívánt rész köré húzza, a „Mentés”, majd a „Hang kinyerése” gombra koppint. Csak a kijelölt rész mentődik MP3-ként vagy M4A-ként.",
+  "intro": "<p>Legtöbbször nem a teljes hangsávra, hanem egy idézetre, refrénre vagy hangeffektusra van szükség. Ha előbb vág, kicsi és tiszta részletet kap.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Nyissa meg az alkalmazást, és válasszon videót",
+        "text": "Indítsa el a(z) Hang kinyerése videóból⁺ alkalmazást, és válasszon videót a Fotókból vagy a Fájlokból. Gyorsabban: a Fotókban koppintson a videón a Megosztásra, és válassza a „Hang kinyerése” lehetőséget.",
+        "image": 2
+      },
+      {
+        "name": "Koppintson a „Videó vágása” gombra",
+        "text": "A kinyerés képernyőn koppintson a „Videó vágása” gombra az idővonal megnyitásához.",
+        "image": 2
+      },
+      {
+        "name": "Húzza a jelölőket",
+        "text": "Húzza a bal oldali sárga jelölőt a kezdőpontra, a jobb oldalit a végpontra. A kijelölés ideje mellettük látható. Hallgassa meg, és koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Nyerje ki és mentse",
+        "text": "Koppintson a „Hang kinyerése” gombra – csak a megvágott rész exportálódik. Küldje el, vagy mentse a Fájlokba.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tippek a pontos vágáshoz",
+      "html": "<ul>\n<li>Hagyjon fél másodpercet a beszéd előtt és után, hogy ne vágjon bele a szavakba.</li>\n<li>Csengőhanghoz legfeljebb 30 másodpercet jelöljön ki.</li>\n<li>Több rész kell ugyanabból a videóból? Ismételje meg a vágást mindegyikhez – minden fájl a könyvtárba kerül.</li>\n</ul>"
+    },
+    {
+      "heading": "Mit szoktak kivágni",
+      "html": "<p>Egy mondatot egy beszédből, egy dal refrénjét, hangeffektust vágáshoz, egy gyerek első szavait vagy egy hosszú megbeszélés-felvétel legfontosabb percét.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Vágható a videó hangja iPhone-on?",
+      "answer": "Igen. Vágja a videót a kívánt részre a(z) Hang kinyerése videóból⁺ alkalmazásban, és nyerje ki a hangot – csak az a rész mentődik."
+    },
+    {
+      "question": "Megváltoztatja a vágás az eredeti videót?",
+      "answer": "Nem. Az eredeti a Fotókban változatlan marad; csak az exportált hangfájl lesz rövidebb."
+    },
+    {
+      "question": "Kivágható több rész egy videóból?",
+      "answer": "Igen. Minden szükséges részhez vágjon és nyerjen ki újra."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

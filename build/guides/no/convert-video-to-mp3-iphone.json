@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "konverter video til mp3 iphone",
+  "title": "Slik konverterer du video til MP3 på iPhone – gratis",
+  "description": "Konverter hvilken som helst video fra iPhone til MP3 på sekunder. Virker fra Bilder, filene blir på enheten, og du kan klippe før eksport. Trinnvis guide.",
+  "h1": "Slik konverterer du video til MP3 på iPhone",
+  "eyebrow": "Video til MP3",
+  "card_title": "Video til MP3 på iPhone",
+  "card_summary": "Hvilken som helst video til universell MP3.",
+  "quick_answer": "Åpne videoen i Bilder, trykk på Del og velg «Trekk ut lyd» (Trekk ut lyd fra video⁺). Klipp ved behov, trykk på «Trekk ut lyd» og lagre som MP3. Filen blir på iPhone – du kan sende den til Filer, med AirDrop eller til hvilken som helst app. Ingen datamaskin eller konto trengs.",
+  "intro": "<p>MP3 er det mest kompatible lydformatet: det spilles av i alle biler, på alle datamaskiner og i alle redigeringsprogrammer. Slik konverterer du video til MP3 uten å legge fra deg iPhonen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
+        "image": 2
+      },
+      {
+        "name": "Klipp ut ønsket del (valgfritt)",
+        "text": "Trykk på «Klipp video», dra de gule markørene til start og slutt på delen du vil ha, lytt og trykk på «Lagre».",
+        "image": 3
+      },
+      {
+        "name": "Trekk ut som MP3",
+        "text": "Trykk på «Trekk ut lyd» og velg formatet MP3. Konverteringen fra video til MP3 skjer rett på iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Arkiver eller send filen",
+        "text": "Den ferdige lydfilen vises i biblioteket. Trykk på Del for å arkivere den i Filer, sende den med AirDrop eller til hvilken som helst app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Hvorfor en app og ikke en nettkonverter?",
+      "html": "<p>Nettkonvertere krever at du laster opp hele videoen, venter i kø og laster ned MP3-filen igjen – tregt på mobildata og risikabelt for private videoer. Appen fungerer uten nett, beholder filen på enheten og lar deg klippe opptaket før konvertering. Grundig sammenligning: <a href=\"/no/guides/extract-audio-online-vs-app/\">på nett eller app</a>.</p>"
+    },
+    {
+      "heading": "Hvilke videoer kan konverteres til MP3?",
+      "html": "<p>Alt iPhone kan spille av: kameraopptak (<a href=\"/no/guides/mov-to-mp3-iphone/\">MOV</a>), nedlastede videoer (<a href=\"/no/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/no/guides/screen-recording-to-audio-iphone/\">skjermopptak</a> og videoer fra Meldinger, Messenger, Snapchat og AirDrop.</p>"
+    },
+    {
+      "heading": "Hva du kan gjøre med MP3-filen",
+      "html": "<ul>\n<li>Arkivere den i <strong>Filer</strong> og lytte uten nett.</li>\n<li>Sende den til datamaskinen med <strong>AirDrop</strong>.</li>\n<li>Gjøre 30 sekunder om til en <a href=\"/no/guides/video-to-ringtone-iphone/\">ringetone</a>.</li>\n<li>Legge den til i GarageBand, CapCut eller et podkastprogram.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan iPhone konvertere video til MP3 uten app?",
+      "answer": "Ikke direkte. Snarveier kan bare lagre lyd som M4A. For MP3 på iPhone trenger du en app eller et nettsted."
+    },
+    {
+      "question": "Er konvertering til MP3 gratis?",
+      "answer": "Ja, den grunnleggende konverteringen i Trekk ut lyd fra video⁺ er gratis. Ekstra funksjoner via kjøp i appen."
+    },
+    {
+      "question": "Trenger man internett for å konvertere video til MP3?",
+      "answer": "Nei. Konverteringen skjer på iPhone og fungerer uten nett. Bare videoer som ligger i iCloud, må lastes ned først."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

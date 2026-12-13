@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "film na mp3 iphone",
+  "title": "Jak zamienić film na MP3 na iPhonie — szybko i za darmo",
+  "description": "Zamień dowolny film z iPhone’a na MP3 w kilka sekund darmowym konwerterem. Prosto ze Zdjęć, bez wysyłania, z przycinaniem przed eksportem. Zobacz jak.",
+  "h1": "Jak zamienić film na MP3 na iPhonie",
+  "eyebrow": "Film na MP3",
+  "card_title": "Film na MP3",
+  "card_summary": "Dowolny film z iPhone’a jako uniwersalne MP3.",
+  "quick_answer": "Otwórz film w Zdjęciach, stuknij Udostępnij i wybierz Extract Audio from Video⁺. W razie potrzeby przytnij, stuknij „Wyodrębnij audio” i wyeksportuj jako MP3. MP3 zostaje na iPhonie — możesz go zachować w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji. Bez komputera, wysyłania i konta.",
+  "intro": "<p>MP3 to najbardziej uniwersalny format audio — zagra w każdym aucie, na każdym komputerze i w każdym programie. Oto jak zamienić dowolny film z iPhone’a na MP3 bez odkładania telefonu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Wyślij film do aplikacji",
+        "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij potrzebny fragment (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, przeciągnij żółte znaczniki na początek i koniec fragmentu, odsłuchaj i stuknij „Zachowaj”.",
+        "image": 3
+      },
+      {
+        "name": "Wyodrębnij jako MP3",
+        "text": "Stuknij „Wyodrębnij audio” i wybierz MP3. Konwersja odbywa się na iPhonie.",
+        "image": 2
+      },
+      {
+        "name": "Zachowaj lub udostępnij plik audio",
+        "text": "Nowy plik audio pojawi się w bibliotece. Stuknij Udostępnij, aby zachować go w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dlaczego aplikacja, a nie konwerter online?",
+      "html": "<p>Konwertery online każą wysłać cały film, czekać, a potem ponownie pobrać MP3 — wolno na danych komórkowych i ryzykownie przy prywatnych nagraniach. Aplikacja działa offline, zostawia plik na urządzeniu i przycina przed konwersją. Porównanie: <a href=\"/pl/guides/extract-audio-online-vs-app/\">online czy aplikacja</a>.</p>"
+    },
+    {
+      "heading": "Jakie filmy można zamienić na MP3?",
+      "html": "<p>Wszystko, co odtwarza iPhone: nagrania z aparatu (<a href=\"/pl/guides/mov-to-mp3-iphone/\">MOV</a>), pobrane klipy (<a href=\"/pl/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/pl/guides/screen-recording-to-audio-iphone/\">nagrania ekranu</a> i filmy z Wiadomości, WhatsAppa czy AirDrop.</p>"
+    },
+    {
+      "heading": "Co zrobić z MP3",
+      "html": "<ul>\n<li>Zachować w <strong>Plikach</strong> i słuchać offline.</li>\n<li>Wysłać na Maca przez <strong>AirDrop</strong>.</li>\n<li>Zrobić z 30 sekund <a href=\"/pl/guides/video-to-ringtone-iphone/\">dzwonek</a>.</li>\n<li>Zaimportować do GarageBand, CapCut lub edytora podcastów.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy iPhone zamieni film na MP3 bez aplikacji?",
+      "answer": "Nie bezpośrednio. Skróty zapisują dźwięk tylko jako M4A, nie MP3. Do MP3 na iPhonie potrzebujesz aplikacji-konwertera lub strony internetowej."
+    },
+    {
+      "question": "Czy konwersja na MP3 jest darmowa?",
+      "answer": "Tak, podstawowa konwersja w Extract Audio from Video⁺ jest darmowa. Zakupy w aplikacji dodają dodatkowe funkcje."
+    },
+    {
+      "question": "Czy potrzebuję Wi-Fi, żeby zamienić film na MP3?",
+      "answer": "Nie. Konwersja odbywa się na iPhonie i działa offline. Tylko filmy zapisane w iCloud trzeba najpierw pobrać."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

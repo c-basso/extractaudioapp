@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "klippe lyd fra video iphone",
+  "title": "Slik klipper du ut en del av lyden fra en video på iPhone",
+  "description": "Trenger du bare 10 sekunder lyd? Klipp videoen på iPhone og lagre bare den delen som MP3 eller M4A. Markører, forhåndslytting og eksport – gratis på telefonen.",
+  "h1": "Slik trekker du ut bare en del av lyden fra en video på iPhone",
+  "eyebrow": "Klipping",
+  "card_title": "Klipp ut en del av lyden",
+  "card_summary": "Presis klipping på sekundet.",
+  "quick_answer": "For å klippe ut en del av lyden fra en video på iPhone åpner du den i Trekk ut lyd fra video⁺, trykker på «Klipp video», drar de gule start- og sluttmarkørene rundt ønsket del, trykker på «Lagre» og deretter på «Trekk ut lyd». Bare den valgte delen lagres som MP3 eller M4A.",
+  "intro": "<p>Som oftest trenger du ikke hele lydsporet, men et sitat, et refreng eller en lydeffekt. Klipper du først, får du et lite og rent klipp.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Åpne appen og velg en video",
+        "text": "Åpne Trekk ut lyd fra video⁺ og velg en video fra Bilder eller Filer. Raskere: I Bilder trykker du på Del på videoen og velger «Trekk ut lyd».",
+        "image": 2
+      },
+      {
+        "name": "Trykk på «Klipp video»",
+        "text": "Trykk på «Klipp video» på uttrekksskjermen for å åpne tidslinjen.",
+        "image": 2
+      },
+      {
+        "name": "Dra markørene",
+        "text": "Dra den venstre gule markøren til starten og den høyre til slutten. Tiden for utvalget vises ved siden av. Lytt og trykk på «Lagre».",
+        "image": 3
+      },
+      {
+        "name": "Trekk ut og lagre",
+        "text": "Trykk på «Trekk ut lyd» – bare den klipte delen eksporteres. Send den, eller arkiver den i Filer.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tips for presis klipping",
+      "html": "<ul>\n<li>La det være et halvt sekund før og etter talen, så du ikke klipper av ord.</li>\n<li>Til en ringetone velger du maks 30 sekunder.</li>\n<li>Trenger du flere deler fra samme video? Gjenta klippingen for hver – alle filer lagres i biblioteket.</li>\n</ul>"
+    },
+    {
+      "heading": "Dette klipper folk vanligvis ut",
+      "html": "<p>Én setning fra en tale, refrenget i en sang, en lydeffekt til redigering, et barns første ord eller det viktigste minuttet fra et langt møteopptak.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man klippe lyden fra en video på iPhone?",
+      "answer": "Ja. Klipp videoen til ønsket del i Trekk ut lyd fra video⁺ og trekk ut lyden – bare den delen lagres."
+    },
+    {
+      "question": "Endrer klippingen den opprinnelige videoen?",
+      "answer": "Nei. Originalen i Bilder forblir uendret; bare den eksporterte lydfilen klippes."
+    },
+    {
+      "question": "Kan man klippe ut flere deler fra samme video?",
+      "answer": "Ja. Klipp og trekk ut lyden på nytt for hver del du trenger."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

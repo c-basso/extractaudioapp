@@ -20,11 +20,15 @@
     "geo_region": "HU",
     "geo_placename": "Hungary"
   },
+  "header": {
+    "app_name": "Hang kinyerése videóból⁺"
+  },
   "app_info": {
     "name": "Hang kinyerése videóból⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "HUF"
   },
   "nav": {
     "how": "Hogyan működik",
@@ -115,7 +119,18 @@
     "title": "Útmutatók minden „videóból hang” feladathoz",
     "subtitle": "Lépésről lépésre adott válaszok a leggyakoribb kérdésekre – képernyőképekkel.",
     "all_label": "Összes útmutató",
-    "read_label": "Olvasás"
+    "read_label": "Olvasás",
+    "labels": {
+      "home": "Kezdőlap",
+      "guides": "Útmutatók",
+      "reading_time": "{n} perc olvasás"
+    },
+    "hub": {
+      "title": "Útmutatók: hang kinyerése videóból iPhone-on (MP3, M4A)",
+      "h1": "Hang kinyerése videóból iPhone-on: minden útmutató",
+      "subtitle": "Válassza ki a feladatot. Minden útmutatóban rövid válasz, pontos lépések képernyőképekkel és megoldások a gyakori problémákra.",
+      "description": "Lépésről lépésre útmutatók iPhone-hoz: hang videóból, MP4 és MOV MP3-ba vagy M4A-ba, hangvágás, zene videóból, csengőhangok. Ingyen, felhő nélkül."
+    }
   },
   "faq": {
     "eyebrow": "Kérdések",
@@ -152,20 +167,15 @@
     "support_text": "Támogatás",
     "languages_title": "Nyelvek",
     "developer_info": "Fejlesztő: Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Minden jog fenntartva."
+    "copyright": "© {year} c-basso. Minden jog fenntartva.",
+    "about_text": "Rólunk"
   },
   "floating_cta": {
     "text": "Ingyenes letöltés"
   },
   "guide_ui": {
-    "lang": "hu",
-    "og_locale": "hu_HU",
-    "locale": "hu-HU",
-    "home": "Kezdőlap",
-    "guides": "Útmutatók",
     "guide": "Útmutató",
     "updated": "Frissítve:",
-    "min_read": "perc olvasás",
     "by": "szerző:",
     "quick_answer": "Röviden",
     "step_by_step": "Lépésről lépésre",
@@ -177,12 +187,6 @@
     "aside_shot_alt": "a hangkinyerő képernyő",
     "ratings": "értékelés",
     "free": "Ingyenes",
-    "iphone_app": "iPhone-alkalmazás",
-    "step": "Lépés",
-    "hub_title": "Útmutatók: hang kinyerése videóból iPhone-on (MP3, M4A)",
-    "hub_description": "Lépésről lépésre útmutatók iPhone-hoz: hang videóból, MP4 és MOV MP3-ba vagy M4A-ba, hangvágás, zene videóból, csengőhangok. Ingyen, felhő nélkül.",
-    "hub_h1": "Hang kinyerése videóból iPhone-on: minden útmutató",
-    "hub_sub": "Válassza ki a feladatot. Minden útmutatóban rövid válasz, pontos lépések képernyőképekkel és megoldások a gyakori problémákra.",
-    "published": "2026-09-28"
+    "step": "Lépés"
   }
 }

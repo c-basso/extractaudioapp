@@ -20,11 +20,15 @@
     "geo_region": "IN",
     "geo_placename": "India"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "వీడియో నుండి ఆడియో తీయండి",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "INR"
   },
   "nav": {
     "how": "ఎలా పనిచేస్తుంది",
@@ -115,7 +119,18 @@
     "title": "ప్రతి “వీడియో to ఆడియో” పనికీ గైడ్",
     "subtitle": "ఎక్కువగా అడిగే ప్రశ్నలకు దశలవారీ సమాధానాలు – స్క్రీన్‌షాట్‌లతో.",
     "all_label": "అన్ని గైడ్‌లు",
-    "read_label": "చదవండి"
+    "read_label": "చదవండి",
+    "labels": {
+      "home": "హోమ్",
+      "guides": "గైడ్‌లు",
+      "reading_time": "{n} నిమిషాల పఠనం"
+    },
+    "hub": {
+      "title": "గైడ్‌లు: iPhoneలో వీడియో నుండి ఆడియో (MP3, M4A)",
+      "h1": "iPhoneలో వీడియో నుండి ఆడియో ఎలా తీయాలి: అన్ని గైడ్‌లు",
+      "subtitle": "మీ పనిని ఎంచుకోండి. ప్రతి గైడ్‌లో సంక్షిప్త సమాధానం, స్క్రీన్‌షాట్‌లతో ఖచ్చితమైన దశలు, సాధారణ సమస్యలకు పరిష్కారాలు ఉన్నాయి.",
+      "description": "iPhone కోసం దశలవారీ గైడ్‌లు: వీడియో నుండి ఆడియో, MP4, MOVను MP3 లేదా M4Aగా మార్చడం, ఆడియో ట్రిమ్, పాటలు, రింగ్‌టోన్‌లు. ఉచితం, క్లౌడ్ లేదు."
+    }
   },
   "faq": {
     "eyebrow": "ప్రశ్నలు",
@@ -152,20 +167,15 @@
     "support_text": "సహాయం",
     "languages_title": "భాషలు",
     "developer_info": "Vladimir Ivakhnenko (c-basso) అభివృద్ధి చేశారు",
-    "copyright": "© {year} c-basso. అన్ని హక్కులు ప్రత్యేకించబడ్డాయి."
+    "copyright": "© {year} c-basso. అన్ని హక్కులు ప్రత్యేకించబడ్డాయి.",
+    "about_text": "మా గురించి"
   },
   "floating_cta": {
     "text": "ఉచితంగా డౌన్‌లోడ్ చేయండి"
   },
   "guide_ui": {
-    "lang": "te",
-    "og_locale": "te_IN",
-    "locale": "te-IN",
-    "home": "హోమ్",
-    "guides": "గైడ్‌లు",
     "guide": "గైడ్",
     "updated": "నవీకరించబడింది:",
-    "min_read": "నిమిషాల పఠనం",
     "by": "రచయిత:",
     "quick_answer": "సంక్షిప్త సమాధానం",
     "step_by_step": "దశలవారీగా",
@@ -177,12 +187,6 @@
     "aside_shot_alt": "ఆడియో తీసే స్క్రీన్",
     "ratings": "రేటింగ్‌లు",
     "free": "ఉచితం",
-    "iphone_app": "iPhone యాప్",
-    "step": "దశ",
-    "hub_title": "గైడ్‌లు: iPhoneలో వీడియో నుండి ఆడియో (MP3, M4A)",
-    "hub_description": "iPhone కోసం దశలవారీ గైడ్‌లు: వీడియో నుండి ఆడియో, MP4, MOVను MP3 లేదా M4Aగా మార్చడం, ఆడియో ట్రిమ్, పాటలు, రింగ్‌టోన్‌లు. ఉచితం, క్లౌడ్ లేదు.",
-    "hub_h1": "iPhoneలో వీడియో నుండి ఆడియో ఎలా తీయాలి: అన్ని గైడ్‌లు",
-    "hub_sub": "మీ పనిని ఎంచుకోండి. ప్రతి గైడ్‌లో సంక్షిప్త సమాధానం, స్క్రీన్‌షాట్‌లతో ఖచ్చితమైన దశలు, సాధారణ సమస్యలకు పరిష్కారాలు ఉన్నాయి.",
-    "published": "2026-09-28"
+    "step": "దశ"
   }
 }

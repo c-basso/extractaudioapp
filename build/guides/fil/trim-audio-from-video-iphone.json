@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "paano i-trim ang audio ng video sa iphone",
+  "title": "Paano kunin ang bahagi lang ng audio ng video sa iPhone",
+  "description": "10 segundo lang ng audio ang kailangan? I-trim ang video sa iPhone at iyon lang ang i-save bilang MP3 o M4A. Mga marker, preview at export – libre.",
+  "h1": "Paano kunin ang bahagi lang ng audio ng video sa iPhone",
+  "eyebrow": "Trim",
+  "card_title": "Bahagi lang ng audio",
+  "card_summary": "Trim na eksakto hanggang segundo.",
+  "quick_answer": "Para kunin ang bahagi lang ng audio ng video sa iPhone, buksan ito sa Extract Audio from Video⁺, i-tap ang “Trim Video”, i-drag ang mga dilaw na marker ng simula at dulo sa paligid ng gustong bahagi, i-tap ang “Save” at saka ang “Extract Audio”. Ang napiling bahagi lang ang mase-save bilang MP3 o M4A.",
+  "intro": "<p>Kadalasan hindi mo kailangan ang buong audio track kundi isang quote, chorus o sound effect. Kapag nag-trim ka muna, maliit at malinis na clip ang makukuha mo.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buksan ang app at pumili ng video",
+        "text": "Buksan ang Extract Audio from Video⁺ at pumili ng video mula sa Photos o Files. Mas mabilis: sa Photos, i-tap ang Share sa video at piliin ang “Extract Audio”.",
+        "image": 2
+      },
+      {
+        "name": "I-tap ang “Trim Video”",
+        "text": "Sa extract screen, i-tap ang “Trim Video” para buksan ang timeline.",
+        "image": 2
+      },
+      {
+        "name": "I-drag ang mga marker",
+        "text": "I-drag ang kaliwang dilaw na marker sa simula at ang kanan sa dulo. Nakikita sa tabi ang oras ng napili. Pakinggan at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-extract at i-save",
+        "text": "I-tap ang “Extract Audio” – ang na-trim na bahagi lang ang mae-export. Ipadala ito o i-save sa Files.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Mga tip para sa eksaktong trim",
+      "html": "<ul>\n<li>Mag-iwan ng kalahating segundo bago at pagkatapos magsalita para hindi maputol ang mga salita.</li>\n<li>Para sa ringtone, hanggang 30 segundo lang ang piliin.</li>\n<li>Maraming bahagi mula sa iisang video? Ulitin ang trim sa bawat isa – nase-save lahat sa library.</li>\n</ul>"
+    },
+    {
+      "heading": "Ano ang karaniwang pinuputol",
+      "html": "<p>Isang linya mula sa talumpati, chorus ng kanta, sound effect para sa edit, unang salita ng bata, o ang pinakamahalagang minuto ng mahabang meeting recording.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puwede bang i-trim ang audio ng video sa iPhone?",
+      "answer": "Oo. I-trim ang video sa gustong bahagi sa Extract Audio from Video⁺ at i-extract ang audio – iyon lang ang mase-save."
+    },
+    {
+      "question": "Nababago ba ng trim ang original na video?",
+      "answer": "Hindi. Hindi nagbabago ang original sa Photos; ang audio file lang na ie-export ang tina-trim."
+    },
+    {
+      "question": "Puwede bang kumuha ng maraming bahagi mula sa isang video?",
+      "answer": "Oo. Mag-trim at mag-extract ulit para sa bawat bahaging kailangan."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

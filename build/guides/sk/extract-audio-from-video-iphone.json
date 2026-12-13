@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "ako vytiahnuť zvuk z videa na iphone",
+  "title": "Ako vytiahnuť zvuk z videa na iPhone – krok za krokom",
+  "description": "Vytiahnite zvuk z akéhokoľvek videa na iPhone štyrmi ťuknutiami: vyberte video, orežte, ťuknite na „Extrahovať zvuk“ a uložte ako MP3 či M4A. Zadarmo.",
+  "h1": "Ako vytiahnuť zvuk z videa na iPhone",
+  "eyebrow": "Základy",
+  "card_title": "Ako vytiahnuť zvuk z videa na iPhone",
+  "card_summary": "Postup na 4 ťuknutia – z Fotiek alebo cez Zdieľať.",
+  "quick_answer": "Ak chcete vytiahnuť zvuk z videa na iPhone, otvorte Extrahovať zvuk z videa⁺, vyberte video z Fotiek, podľa potreby ho orežte a ťuknite na „Extrahovať zvuk“. Aplikácia za pár sekúnd uloží zvukovú stopu ako MP3 alebo M4A do iPhonu. Je to zadarmo a funguje to aj bez internetu.",
+  "intro": "<p>Fotky v iPhone nemajú tlačidlo „uložiť len zvuk“. Môžete si vytvoriť skratku (pozri <a href=\"/sk/guides/extract-audio-without-app-iphone/\">postup bez aplikácie</a>) alebo nahrať video na web, no obe možnosti sú pomalé, keď potrebujete len zvuk. Tu je najrýchlejšia cesta: bezplatná aplikácia, ktorá funguje priamo z ponuky Zdieľať.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Otvorte aplikáciu a vyberte video",
+        "text": "Spustite Extrahovať zvuk z videa⁺ a vyberte video z Fotiek alebo Súborov. Rýchlejšie: vo Fotkách pri videu ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“.",
+        "image": 2
+      },
+      {
+        "name": "Orežte potrebný úsek (nepovinné)",
+        "text": "Ťuknite na „Orezať video“, posuňte žlté značky na začiatok a koniec požadovanej časti, vypočujte si ju a ťuknite na „Uložiť“.",
+        "image": 3
+      },
+      {
+        "name": "Ťuknite na „Extrahovať zvuk“",
+        "text": "Ťuknite na „Extrahovať zvuk“ – zvuková stopa sa prevedie priamo v iPhone za pár sekúnd a nič sa neodosiela na internet.",
+        "image": 2
+      },
+      {
+        "name": "Uložte alebo pošlite súbor",
+        "text": "Hotový zvukový súbor sa zobrazí v knižnici. Ťuknutím na Zdieľať ho uložíte do Súborov, pošlete cez AirDrop alebo do ľubovoľnej aplikácie.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Čo budete potrebovať",
+      "html": "<ul>\n<li>iPhone so systémom iOS 18.6 alebo novším.</li>\n<li>Extrahovať zvuk z videa⁺ – zadarmo v App Store (asi 23 MB).</li>\n<li>Video so zvukom: záznamy z fotoaparátu (MOV), stiahnuté videá (MP4), záznamy obrazovky, videá zo Správ.</li>\n</ul>"
+    },
+    {
+      "heading": "Najrýchlejší spôsob – cez Zdieľať",
+      "html": "<p>Aplikáciu nemusíte ani otvárať. Vo <strong>Fotkách</strong> alebo <strong>Súboroch</strong> otvorte video, ťuknite na <strong>Zdieľať</strong>, posuňte rad aplikácií a zvoľte <strong>„Extrahovať zvuk“</strong>. Ak ju nevidíte, ťuknite na „Viac“ a pridajte ju medzi obľúbené – potom ju budete mať vždy po ruke.</p>"
+    },
+    {
+      "heading": "MP3, alebo M4A?",
+      "html": "<p><strong>MP3</strong> prehrá čokoľvek: Windows, Android, autorádiá, weby aj strihové programy. <strong>M4A</strong> (AAC) je vlastný formát Apple: menší pri rovnakej kvalite, ideálny na zvonenia, GarageBand a iMovie. Ak váhate, zvoľte MP3. Viac: <a href=\"/sk/guides/convert-video-to-mp3-iphone/\">video na MP3</a> a <a href=\"/sk/guides/video-to-m4a-iphone/\">video na M4A</a>.</p>"
+    },
+    {
+      "heading": "Kam sa zvuk uloží?",
+      "html": "<p>Každý extrahovaný súbor sa zobrazí v knižnici aplikácie s dĺžkou, veľkosťou a dátumom. Odtiaľ ťuknite na <strong>Zdieľať → Uložiť do Súborov</strong> a uložte ho na iCloud Drive alebo „V iPhone“, prípadne ho pošlite do WhatsAppu, Messengeru, Poznámok, GarageBandu alebo cez AirDrop do počítača.</p>"
+    },
+    {
+      "heading": "Keď niečo nefunguje",
+      "html": "<ul>\n<li><strong>Súbor je bez zvuku.</strong> Samotné video nemá zvukovú stopu – stáva sa to pri záznamoch obrazovky bez mikrofónu. Najprv video skontrolujte vo Fotkách.</li>\n<li><strong>Video je v iCloude.</strong> Fotky najprv stiahnu originál – počkajte, kým sa to dokončí.</li>\n<li><strong>Potrebujete len 20 sekúnd.</strong> Orežte pred extrakciou – pozri <a href=\"/sk/guides/trim-audio-from-video-iphone/\">ako vystrihnúť časť zvuku</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá sa zvuk z videa na iPhone vytiahnuť zadarmo?",
+      "answer": "Áno. Extrahovať zvuk z videa⁺ si stiahnete zadarmo a základná extrakcia zvuku je tiež zadarmo. Ďalšie funkcie sú dostupné cez nákupy v aplikácii."
+    },
+    {
+      "question": "Stráca sa pri extrakcii kvalita?",
+      "answer": "Aplikácia uloží zvukovú stopu videa ako kvalitné MP3 alebo M4A. Lepší ako originál zvuk nebude, no bude znieť rovnako ako pri prehrávaní videa."
+    },
+    {
+      "question": "Dá sa vytiahnuť zvuk z dlhého videa?",
+      "answer": "Áno. Prednášky, koncerty aj stretnutia sa spracujú rovnako, len o niečo dlhšie. Ak potrebujete len časť, orežte ju vopred."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

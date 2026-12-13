@@ -20,11 +20,15 @@
     "geo_region": "TR",
     "geo_placename": "Turkey"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Videodan Ses Çıkarma — MP3 ve M4A",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "TRY"
   },
   "nav": {
     "how": "Nasıl çalışır",
@@ -172,7 +176,18 @@
     "title": "Her videodan sese işi için rehberler",
     "subtitle": "En çok aranan sorulara ekran görüntülü, adım adım yanıtlar.",
     "all_label": "Tüm rehberler",
-    "read_label": "Rehberi oku"
+    "read_label": "Rehberi oku",
+    "labels": {
+      "home": "Ana sayfa",
+      "guides": "Rehberler",
+      "reading_time": "{n} dk okuma"
+    },
+    "hub": {
+      "title": "Rehberler: iPhone’da videodan ses çıkarma (MP3, M4A)",
+      "h1": "iPhone’da videodan ses çıkarma: tüm rehberler",
+      "subtitle": "Ne yapmak istediğini seç. Her rehberde kısa bir cevap, ekran görüntülü net adımlar ve sık karşılaşılan sorunların çözümleri var.",
+      "description": "iPhone için adım adım rehberler: videodan ses çıkarma, MP4 ve MOV’u MP3 veya M4A’ya çevirme, ses kırpma, müzik kaydetme, zil sesi yapma. Ücretsiz."
+    }
   },
   "faq": {
     "eyebrow": "SSS",
@@ -257,20 +272,15 @@
     "support_text": "Destek",
     "languages_title": "Diller",
     "developer_info": "Geliştirici: Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Tüm hakları saklıdır."
+    "copyright": "© {year} c-basso. Tüm hakları saklıdır.",
+    "about_text": "Hakkında"
   },
   "floating_cta": {
     "text": "Ücretsiz indir"
   },
   "guide_ui": {
-    "lang": "tr",
-    "og_locale": "tr_TR",
-    "locale": "tr-TR",
-    "home": "Ana sayfa",
-    "guides": "Rehberler",
     "guide": "Rehber",
     "updated": "Güncellendi:",
-    "min_read": "dk okuma",
     "by": "yazar:",
     "quick_answer": "Kısa cevap",
     "step_by_step": "Adım adım",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "ses çıkarma ekranı",
     "ratings": "değerlendirme",
     "free": "Ücretsiz",
-    "iphone_app": "iPhone uygulaması",
-    "step": "Adım",
-    "hub_title": "Rehberler: iPhone’da videodan ses çıkarma (MP3, M4A)",
-    "hub_description": "iPhone için adım adım rehberler: videodan ses çıkarma, MP4 ve MOV’u MP3 veya M4A’ya çevirme, ses kırpma, müzik kaydetme, zil sesi yapma. Ücretsiz.",
-    "hub_h1": "iPhone’da videodan ses çıkarma: tüm rehberler",
-    "hub_sub": "Ne yapmak istediğini seç. Her rehberde kısa bir cevap, ekran görüntülü net adımlar ve sık karşılaşılan sorunların çözümleri var.",
-    "published": "2026-09-27"
+    "step": "Adım"
   }
 }

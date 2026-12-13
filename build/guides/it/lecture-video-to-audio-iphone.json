@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "convertire video lezione in audio",
+  "title": "Convertire il video di una lezione in audio su iPhone (MP3)",
+  "description": "Trasforma lezioni registrate, webinar e conferenze in MP3 su iPhone e studia ovunque. File leggeri, ascolto offline, condivisione facile. Guida passo passo.",
+  "h1": "Come convertire il video di una lezione in audio su iPhone",
+  "eyebrow": "Studio",
+  "card_title": "Lezione video in audio",
+  "card_summary": "Studia ovunque con MP3 leggeri.",
+  "quick_answer": "Per convertire una lezione in video in audio, apri la registrazione in Foto o File, tocca Condividi, scegli Estrarre Audio da Video⁺ e tocca «Estrai audio». Salva l’MP3 su File e ascoltalo offline — sui mezzi, in palestra o a schermo spento — occupando una frazione dello spazio.",
+  "intro": "<p>In una lezione conta quello che si dice, non quello che si vede. In audio la lezione diventa un podcast da riascoltare dove vuoi.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Invia il video all’app",
+        "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
+        "image": 2
+      },
+      {
+        "name": "Togli attese e pause (facoltativo)",
+        "text": "Tocca «Taglia video» per eliminare l’attesa prima dell’inizio e le domande che non ti servono.",
+        "image": 3
+      },
+      {
+        "name": "Tocca «Estrai audio»",
+        "text": "Tocca «Estrai audio». La traccia audio viene convertita sul tuo iPhone in pochi secondi: non viene caricato nulla online.",
+        "image": 2
+      },
+      {
+        "name": "Salvala in una cartella Lezioni",
+        "text": "Tocca Condividi → Salva su File e crea una cartella per ogni corso per ritrovare tutto subito.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perché studiare con l’audio",
+      "html": "<ul>\n<li><strong>File leggeri:</strong> un’ora di audio occupa una frazione di un’ora di video.</li>\n<li><strong>Schermo spento:</strong> ascolta con il telefono bloccato e risparmia batteria.</li>\n<li><strong>Ovunque:</strong> mezzi, passeggiata, palestra — senza Wi-Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Trasformala in appunti",
+      "html": "<p>Ti serve il testo? Importa l’audio nell’app di trascrizione che usi già e cerca nella trascrizione in seguito.</p>"
+    },
+    {
+      "heading": "Controlla le regole",
+      "html": "<p>Molte università consentono di registrare per uso personale, ma non di diffondere le registrazioni. Verifica le regole del tuo corso prima di registrare o condividere una lezione.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso ascoltare un video su iPhone a schermo spento?",
+      "answer": "La maggior parte dei lettori video va in pausa quando blocchi il telefono. Convertito in MP3, puoi ascoltarlo a schermo spento in File o in qualsiasi lettore audio."
+    },
+    {
+      "question": "Funziona con una lezione di un’ora?",
+      "answer": "Sì. Le registrazioni lunghe funzionano allo stesso modo, richiedono solo un po’ più di tempo."
+    },
+    {
+      "question": "Posso convertire registrazioni di Zoom o webinar?",
+      "answer": "Sì, appena la registrazione MP4 si trova in Foto o File sul tuo iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

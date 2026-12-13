@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "動画 M4A 変換 iPhone",
+  "title": "iPhoneで動画をM4Aに変換｜MP4・MOVからM4Aへ",
+  "description": "動画の音声をM4Aで保存して、着信音やGarageBand、Apple製アプリで活用。無料・端末内処理・トリミング対応で、MP4やMOVを4タップでM4Aに変換できます。",
+  "h1": "iPhoneで動画をM4Aに変換する方法",
+  "eyebrow": "動画をM4Aに",
+  "card_title": "動画をM4Aに",
+  "card_summary": "着信音やGarageBand向けのApple形式。",
+  "quick_answer": "iPhoneで動画をM4Aに変換するには、写真または「ファイル」から「共有」で動画から音声抽出⁺に動画を送り、必要ならトリミングして「音声を抽出」をタップし、M4Aを選びます。GarageBand、iMovie、音楽プレーヤー、着信音に使えるM4A（AAC）ファイルが作成されます。",
+  "intro": "<p>M4AはAppleの音声形式です。同程度の音質ならMP3より軽く、iPhoneの着信音やGarageBandのプロジェクトで使われる形式でもあります。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "動画をアプリに送る",
+        "text": "写真または「ファイル」で動画を開き、「共有」をタップしてアプリを選びます。動画が読み込まれた状態でアプリが開きます。",
+        "image": 2
+      },
+      {
+        "name": "必要な部分をトリミング（任意）",
+        "text": "「動画をトリミング」をタップし、黄色のマーカーを必要な部分の始まりと終わりにドラッグ。再生して確認し「保存」をタップします。",
+        "image": 3
+      },
+      {
+        "name": "M4Aで抽出",
+        "text": "「音声を抽出」をタップしてM4Aを選びます。",
+        "image": 2
+      },
+      {
+        "name": "音声ファイルを保存・共有",
+        "text": "新しい音声ファイルがライブラリに表示されます。「共有」から「ファイル」に保存したり、AirDropや他のアプリに送ったりできます。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4AとMP3、M4Aを選ぶべきとき",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A（AAC）</th><th>MP3</th></tr></thead><tbody>\n<tr><td>向いている用途</td><td>iPhone、Mac、着信音、GarageBand</td><td>それ以外すべて：Windows、Android、車</td></tr>\n<tr><td>ファイルサイズ</td><td>同じ音質でより軽い</td><td>やや大きい</td></tr>\n<tr><td>互換性</td><td>とても高い</td><td>ほぼすべての機器</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "M4Aを着信音にする",
+      "html": "<p>iOS 26では、30秒未満のM4Aを「ファイル」から直接着信音に設定できます。詳しくは<a href=\"/ja/guides/video-to-ringtone-iphone/\">動画から着信音を作る方法</a>へ。</p>"
+    },
+    {
+      "heading": "GarageBandやiMovieで開く",
+      "html": "<p>M4Aを「ファイル」に保存し、GarageBandやiMovieのファイルブラウザから読み込めば、BGM、ナレーション、効果音として使えます。</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "M4AはMP3より優れていますか？",
+      "answer": "同じビットレートなら、M4A（AAC）のほうが同等以上の音質で容量も小さいのが一般的です。MP3はより多くの機器で再生できます。"
+    },
+    {
+      "question": "ショートカットでM4Aを作れますか？",
+      "answer": "はい。「メディアをエンコード」で「オーディオのみ」をオンにするとM4Aになります。ただしトリミングやMP3書き出しはできません。アプリなら両方できます。"
+    },
+    {
+      "question": "M4Aへの変換は無料ですか？",
+      "answer": "はい。動画から音声抽出⁺の基本の抽出は無料で、M4Aでの書き出しも含まれます。"
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

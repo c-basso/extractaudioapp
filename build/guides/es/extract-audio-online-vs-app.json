@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "extraer audio de video online",
+  "title": "Extraer audio de vídeo online gratis o con app en iPhone",
+  "description": "¿Extraer audio de vídeo online o con una app? Comparamos privacidad, velocidad, límites y recorte en iPhone, y por qué en el móvil gana la conversión local.",
+  "h1": "Extraer audio de vídeo online (gratis) o con una app de iPhone",
+  "eyebrow": "Online o app",
+  "card_title": "Online o app",
+  "card_summary": "Privacidad, velocidad y límites comparados.",
+  "quick_answer": "Las webs para extraer audio funcionan en cualquier dispositivo, pero te obligan a subir el vídeo entero, esperar y descargar el resultado: lento con datos móviles y poco privado. En iPhone, una app como Extraer Audio de Video⁺ es más rápida, funciona sin conexión, deja los vídeos en tu dispositivo y recorta antes de exportar.",
+  "intro": "<p>Si buscas «extraer audio de video online» encontrarás decenas de webs gratis. En un portátil con buena conexión son prácticas. En el iPhone, la cuenta es otra.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envía el vídeo a la app",
+        "text": "Abre el vídeo en Fotos o Archivos, toca «Compartir» y elige la app. Se abrirá con el vídeo ya cargado.",
+        "image": 2
+      },
+      {
+        "name": "Recorta la parte que necesitas (opcional)",
+        "text": "Toca «Recortar vídeo», arrastra los marcadores amarillos al inicio y al final de la parte que quieres, escúchala y toca «Guardar».",
+        "image": 3
+      },
+      {
+        "name": "Toca «Extraer audio»",
+        "text": "Toca «Extraer audio». La pista de sonido se convierte en tu iPhone en segundos; no se sube nada.",
+        "image": 2
+      },
+      {
+        "name": "Guarda o comparte el audio",
+        "text": "El nuevo archivo de audio aparece en tu biblioteca. Toca «Compartir» para guardarlo en Archivos, enviarlo por AirDrop o a cualquier app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Comparativa",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Web online</th><th>Extraer Audio de Video⁺</th></tr></thead><tbody>\n<tr><td>Privacidad</td><td>El vídeo se sube a un servidor ajeno</td><td>Se queda en tu iPhone</td></tr>\n<tr><td>Velocidad</td><td>Subida + cola + descarga</td><td>Segundos, en el dispositivo</td></tr>\n<tr><td>Sin conexión</td><td>No</td><td>Sí</td></tr>\n<tr><td>Límite de tamaño</td><td>Habitual en planes gratis</td><td>Solo el almacenamiento</td></tr>\n<tr><td>Recorte</td><td>A veces</td><td>Línea de tiempo integrada</td></tr>\n<tr><td>Anuncios y ventanas</td><td>Frecuentes</td><td>Sin ventanas web</td></tr>\n<tr><td>Precio</td><td>Gratis con límites</td><td>Funciones básicas gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Cuándo tiene sentido una web",
+      "html": "<p>Si estás en un PC con Windows y el vídeo ya está allí, una web fiable está bien. Pero no subas nada personal: vídeos familiares, reuniones o material de clientes.</p>"
+    },
+    {
+      "heading": "Cuándo es mejor la app",
+      "html": "<p>Si el vídeo está en tu iPhone, gana la app: nada de subir el vídeo con datos móviles, sin esperas ni descargas, y puedes recortar justo la parte que necesitas.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es seguro extraer audio de un vídeo online?",
+      "answer": "Depende de la web. El vídeo acaba en un servidor de terceros, así que mejor evitarlo con contenido privado. Las apps que trabajan en el dispositivo no suben nada."
+    },
+    {
+      "question": "¿Hay una forma gratis de hacerlo en iPhone sin subir el vídeo?",
+      "answer": "Sí. Extraer Audio de Video⁺ es gratis para empezar y convierte en el dispositivo; tu vídeo nunca se sube."
+    },
+    {
+      "question": "¿Por qué convertir online es tan lento en el móvil?",
+      "answer": "Porque primero hay que subir el vídeo completo. Los vídeos del móvil pesan mucho y la subida con datos móviles suele ser mucho más lenta que la descarga."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

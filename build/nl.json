@@ -20,11 +20,15 @@
     "geo_region": "NL",
     "geo_placename": "Netherlands"
   },
+  "header": {
+    "app_name": "Audio uit Video naar MP3⁺"
+  },
   "app_info": {
     "name": "Audio uit Video naar MP3⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Hoe het werkt",
@@ -172,7 +176,18 @@
     "title": "Handleidingen voor elke video-naar-audio klus",
     "subtitle": "Stap-voor-stap antwoorden op de meest gezochte vragen, met screenshots.",
     "all_label": "Alle handleidingen",
-    "read_label": "Lees handleiding"
+    "read_label": "Lees handleiding",
+    "labels": {
+      "home": "Home",
+      "guides": "Handleidingen",
+      "reading_time": "{n} min leestijd"
+    },
+    "hub": {
+      "title": "Handleidingen: audio uit video halen op iPhone (MP3, M4A)",
+      "h1": "Audio uit video halen op iPhone: alle handleidingen",
+      "subtitle": "Kies wat je wilt doen. Elke handleiding geeft een kort antwoord, de exacte stappen met screenshots en oplossingen voor veelvoorkomende problemen.",
+      "description": "Stap-voor-stap handleidingen voor iPhone: audio uit video halen, MP4 en MOV naar MP3 of M4A, audio bijsnijden, muziek bewaren en beltonen maken. Gratis."
+    }
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -257,20 +272,15 @@
     "support_text": "Support",
     "languages_title": "Talen",
     "developer_info": "Ontwikkeld door Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Alle rechten voorbehouden."
+    "copyright": "© {year} c-basso. Alle rechten voorbehouden.",
+    "about_text": "Over ons"
   },
   "floating_cta": {
     "text": "Gratis downloaden"
   },
   "guide_ui": {
-    "lang": "nl",
-    "og_locale": "nl_NL",
-    "locale": "nl-NL",
-    "home": "Home",
-    "guides": "Handleidingen",
     "guide": "Handleiding",
     "updated": "Bijgewerkt:",
-    "min_read": "min leestijd",
     "by": "door",
     "quick_answer": "Kort antwoord",
     "step_by_step": "Stap voor stap",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "extractiescherm",
     "ratings": "beoordelingen",
     "free": "Gratis",
-    "iphone_app": "iPhone-app",
-    "step": "Stap",
-    "hub_title": "Handleidingen: audio uit video halen op iPhone (MP3, M4A)",
-    "hub_description": "Stap-voor-stap handleidingen voor iPhone: audio uit video halen, MP4 en MOV naar MP3 of M4A, audio bijsnijden, muziek bewaren en beltonen maken. Gratis.",
-    "hub_h1": "Audio uit video halen op iPhone: alle handleidingen",
-    "hub_sub": "Kies wat je wilt doen. Elke handleiding geeft een kort antwoord, de exacte stappen met screenshots en oplossingen voor veelvoorkomende problemen.",
-    "published": "2026-09-27"
+    "step": "Stap"
   }
 }

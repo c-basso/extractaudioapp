@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "video ke m4a iphone",
+  "title": "Video ke M4A di iPhone – MP4 dan MOV ke M4A gratis",
+  "description": "Simpan audio video sebagai M4A di iPhone untuk nada dering, GarageBand, dan aplikasi Apple. Gratis, di perangkat, dengan fitur potong – MP4 atau MOV ke M4A.",
+  "h1": "Cara menyimpan audio video sebagai M4A di iPhone",
+  "eyebrow": "Video ke M4A",
+  "card_title": "Video ke M4A",
+  "card_summary": "Format Apple untuk nada dering dan GarageBand.",
+  "quick_answer": "Untuk mengubah video ke M4A di iPhone, kirim video dari Foto atau File ke “Ekstrak Audio”, potong jika mau, ketuk “Ekstrak Audio”, lalu pilih M4A. Ekstrak Audio dari Video⁺ menyimpan file M4A (AAC) yang cocok untuk GarageBand, iMovie, pemutar musik, dan nada dering.",
+  "intro": "<p>M4A adalah format audio bawaan Apple. Dengan kualitas serupa, ukurannya lebih kecil dari MP3, dan format inilah yang dibutuhkan iPhone untuk nada dering serta proyek GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kirim video ke aplikasi",
+        "text": "Buka video di Foto atau File, ketuk Bagikan, lalu pilih “Ekstrak Audio”. Aplikasi terbuka dengan video yang sudah dimuat.",
+        "image": 2
+      },
+      {
+        "name": "Potong bagian yang diinginkan (opsional)",
+        "text": "Ketuk “Potong Video”, geser penanda kuning ke awal dan akhir bagian yang diinginkan, dengarkan, lalu ketuk “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ekstrak ke M4A",
+        "text": "Ketuk “Ekstrak Audio” lalu pilih format M4A.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau kirim file",
+        "text": "File audio yang sudah jadi muncul di pustaka. Ketuk Bagikan untuk menyimpannya ke File, mengirimnya lewat AirDrop, atau ke aplikasi apa pun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A atau MP3 – kapan memilih M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Paling cocok untuk</td><td>iPhone, Mac, nada dering, GarageBand</td><td>Sisanya – Windows, Android, mobil</td></tr>\n<tr><td>Ukuran file</td><td>Lebih kecil di kualitas yang sama</td><td>Sedikit lebih besar</td></tr>\n<tr><td>Kompatibilitas</td><td>Sangat baik</td><td>Universal</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Jadikan M4A nada dering",
+      "html": "<p>Di iOS 26, file M4A yang kurang dari 30 detik bisa dijadikan nada dering langsung dari File. Selengkapnya: <a href=\"/id/guides/video-to-ringtone-iphone/\">cara membuat nada dering dari video</a>.</p>"
+    },
+    {
+      "heading": "Buka di GarageBand atau iMovie",
+      "html": "<p>Simpan M4A ke File, lalu impor lewat penjelajah file di GarageBand atau iMovie – sebagai musik latar, narasi, atau efek suara.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Apakah M4A lebih baik dari MP3?",
+      "answer": "Pada bitrate yang sama, M4A (AAC) biasanya terdengar sama bagus atau lebih baik dan lebih hemat ruang. MP3 kompatibel dengan lebih banyak perangkat."
+    },
+    {
+      "question": "Bisakah membuat M4A dengan Pintasan?",
+      "answer": "Bisa, tindakan “Enkode Media” dengan opsi “Hanya Audio” menghasilkan M4A. Tapi cara itu tidak bisa memotong audio atau menyimpan MP3 – aplikasi bisa."
+    },
+    {
+      "question": "Apakah menyimpan sebagai M4A gratis?",
+      "answer": "Ya, ekstrak dasar di Ekstrak Audio dari Video⁺ gratis, termasuk ekspor ke M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

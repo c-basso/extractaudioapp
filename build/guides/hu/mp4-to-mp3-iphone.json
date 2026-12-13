@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 mp3 iphone",
+  "title": "MP4 MP3-ba iPhone-on: ingyenes konverter feltöltés nélkül",
+  "description": "Alakítsa az MP4-et MP3-má iPhone-on ingyen: nyissa meg a fájlt a Fájlokban vagy a Fotókban, és koppintson a Megosztás → „Hang kinyerése” lehetőségre. Offline.",
+  "h1": "Hogyan lehet MP4-et MP3-ba konvertálni iPhone-on",
+  "eyebrow": "MP4 MP3-ba",
+  "card_title": "MP4 MP3-ba iPhone-on",
+  "card_summary": "Letöltött MP4-ek a Fájlokból és a Fotókból MP3-ba.",
+  "quick_answer": "Az MP4 MP3-ba konvertálásához iPhone-on nyissa meg a fájlt a Fájlokban vagy a Fotókban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. A(z) Hang kinyerése videóból⁺ alkalmazásban vágja meg, ha szeretné, koppintson a „Hang kinyerése” gombra, válassza az MP3-at, és mentse. Ingyen, a készüléken, internet nélkül.",
+  "intro": "<p>Az MP4-fájlok általában letöltésként, e-mail-mellékletként vagy AirDroppal érkeznek, ezért gyakran a <strong>Fájlok</strong> alkalmazásban vannak, nem a Fotókban. Az alkalmazás mindkettővel működik.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Keresse meg az MP4-fájlt",
+        "text": "Nyissa meg a Fájlokat (Letöltések, iCloud Drive vagy „iPhone-omon”) vagy a Fotókat, és keresse meg az MP4-et.",
+        "image": 2
+      },
+      {
+        "name": "Küldje a „Hang kinyerése” alkalmazásba",
+        "text": "Tartsa lenyomva a fájlt, és válassza a Megosztás → „Hang kinyerése” lehetőséget. Az MP4 megnyílik az alkalmazásban.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Mentse MP3-ként",
+        "text": "Koppintson a „Hang kinyerése” gombra, válassza az MP3-at, majd a Megosztás → Mentés a Fájlokba lehetőséget, hogy az MP3 az eredeti MP4 mellé kerüljön.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Az MP4 és az MP3 különbsége",
+      "html": "<p>Az MP4 egy tároló, amelyben kép és hang is van; az MP3 csak hangot tartalmaz. Az MP4 MP3-ba alakításakor a hangsáv megmarad, a kép pedig eltűnik: a fájl sokkal kisebb lesz, és bármilyen lejátszóban megszólal.</p>"
+    },
+    {
+      "heading": "MP4 Messengerből, Viberről és e-mailből",
+      "html": "<p>Először mentse a mellékletet: a csevegésben nyissa meg a videót → Megosztás → „Videó mentése” (a Fotókba) vagy „Mentés a Fájlokba”. Ezután kövesse a fenti lépéseket. Csak saját videóit vagy olyanokat konvertáljon, amelyekhez joga van.</p>"
+    },
+    {
+      "heading": "M4A-ra van szüksége?",
+      "html": "<p>Csengőhangokhoz és az Apple alkalmazásaihoz az M4A jobb. Lásd: <a href=\"/hu/guides/video-to-m4a-iphone/\">videó mentése M4A-ként iPhone-on</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ingyen konvertálható az MP4 MP3-ba iPhone-on?",
+      "answer": "Igen. A(z) Hang kinyerése videóból⁺ ingyen alakítja az MP4-et MP3-má közvetlenül a készüléken. Az alkalmazáson belüli vásárlások további funkciókat nyitnak meg."
+    },
+    {
+      "question": "Kisebb lesz az MP3, mint az MP4?",
+      "answer": "Igen, általában sokkal kisebb: a videósáv eltűnik, csak a hang marad."
+    },
+    {
+      "question": "Több MP4 is konvertálható?",
+      "answer": "Igen. Konvertálja őket egymás után – minden MP3 az alkalmazás könyvtárába kerül."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

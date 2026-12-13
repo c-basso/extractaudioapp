@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "videodan ses çıkarma online",
+  "title": "Videodan ses çıkarma: online mı, iPhone uygulaması mı?",
+  "description": "Videodan sesi online mı yoksa uygulamayla mı çıkarmalı? iPhone’da gizlilik, hız, sınırlar ve kırpmayı karşılaştırıyoruz — ve telefonda kim kazanıyor.",
+  "h1": "Videodan ses çıkarma: online (ücretsiz) mi, iPhone uygulaması mı?",
+  "eyebrow": "Online mı uygulama mı",
+  "card_title": "Online mı uygulama mı",
+  "card_summary": "Gizlilik, hız ve sınırlar karşılaştırması.",
+  "quick_answer": "Online siteler her cihazda çalışır ama tüm videoyu yüklemeni, beklemeni ve sonucu indirmeni ister — mobil veride yavaş ve gizli değil. iPhone’da Extract Audio from Video⁺ gibi bir uygulama daha hızlıdır, çevrimdışı çalışır, videoları cihazda tutar ve dışa aktarmadan önce kırpar.",
+  "intro": "<p>“Videodan ses çıkarma online” diye aratırsan onlarca ücretsiz site bulursun. Hızlı internetli bir dizüstünde işe yararlar. iPhone’da ise hesap farklı.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "“Sesi Çıkar”a dokun",
+        "text": "“Sesi Çıkar”a dokun. Ses parçası iPhone’unda saniyeler içinde dönüştürülür — internete hiçbir şey yüklenmez.",
+        "image": 2
+      },
+      {
+        "name": "Ses dosyasını kaydet veya paylaş",
+        "text": "Yeni ses dosyası arşivde görünür. Dosyalar’a kaydetmek, AirDrop ile ya da herhangi bir uygulamaya göndermek için Paylaş’a dokun.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Karşılaştırma",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online site</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Gizlilik</td><td>Video başkasının sunucusuna yüklenir</td><td>iPhone’da kalır</td></tr>\n<tr><td>Hız</td><td>Yükleme + sıra + indirme</td><td>Saniyeler, cihazda</td></tr>\n<tr><td>Çevrimdışı</td><td>Hayır</td><td>Evet</td></tr>\n<tr><td>Boyut sınırı</td><td>Ücretsiz planlarda yaygın</td><td>Sadece depolama alanı</td></tr>\n<tr><td>Kırpma</td><td>Bazen</td><td>Yerleşik zaman çizelgesi</td></tr>\n<tr><td>Reklam ve açılır pencere</td><td>Sık</td><td>Web açılır penceresi yok</td></tr>\n<tr><td>Fiyat</td><td>Sınırlı ücretsiz</td><td>Temel özellikler ücretsiz</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Online site ne zaman mantıklı",
+      "html": "<p>Windows bir bilgisayardaysan ve video zaten oradaysa güvenilir bir site yeterlidir. Ama kişisel hiçbir şey yükleme: aile videoları, toplantılar veya müşteri materyalleri.</p>"
+    },
+    {
+      "heading": "Uygulama ne zaman daha iyi",
+      "html": "<p>Video iPhone’undaysa uygulama kazanır: mobil veriyle yükleme yok, bekleme yok, indirme yok — ve tam ihtiyacın olan kısmı kırparsın.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Videodan online ses çıkarmak güvenli mi?",
+      "answer": "Siteye bağlı. Video üçüncü tarafın sunucusuna gider; özel içerik için bundan kaçın. Cihazda çalışan uygulamalar hiçbir şey yüklemez."
+    },
+    {
+      "question": "iPhone’da video yüklemeden ücretsiz bir yol var mı?",
+      "answer": "Evet. Extract Audio from Video⁺ başlamak için ücretsizdir ve cihazda dönüştürür — videon asla yüklenmez."
+    },
+    {
+      "question": "Telefonda online dönüştürme neden bu kadar yavaş?",
+      "answer": "Çünkü önce tüm videonun yüklenmesi gerekir. Telefon videoları büyüktür ve mobil veride yükleme hızı genellikle indirmeden çok daha yavaştır."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

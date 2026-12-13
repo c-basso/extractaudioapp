@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "wyciągnąć dźwięk z filmu iphone bez aplikacji",
+  "title": "Jak wyciągnąć dźwięk z filmu na iPhonie bez aplikacji",
+  "description": "Dźwięk z filmu na iPhonie wyciągniesz bez instalowania czegokolwiek — przez Skróty i „Koduj multimedia”. Konfiguracja, limity (tylko M4A) i szybsza metoda.",
+  "h1": "Jak wyciągnąć dźwięk z filmu na iPhonie bez aplikacji",
+  "eyebrow": "Skróty czy aplikacja",
+  "card_title": "Bez aplikacji (Skróty)",
+  "card_summary": "Darmowy przepis ze Skrótami i jego ograniczenia.",
+  "quick_answer": "Bez dodatkowej aplikacji użyj skrótu: dodaj akcję „Koduj multimedia”, włącz „Tylko audio”, dodaj „Zachowaj plik” i włącz „Pokaż w arkuszu udostępniania”. Potem udostępnij film temu skrótowi. Działa tylko do M4A i bez przycinania — do MP3 lub krótkich fragmentów aplikacja jest szybsza.",
+  "intro": "<p>Darmowa aplikacja Skróty od Apple potrafi oddzielić dźwięk od filmu. Konfiguracja zajmuje około dwóch minut. Oto dokładny przepis — i jego ograniczenia.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Utwórz nowy skrót",
+        "text": "Otwórz Skróty, stuknij + i nazwij skrót „Dźwięk z filmu”.",
+        "image": 2
+      },
+      {
+        "name": "Dodaj „Koduj multimedia”",
+        "text": "Stuknij „Dodaj czynność”, wyszukaj „Koduj multimedia”, dodaj ją, rozwiń opcje i włącz „Tylko audio”.",
+        "image": 2
+      },
+      {
+        "name": "Dodaj „Zachowaj plik”",
+        "text": "Dodaj akcję „Zachowaj plik”, aby wynik trafiał do Plików.",
+        "image": 4
+      },
+      {
+        "name": "Pokaż w Udostępnij",
+        "text": "Otwórz ustawienia skrótu (ikona i), włącz „Pokaż w arkuszu udostępniania” i zezwól na „Multimedia”. Teraz udostępnij film ze Zdjęć i wybierz skrót.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Ograniczenia metody ze Skrótami",
+      "html": "<ul>\n<li><strong>Tylko M4A</strong> — bez MP3.</li>\n<li><strong>Bez przycinania</strong> — zawsze zapisuje się cała ścieżka.</li>\n<li><strong>Bez biblioteki</strong> — pliki trafiają do Plików i trzeba je samemu znaleźć i nazwać.</li>\n<li>Przy długich filmach skrót potrafi się zatrzymać bez jasnego komunikatu.</li>\n</ul>"
+    },
+    {
+      "heading": "Alternatywa na jedno stuknięcie",
+      "html": "<p>Extract Audio from Video⁺ robi to samo, ale z przycinaniem, wyborem MP3 lub M4A i biblioteką wszystkich wyodrębnionych plików. Aplikacja też jest w menu Udostępnij, więc jest równie szybka — i niczego nie trzeba konfigurować.</p>"
+    },
+    {
+      "heading": "Inne sposoby bez aplikacji",
+      "html": "<p>iMovie i GarageBand też oddzielą dźwięk, ale wymagają więcej kroków i mają ograniczone formaty eksportu. Strony internetowe działają, ale trzeba wysłać film — zobacz <a href=\"/pl/guides/extract-audio-online-vs-app/\">online czy aplikacja</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy iPhone ma wbudowane wyciąganie dźwięku?",
+      "answer": "Nie jako przycisk w Zdjęciach. Najbliżej jest akcja „Koduj multimedia” z opcją „Tylko audio” w aplikacji Skróty."
+    },
+    {
+      "question": "W jakim formacie zapisuje skrót?",
+      "answer": "W M4A. Skróty nie zapiszą MP3."
+    },
+    {
+      "question": "Czy skrót może przyciąć dźwięk?",
+      "answer": "Nie w wygodny sposób. Do przycinania użyj aplikacji z osią czasu, np. Extract Audio from Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

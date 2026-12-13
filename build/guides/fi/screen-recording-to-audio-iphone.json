@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "ääni näyttötallenteesta iphone",
+  "title": "Näin tallennat äänen näyttötallenteesta iPhonella",
+  "description": "Muuta iPhonen näyttötallenne MP3- tai M4A-äänitiedostoksi. Miksi tallenteessa ei ole ääntä, miten leikkaat oikean kohdan ja tallennat äänen.",
+  "h1": "Näin tallennat äänen näyttötallenteesta iPhonella",
+  "eyebrow": "Näyttötallenne",
+  "card_title": "Ääni näyttötallenteesta",
+  "card_summary": "Tallenna ääni ja selvitä, miksi se puuttuu.",
+  "quick_answer": "iPhonen näyttötallenteet tallentuvat Kuviin videoina. Saadaksesi äänen avaa tallenne, napauta Jaa → ”Irrota ääni”, rajaa tarvittaessa ja napauta ”Irrota ääni” Irrota ääni videosta⁺-sovelluksessa. Jos tiedostossa ei ole ääntä, sitä ei alun perinkään tallennettu – laita mikrofoni päälle ennen tallennusta.",
+  "intro": "<p>Näytön tallennus on yleinen tapa säilyttää ääniviesti, kaiutinpuhelu tai pätkä sovelluksesta. Näin säilytät vain äänen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Etsi tallenne Kuvista",
+        "text": "Näyttötallenteet löytyvät Kuvat → Mediatyypit → Näyttötallenteet.",
+        "image": 2
+      },
+      {
+        "name": "Lähetä ”Irrota ääni” -sovellukseen",
+        "text": "Avaa tallenne, napauta Jaa ja valitse ”Irrota ääni”.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa haluamasi kohta (valinnainen)",
+        "text": "Napauta ”Rajaa video”, vedä keltaiset merkit halutun osan alkuun ja loppuun, kuuntele ja napauta ”Tallenna”.",
+        "image": 3
+      },
+      {
+        "name": "Irrota ja tallenna",
+        "text": "Napauta ”Irrota ääni” ja tallenna MP3 tai M4A Tiedostoihin.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Miksi näyttötallenteessa ei ole ääntä?",
+      "html": "<ul>\n<li><strong>Mikrofoni pois päältä:</strong> paina Ohjauskeskuksessa pitkään Näytön tallennus -painiketta ja laita ”Mikrofoni” päälle, jotta äänesi tallentuu.</li>\n<li><strong>Äänetön tila:</strong> jotkin sovellukset mykistävät äänensä äänettömässä tilassa.</li>\n<li><strong>Suojattu sisältö:</strong> monet suoratoistopalvelut estävät äänen näytön tallennuksessa – rajoitusta ei voi kiertää.</li>\n</ul>"
+    },
+    {
+      "heading": "Kunnioita yksityisyyttä",
+      "html": "<p>Tallenna puheluita ja keskusteluja vain kaikkien osapuolten suostumuksella ja maasi lakien mukaisesti.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voiko näyttötallenteen muuntaa MP3:ksi?",
+      "answer": "Kyllä. Näyttötallenne on tavallinen video, joten sen äänen voi tallentaa MP3:na tai M4A:na."
+    },
+    {
+      "question": "Missä iPhonen näyttötallenteet ovat?",
+      "answer": "Kuvat-sovelluksessa kohdassa Mediatyypit → Näyttötallenteet."
+    },
+    {
+      "question": "Miksi näyttötallenteessa ei ole ääntä?",
+      "answer": "Mikrofoni oli pois päältä tai sovellus estää äänen tallennuksen. Tarkista ennen irrotusta, että tallenne toistuu äänen kanssa."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

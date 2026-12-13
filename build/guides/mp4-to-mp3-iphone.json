@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 to mp3 iphone",
+  "title": "MP4 to MP3 on iPhone: Free Converter, No Upload Needed",
+  "description": "Convert MP4 to MP3 on iPhone for free. Open the MP4 from Files or Photos, tap Share, then Extract Audio. On-device, offline, with trimming. Four quick steps.",
+  "h1": "How to Convert MP4 to MP3 on iPhone",
+  "eyebrow": "MP4 to MP3",
+  "card_title": "MP4 to MP3 on iPhone",
+  "card_summary": "Convert downloaded MP4 files from Files or Photos.",
+  "quick_answer": "To convert MP4 to MP3 on iPhone, open the MP4 in Files or Photos, tap Share and choose Extract Audio. In Extract Audio from Video⁺, trim if you want, tap Extract Audio, pick MP3 and save. The conversion is free, runs on the device and needs no internet connection.",
+  "intro": "<p>MP4 files usually arrive as downloads, email attachments or AirDrops, so they often live in the <strong>Files</strong> app rather than Photos. The app handles both.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Find the MP4 file",
+        "text": "Open the Files app (Downloads, iCloud Drive or On My iPhone) or Photos and locate the MP4.",
+        "image": 2
+      },
+      {
+        "name": "Share it to Extract Audio",
+        "text": "Long-press the file, tap Share and choose Extract Audio. The MP4 opens in the app.",
+        "image": 2
+      },
+      {
+        "name": "Trim to the part you need (optional)",
+        "text": "Tap Trim Video, drag the yellow handles to the start and end of the part you want, preview it, and tap Save.",
+        "image": 3
+      },
+      {
+        "name": "Export as MP3 and save",
+        "text": "Tap Extract Audio, choose MP3, then Share → Save to Files to keep the MP3 next to the original MP4.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4 vs MP3 in one sentence",
+      "html": "<p>MP4 is a container that holds video <em>and</em> audio; MP3 is audio only. Converting MP4 to MP3 keeps the soundtrack and drops the picture, so the file becomes much smaller and plays in any music player.</p>"
+    },
+    {
+      "heading": "MP4 files from WhatsApp, Telegram and email",
+      "html": "<p>Save the attachment first: in the chat tap the video → Share → <em>Save Video</em> (goes to Photos) or <em>Save to Files</em>. Then follow the steps above. Only convert videos you own or have permission to use.</p>"
+    },
+    {
+      "heading": "Need M4A instead?",
+      "html": "<p>For ringtones or Apple apps, M4A is a better choice. See <a href=\"/guides/video-to-m4a-iphone/\">how to convert video to M4A on iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I convert MP4 to MP3 on iPhone for free?",
+      "answer": "Yes. Extract Audio from Video⁺ converts MP4 to MP3 for free on the device. Optional in-app purchases unlock extras."
+    },
+    {
+      "question": "Will the MP3 be smaller than the MP4?",
+      "answer": "Yes, usually far smaller, because the video track is removed and only the sound is kept."
+    },
+    {
+      "question": "Can I convert several MP4 files?",
+      "answer": "Yes. Convert them one after another; every MP3 is kept in the app library so you can share them all later."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

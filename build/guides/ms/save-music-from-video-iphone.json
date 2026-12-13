@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "cara ambil lagu dari video di iphone",
+  "title": "Cara ambil lagu dari video di iPhone (MP3 atau M4A)",
+  "description": "Simpan lagu atau muzik latar daripada video di iPhone sebagai MP3 atau M4A. Potong tepat mengikut lagu, dengar di luar talian dan kongsi. Panduan ringkas.",
+  "h1": "Cara ambil lagu dari video di iPhone",
+  "eyebrow": "Muzik",
+  "card_title": "Ambil lagu dari video",
+  "card_summary": "Simpan lagunya, tinggalkan gambarnya.",
+  "quick_answer": "Untuk mengambil lagu dari video di iPhone, buka video dalam Foto, ketik Kongsi → “Ekstrak Audio”, tandakan lagu dengan penanda dan ketik “Ekstrak Audio” dalam Ekstrak Audio daripada Video⁺. Muzik disimpan sebagai MP3 atau M4A – dengar di luar talian dalam Fail atau hantar ke mana-mana apl.",
+  "intro": "<p>Lagu dari majlis perkahwinan, cover rakan, muzik daripada suntingan anda sendiri – kadangkala bahagian paling berharga dalam video ialah bunyinya. Begini cara menyimpannya sebagai fail muzik berasingan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hantar video ke apl",
+        "text": "Buka video dalam Foto atau Fail, ketik Kongsi dan pilih “Ekstrak Audio”. Apl dibuka dengan video yang sudah dimuatkan.",
+        "image": 2
+      },
+      {
+        "name": "Tandakan lagu",
+        "text": "Ketik “Potong Video” dan seret penanda kuning supaya hanya lagu yang tinggal. Dengar permulaan dan penghujungnya.",
+        "image": 3
+      },
+      {
+        "name": "Ketik “Ekstrak Audio”",
+        "text": "Ketik “Ekstrak Audio” – trek audio ditukar terus di iPhone dalam beberapa saat, dan tiada apa-apa dimuat naik ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau hantar fail",
+        "text": "Fail audio yang siap muncul dalam pustaka. Ketik Kongsi untuk menyimpannya ke Fail, menghantarnya melalui AirDrop atau ke mana-mana apl.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Cara mendapat bunyi terbaik",
+      "html": "<ul>\n<li>Buang perbualan dan tepukan di awal dan akhir.</li>\n<li>MP3 untuk kereta dan pemain lama, M4A untuk peranti Apple.</li>\n<li>Namakan semula fail dalam Fail (tekan lama → “Namakan Semula”) supaya mudah dicari.</li>\n</ul>"
+    },
+    {
+      "heading": "Tentang hak cipta",
+      "html": "<p>Simpan muzik daripada video anda sendiri atau video yang anda ada hak. Lagu komersial dilindungi hak cipta: salinan peribadi rakaman anda sendiri tidak mengapa, menyiarkan muzik orang lain tidak dibenarkan.</p>"
+    },
+    {
+      "heading": "Jadikan nada dering",
+      "html": "<p>Sudah jumpa 30 saat kegemaran anda? <a href=\"/ms/guides/video-to-ringtone-iphone/\">Jadikannya nada dering</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bagaimana ambil lagu dari video di iPhone?",
+      "answer": "Hantar video ke Ekstrak Audio daripada Video⁺, tandakan lagu semasa memotong dan ketik “Ekstrak Audio”. Lagu disimpan sebagai fail audio."
+    },
+    {
+      "question": "Bolehkah lagu yang diekstrak ditambah ke Apple Music?",
+      "answer": "Apl Muzik di iPhone tidak mengimport fail tempatan secara terus. Simpan fail dalam Fail atau segerakkan melalui Mac atau PC."
+    },
+    {
+      "question": "Bolehkah ambil muzik dari video WhatsApp atau Mesej?",
+      "answer": "Boleh. Simpan video ke Foto atau Fail dahulu, kemudian ekstrak audionya."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

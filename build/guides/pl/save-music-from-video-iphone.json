@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "muzyka z filmu iphone",
+  "title": "Jak wyciągnąć muzykę z filmu na iPhonie (MP3 lub M4A)",
+  "description": "Zapisz piosenkę lub muzykę w tle z filmu na iPhonie jako MP3 lub M4A. Przytnij dokładnie utwór, słuchaj offline i udostępniaj gdzie chcesz. Krótki poradnik.",
+  "h1": "Jak wyciągnąć muzykę z filmu na iPhonie",
+  "eyebrow": "Muzyka",
+  "card_title": "Muzyka z filmu",
+  "card_summary": "Zostaw piosenkę, pomiń obraz.",
+  "quick_answer": "Aby wyciągnąć muzykę z filmu na iPhonie, otwórz film w Zdjęciach, stuknij Udostępnij, wybierz Extract Audio from Video⁺, ustaw znaczniki przycinania wokół utworu i stuknij „Wyodrębnij audio”. Muzyka zapisze się jako MP3 lub M4A — do słuchania offline w Plikach lub udostępnienia dowolnej aplikacji.",
+  "intro": "<p>Piosenka z wesela, cover znajomego, muzyka z Twojego montażu — czasem najważniejszy w filmie jest dźwięk. Oto jak zapisać go jako osobny plik muzyczny.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Wyślij film do aplikacji",
+        "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
+        "image": 2
+      },
+      {
+        "name": "Przytnij wokół utworu",
+        "text": "Stuknij „Przytnij wideo” i przeciągnij żółte znaczniki tak, by została tylko piosenka. Odsłuchaj początek i koniec.",
+        "image": 3
+      },
+      {
+        "name": "Stuknij „Wyodrębnij audio”",
+        "text": "Stuknij „Wyodrębnij audio”. Ścieżka dźwiękowa zostanie przekonwertowana na iPhonie w kilka sekund — nic nie jest wysyłane do sieci.",
+        "image": 2
+      },
+      {
+        "name": "Zachowaj lub udostępnij plik audio",
+        "text": "Nowy plik audio pojawi się w bibliotece. Stuknij Udostępnij, aby zachować go w Plikach, wysłać przez AirDrop lub do dowolnej aplikacji.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Wskazówki dla najlepszego dźwięku",
+      "html": "<ul>\n<li>Wytnij rozmowy i oklaski na początku i na końcu.</li>\n<li>MP3 do radia w aucie i starszych odtwarzaczy, M4A do urządzeń Apple.</li>\n<li>Zmień nazwę pliku w Plikach (przytrzymaj → Zmień nazwę), żeby łatwo go znaleźć.</li>\n</ul>"
+    },
+    {
+      "heading": "Uwaga o prawach autorskich",
+      "html": "<p>Zapisuj muzykę tylko z własnych filmów lub takich, do których masz prawa. Utwory komercyjne są chronione prawem autorskim: prywatna kopia własnego nagrania jest w porządku, ponowne publikowanie cudzej muzyki — nie.</p>"
+    },
+    {
+      "heading": "Zrób z niej dzwonek",
+      "html": "<p>Masz swoje ulubione 30 sekund? <a href=\"/pl/guides/video-to-ringtone-iphone/\">Zrób z nich dzwonek</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Jak wyciągnąć piosenkę z filmu na moim iPhonie?",
+      "answer": "Wyślij film do Extract Audio from Video⁺, przytnij wokół piosenki i stuknij „Wyodrębnij audio”. Piosenka zapisze się jako plik audio."
+    },
+    {
+      "question": "Czy mogę dodać piosenkę do Apple Music?",
+      "answer": "Aplikacja Muzyka na iPhonie nie importuje bezpośrednio plików lokalnych. Trzymaj plik w Plikach albo zsynchronizuj go z Maca lub PC."
+    },
+    {
+      "question": "Czy to działa z filmami z WhatsAppa lub Wiadomości?",
+      "answer": "Tak. Najpierw zapisz film w Zdjęciach lub Plikach, a potem wyciągnij dźwięk."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

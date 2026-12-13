@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 v mp3 iphone",
+  "title": "MP4 v MP3 na iPhonu: brezplačen pretvornik brez nalaganja",
+  "description": "Pretvorite MP4 v MP3 na iPhonu brezplačno: odprite datoteko v Datotekah ali Fotografijah in se dotaknite Deli → „Extract Audio“. Brez povezave, z obrezovanjem.",
+  "h1": "Kako pretvoriti MP4 v MP3 na iPhonu",
+  "eyebrow": "MP4 v MP3",
+  "card_title": "MP4 v MP3 na iPhonu",
+  "card_summary": "Prenesene datoteke MP4 iz Datotek in Fotografij v MP3.",
+  "quick_answer": "Če želite pretvoriti MP4 v MP3 na iPhonu, odprite datoteko v Datotekah ali Fotografijah, se dotaknite Deli in izberite „Extract Audio“. V Extract Audio from Video⁺ po želji obrežite, se dotaknite „Extract Audio“, izberite MP3 in shranite. Brezplačno, v napravi, brez interneta.",
+  "intro": "<p>Datoteke MP4 običajno pridejo kot prenosi, priponke e-pošte ali prek AirDropa, zato so pogosto v aplikaciji <strong>Datoteke</strong> in ne v Fotografijah. Aplikacija deluje z obema.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Poiščite datoteko MP4",
+        "text": "Odprite Datoteke (Prenosi, iCloud Drive ali „V mojem iPhonu“) ali Fotografije in poiščite MP4.",
+        "image": 2
+      },
+      {
+        "name": "Pošljite v „Extract Audio“",
+        "text": "Pridržite datoteko in izberite Deli → „Extract Audio“. MP4 se odpre v aplikaciji.",
+        "image": 2
+      },
+      {
+        "name": "Obrežite želeni del (neobvezno)",
+        "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
+        "image": 3
+      },
+      {
+        "name": "Shranite kot MP3",
+        "text": "Dotaknite se „Extract Audio“, izberite MP3 in nato Deli → Shrani v Datoteke, da bo MP3 ob izvirnem MP4.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Razlika med MP4 in MP3",
+      "html": "<p>MP4 je vsebnik s sliko in zvokom; MP3 vsebuje samo zvok. Pri pretvorbi MP4 v MP3 zvočni posnetek ostane, slika pa se odstrani: datoteka postane precej manjša in se predvaja v katerem koli predvajalniku.</p>"
+    },
+    {
+      "heading": "MP4 iz Vibra, WhatsAppa in e-pošte",
+      "html": "<p>Najprej shranite priponko: v klepetu odprite video → Deli → „Shrani video“ (v Fotografije) ali „Shrani v Datoteke“. Nato sledite zgornjim korakom. Pretvarjajte samo svoje videe ali tiste, za katere imate pravice.</p>"
+    },
+    {
+      "heading": "Potrebujete M4A?",
+      "html": "<p>Za zvonjenja in Applove aplikacije je primernejši M4A. Glejte <a href=\"/sl/guides/video-to-m4a-iphone/\">kako shraniti video kot M4A na iPhonu</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ali lahko MP4 brezplačno pretvorim v MP3 na iPhonu?",
+      "answer": "Da. Extract Audio from Video⁺ brezplačno pretvori MP4 v MP3 neposredno v napravi. Nakupi v aplikaciji odklenejo dodatne funkcije."
+    },
+    {
+      "question": "Ali bo MP3 manjši od MP4?",
+      "answer": "Da, običajno precej manjši: video posnetek se odstrani, ostane le zvok."
+    },
+    {
+      "question": "Ali lahko pretvorim več datotek MP4?",
+      "answer": "Da. Pretvorite jih eno za drugo – vse datoteke MP3 se shranijo v knjižnico aplikacije."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

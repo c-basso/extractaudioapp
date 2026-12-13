@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "苹果手机视频转mp3",
+  "title": "苹果手机怎么把视频转成MP3？免费又快速的转换方法",
+  "description": "几秒内把iPhone上的任意视频转成MP3。可直接从“照片”使用，文件留在设备上，导出前还能裁剪需要的片段。适合保存音乐、网课和语音。附截图的分步教程。",
+  "h1": "苹果手机怎么把视频转成MP3",
+  "eyebrow": "视频转MP3",
+  "card_title": "苹果手机视频转MP3",
+  "card_summary": "任意视频转成通用的MP3。",
+  "quick_answer": "在“照片”中打开视频，轻点共享按钮并选择“提取音频”（从视频提取音频⁺）。按需裁剪，轻点“提取音频”并存储为MP3。文件保存在iPhone上，可以存储到“文件”、通过隔空投送发送，或分享到任意应用。不需要电脑，也不用注册。",
+  "intro": "<p>MP3是兼容性最好的音频格式：任何车载音响、电脑和剪辑软件都能播放。下面教你不离开iPhone就把视频转成MP3。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "把视频发送到应用",
+        "text": "在“照片”或“文件”中打开视频，轻点共享按钮并选择“提取音频”。应用会打开，视频已自动载入。",
+        "image": 2
+      },
+      {
+        "name": "裁剪需要的片段（可选）",
+        "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
+        "image": 3
+      },
+      {
+        "name": "提取为MP3",
+        "text": "轻点“提取音频”并选择MP3格式。视频转MP3直接在iPhone上完成。",
+        "image": 2
+      },
+      {
+        "name": "存储或分享文件",
+        "text": "完成的音频文件会出现在资料库中。轻点共享按钮，即可存储到“文件”、通过隔空投送发送，或分享到任意应用。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "为什么用应用而不是在线转换网站？",
+      "html": "<p>在线转换器需要上传整个视频、排队等待，再下载MP3——用手机流量很慢，私人视频也有风险。应用可离线使用，文件保留在设备上，还能在转换前裁剪。详细对比：<a href=\"/zh/guides/extract-audio-online-vs-app/\">在线工具还是应用</a>。</p>"
+    },
+    {
+      "heading": "哪些视频可以转成MP3？",
+      "html": "<p>iPhone能播放的视频都可以：相机拍摄的视频（<a href=\"/zh/guides/mov-to-mp3-iphone/\">MOV</a>）、下载的视频（<a href=\"/zh/guides/mp4-to-mp3-iphone/\">MP4</a>）、<a href=\"/zh/guides/screen-recording-to-audio-iphone/\">屏幕录制</a>，以及来自“信息”、微信、QQ和隔空投送的视频。</p>"
+    },
+    {
+      "heading": "转成MP3之后可以做什么",
+      "html": "<ul>\n<li>存储到<strong>“文件”</strong>，离线收听。</li>\n<li>通过<strong>隔空投送</strong>发送到电脑。</li>\n<li>把30秒片段做成<a href=\"/zh/guides/video-to-ringtone-iphone/\">铃声</a>。</li>\n<li>导入库乐队、剪映或播客剪辑应用。</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone不用App能把视频转成MP3吗？",
+      "answer": "不能直接转换。“快捷指令”只能把声音存储为M4A。要在iPhone上得到MP3，需要转换应用或网站。"
+    },
+    {
+      "question": "转成MP3是免费的吗？",
+      "answer": "是的，从视频提取音频⁺的基础转换免费。更多功能可通过App内购买获得。"
+    },
+    {
+      "question": "视频转MP3需要联网吗？",
+      "answer": "不需要。转换在iPhone上完成，离线也能使用。只有存储在iCloud中的视频需要先下载。"
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

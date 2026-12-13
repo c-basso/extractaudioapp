@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "wykład wideo na audio",
+  "title": "Jak zamienić nagrany wykład na audio na iPhonie (MP3)",
+  "description": "Zamień nagrane wykłady, webinary i prelekcje na MP3 na iPhonie i ucz się wszędzie. Małe pliki, słuchanie offline, łatwe udostępnianie. Poradnik krok po kroku.",
+  "h1": "Jak zamienić nagrany wykład na audio na iPhonie",
+  "eyebrow": "Nauka",
+  "card_title": "Wykład na audio",
+  "card_summary": "Ucz się wszędzie z małymi plikami MP3.",
+  "quick_answer": "Aby zamienić wykład w wideo na audio, otwórz nagranie w Zdjęciach lub Plikach, stuknij Udostępnij, wybierz Extract Audio from Video⁺ i stuknij „Wyodrębnij audio”. Zachowaj MP3 w Plikach i słuchaj offline — w tramwaju, na siłowni lub przy wyłączonym ekranie — zajmując ułamek miejsca.",
+  "intro": "<p>Na wykładzie liczy się to, co zostało powiedziane, a nie to, co widać. Jako audio wykład staje się podcastem, do którego wrócisz w każdej chwili.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Wyślij film do aplikacji",
+        "text": "Otwórz film w Zdjęciach lub Plikach, stuknij Udostępnij i wybierz aplikację. Otworzy się z już wczytanym filmem.",
+        "image": 2
+      },
+      {
+        "name": "Wytnij czekanie i przerwy (opcjonalnie)",
+        "text": "Stuknij „Przytnij wideo”, aby usunąć czekanie przed startem i niepotrzebne pytania.",
+        "image": 3
+      },
+      {
+        "name": "Stuknij „Wyodrębnij audio”",
+        "text": "Stuknij „Wyodrębnij audio”. Ścieżka dźwiękowa zostanie przekonwertowana na iPhonie w kilka sekund — nic nie jest wysyłane do sieci.",
+        "image": 2
+      },
+      {
+        "name": "Zachowaj w folderze Wykłady",
+        "text": "Stuknij Udostępnij → Zachowaj w Plikach i utwórz folder na każdy przedmiot, żeby szybko wszystko znaleźć.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dlaczego warto uczyć się z audio",
+      "html": "<ul>\n<li><strong>Małe pliki:</strong> godzina audio zajmuje ułamek godziny wideo.</li>\n<li><strong>Wyłączony ekran:</strong> słuchaj przy zablokowanym telefonie i oszczędzaj baterię.</li>\n<li><strong>Wszędzie:</strong> dojazd, spacer, siłownia — bez Wi-Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Zamień na notatki",
+      "html": "<p>Potrzebujesz tekstu? Zaimportuj audio do aplikacji do transkrypcji, której już używasz, i przeszukuj transkrypcję później.</p>"
+    },
+    {
+      "heading": "Sprawdź zasady",
+      "html": "<p>Wiele uczelni pozwala nagrywać na własny użytek, ale nie rozpowszechniać nagrań. Sprawdź zasady zajęć, zanim nagrasz lub udostępnisz wykład.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy mogę słuchać filmu na iPhonie przy wyłączonym ekranie?",
+      "answer": "Większość odtwarzaczy wideo zatrzymuje się po zablokowaniu. Po zamianie na MP3 posłuchasz przy wyłączonym ekranie w Plikach lub dowolnym odtwarzaczu audio."
+    },
+    {
+      "question": "Czy to działa z godzinnym wykładem?",
+      "answer": "Tak. Długie nagrania działają tak samo, trwa to tylko trochę dłużej."
+    },
+    {
+      "question": "Czy mogę przekonwertować nagrania z Zoom lub webinarów?",
+      "answer": "Tak, gdy tylko nagranie MP4 znajdzie się w Zdjęciach lub Plikach na iPhonie."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

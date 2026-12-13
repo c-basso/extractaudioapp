@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "वीडियो से m4a iphone",
+  "title": "iPhone पर वीडियो से M4A – MP4 और MOV से M4A मुफ़्त",
+  "description": "रिंगटोन, GarageBand और Apple ऐप्स के लिए iPhone पर वीडियो की आवाज़ M4A में सेव करें। मुफ़्त, डिवाइस पर, ट्रिम के साथ – चार टैप में।",
+  "h1": "iPhone पर वीडियो की आवाज़ M4A में कैसे सेव करें",
+  "eyebrow": "वीडियो से M4A",
+  "card_title": "वीडियो से M4A",
+  "card_summary": "रिंगटोन और GarageBand के लिए Apple का फ़ॉर्मैट।",
+  "quick_answer": "iPhone पर वीडियो को M4A में बदलने के लिए उसे तस्वीरें या फ़ाइल्स से “Extract Audio” में भेजें, चाहें तो ट्रिम करें, “Extract Audio” टैप करें और M4A चुनें। Extract Audio from Video⁺ एक M4A (AAC) फ़ाइल सेव करता है जो GarageBand, iMovie, प्लेयर और रिंगटोन के लिए सही है।",
+  "intro": "<p>M4A Apple का अपना ऑडियो फ़ॉर्मैट है। मिलती-जुलती क्वालिटी पर यह MP3 से छोटा है और iPhone रिंगटोन व GarageBand प्रोजेक्ट के लिए यही फ़ॉर्मैट चाहता है।</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "वीडियो ऐप में भेजें",
+        "text": "तस्वीरें या फ़ाइल्स में वीडियो खोलें, शेयर करें टैप करें और “Extract Audio” चुनें। ऐप वीडियो लोड करके खुल जाता है।",
+        "image": 2
+      },
+      {
+        "name": "ज़रूरी हिस्सा ट्रिम करें (वैकल्पिक)",
+        "text": "“Trim Video” टैप करें, पीले मार्कर को चाहे गए हिस्से की शुरुआत और अंत पर खींचें, सुनकर जाँचें और “Save” टैप करें।",
+        "image": 3
+      },
+      {
+        "name": "M4A में निकालें",
+        "text": "“Extract Audio” टैप करें और M4A फ़ॉर्मैट चुनें।",
+        "image": 2
+      },
+      {
+        "name": "फ़ाइल सेव करें या भेजें",
+        "text": "तैयार ऑडियो फ़ाइल लाइब्रेरी में दिखती है। फ़ाइल्स में सेव करने, AirDrop से या किसी भी ऐप में भेजने के लिए शेयर करें टैप करें।",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A या MP3 – M4A कब चुनें",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>किसके लिए सबसे अच्छा</td><td>iPhone, Mac, रिंगटोन, GarageBand</td><td>बाकी सब – Windows, Android, कार</td></tr>\n<tr><td>फ़ाइल साइज़</td><td>उसी क्वालिटी में छोटा</td><td>थोड़ा बड़ा</td></tr>\n<tr><td>कम्पैटिबिलिटी</td><td>बहुत अच्छी</td><td>हर जगह</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "M4A को रिंगटोन बनाएँ",
+      "html": "<p>iOS 26 में 30 सेकंड से छोटी M4A फ़ाइल को सीधे फ़ाइल्स से रिंगटोन बना सकते हैं। पूरी जानकारी: <a href=\"/hi/guides/video-to-ringtone-iphone/\">वीडियो से रिंगटोन कैसे बनाएँ</a>।</p>"
+    },
+    {
+      "heading": "GarageBand या iMovie में खोलें",
+      "html": "<p>M4A को फ़ाइल्स में सेव करें, फिर GarageBand या iMovie के फ़ाइल ब्राउज़र से इम्पोर्ट करें – बैकग्राउंड म्यूज़िक, वॉइस-ओवर या साउंड इफ़ेक्ट के रूप में।</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "क्या M4A, MP3 से बेहतर है?",
+      "answer": "एक ही बिटरेट पर M4A (AAC) आमतौर पर बराबर या बेहतर सुनाई देता है और कम जगह लेता है। MP3 ज़्यादा डिवाइस पर चलता है।"
+    },
+    {
+      "question": "क्या शॉर्टकट से M4A बना सकते हैं?",
+      "answer": "हाँ, “मीडिया एन्कोड करें” ऐक्शन और “केवल ऑडियो” विकल्प से M4A बनता है। लेकिन इससे ऑडियो ट्रिम या MP3 सेव नहीं कर सकते – ऐप में कर सकते हैं।"
+    },
+    {
+      "question": "क्या M4A में सेव करना मुफ़्त है?",
+      "answer": "हाँ, Extract Audio from Video⁺ में बेसिक एक्सट्रैक्शन मुफ़्त है, M4A एक्सपोर्ट भी।"
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

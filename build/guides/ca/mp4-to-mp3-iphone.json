@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 a mp3 iphone",
+  "title": "MP4 a MP3 a l’iPhone: convertidor gratuït sense pujades",
+  "description": "Converteix MP4 a MP3 a l’iPhone gratis: obre l’arxiu a Arxius o Fotos i toca Compartir → «Extract Audio». Sense connexió i amb retallada inclosa.",
+  "h1": "Com convertir MP4 a MP3 a l’iPhone",
+  "eyebrow": "MP4 a MP3",
+  "card_title": "MP4 a MP3 a l’iPhone",
+  "card_summary": "MP4 descarregats d’Arxius i Fotos a MP3.",
+  "quick_answer": "Per convertir MP4 a MP3 a l’iPhone, obre l’arxiu a Arxius o Fotos, toca Compartir i tria «Extract Audio». A Extract Audio from Video⁺, retalla si vols, toca «Extract Audio», tria MP3 i desa. Gratis, al dispositiu i sense internet.",
+  "intro": "<p>Els arxius MP4 solen arribar com a descàrregues, adjunts de correu o per AirDrop, així que sovint són a l’app <strong>Arxius</strong> i no a Fotos. L’app funciona amb totes dues.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Troba l’arxiu MP4",
+        "text": "Obre Arxius (Descàrregues, iCloud Drive o «Al meu iPhone») o Fotos i busca l’MP4.",
+        "image": 2
+      },
+      {
+        "name": "Envia’l a «Extract Audio»",
+        "text": "Mantén premut l’arxiu i tria Compartir → «Extract Audio». L’MP4 s’obre a l’app.",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Desa’l com a MP3",
+        "text": "Toca «Extract Audio», tria MP3 i després Compartir → Desar a Arxius perquè l’MP3 quedi al costat de l’MP4 original.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Diferència entre MP4 i MP3",
+      "html": "<p>L’MP4 és un contenidor amb imatge i so; l’MP3 només conté so. En convertir MP4 a MP3, la pista d’àudio es manté i la imatge s’elimina: l’arxiu és molt més petit i es reprodueix a qualsevol reproductor.</p>"
+    },
+    {
+      "heading": "MP4 de WhatsApp, Telegram i el correu",
+      "html": "<p>Primer desa l’adjunt: al xat, obre el vídeo → Compartir → «Desar el vídeo» (a Fotos) o «Desar a Arxius». Després segueix els passos d’amunt. Converteix només vídeos teus o sobre els quals tinguis drets.</p>"
+    },
+    {
+      "heading": "Necessites M4A?",
+      "html": "<p>Per a tons de trucada i apps d’Apple és millor l’M4A. Vegeu <a href=\"/ca/guides/video-to-m4a-iphone/\">com desar un vídeo com a M4A a l’iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puc convertir MP4 a MP3 gratis a l’iPhone?",
+      "answer": "Sí. Extract Audio from Video⁺ converteix MP4 a MP3 gratis directament al dispositiu. Les compres dins l’app desbloquegen funcions extra."
+    },
+    {
+      "question": "L’MP3 serà més petit que l’MP4?",
+      "answer": "Sí, normalment molt més petit: s’elimina la pista de vídeo i només queda el so."
+    },
+    {
+      "question": "Puc convertir diversos arxius MP4?",
+      "answer": "Sí. Converteix-los un rere l’altre – tots els MP3 es desen a la biblioteca de l’app."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

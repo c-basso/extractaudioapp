@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "muziek uit video halen iphone",
+  "title": "Muziek uit een video halen op je iPhone (MP3 of M4A)",
+  "description": "Bewaar het nummer of de achtergrondmuziek uit een video op je iPhone als MP3 of M4A. Knip precies het nummer, luister offline en deel overal. Korte handleiding.",
+  "h1": "Zo haal je muziek uit een video op je iPhone",
+  "eyebrow": "Muziek",
+  "card_title": "Muziek uit video halen",
+  "card_summary": "Houd het nummer, laat het beeld weg.",
+  "quick_answer": "Om muziek uit een video te halen op je iPhone, open je de video in Foto’s, tik je op Deel, kies je Audio uit Video naar MP3⁺, zet je de bijsnijmarkeringen rond het nummer en tik je op ‘Audio extraheren’. De muziek wordt bewaard als MP3 of M4A om offline te luisteren in Bestanden of te delen met elke app.",
+  "intro": "<p>Een nummer op een bruiloft, een cover van een vriend, de muziek uit je eigen montage — soms is het geluid het belangrijkste. Zo bewaar je het als los muziekbestand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Snijd bij rond het nummer",
+        "text": "Tik op ‘Video bijsnijden’ en sleep de gele markeringen zodat alleen het nummer overblijft. Luister even naar begin en einde.",
+        "image": 3
+      },
+      {
+        "name": "Tik op ‘Audio extraheren’",
+        "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar of deel het audiobestand",
+        "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tips voor het beste geluid",
+      "html": "<ul>\n<li>Knip gepraat en applaus aan het begin en einde weg.</li>\n<li>MP3 voor de autoradio en oudere spelers, M4A voor Apple-apparaten.</li>\n<li>Geef het bestand een naam in Bestanden (ingedrukt houden → Wijzig naam) zodat je het terugvindt.</li>\n</ul>"
+    },
+    {
+      "heading": "Over auteursrecht",
+      "html": "<p>Bewaar alleen muziek uit je eigen video’s of video’s waarvan je de rechten hebt. Commerciële nummers zijn auteursrechtelijk beschermd: een privékopie van je eigen opname is prima, andermans muziek opnieuw publiceren niet.</p>"
+    },
+    {
+      "heading": "Maak er je beltoon van",
+      "html": "<p>Je favoriete 30 seconden gevonden? <a href=\"/nl/guides/video-to-ringtone-iphone/\">Maak er een beltoon van</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Hoe krijg ik het nummer uit een video op mijn iPhone?",
+      "answer": "Stuur de video naar Audio uit Video naar MP3⁺, snijd bij rond het nummer en tik op ‘Audio extraheren’. Het nummer wordt als audiobestand bewaard."
+    },
+    {
+      "question": "Kan ik het nummer aan Apple Music toevoegen?",
+      "answer": "De Muziek-app op de iPhone kan lokale bestanden niet direct importeren. Bewaar het bestand in Bestanden of synchroniseer vanaf een Mac of pc."
+    },
+    {
+      "question": "Werkt het ook met video’s uit WhatsApp of Berichten?",
+      "answer": "Ja. Bewaar de video eerst in Foto’s of Bestanden en haal daarna het geluid eruit."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

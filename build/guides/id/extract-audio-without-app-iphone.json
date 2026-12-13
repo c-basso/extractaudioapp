@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "cara mengambil audio dari video di iphone tanpa aplikasi",
+  "title": "Cara mengambil audio dari video di iPhone tanpa aplikasi",
+  "description": "Audio video di iPhone bisa diambil tanpa aplikasi – dengan Pintasan dan tindakan “Enkode Media”. Pengaturan lengkap, keterbatasan, dan alternatif lebih cepat.",
+  "h1": "Cara mengambil audio dari video di iPhone tanpa aplikasi",
+  "eyebrow": "Pintasan atau aplikasi",
+  "card_title": "Tanpa aplikasi (Pintasan)",
+  "card_summary": "Resep gratis dan keterbatasannya.",
+  "quick_answer": "Tanpa aplikasi pihak ketiga, audio bisa diambil dengan Pintasan: tambahkan tindakan “Enkode Media”, aktifkan “Hanya Audio”, tambahkan “Simpan File”, dan aktifkan tampilan di menu Bagikan. Lalu kirim video ke pintasan itu. Hasilnya hanya M4A dan tanpa potong; untuk MP3 dan klip pendek, aplikasi lebih cepat.",
+  "intro": "<p>Aplikasi Pintasan gratis dari Apple bisa memisahkan suara dari video. Pengaturannya hanya beberapa menit. Berikut resep lengkapnya – beserta keterbatasannya.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buat pintasan baru",
+        "text": "Buka Pintasan, ketuk +, lalu beri nama pintasan “Audio dari video”.",
+        "image": 2
+      },
+      {
+        "name": "Tambahkan “Enkode Media”",
+        "text": "Ketuk “Tambah Tindakan”, cari “Enkode Media”, tambahkan, buka opsinya dengan panah, lalu aktifkan “Hanya Audio”.",
+        "image": 2
+      },
+      {
+        "name": "Tambahkan “Simpan File”",
+        "text": "Tambahkan tindakan “Simpan File” agar hasilnya masuk ke File.",
+        "image": 4
+      },
+      {
+        "name": "Tampilkan di menu Bagikan",
+        "text": "Buka detail pintasan (ikon i), aktifkan “Tampilkan di Lembar Bagikan”, dan izinkan jenis “Media”. Sekarang kirim video dari Foto dan pilih pintasannya.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Keterbatasan cara Pintasan",
+      "html": "<ul>\n<li><strong>Hanya M4A</strong> – tidak bisa MP3.</li>\n<li><strong>Tanpa potong</strong> – selalu menyimpan seluruh trek audio.</li>\n<li><strong>Tanpa pustaka</strong> – file masuk ke File, dan harus dicari serta diganti namanya secara manual.</li>\n<li>Pada video panjang, pintasan bisa berhenti tanpa pesan kesalahan yang jelas.</li>\n</ul>"
+    },
+    {
+      "heading": "Pilihan satu ketukan",
+      "html": "<p>Ekstrak Audio dari Video⁺ melakukan hal yang sama, tapi dengan fitur potong, pilihan MP3 atau M4A, dan pustaka berisi semua file hasil ekstrak. Aplikasi ini juga ada di menu Bagikan, jadi tidak lebih lambat – dan tidak perlu merakit apa pun.</p>"
+    },
+    {
+      "heading": "Cara lain tanpa aplikasi",
+      "html": "<p>Suara juga bisa dipisahkan di iMovie atau GarageBand, tapi langkahnya lebih banyak dan format ekspornya terbatas. Situs web juga bisa, tapi video harus diunggah ke internet – lihat <a href=\"/id/guides/extract-audio-online-vs-app/\">online atau aplikasi</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Apakah iPhone punya cara bawaan untuk mengambil audio?",
+      "answer": "Foto tidak punya tombol khusus. Opsi bawaan terdekat adalah tindakan “Enkode Media” dengan opsi “Hanya Audio” di aplikasi Pintasan."
+    },
+    {
+      "question": "Dalam format apa pintasan menyimpan audio?",
+      "answer": "M4A. Tidak bisa menyimpan MP3 lewat Pintasan."
+    },
+    {
+      "question": "Bisakah memotong audio dengan pintasan?",
+      "answer": "Tidak dengan mudah. Untuk memotong, gunakan aplikasi dengan timeline, misalnya Ekstrak Audio dari Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

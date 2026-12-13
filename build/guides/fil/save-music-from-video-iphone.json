@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-28",
+  "keywords": "paano kunin ang music sa video iphone",
+  "title": "Paano kunin ang music sa video sa iPhone (MP3 o M4A)",
+  "description": "I-save ang kanta o background music mula sa video sa iPhone bilang MP3 o M4A. I-trim nang eksakto sa kanta, makinig offline, i-share. Maikling gabay.",
+  "h1": "Paano kunin ang music sa video sa iPhone",
+  "eyebrow": "Music",
+  "card_title": "Kunin ang music sa video",
+  "card_summary": "Itago ang kanta, iwan ang video.",
+  "quick_answer": "Para kunin ang music sa video sa iPhone, buksan ang video sa Photos, i-tap ang Share → “Extract Audio”, piliin ang kanta gamit ang mga marker at i-tap ang “Extract Audio” sa Extract Audio from Video⁺. Mase-save ang music bilang MP3 o M4A – pakinggan offline sa Files o ipadala sa kahit anong app.",
+  "intro": "<p>Kanta sa kasal, cover ng kaibigan, music mula sa sarili mong edit – minsan ang tunog ang pinakamahalagang bahagi ng video. Ganito ito i-save bilang hiwalay na music file.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "Piliin ang kanta",
+        "text": "I-tap ang “Trim Video” at i-drag ang mga dilaw na marker para kanta na lang ang matira. Pakinggan ang simula at dulo.",
+        "image": 3
+      },
+      {
+        "name": "I-tap ang “Extract Audio”",
+        "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
+        "image": 2
+      },
+      {
+        "name": "I-save o ipadala ang file",
+        "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Para sa pinakamagandang tunog",
+      "html": "<ul>\n<li>Putulin ang usapan at palakpakan sa simula at dulo.</li>\n<li>MP3 para sa kotse at lumang player, M4A para sa Apple devices.</li>\n<li>Palitan ang pangalan ng file sa Files (long press → “Rename”) para madaling mahanap.</li>\n</ul>"
+    },
+    {
+      "heading": "Tungkol sa copyright",
+      "html": "<p>Mag-save ng music mula sa sarili mong video o mga video na may karapatan ka. Protektado ng copyright ang commercial na kanta: okay ang personal na kopya ng sarili mong recording, pero hindi ang pag-publish ng music ng iba.</p>"
+    },
+    {
+      "heading": "Gawing ringtone",
+      "html": "<p>Nahanap mo na ang paborito mong 30 segundo? <a href=\"/fil/guides/video-to-ringtone-iphone/\">Gawin itong ringtone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Paano kunin ang kanta sa video sa iPhone?",
+      "answer": "Ipadala ang video sa Extract Audio from Video⁺, piliin ang kanta habang nagti-trim at i-tap ang “Extract Audio”. Mase-save ang kanta bilang audio file."
+    },
+    {
+      "question": "Puwede bang idagdag sa Apple Music ang nakuhang kanta?",
+      "answer": "Hindi direktang nag-i-import ng local file ang Music app sa iPhone. Itago ang file sa Files o mag-sync gamit ang Mac o PC."
+    },
+    {
+      "question": "Puwede bang kunin ang music sa video mula sa Messenger o Messages?",
+      "answer": "Oo. I-save muna ang video sa Photos o Files, tapos kunin ang audio."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

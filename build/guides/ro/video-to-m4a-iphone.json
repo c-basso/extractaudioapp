@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "video în m4a iphone",
+  "title": "Cum transformi un video în M4A pe iPhone — MP4 și MOV în M4A",
+  "description": "Salvează sunetul videoclipurilor ca M4A pentru tonuri de apel, GarageBand și aplicații Apple. Gratuit, pe dispozitiv, cu decupare, în 4 atingeri.",
+  "h1": "Cum transformi un video în M4A pe iPhone",
+  "eyebrow": "Video în M4A",
+  "card_title": "Video în M4A",
+  "card_summary": "Formatul Apple pentru tonuri și GarageBand.",
+  "quick_answer": "Ca să transformi un video în M4A pe iPhone, trimite-l din Poze sau Fișiere prin Partajează în Extract Audio from Video⁺, decupează dacă vrei, atinge „Extrage audio” și alege M4A. Obții un fișier M4A (AAC) care merge în GarageBand, iMovie, playere audio și ca ton de apel.",
+  "intro": "<p>M4A este formatul audio Apple. La o calitate asemănătoare e mai mic decât MP3 — și e exact formatul pe care iPhone-ul îl așteaptă pentru tonuri de apel și proiecte GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Extrage ca M4A",
+        "text": "Atinge „Extrage audio” și alege M4A.",
+        "image": 2
+      },
+      {
+        "name": "Salvează sau partajează fișierul audio",
+        "text": "Noul fișier audio apare în bibliotecă. Atinge Partajează pentru a-l salva în Fișiere, a-l trimite prin AirDrop sau în orice aplicație.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A sau MP3 — când alegi M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Ideal pentru</td><td>iPhone, Mac, tonuri de apel, GarageBand</td><td>Restul: Windows, Android, mașină</td></tr>\n<tr><td>Dimensiune</td><td>Mai mic la aceeași calitate</td><td>Puțin mai mare</td></tr>\n<tr><td>Compatibilitate</td><td>Foarte bună</td><td>Universală</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Folosește M4A ca ton de apel",
+      "html": "<p>În iOS 26, un M4A mai scurt de 30 de secunde poate deveni ton de apel direct din Fișiere. Ghid complet: <a href=\"/ro/guides/video-to-ringtone-iphone/\">ton de apel dintr-un video</a>.</p>"
+    },
+    {
+      "heading": "Deschide-l în GarageBand sau iMovie",
+      "html": "<p>Salvează M4A-ul în Fișiere și importă-l din browserul de fișiere al GarageBand sau iMovie ca fundal muzical, voce din off sau efect sonor.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Este M4A mai bun decât MP3?",
+      "answer": "La același bitrate, M4A (AAC) sună de obicei la fel sau mai bine și ocupă mai puțin. MP3 merge pe mai multe dispozitive."
+    },
+    {
+      "question": "Pot obține M4A cu Scurtături?",
+      "answer": "Da, acțiunea „Codifică media” cu „Doar audio” creează un M4A. Dar nu decupează și nu exportă MP3 — aplicația le face pe amândouă."
+    },
+    {
+      "question": "Conversia în M4A este gratuită?",
+      "answer": "Da, extragerea de bază în Extract Audio from Video⁺ este gratuită, inclusiv exportul M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

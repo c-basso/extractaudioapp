@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "video in mp3 umwandeln iphone",
+  "title": "Video in MP3 umwandeln auf dem iPhone – schnell & gratis",
+  "description": "Jedes iPhone-Video in Sekunden in MP3 umwandeln – mit einem kostenlosen Video-zu-MP3-Konverter. Direkt aus Fotos, ohne Upload, mit Zuschneiden. So geht’s.",
+  "h1": "Video in MP3 umwandeln auf dem iPhone",
+  "eyebrow": "Video in MP3",
+  "card_title": "Video in MP3 umwandeln",
+  "card_summary": "Jedes iPhone-Video als universelle MP3.",
+  "quick_answer": "Öffnen Sie das Video in Fotos, tippen Sie auf „Teilen“ und wählen Sie Audio aus Video – MP3 & M4A. Schneiden Sie bei Bedarf zu, tippen Sie auf „Audio extrahieren“ und exportieren Sie als MP3. Die MP3 bleibt auf dem iPhone und lässt sich in Dateien sichern, per AirDrop oder an jede App senden – ohne Computer und ohne Konto.",
+  "intro": "<p>MP3 ist das kompatibelste Audioformat überhaupt – es läuft in jedem Auto, auf jedem Computer und in jedem Schnittprogramm. So wandeln Sie jedes iPhone-Video in MP3 um, ohne das Handy aus der Hand zu legen.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Video an die App senden",
+        "text": "Öffnen Sie das Video in Fotos oder Dateien, tippen Sie auf „Teilen“ und wählen Sie die App. Das Video ist dann bereits geladen.",
+        "image": 2
+      },
+      {
+        "name": "Gewünschten Teil zuschneiden (optional)",
+        "text": "Tippen Sie auf „Video zuschneiden“, ziehen Sie die gelben Marker an Anfang und Ende des gewünschten Teils, hören Sie kurz rein und tippen Sie auf „Sichern“.",
+        "image": 3
+      },
+      {
+        "name": "Als MP3 extrahieren",
+        "text": "Tippen Sie auf „Audio extrahieren“ und wählen Sie MP3. Die Umwandlung läuft direkt auf dem iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Audiodatei sichern oder teilen",
+        "text": "Die neue Audiodatei erscheint in der Mediathek. Tippen Sie auf „Teilen“, um sie in Dateien zu sichern, per AirDrop zu senden oder an jede App weiterzugeben.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Warum eine App statt eines Online-Konverters?",
+      "html": "<p>Online-Konverter verlangen, dass Sie das ganze Video hochladen, warten und die MP3 wieder herunterladen – langsam im Mobilfunknetz und riskant bei privaten Videos. Die App arbeitet offline, behält die Datei auf dem Gerät und schneidet vorher zu. Vergleich: <a href=\"/de/guides/extract-audio-online-vs-app/\">online oder App</a>.</p>"
+    },
+    {
+      "heading": "Welche Videos kann ich in MP3 umwandeln?",
+      "html": "<p>Alles, was Ihr iPhone abspielt: Kameraaufnahmen (<a href=\"/de/guides/mov-to-mp3-iphone/\">MOV</a>), heruntergeladene Clips (<a href=\"/de/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/de/guides/screen-recording-to-audio-iphone/\">Bildschirmaufnahmen</a> und Videos aus Nachrichten, WhatsApp oder AirDrop.</p>"
+    },
+    {
+      "heading": "Was Sie mit der MP3 machen können",
+      "html": "<ul>\n<li>In <strong>Dateien</strong> sichern und offline hören.</li>\n<li>Per <strong>AirDrop</strong> an den Mac senden.</li>\n<li>30 Sekunden davon als <a href=\"/de/guides/video-to-ringtone-iphone/\">Klingelton</a> nutzen.</li>\n<li>In GarageBand, CapCut oder einen Podcast-Editor importieren.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann das iPhone Videos ohne App in MP3 umwandeln?",
+      "answer": "Nicht direkt. Kurzbefehle können Ton nur als M4A speichern, nicht als MP3. Für MP3 auf dem iPhone brauchen Sie eine Konverter-App oder eine Website."
+    },
+    {
+      "question": "Ist die Umwandlung in MP3 kostenlos?",
+      "answer": "Ja, die Grundumwandlung in Audio aus Video – MP3 & M4A ist kostenlos. Optionale In-App-Käufe bieten Extras."
+    },
+    {
+      "question": "Brauche ich WLAN, um ein Video in MP3 umzuwandeln?",
+      "answer": "Nein. Die Umwandlung läuft auf dem iPhone und funktioniert offline. Nur Videos in iCloud müssen vorher geladen werden."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

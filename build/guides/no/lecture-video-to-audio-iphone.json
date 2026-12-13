@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "forelesning video til lyd",
+  "title": "Slik gjør du en videoforelesning om til lyd (MP3) på iPhone",
+  "description": "Gjør innspilte forelesninger, webinarer og foredrag om til MP3 på iPhone og lær på farten. Små filer, lytting uten nett og enkel deling. Trinnvis guide.",
+  "h1": "Slik gjør du en videoforelesning om til lyd på iPhone",
+  "eyebrow": "Studier",
+  "card_title": "Videoforelesning til lyd",
+  "card_summary": "Lær på farten med kompakte MP3-filer.",
+  "quick_answer": "For å gjøre en videoforelesning om til lyd åpner du opptaket i Bilder eller Filer, trykker på Del → «Trekk ut lyd» og deretter på «Trekk ut lyd» i Trekk ut lyd fra video⁺. Arkiver MP3-filen i Filer og lytt uten nett – på farten, på treningssenteret eller med skjermen av, med en mye mindre fil.",
+  "intro": "<p>I en forelesning er det viktigste hva som blir sagt, ikke hva som blir vist. Gjør du forelesningsvideoen om til lyd, får du en podkast du kan høre igjen hvor som helst.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Send videoen til appen",
+        "text": "Åpne videoen i Bilder eller Filer, trykk på Del og velg «Trekk ut lyd». Appen åpnes med videoen allerede lastet inn.",
+        "image": 2
+      },
+      {
+        "name": "Fjern intro og pauser (valgfritt)",
+        "text": "Trykk på «Klipp video» for å fjerne ventetiden før start og spørsmålsrunden du ikke trenger.",
+        "image": 3
+      },
+      {
+        "name": "Trykk på «Trekk ut lyd»",
+        "text": "Trykk på «Trekk ut lyd» – lydsporet konverteres rett på iPhone på sekunder, og ingenting lastes opp til internett.",
+        "image": 2
+      },
+      {
+        "name": "Arkiver i mappen «Forelesninger»",
+        "text": "Trykk på Del → Arkiver i Filer og lag en mappe for hvert fag, så finner du opptakene raskt.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Hvorfor det er praktisk å lære med lyd",
+      "html": "<ul>\n<li><strong>Små filer:</strong> En time lyd tar mye mindre plass enn en time video.</li>\n<li><strong>Skjermen av:</strong> Lytt med låst telefon og spar batteri.</li>\n<li><strong>Hvor som helst:</strong> På bussen, på tur, på treningssenteret – ingen Wi‑Fi nødvendig.</li>\n</ul>"
+    },
+    {
+      "heading": "Gjør det om til notater",
+      "html": "<p>Trenger du tekst? Importer lyden i transkripsjonsappen du allerede bruker, og søk i teksten.</p>"
+    },
+    {
+      "heading": "Sjekk reglene",
+      "html": "<p>Mange lærested tillater at forelesninger tas opp til eget bruk, men ikke at de deles. Sjekk reglene for faget før du tar opp eller deler en forelesning.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man høre på video på iPhone med skjermen av?",
+      "answer": "De fleste videospillere stopper når telefonen låses. Konverterer du videoen til MP3, kan du lytte med skjermen av i Filer eller i hvilken som helst lydspiller."
+    },
+    {
+      "question": "Fungerer det med en forelesning på en time?",
+      "answer": "Ja. Lange opptak behandles på samme måte, det tar bare litt lenger tid."
+    },
+    {
+      "question": "Kan man konvertere opptak fra Zoom og webinarer?",
+      "answer": "Ja, så snart MP4-opptaket ligger i Bilder eller Filer på iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

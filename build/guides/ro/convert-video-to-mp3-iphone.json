@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "video în mp3 iphone",
+  "title": "Cum transformi un video în MP3 pe iPhone — rapid și gratuit",
+  "description": "Transformă orice video de pe iPhone în MP3 în câteva secunde cu un convertor gratuit. Direct din Poze, fără upload, cu decupare înainte de export. Vezi pașii.",
+  "h1": "Cum transformi un video în MP3 pe iPhone",
+  "eyebrow": "Video în MP3",
+  "card_title": "Video în MP3",
+  "card_summary": "Orice video de pe iPhone ca MP3 universal.",
+  "quick_answer": "Deschide videoclipul în Poze, atinge Partajează și alege Extract Audio from Video⁺. Decupează dacă e nevoie, atinge „Extrage audio” și exportă ca MP3. MP3-ul rămâne pe iPhone și îl poți salva în Fișiere, trimite prin AirDrop sau în orice aplicație. Fără calculator, fără upload, fără cont.",
+  "intro": "<p>MP3 este cel mai compatibil format audio: merge în orice mașină, pe orice calculator și în orice program. Iată cum transformi orice video de pe iPhone în MP3 fără să lași telefonul din mână.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Extrage ca MP3",
+        "text": "Atinge „Extrage audio” și alege MP3. Conversia are loc pe iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Salvează sau partajează fișierul audio",
+        "text": "Noul fișier audio apare în bibliotecă. Atinge Partajează pentru a-l salva în Fișiere, a-l trimite prin AirDrop sau în orice aplicație.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "De ce o aplicație și nu un convertor online?",
+      "html": "<p>Convertoarele online te obligă să încarci tot videoclipul, să aștepți și apoi să descarci din nou MP3-ul — lent pe date mobile și riscant pentru videoclipuri private. Aplicația funcționează offline, păstrează fișierul pe dispozitiv și decupează înainte de conversie. Comparație: <a href=\"/ro/guides/extract-audio-online-vs-app/\">online sau aplicație</a>.</p>"
+    },
+    {
+      "heading": "Ce videoclipuri poți transforma în MP3?",
+      "html": "<p>Tot ce redă iPhone-ul: filmări cu camera (<a href=\"/ro/guides/mov-to-mp3-iphone/\">MOV</a>), clipuri descărcate (<a href=\"/ro/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/ro/guides/screen-recording-to-audio-iphone/\">înregistrări de ecran</a> și videoclipuri primite prin Mesaje, WhatsApp sau AirDrop.</p>"
+    },
+    {
+      "heading": "Ce faci cu MP3-ul",
+      "html": "<ul>\n<li>Îl salvezi în <strong>Fișiere</strong> și îl asculți offline.</li>\n<li>Îl trimiți pe Mac prin <strong>AirDrop</strong>.</li>\n<li>Faci din 30 de secunde un <a href=\"/ro/guides/video-to-ringtone-iphone/\">ton de apel</a>.</li>\n<li>Îl imporți în GarageBand, CapCut sau un editor de podcast.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Poate iPhone-ul să transforme un video în MP3 fără aplicație?",
+      "answer": "Nu direct. Scurtăturile salvează sunetul doar ca M4A, nu MP3. Pentru MP3 pe iPhone ai nevoie de o aplicație de conversie sau de un site."
+    },
+    {
+      "question": "Conversia în MP3 este gratuită?",
+      "answer": "Da, conversia de bază în Extract Audio from Video⁺ este gratuită. Achizițiile din aplicație adaugă funcții extra."
+    },
+    {
+      "question": "Am nevoie de Wi-Fi pentru a transforma un video în MP3?",
+      "answer": "Nu. Conversia are loc pe iPhone și funcționează offline. Doar videoclipurile din iCloud trebuie descărcate întâi."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

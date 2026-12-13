@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "ekran kaydı ses çıkarma iphone",
+  "title": "iPhone’da ekran kaydının sesi nasıl alınır? (MP3, M4A)",
+  "description": "iPhone ekran kaydını MP3 veya M4A ses dosyasına çevir. Kaydın neden sessiz olduğunu öğren, doğru kısmı kırp ve sesi kaydet. Kolay adımlarla anlatıyoruz.",
+  "h1": "iPhone’da ekran kaydının sesi nasıl alınır?",
+  "eyebrow": "Ekran kaydı",
+  "card_title": "Ekran kaydının sesi",
+  "card_summary": "Sesi kaydet ve neden eksik olduğunu öğren.",
+  "quick_answer": "iPhone ekran kayıtları Fotoğraflar’a video olarak kaydedilir. Sesini almak için kaydı aç, Paylaş’a dokun, Extract Audio from Video⁺ uygulamasını seç, gerekirse kırp ve “Sesi Çıkar”a dokun. Dosya sessizse kayıt hiç ses almamış demektir — kayıttan önce mikrofonu aç.",
+  "intro": "<p>Ekran kaydı; sesli mesajları, hoparlördeki aramaları veya bir uygulamadaki klipleri saklamanın yaygın bir yoludur. Sadece sesi tutmanın yolu şu.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Kaydı Fotoğraflar’da bul",
+        "text": "Ekran kayıtları Fotoğraflar → “Ortam Türleri” → “Ekran Kayıtları”nda bulunur.",
+        "image": 2
+      },
+      {
+        "name": "Uygulamaya gönder",
+        "text": "Kaydı aç, Paylaş’a dokun ve uygulamayı seç.",
+        "image": 2
+      },
+      {
+        "name": "İstediğin kısmı kırp (isteğe bağlı)",
+        "text": "“Videoyu Kırp”a dokun, sarı işaretleri istediğin kısmın başına ve sonuna sürükle, dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "Çıkar ve kaydet",
+        "text": "“Sesi Çıkar”a dokun ve MP3’ü ya da M4A’yı Dosyalar’a kaydet.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Ekran kaydım neden sessiz?",
+      "html": "<ul>\n<li><strong>Mikrofon kapalı:</strong> Denetim Merkezi’nde ekran kaydı düğmesine basılı tut ve sesini kaydetmek için “Mikrofon”u aç.</li>\n<li><strong>Sessiz mod:</strong> Bazı uygulamalar sessiz modda ses çıkarmaz.</li>\n<li><strong>Korumalı içerik:</strong> Birçok yayın uygulaması ekran kayıtlarında sesi engeller — bu kasıtlıdır ve aşılamaz.</li>\n</ul>"
+    },
+    {
+      "heading": "Gizliliğe saygı göster",
+      "html": "<p>Aramaları veya konuşmaları yalnızca tüm katılımcıların onayıyla ve ülkendeki yasalara uygun şekilde kaydet ve sakla.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ekran kaydını MP3’e çevirebilir miyim?",
+      "answer": "Evet. Ekran kayıtları normal videolardır; sesleri MP3 veya M4A olarak kaydedilebilir."
+    },
+    {
+      "question": "iPhone ekran kayıtlarını nereye kaydeder?",
+      "answer": "Fotoğraflar uygulamasında, “Ortam Türleri” → “Ekran Kayıtları” altına."
+    },
+    {
+      "question": "Ekran kaydımda neden hiçbir şey duyulmuyor?",
+      "answer": "Mikrofon kapalıydı ya da kaydedilen uygulama sesi engelliyor. Çıkarmadan önce kaydın sesli oynatıldığını kontrol et."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "klippa ljud från video iphone",
+  "title": "Så klipper du ut en del av ljudet från en video på iPhone",
+  "description": "Behöver du bara 10 sekunder ljud? Trimma videon på iPhone och spara bara den delen som MP3 eller M4A. Markörer, förhandslyssning och export – gratis.",
+  "h1": "Så extraherar du bara en del av ljudet från en video på iPhone",
+  "eyebrow": "Trimning",
+  "card_title": "Klipp ut en del av ljudet",
+  "card_summary": "Trimning på sekunden.",
+  "quick_answer": "För att klippa ut en del av ljudet från en video på iPhone öppnar du den i Extrahera ljud från video⁺, trycker på ”Trimma video”, drar de gula start- och slutmarkörerna runt önskad del, trycker på ”Spara” och sedan på ”Extrahera ljud”. Bara den valda delen sparas som MP3 eller M4A.",
+  "intro": "<p>Oftast behöver du inte hela ljudspåret utan ett citat, en refräng eller en ljudeffekt. Trimmar du först får du ett litet och rent klipp.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Öppna appen och välj en video",
+        "text": "Öppna Extrahera ljud från video⁺ och välj en video från Bilder eller Filer. Snabbare: tryck på Dela på videon i Bilder och välj ”Extrahera ljud”.",
+        "image": 2
+      },
+      {
+        "name": "Tryck på ”Trimma video”",
+        "text": "Tryck på ”Trimma video” på extraheringsskärmen för att öppna tidslinjen.",
+        "image": 2
+      },
+      {
+        "name": "Dra markörerna",
+        "text": "Dra den vänstra gula markören till början och den högra till slutet. Tiden för urvalet visas bredvid. Lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Extrahera och spara",
+        "text": "Tryck på ”Extrahera ljud” – bara den trimmade delen exporteras. Skicka den eller spara den i Filer.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tips för exakt trimning",
+      "html": "<ul>\n<li>Lämna en halv sekund före och efter talet så att du inte klipper av ord.</li>\n<li>För en ringsignal väljer du högst 30 sekunder.</li>\n<li>Behöver du flera delar ur samma video? Upprepa trimningen för varje – alla filer sparas i biblioteket.</li>\n</ul>"
+    },
+    {
+      "heading": "Det här brukar man klippa ut",
+      "html": "<p>En mening ur ett tal, refrängen i en låt, en ljudeffekt för redigering, ett barns första ord eller den viktigaste minuten ur en lång mötesinspelning.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man trimma ljudet från en video på iPhone?",
+      "answer": "Ja. Trimma videon till önskad del i Extrahera ljud från video⁺ och extrahera ljudet – bara den delen sparas."
+    },
+    {
+      "question": "Ändrar trimningen originalvideon?",
+      "answer": "Nej. Originalet i Bilder förblir oförändrat; bara den exporterade ljudfilen trimmas."
+    },
+    {
+      "question": "Kan man klippa ut flera delar ur samma video?",
+      "answer": "Ja. Trimma och extrahera ljudet igen för varje del du behöver."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-27",
+  "keywords": "iphone mov转mp3",
+  "title": "iPhone上MOV转MP3：提取相机拍摄视频里的声音",
+  "description": "iPhone相机拍的视频都是MOV格式。直接在手机上把MOV转成MP3：选择视频、裁剪、轻点“提取音频”。免费且离线可用，不需要电脑，视频也不会上传到任何服务器。",
+  "h1": "如何在iPhone上把MOV转成MP3",
+  "eyebrow": "MOV转MP3",
+  "card_title": "MOV转MP3",
+  "card_summary": "提取iPhone相机视频里的声音。",
+  "quick_answer": "iPhone相机拍摄的视频都以MOV格式保存。要得到MP3，在“照片”中打开视频，轻点共享 →“提取音频”，按需裁剪后在从视频提取音频⁺中轻点“提取音频”。MP3会保存在iPhone上，不需要电脑。",
+  "intro": "<p>MOV是Apple的视频格式，iPhone相机就用它录制：演唱会、演讲、朋友弹吉他、想留住的声音。转成MP3后，随时随地都能听。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "把视频发送到应用",
+        "text": "在“照片”或“文件”中打开视频，轻点共享按钮并选择“提取音频”。应用会打开，视频已自动载入。",
+        "image": 2
+      },
+      {
+        "name": "裁剪需要的片段（可选）",
+        "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
+        "image": 3
+      },
+      {
+        "name": "轻点“提取音频”",
+        "text": "轻点“提取音频”，音轨会在iPhone上几秒内完成转换，不会上传到网络。",
+        "image": 2
+      },
+      {
+        "name": "存储或分享文件",
+        "text": "完成的音频文件会出现在资料库中。轻点共享按钮，即可存储到“文件”、通过隔空投送发送，或分享到任意应用。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "什么时候需要MOV转MP3",
+      "html": "<ul>\n<li>保存你拍摄的演唱会或演出的声音。</li>\n<li>把祝酒词或演讲变成留作纪念的音频。</li>\n<li>把排练录音发给乐队，不用发送超大的视频。</li>\n<li>在路上收听<a href=\"/zh/guides/lecture-video-to-audio-iphone/\">录下的讲座</a>。</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC、4K和电影效果模式",
+      "html": "<p>HEVC和4K视频的处理方式相同。只转换声音，所以即使是非常大的MOV文件，也能得到小巧的音频文件。</p>"
+    },
+    {
+      "heading": "为什么不必用电脑",
+      "html": "<p>为了声音把几个GB的MOV传到电脑上，比直接在手机上转换还慢。应用会在视频所在的地方完成转换。</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone拍摄的视频是什么格式？",
+      "answer": "iPhone相机录制MOV文件，通常为HEVC或H.264视频编码，搭配AAC音频。"
+    },
+    {
+      "question": "MOV转MP3会损失音质吗？",
+      "answer": "应用会保留原始录音的音质：MP3听起来和播放视频时一样。"
+    },
+    {
+      "question": "可以把MOV存储为M4A吗？",
+      "answer": "可以，选择M4A格式即可。它适合做铃声和在Apple应用中使用。"
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

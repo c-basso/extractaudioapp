@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "extrage audio din video iphone fără aplicație",
+  "title": "Audio din video pe iPhone fără aplicație (Scurtături)",
+  "description": "Poți extrage sunetul din video pe iPhone fără să instalezi nimic, cu Scurtături și „Codifică media”. Configurare, limite (doar M4A) și o metodă mai rapidă.",
+  "h1": "Cum extragi audio din video pe iPhone fără aplicație",
+  "eyebrow": "Scurtături sau aplicație",
+  "card_title": "Fără aplicație (Scurtături)",
+  "card_summary": "Rețeta gratuită cu Scurtături și limitele ei.",
+  "quick_answer": "Fără o aplicație în plus folosești o scurtătură: adaugă acțiunea „Codifică media”, activează „Doar audio”, adaugă „Salvează fișierul” și activează „Afișează în foaia de partajare”. Apoi partajează videoclipul cu scurtătura. Salvează doar M4A și nu decupează — pentru MP3 sau fragmente scurte, o aplicație e mai rapidă.",
+  "intro": "<p>Aplicația gratuită Scurtături de la Apple poate separa sunetul de un videoclip. Configurarea durează cam două minute. Iată rețeta exactă — și limitele ei.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Creează o scurtătură nouă",
+        "text": "Deschide Scurtături, atinge + și numește-o „Sunet din video”.",
+        "image": 2
+      },
+      {
+        "name": "Adaugă „Codifică media”",
+        "text": "Atinge „Adaugă o acțiune”, caută „Codifică media”, adaug-o, extinde opțiunile și activează „Doar audio”.",
+        "image": 2
+      },
+      {
+        "name": "Adaugă „Salvează fișierul”",
+        "text": "Adaugă acțiunea „Salvează fișierul” ca rezultatul să ajungă în Fișiere.",
+        "image": 4
+      },
+      {
+        "name": "Afișeaz-o în Partajează",
+        "text": "Deschide setările scurtăturii (pictograma i), activează „Afișează în foaia de partajare” și permite „Media”. Acum partajează un video din Poze și alege scurtătura.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Limitele metodei cu Scurtături",
+      "html": "<ul>\n<li><strong>Doar M4A</strong> — fără MP3.</li>\n<li><strong>Fără decupare</strong> — se salvează mereu toată pista.</li>\n<li><strong>Fără bibliotecă</strong> — fișierele ajung în Fișiere și trebuie să le cauți și să le redenumești singur.</li>\n<li>La videoclipuri lungi, scurtătura se poate opri fără un mesaj clar.</li>\n</ul>"
+    },
+    {
+      "heading": "Alternativa dintr-o atingere",
+      "html": "<p>Extract Audio from Video⁺ face același lucru, dar cu decupare, alegere între MP3 și M4A și o bibliotecă cu tot ce ai extras. Aplicația e și ea în meniul Partajează, deci e la fel de rapidă — și nu ai nimic de configurat.</p>"
+    },
+    {
+      "heading": "Alte metode fără aplicație",
+      "html": "<p>Și iMovie sau GarageBand pot separa sunetul, dar cu mai mulți pași și formate de export limitate. Site-urile funcționează, dar trebuie să încarci videoclipul — vezi <a href=\"/ro/guides/extract-audio-online-vs-app/\">online sau aplicație</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are iPhone-ul un extractor audio integrat?",
+      "answer": "Nu ca buton în Poze. Cel mai aproape este acțiunea „Codifică media” cu „Doar audio” din aplicația Scurtături."
+    },
+    {
+      "question": "În ce format salvează scurtătura?",
+      "answer": "În M4A. Cu Scurtături nu poți salva MP3."
+    },
+    {
+      "question": "Poate scurtătura să decupeze sunetul?",
+      "answer": "Nu comod. Pentru decupare folosește o aplicație cu cronologie, precum Extract Audio from Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

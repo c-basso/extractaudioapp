@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "csengőhang videóból iphone",
+  "title": "Csengőhang készítése videóból iPhone-on (iOS 26 és 18)",
+  "description": "Készítsen bármely videóból iPhone-csengőhangot: vágja a hangot 30 másodpercre, mentse a Fájlokba, és koppintson: Megosztás → „Használat csengőhangként”.",
+  "h1": "Hogyan készíthető csengőhang videóból iPhone-on",
+  "eyebrow": "Csengőhangok",
+  "card_title": "Csengőhang videóból",
+  "card_summary": "„Használat csengőhangként” iOS 26-ban – négy lépésben.",
+  "quick_answer": "Csengőhang készítéséhez nyissa meg a videót a(z) Hang kinyerése videóból⁺ alkalmazásban, vágja legfeljebb 30 másodpercre, nyerje ki a hangot M4A-ba vagy MP3-ba, és mentse a Fájlokba. iOS 26-ban tartsa lenyomva a fájlt a Fájlokban, és koppintson a Megosztás → „Használat csengőhangként” lehetőségre. Régebbi iOS-en importálja a hangot a GarageBandbe, és exportálja csengőhangként.",
+  "intro": "<p>Nevetés, egy dal a buliról, kutyaugatás – a videói bármely hangjából lehet csengőhang. iOS 26-ban ez egyszerű, ha van hangfájlja.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Vágja 30 másodpercre",
+        "text": "Koppintson a „Videó vágása” gombra, és jelöljön ki legfeljebb 30 másodpercet – ez a csengőhang korlátja.",
+        "image": 3
+      },
+      {
+        "name": "Nyerje ki és mentse a Fájlokba",
+        "text": "Koppintson a „Hang kinyerése” gombra (M4A vagy MP3), majd a Megosztás → Mentés a Fájlokba lehetőségre.",
+        "image": 4
+      },
+      {
+        "name": "Használat csengőhangként",
+        "text": "A Fájlokban tartsa lenyomva a hangfájlt, és koppintson a Megosztás → „Használat csengőhangként” lehetőségre (iOS 26). Ellenőrizze: Beállítások → Hangok és haptika → Csengőhang.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "iOS 18-on: a GarageBand-módszer",
+      "html": "<ol>\n<li>Nyerje ki és vágja meg a hangot a fentiek szerint, és mentse a Fájlokba.</li>\n<li>Nyissa meg a GarageBandet, hozzon létre „Hangrögzítő” projektet, és váltson sávnézetre.</li>\n<li>Nyissa meg a hurokböngészőt → Fájlok → „Elemek tallózása a Fájlok appból”, és húzza a hangot a sávra.</li>\n<li>Térjen vissza a „Dalaim” részhez, tartsa lenyomva a projektet → Megosztás → Csengőhang → Exportálás.</li>\n</ol>"
+    },
+    {
+      "heading": "Miért nincs „Használat csengőhangként” lehetőség",
+      "html": "<ul>\n<li>A fájl hosszabb 30 másodpercnél – vágja újra.</li>\n<li>A fájl nem MP3 vagy M4A formátumú.</li>\n<li>Az iPhone-on még nincs iOS 26 – használja a GarageBandet.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Milyen hosszú lehet egy csengőhang iPhone-on?",
+      "answer": "A hangfájlokból készült egyéni csengőhangok legfeljebb 30 másodpercesek lehetnek."
+    },
+    {
+      "question": "Milyen formátum kell az iPhone-csengőhanghoz?",
+      "answer": "iOS 26-ban a „Használat csengőhangként” funkcióval 30 másodpercnél rövidebb MP3- vagy M4A-fájlok állíthatók be."
+    },
+    {
+      "question": "Beállítható közvetlenül egy videó csengőhangnak?",
+      "answer": "Nem. Előbb nyerje ki a hangot a videóból, majd a hangfájlt állítsa be csengőhangnak."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

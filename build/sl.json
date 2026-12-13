@@ -20,11 +20,15 @@
     "geo_region": "SI",
     "geo_placename": "Slovenia"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Izvleči zvok iz videa",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "EUR"
   },
   "nav": {
     "how": "Kako deluje",
@@ -172,7 +176,18 @@
     "title": "Vodiči za vsako nalogo „video v zvok“",
     "subtitle": "Odgovori korak za korakom na najpogostejša vprašanja – s posnetki zaslona.",
     "all_label": "Vsi vodiči",
-    "read_label": "Preberite"
+    "read_label": "Preberite",
+    "labels": {
+      "home": "Domov",
+      "guides": "Vodiči",
+      "reading_time": "{n} min branja"
+    },
+    "hub": {
+      "title": "Vodiči: kako izvleči zvok iz videa na iPhonu (MP3, M4A)",
+      "h1": "Kako izvleči zvok iz videa na iPhonu: vsi vodiči",
+      "subtitle": "Izberite nalogo. Vsak vodič ima kratek odgovor, natančne korake s posnetki zaslona in rešitve pogostih težav.",
+      "description": "Vodiči korak za korakom za iPhone: zvok iz videa, MP4 in MOV v MP3 ali M4A, obrezovanje zvoka, glasba iz videa, zvonjenja. Brezplačno in brez oblaka."
+    }
   },
   "faq": {
     "eyebrow": "Vprašanja",
@@ -257,20 +272,15 @@
     "support_text": "Podpora",
     "languages_title": "Jeziki",
     "developer_info": "Razvil Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Vse pravice pridržane."
+    "copyright": "© {year} c-basso. Vse pravice pridržane.",
+    "about_text": "O nas"
   },
   "floating_cta": {
     "text": "Prenesite brezplačno"
   },
   "guide_ui": {
-    "lang": "sl",
-    "og_locale": "sl_SI",
-    "locale": "sl-SI",
-    "home": "Domov",
-    "guides": "Vodiči",
     "guide": "Vodič",
     "updated": "Posodobljeno:",
-    "min_read": "min branja",
     "by": "avtor:",
     "quick_answer": "Kratek odgovor",
     "step_by_step": "Korak za korakom",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "zaslon za izvlek zvoka",
     "ratings": "ocen",
     "free": "Brezplačno",
-    "iphone_app": "aplikacija za iPhone",
-    "step": "Korak",
-    "hub_title": "Vodiči: kako izvleči zvok iz videa na iPhonu (MP3, M4A)",
-    "hub_description": "Vodiči korak za korakom za iPhone: zvok iz videa, MP4 in MOV v MP3 ali M4A, obrezovanje zvoka, glasba iz videa, zvonjenja. Brezplačno in brez oblaka.",
-    "hub_h1": "Kako izvleči zvok iz videa na iPhonu: vsi vodiči",
-    "hub_sub": "Izberite nalogo. Vsak vodič ima kratek odgovor, natančne korake s posnetki zaslona in rešitve pogostih težav.",
-    "published": "2026-09-28"
+    "step": "Korak"
   }
 }

@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-28",
+  "keywords": "klip lyd fra video iphone",
+  "title": "Sådan klipper du en del af lyden fra en video på iPhone",
+  "description": "Skal du kun bruge 10 sekunders lyd? Beskær videoen på iPhone, og gem kun det stykke som MP3 eller M4A. Markører, forhåndslytning og eksport – gratis.",
+  "h1": "Sådan udtrækker du kun en del af lyden fra en video på iPhone",
+  "eyebrow": "Beskæring",
+  "card_title": "Klip en del af lyden",
+  "card_summary": "Beskær præcist på sekundet.",
+  "quick_answer": "For at klippe en del af lyden fra en video på iPhone skal du åbne den i Udtræk lyd fra video⁺, trykke på »Beskær video«, trække de gule start- og slutmarkører rundt om det ønskede stykke, trykke på »Gem« og derefter på »Udtræk lyd«. Kun det valgte stykke gemmes som MP3 eller M4A.",
+  "intro": "<p>Oftest skal du ikke bruge hele lydsporet, men et citat, et omkvæd eller en lydeffekt. Beskærer du først, får du et lille og rent klip.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Åbn appen, og vælg en video",
+        "text": "Åbn Udtræk lyd fra video⁺, og vælg en video fra Fotos eller Filer. Hurtigere: Tryk på Del på videoen i Fotos, og vælg »Udtræk lyd«.",
+        "image": 2
+      },
+      {
+        "name": "Tryk på »Beskær video«",
+        "text": "Tryk på »Beskær video« på udtræksskærmen for at åbne tidslinjen.",
+        "image": 2
+      },
+      {
+        "name": "Træk markørerne",
+        "text": "Træk den venstre gule markør til starten og den højre til slutningen. Tiden for markeringen vises ved siden af. Lyt, og tryk på »Gem«.",
+        "image": 3
+      },
+      {
+        "name": "Udtræk og gem",
+        "text": "Tryk på »Udtræk lyd« – kun den beskårne del eksporteres. Send den, eller gem den i Filer.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Tips til præcis beskæring",
+      "html": "<ul>\n<li>Lad et halvt sekund være før og efter talen, så du ikke klipper ord af.</li>\n<li>Til en ringetone skal du højst vælge 30 sekunder.</li>\n<li>Skal du bruge flere stykker fra samme video? Gentag beskæringen for hvert – alle filer gemmes i biblioteket.</li>\n</ul>"
+    },
+    {
+      "heading": "Det klipper folk typisk ud",
+      "html": "<p>En enkelt sætning fra en tale, omkvædet i en sang, en lydeffekt til redigering, et barns første ord eller det vigtigste minut fra en lang mødeoptagelse.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man beskære lyden fra en video på iPhone?",
+      "answer": "Ja. Beskær videoen til det ønskede stykke i Udtræk lyd fra video⁺, og udtræk lyden – kun det stykke gemmes."
+    },
+    {
+      "question": "Ændrer beskæringen den oprindelige video?",
+      "answer": "Nej. Originalen i Fotos forbliver uændret, kun den eksporterede lydfil beskæres."
+    },
+    {
+      "question": "Kan man klippe flere stykker fra samme video?",
+      "answer": "Ja. Beskær og udtræk lyden igen for hvert stykke, du skal bruge."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

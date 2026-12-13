@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 ke mp3 iphone",
+  "title": "MP4 ke MP3 di iPhone: penukar percuma tanpa muat naik",
+  "description": "Tukar MP4 ke MP3 di iPhone secara percuma: buka fail dalam Fail atau Foto, kemudian ketik Kongsi → “Ekstrak Audio”. Berfungsi di luar talian, dengan potongan.",
+  "h1": "Cara tukar MP4 ke MP3 di iPhone",
+  "eyebrow": "MP4 ke MP3",
+  "card_title": "MP4 ke MP3 di iPhone",
+  "card_summary": "MP4 yang dimuat turun dari Fail dan Foto ke MP3.",
+  "quick_answer": "Untuk menukar MP4 ke MP3 di iPhone, buka fail dalam Fail atau Foto, ketik Kongsi dan pilih “Ekstrak Audio”. Dalam Ekstrak Audio daripada Video⁺, potong jika mahu, ketik “Ekstrak Audio”, pilih MP3 dan simpan. Percuma, pada peranti, tanpa internet.",
+  "intro": "<p>Fail MP4 biasanya datang sebagai muat turun, lampiran e-mel atau melalui AirDrop, jadi ia sering berada dalam apl <strong>Fail</strong>, bukan dalam Foto. Apl ini berfungsi dengan kedua-duanya.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Cari fail MP4",
+        "text": "Buka Fail (Muat Turun, iCloud Drive atau “Pada iPhone Saya”) atau Foto dan cari MP4.",
+        "image": 2
+      },
+      {
+        "name": "Hantar ke “Ekstrak Audio”",
+        "text": "Tekan lama pada fail dan pilih Kongsi → “Ekstrak Audio”. MP4 dibuka dalam apl.",
+        "image": 2
+      },
+      {
+        "name": "Potong bahagian yang dikehendaki (pilihan)",
+        "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Simpan sebagai MP3",
+        "text": "Ketik “Ekstrak Audio”, pilih MP3, kemudian Kongsi → Simpan ke Fail supaya MP3 berada di sebelah MP4 asal.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perbezaan MP4 dan MP3",
+      "html": "<p>MP4 ialah bekas yang mengandungi gambar dan bunyi; MP3 hanya mengandungi bunyi. Apabila MP4 ditukar ke MP3, trek audio dikekalkan dan gambar dibuang: fail menjadi jauh lebih kecil dan boleh dimainkan dalam mana-mana pemain.</p>"
+    },
+    {
+      "heading": "MP4 daripada WhatsApp, Telegram dan e-mel",
+      "html": "<p>Simpan lampiran dahulu: dalam sembang, buka video → Kongsi → “Simpan Video” (ke Foto) atau “Simpan ke Fail”. Kemudian ikut langkah di atas. Tukar hanya video anda sendiri atau video yang anda ada hak.</p>"
+    },
+    {
+      "heading": "Perlukan M4A?",
+      "html": "<p>Untuk nada dering dan apl Apple, M4A lebih sesuai. Lihat <a href=\"/ms/guides/video-to-m4a-iphone/\">cara simpan video sebagai M4A di iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bolehkah MP4 ditukar ke MP3 secara percuma di iPhone?",
+      "answer": "Boleh. Ekstrak Audio daripada Video⁺ menukar MP4 ke MP3 secara percuma terus pada peranti. Pembelian dalam apl membuka ciri tambahan."
+    },
+    {
+      "question": "Adakah MP3 lebih kecil daripada MP4?",
+      "answer": "Ya, biasanya jauh lebih kecil: trek video dibuang dan hanya bunyi yang tinggal."
+    },
+    {
+      "question": "Bolehkah menukar banyak fail MP4?",
+      "answer": "Boleh. Tukar satu demi satu – semua MP3 disimpan dalam pustaka apl."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

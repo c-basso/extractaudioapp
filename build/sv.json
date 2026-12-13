@@ -20,11 +20,15 @@
     "geo_region": "SE",
     "geo_placename": "Sweden"
   },
+  "header": {
+    "app_name": "Extrahera ljud från video⁺"
+  },
   "app_info": {
     "name": "Extrahera ljud från video⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "SEK"
   },
   "nav": {
     "how": "Så fungerar det",
@@ -172,7 +176,18 @@
     "title": "Guider för alla uppgifter med ”video till ljud”",
     "subtitle": "Steg-för-steg-svar på de vanligaste frågorna – med skärmbilder.",
     "all_label": "Alla guider",
-    "read_label": "Läs"
+    "read_label": "Läs",
+    "labels": {
+      "home": "Startsida",
+      "guides": "Guider",
+      "reading_time": "{n} min läsning"
+    },
+    "hub": {
+      "title": "Guider: extrahera ljud från video på iPhone (MP3 och M4A)",
+      "h1": "Så extraherar du ljud från video på iPhone: alla guider",
+      "subtitle": "Välj din uppgift. Varje guide har ett kort svar, exakta steg med skärmbilder och lösningar på vanliga problem.",
+      "description": "Steg-för-steg-guider för iPhone: ljud från video, MP4 och MOV till MP3 eller M4A, trimma ljud, ta musik från video, skapa ringsignaler. Gratis, utan moln."
+    }
   },
   "faq": {
     "eyebrow": "Frågor",
@@ -257,20 +272,15 @@
     "support_text": "Support",
     "languages_title": "Språk",
     "developer_info": "Utvecklad av Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Alla rättigheter förbehållna."
+    "copyright": "© {year} c-basso. Alla rättigheter förbehållna.",
+    "about_text": "Om oss"
   },
   "floating_cta": {
     "text": "Ladda ner gratis"
   },
   "guide_ui": {
-    "lang": "sv",
-    "og_locale": "sv_SE",
-    "locale": "sv-SE",
-    "home": "Startsida",
-    "guides": "Guider",
     "guide": "Guide",
     "updated": "Uppdaterad:",
-    "min_read": "min läsning",
     "by": "av",
     "quick_answer": "Kort svar",
     "step_by_step": "Steg för steg",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "skärm för ljudextrahering",
     "ratings": "betyg",
     "free": "Gratis",
-    "iphone_app": "app för iPhone",
-    "step": "Steg",
-    "hub_title": "Guider: extrahera ljud från video på iPhone (MP3 och M4A)",
-    "hub_description": "Steg-för-steg-guider för iPhone: ljud från video, MP4 och MOV till MP3 eller M4A, trimma ljud, ta musik från video, skapa ringsignaler. Gratis, utan moln.",
-    "hub_h1": "Så extraherar du ljud från video på iPhone: alla guider",
-    "hub_sub": "Välj din uppgift. Varje guide har ett kort svar, exakta steg med skärmbilder och lösningar på vanliga problem.",
-    "published": "2026-09-28"
+    "step": "Steg"
   }
 }

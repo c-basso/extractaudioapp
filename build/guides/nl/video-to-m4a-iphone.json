@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "video naar m4a iphone",
+  "title": "Video naar M4A omzetten op je iPhone — MP4 en MOV naar M4A",
+  "description": "Bewaar het geluid van je video’s als M4A voor beltonen, GarageBand en Apple-apps. Gratis, op je toestel en met bijsnijden. Van MP4 of MOV naar M4A in 4 tikken.",
+  "h1": "Zo zet je een video om naar M4A op je iPhone",
+  "eyebrow": "Video naar M4A",
+  "card_title": "Video naar M4A",
+  "card_summary": "Apples formaat voor beltonen en GarageBand.",
+  "quick_answer": "Om een video naar M4A om te zetten op je iPhone, stuur je hem vanuit Foto’s of Bestanden via Deel naar Audio uit Video naar MP3⁺, snijd je eventueel bij, tik je op ‘Audio extraheren’ en kies je M4A. Je krijgt een M4A-bestand (AAC) dat werkt in GarageBand, iMovie, audiospelers en als beltoon.",
+  "intro": "<p>M4A is Apples eigen audioformaat. Bij vergelijkbare kwaliteit is het kleiner dan MP3 — en het is precies het formaat dat de iPhone verwacht voor beltonen en GarageBand-projecten.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Snijd het gewenste stuk bij (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’, sleep de gele markeringen naar het begin en einde van het stuk dat je wilt, luister even en tik op ‘Bewaar’.",
+        "image": 3
+      },
+      {
+        "name": "Extraheer als M4A",
+        "text": "Tik op ‘Audio extraheren’ en kies M4A.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar of deel het audiobestand",
+        "text": "Het nieuwe audiobestand verschijnt in je bibliotheek. Tik op Deel om het in Bestanden te bewaren, via AirDrop te versturen of naar elke app te sturen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A of MP3: wanneer kies je M4A?",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Ideaal voor</td><td>iPhone, Mac, beltonen, GarageBand</td><td>Al het andere: Windows, Android, auto</td></tr>\n<tr><td>Bestandsgrootte</td><td>Kleiner bij dezelfde kwaliteit</td><td>Iets groter</td></tr>\n<tr><td>Compatibiliteit</td><td>Zeer goed</td><td>Universeel</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Gebruik de M4A als beltoon",
+      "html": "<p>In iOS 26 kun je een M4A van minder dan 30 seconden direct vanuit Bestanden als beltoon instellen. Volledige uitleg: <a href=\"/nl/guides/video-to-ringtone-iphone/\">een beltoon maken van een video</a>.</p>"
+    },
+    {
+      "heading": "Open hem in GarageBand of iMovie",
+      "html": "<p>Bewaar de M4A in Bestanden en importeer hem via de bestandsbrowser van GarageBand of iMovie als achtergrondmuziek, voice-over of geluidseffect.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is M4A beter dan MP3?",
+      "answer": "Bij dezelfde bitrate klinkt M4A (AAC) meestal even goed of beter en is het kleiner. MP3 werkt op meer apparaten."
+    },
+    {
+      "question": "Kan ik M4A maken met Opdrachten?",
+      "answer": "Ja, de actie ‘Codeer media’ met ‘Alleen audio’ maakt een M4A. Maar die kan niet bijsnijden of MP3 exporteren — de app kan dat wel."
+    },
+    {
+      "question": "Is omzetten naar M4A gratis?",
+      "answer": "Ja, de basisfunctie van Audio uit Video naar MP3⁺ is gratis, inclusief export naar M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

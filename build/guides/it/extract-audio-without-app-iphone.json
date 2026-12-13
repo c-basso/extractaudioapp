@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "estrarre audio da video iphone senza app",
+  "title": "Estrarre l’audio da un video su iPhone senza app (Comandi)",
+  "description": "Puoi estrarre l’audio su iPhone senza installare nulla, con Comandi e «Codifica contenuto multimediale». Configurazione, limiti (solo M4A) e alternativa rapida.",
+  "h1": "Come estrarre l’audio da un video su iPhone senza app",
+  "eyebrow": "Comandi o app",
+  "card_title": "Senza app (Comandi)",
+  "card_summary": "La ricetta gratuita di Comandi e i suoi limiti.",
+  "quick_answer": "Senza app aggiuntive si usa un comando rapido: aggiungi l’azione «Codifica contenuto multimediale», attiva «Solo audio», aggiungi «Salva file» e attiva «Mostra nel foglio di condivisione». Poi condividi il video con il comando. Esporta solo M4A e non taglia: per MP3 o brevi estratti un’app è più veloce.",
+  "intro": "<p>L’app gratuita Comandi di Apple sa separare l’audio da un video. La configurazione richiede circa due minuti. Ecco la ricetta esatta, con i suoi limiti.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Crea un nuovo comando",
+        "text": "Apri Comandi, tocca + e chiamalo «Audio dal video».",
+        "image": 2
+      },
+      {
+        "name": "Aggiungi «Codifica contenuto multimediale»",
+        "text": "Tocca «Aggiungi azione», cerca «Codifica contenuto multimediale», aggiungila, espandi le opzioni e attiva «Solo audio».",
+        "image": 2
+      },
+      {
+        "name": "Aggiungi «Salva file»",
+        "text": "Aggiungi l’azione «Salva file» così il risultato finisce in File.",
+        "image": 4
+      },
+      {
+        "name": "Mostralo in Condividi",
+        "text": "Apri le impostazioni del comando (icona i), attiva «Mostra nel foglio di condivisione» e consenti «Contenuto multimediale». Ora condividi un video da Foto e scegli il comando.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "I limiti del metodo con Comandi",
+      "html": "<ul>\n<li><strong>Solo M4A</strong>: niente MP3.</li>\n<li><strong>Nessun taglio</strong>: viene sempre salvata tutta la traccia.</li>\n<li><strong>Nessuna libreria</strong>: i file finiscono in File e vanno cercati e rinominati a mano.</li>\n<li>Con video lunghi il comando può fermarsi senza un errore chiaro.</li>\n</ul>"
+    },
+    {
+      "heading": "L’alternativa in un tocco",
+      "html": "<p>Estrarre Audio da Video⁺ fa la stessa cosa con taglio, scelta tra MP3 e M4A e una libreria con tutto ciò che estrai. Anche l’app è nel menu Condividi, quindi è altrettanto veloce — e non c’è nulla da configurare.</p>"
+    },
+    {
+      "heading": "Altre soluzioni senza app",
+      "html": "<p>Anche iMovie e GarageBand possono separare l’audio, ma con più passaggi e formati di esportazione limitati. I siti web funzionano, ma devi caricare il video: vedi <a href=\"/it/guides/extract-audio-online-vs-app/\">online o app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’iPhone ha un estrattore audio integrato?",
+      "answer": "Non come pulsante in Foto. Il più vicino è l’azione «Codifica contenuto multimediale» con «Solo audio» nell’app Comandi."
+    },
+    {
+      "question": "In che formato salva il comando?",
+      "answer": "In M4A. Con Comandi non si può salvare in MP3."
+    },
+    {
+      "question": "Il comando può tagliare l’audio?",
+      "answer": "Non in modo comodo. Per tagliare usa un’app con timeline come Estrarre Audio da Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

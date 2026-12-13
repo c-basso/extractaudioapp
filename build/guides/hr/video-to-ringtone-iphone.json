@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "melodija zvona iz videa iphone",
+  "title": "Kako napraviti melodiju zvona iz videa na iPhoneu (iOS 26)",
+  "description": "Pretvorite bilo koji video u melodiju zvona za iPhone: skratite zvuk na 30 sekundi, spremite u Datoteke i dodirnite Dijeli → „Koristi kao melodiju zvona”.",
+  "h1": "Kako napraviti melodiju zvona iz videa na iPhoneu",
+  "eyebrow": "Melodije zvona",
+  "card_title": "Melodija zvona iz videa",
+  "card_summary": "„Koristi kao melodiju zvona” u iOS‑u 26 – u četiri koraka.",
+  "quick_answer": "Da biste napravili melodiju zvona iz videa, otvorite ga u aplikaciji Izdvoji zvuk iz videa⁺, skratite na najviše 30 sekundi, izdvojite zvuk u M4A ili MP3 i spremite u Datoteke. U iOS‑u 26 dugo pritisnite datoteku u Datotekama i dodirnite Dijeli → „Koristi kao melodiju zvona”. Na starijim verzijama iOS‑a uvezite zvuk u GarageBand i izvezite ga kao melodiju zvona.",
+  "intro": "<p>Smijeh, pjesma s zabave, lavež psa – bilo koji zvuk iz vaših videa može postati melodija zvona. U iOS‑u 26 to je jednostavno ako imate audiodatoteku.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošaljite video u aplikaciju",
+        "text": "Otvorite video u aplikaciji Foto ili Datoteke, dodirnite Dijeli i odaberite „Izdvoji zvuk”. Aplikacija se otvara s već učitanim videom.",
+        "image": 2
+      },
+      {
+        "name": "Skratite na 30 sekundi",
+        "text": "Dodirnite „Skrati video” i odaberite najviše 30 sekundi – to je ograničenje za melodiju zvona.",
+        "image": 3
+      },
+      {
+        "name": "Izdvojite i spremite u Datoteke",
+        "text": "Dodirnite „Izdvoji zvuk” (M4A ili MP3), zatim Dijeli → Spremi u Datoteke.",
+        "image": 4
+      },
+      {
+        "name": "Koristi kao melodiju zvona",
+        "text": "U Datotekama dugo pritisnite audiodatoteku i dodirnite Dijeli → „Koristi kao melodiju zvona” (iOS 26). Provjerite u Postavke → Zvukovi i haptika → Melodija zvona.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Na iOS‑u 18: način s GarageBandom",
+      "html": "<ol>\n<li>Izdvojite i skratite zvuk kako je opisano iznad i spremite ga u Datoteke.</li>\n<li>Otvorite GarageBand, napravite projekt „Snimač zvuka” i prijeđite u prikaz zapisa.</li>\n<li>Otvorite preglednik petlji → Datoteke → „Pregledaj stavke iz aplikacije Datoteke” i povucite zvuk na zapis.</li>\n<li>Vratite se na „Moje pjesme”, dugo pritisnite projekt → Dijeli → Melodija zvona → Izvezi.</li>\n</ol>"
+    },
+    {
+      "heading": "Zašto nema opcije „Koristi kao melodiju zvona”",
+      "html": "<ul>\n<li>Datoteka je dulja od 30 sekundi – skratite je ponovno.</li>\n<li>Datoteka nije u formatu MP3 ili M4A.</li>\n<li>iPhone još nema iOS 26 – koristite GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Koliko duga može biti melodija zvona na iPhoneu?",
+      "answer": "Vlastite melodije zvona iz audiodatoteka mogu trajati najviše 30 sekundi."
+    },
+    {
+      "question": "Koji format treba melodija zvona za iPhone?",
+      "answer": "U iOS‑u 26 putem „Koristi kao melodiju zvona” mogu se postaviti MP3 ili M4A datoteke kraće od 30 sekundi."
+    },
+    {
+      "question": "Može li se video izravno postaviti kao melodija zvona?",
+      "answer": "Ne. Najprije izdvojite zvuk iz videa, a zatim audiodatoteku postavite kao melodiju zvona."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

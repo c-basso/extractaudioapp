@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "pasar video de clase a audio",
+  "title": "Pasar el vídeo de una clase a audio en iPhone (MP3)",
+  "description": "Convierte clases grabadas, webinars y charlas en MP3 en tu iPhone y estudia en cualquier sitio. Archivos pequeños, escucha sin conexión y fácil de compartir.",
+  "h1": "Cómo pasar el vídeo de una clase a audio en iPhone",
+  "eyebrow": "Estudios",
+  "card_title": "Clase en vídeo a audio",
+  "card_summary": "Estudia en cualquier sitio con MP3 ligeros.",
+  "quick_answer": "Para convertir una clase en vídeo a audio, abre la grabación en Fotos o Archivos, toca «Compartir», elige Extraer Audio de Video⁺ y toca «Extraer audio». Guarda el MP3 en Archivos y escúchalo sin conexión en el transporte, en el gimnasio o con la pantalla apagada, ocupando una fracción del espacio.",
+  "intro": "<p>En una clase importa lo que se dice, no lo que se ve. En audio, la clase se convierte en un pódcast que puedes repasar donde quieras.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envía el vídeo a la app",
+        "text": "Abre el vídeo en Fotos o Archivos, toca «Compartir» y elige la app. Se abrirá con el vídeo ya cargado.",
+        "image": 2
+      },
+      {
+        "name": "Quita la espera y las pausas (opcional)",
+        "text": "Toca «Recortar vídeo» para quitar la espera antes de empezar y el turno de preguntas que no necesites.",
+        "image": 3
+      },
+      {
+        "name": "Toca «Extraer audio»",
+        "text": "Toca «Extraer audio». La pista de sonido se convierte en tu iPhone en segundos; no se sube nada.",
+        "image": 2
+      },
+      {
+        "name": "Guárdala en una carpeta de clases",
+        "text": "Toca «Compartir» → «Guardar en Archivos» y crea una carpeta por asignatura para encontrarlo todo rápido.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Por qué estudiar con audio",
+      "html": "<ul>\n<li><strong>Archivos pequeños:</strong> una hora de audio ocupa una fracción de una hora de vídeo.</li>\n<li><strong>Pantalla apagada:</strong> escucha con el móvil bloqueado y ahorra batería.</li>\n<li><strong>En cualquier sitio:</strong> transporte, paseo, gimnasio; sin wifi.</li>\n</ul>"
+    },
+    {
+      "heading": "Conviértelo en apuntes",
+      "html": "<p>¿Quieres texto? Importa el audio en la app de transcripción que ya uses y busca en la transcripción más tarde.</p>"
+    },
+    {
+      "heading": "Revisa las normas",
+      "html": "<p>Muchas universidades permiten grabar para uso personal, pero no compartir las grabaciones. Consulta las normas de tu asignatura antes de grabar o compartir una clase.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo escuchar un vídeo en iPhone con la pantalla apagada?",
+      "answer": "La mayoría de reproductores de vídeo se pausan al bloquear. Pasado a MP3, puedes escucharlo con la pantalla apagada en Archivos o en cualquier reproductor de audio."
+    },
+    {
+      "question": "¿Funciona con una clase de una hora?",
+      "answer": "Sí. Las grabaciones largas funcionan igual; solo tardan un poco más."
+    },
+    {
+      "question": "¿Puedo convertir grabaciones de Zoom o webinars?",
+      "answer": "Sí, en cuanto la grabación MP4 esté en Fotos o Archivos en tu iPhone."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

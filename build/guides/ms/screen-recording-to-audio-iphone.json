@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "ambil bunyi daripada rakaman skrin iphone",
+  "title": "Cara simpan bunyi daripada rakaman skrin iPhone (MP3/M4A)",
+  "description": "Tukar rakaman skrin iPhone kepada fail MP3 atau M4A. Kenapa rakaman tiada bunyi, cara memotong bahagian yang betul dan menyimpan audionya. Langkah mudah.",
+  "h1": "Cara simpan bunyi daripada rakaman skrin di iPhone",
+  "eyebrow": "Rakaman skrin",
+  "card_title": "Bunyi daripada rakaman skrin",
+  "card_summary": "Simpan bunyinya dan ketahui kenapa ia hilang.",
+  "quick_answer": "Rakaman skrin iPhone disimpan dalam Foto sebagai video. Untuk mendapatkan bunyinya, buka rakaman, ketik Kongsi → “Ekstrak Audio”, potong jika perlu dan ketik “Ekstrak Audio” dalam Ekstrak Audio daripada Video⁺. Jika fail tiada bunyi, bunyi memang tidak dirakam – hidupkan mikrofon sebelum merakam.",
+  "intro": "<p>Rakaman skrin sering digunakan untuk menyimpan mesej suara, panggilan pembesar suara atau klip daripada apl. Begini cara menyimpan bunyinya sahaja.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Cari rakaman dalam Foto",
+        "text": "Rakaman skrin ada dalam Foto → Jenis Media → Rakaman Skrin.",
+        "image": 2
+      },
+      {
+        "name": "Hantar ke “Ekstrak Audio”",
+        "text": "Buka rakaman, ketik Kongsi dan pilih “Ekstrak Audio”.",
+        "image": 2
+      },
+      {
+        "name": "Potong bahagian yang dikehendaki (pilihan)",
+        "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ekstrak dan simpan",
+        "text": "Ketik “Ekstrak Audio” dan simpan MP3 atau M4A ke Fail.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kenapa rakaman skrin tiada bunyi?",
+      "html": "<ul>\n<li><strong>Mikrofon dimatikan:</strong> dalam Pusat Kawalan, tekan lama butang Rakaman Skrin dan hidupkan “Mikrofon” supaya suara anda turut dirakam.</li>\n<li><strong>Mod senyap:</strong> sesetengah apl mematikan bunyinya dalam mod senyap.</li>\n<li><strong>Kandungan dilindungi:</strong> banyak perkhidmatan penstriman menyekat bunyi semasa rakaman skrin – ini sekatan yang tidak boleh dielakkan.</li>\n</ul>"
+    },
+    {
+      "heading": "Hormati privasi",
+      "html": "<p>Rakam dan simpan panggilan atau perbualan hanya dengan persetujuan semua pihak dan mengikut undang-undang di tempat anda.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bolehkah rakaman skrin ditukar ke MP3?",
+      "answer": "Boleh. Rakaman skrin ialah video biasa, jadi bunyinya boleh disimpan sebagai MP3 atau M4A."
+    },
+    {
+      "question": "Di mana rakaman skrin disimpan di iPhone?",
+      "answer": "Dalam apl Foto, bahagian Jenis Media → Rakaman Skrin."
+    },
+    {
+      "question": "Kenapa rakaman skrin tiada bunyi?",
+      "answer": "Mikrofon dimatikan atau apl menyekat rakaman bunyi. Sebelum mengekstrak, pastikan rakaman berbunyi semasa dimainkan."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

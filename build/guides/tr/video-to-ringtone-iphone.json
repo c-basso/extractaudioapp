@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "iphone videodan zil sesi yapma",
+  "title": "iPhone’da videodan zil sesi nasıl yapılır? (iOS 26)",
+  "description": "Her videoyu iPhone zil sesine çevir: sesi 30 sn’ye kırp, Dosyalar’a kaydet ve Paylaş → “Zil Sesi Olarak Kullan”a dokun. iOS 26 ve GarageBand yöntemi.",
+  "h1": "iPhone’da videodan zil sesi nasıl yapılır?",
+  "eyebrow": "Zil sesleri",
+  "card_title": "Videodan zil sesi",
+  "card_summary": "iOS 26’da “Zil Sesi Olarak Kullan”, 4 adımda.",
+  "quick_answer": "Videodan zil sesi yapmak için videoyu Extract Audio from Video⁺ uygulamasında aç, en fazla 30 saniyeye kırp, M4A veya MP3 olarak çıkar ve Dosyalar’a kaydet. iOS 26’da dosyaya Dosyalar’da basılı tut, Paylaş’a dokun ve “Zil Sesi Olarak Kullan”ı seç. Eski iOS sürümlerinde sesi GarageBand’e aktar ve zil sesi olarak dışa aktar.",
+  "intro": "<p>Bir kahkaha, partiden bir şarkı, köpeğinin havlaması — videolarındaki her ses zil sesin olabilir. iOS 26’da bir ses dosyan olduğu anda bu çok kolay.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Videoyu uygulamaya gönder",
+        "text": "Videoyu Fotoğraflar’da veya Dosyalar’da aç, Paylaş’a dokun ve uygulamayı seç. Uygulama video yüklenmiş şekilde açılır.",
+        "image": 2
+      },
+      {
+        "name": "30 saniyeye kırp",
+        "text": "“Videoyu Kırp”a dokun ve en fazla 30 saniye seç — zil sesi sınırı budur.",
+        "image": 3
+      },
+      {
+        "name": "Çıkar ve Dosyalar’a kaydet",
+        "text": "“Sesi Çıkar”a (M4A veya MP3) dokun, sonra Paylaş → Dosyalar’a Kaydet.",
+        "image": 4
+      },
+      {
+        "name": "Zil Sesi Olarak Kullan",
+        "text": "Dosyalar’da ses dosyasına basılı tut, Paylaş → “Zil Sesi Olarak Kullan”a dokun (iOS 26). Ayarlar → Sesler ve Dokunuş → Zil Sesi’nden kontrol et.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "iOS 18’de: GarageBand yöntemi",
+      "html": "<ol>\n<li>Sesi yukarıdaki gibi çıkar, kırp ve Dosyalar’a kaydet.</li>\n<li>GarageBand’i aç, “Ses Kaydedici” ile bir proje başlat ve iz görünümüne geç.</li>\n<li>Loop tarayıcısını aç → “Dosyalar” → “Dosyalar uygulamasındaki öğelere göz at” ve sesi bir ize sürükle.</li>\n<li>“Şarkılarım”a dön, projeye basılı tut → Paylaş → Zil Sesi → Dışa Aktar.</li>\n</ol>"
+    },
+    {
+      "heading": "“Zil Sesi Olarak Kullan” neden görünmüyor",
+      "html": "<ul>\n<li>Dosya 30 saniyeden uzun — yeniden kırp.</li>\n<li>Dosya MP3 veya M4A değil.</li>\n<li>iPhone’un henüz iOS 26’da değil — GarageBand’i kullan.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone zil sesi en fazla ne kadar olabilir?",
+      "answer": "Ses dosyalarından oluşturulan özel zil sesleri en fazla 30 saniye olabilir."
+    },
+    {
+      "question": "iPhone zil sesi için hangi format gerekir?",
+      "answer": "iOS 26’da 30 saniyeden kısa MP3 veya M4A dosyaları “Zil Sesi Olarak Kullan” ile ayarlanabilir."
+    },
+    {
+      "question": "Bir videoyu doğrudan zil sesi yapabilir miyim?",
+      "answer": "Hayır. Önce videodan sesi çıkar, sonra ses dosyasını zil sesi olarak ayarla."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

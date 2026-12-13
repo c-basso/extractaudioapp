@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-27",
+  "keywords": "estrarre audio da video online gratis",
+  "title": "Estrarre audio da video online gratis o con un’app iPhone",
+  "description": "Estrarre l’audio da un video online o con un’app? Confronto su privacy, velocità, limiti e taglio su iPhone — e perché sul telefono vince l’app.",
+  "h1": "Estrarre audio da video online (gratis) o con un’app per iPhone",
+  "eyebrow": "Online o app",
+  "card_title": "Online o app",
+  "card_summary": "Privacy, velocità e limiti a confronto.",
+  "quick_answer": "I siti online funzionano su qualsiasi dispositivo, ma richiedono di caricare tutto il video, aspettare e scaricare il risultato: lento con i dati mobili e poco riservato. Su iPhone, un’app come Estrarre Audio da Video⁺ è più veloce, funziona offline, lascia i video sul dispositivo e taglia prima di esportare.",
+  "intro": "<p>Cercando «estrarre audio da video online gratis» trovi decine di siti. Su un computer con una buona connessione sono comodi. Su iPhone il conto è diverso.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Invia il video all’app",
+        "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
+        "image": 2
+      },
+      {
+        "name": "Taglia la parte che ti serve (facoltativo)",
+        "text": "Tocca «Taglia video», trascina i marcatori gialli all’inizio e alla fine della parte che vuoi, ascoltala e tocca «Salva».",
+        "image": 3
+      },
+      {
+        "name": "Tocca «Estrai audio»",
+        "text": "Tocca «Estrai audio». La traccia audio viene convertita sul tuo iPhone in pochi secondi: non viene caricato nulla online.",
+        "image": 2
+      },
+      {
+        "name": "Salva o condividi il file audio",
+        "text": "Il nuovo file audio compare nella libreria. Tocca Condividi per salvarlo su File, inviarlo con AirDrop o a qualsiasi app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Confronto",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Sito online</th><th>Estrarre Audio da Video⁺</th></tr></thead><tbody>\n<tr><td>Privacy</td><td>Video caricato su un server esterno</td><td>Resta sull’iPhone</td></tr>\n<tr><td>Velocità</td><td>Caricamento + coda + download</td><td>Pochi secondi, sul dispositivo</td></tr>\n<tr><td>Offline</td><td>No</td><td>Sì</td></tr>\n<tr><td>Limiti di dimensione</td><td>Frequenti nei piani gratuiti</td><td>Solo lo spazio del telefono</td></tr>\n<tr><td>Taglio</td><td>A volte</td><td>Timeline integrata</td></tr>\n<tr><td>Pubblicità e pop-up</td><td>Frequenti</td><td>Nessun pop-up web</td></tr>\n<tr><td>Prezzo</td><td>Gratis con limiti</td><td>Funzioni base gratis</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Quando un sito online ha senso",
+      "html": "<p>Se sei su un PC Windows e il video è già lì, un sito affidabile va bene. Ma non caricare nulla di personale: video di famiglia, riunioni, materiale di clienti.</p>"
+    },
+    {
+      "heading": "Quando è meglio l’app",
+      "html": "<p>Se il video è sul tuo iPhone vince l’app: nessun caricamento con i dati mobili, nessuna attesa, nessun download, e tagli esattamente la parte che ti serve.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "È sicuro estrarre l’audio da un video online?",
+      "answer": "Dipende dal sito. Il video finisce su un server di terzi: meglio evitarlo per contenuti privati. Le app che lavorano sul dispositivo non caricano nulla."
+    },
+    {
+      "question": "C’è un modo gratis su iPhone senza caricare il video?",
+      "answer": "Sì. Estrarre Audio da Video⁺ è gratis per iniziare e converte sul dispositivo: il video non viene mai caricato."
+    },
+    {
+      "question": "Perché la conversione online è così lenta sul telefono?",
+      "answer": "Perché prima bisogna caricare tutto il video. I video del telefono sono pesanti e l’upload con i dati mobili è molto più lento del download."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

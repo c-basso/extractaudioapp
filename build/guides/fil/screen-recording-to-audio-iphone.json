@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "audio ng screen recording iphone",
+  "title": "Paano i-save ang audio ng screen recording sa iPhone",
+  "description": "Gawing MP3 o M4A ang screen recording ng iPhone. Alamin kung bakit walang tunog ang recording, paano putulin ang tamang bahagi at i-save ang audio.",
+  "h1": "Paano i-save ang audio ng screen recording sa iPhone",
+  "eyebrow": "Screen recording",
+  "card_title": "Audio ng screen recording",
+  "card_summary": "I-save ang audio at alamin kung bakit nawawala.",
+  "quick_answer": "Sa Photos nase-save bilang video ang screen recording ng iPhone. Para makuha ang audio, buksan ang recording, i-tap ang Share → “Extract Audio”, i-trim kung kailangan at i-tap ang “Extract Audio” sa Extract Audio from Video⁺. Kung walang tunog ang file, hindi talaga na-record ang tunog – i-on ang mikropono bago mag-record.",
+  "intro": "<p>Karaniwang paraan ang screen recording para itago ang voice message, tawag na naka-speaker o clip mula sa app. Ganito itago ang audio lang.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hanapin ang recording sa Photos",
+        "text": "Nasa Photos → Media Types → Screen Recordings ang mga screen recording.",
+        "image": 2
+      },
+      {
+        "name": "Ipadala sa “Extract Audio”",
+        "text": "Buksan ang recording, i-tap ang Share at piliin ang “Extract Audio”.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-extract at i-save",
+        "text": "I-tap ang “Extract Audio” at i-save ang MP3 o M4A sa Files.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Bakit walang tunog ang screen recording?",
+      "html": "<ul>\n<li><strong>Naka-off ang mikropono:</strong> sa Control Center, i-long press ang Screen Recording button at i-on ang “Microphone” para ma-record ang boses mo.</li>\n<li><strong>Silent mode:</strong> may mga app na nagmu-mute ng tunog kapag naka-silent.</li>\n<li><strong>Protektadong content:</strong> maraming streaming service ang nagba-block ng tunog sa screen recording – limitasyon ito at hindi malulusutan.</li>\n</ul>"
+    },
+    {
+      "heading": "Igalang ang privacy",
+      "html": "<p>Mag-record at mag-save lang ng tawag at usapan kung pumayag ang lahat ng kasali at ayon sa batas sa inyong lugar.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puwede bang gawing MP3 ang screen recording?",
+      "answer": "Oo. Ordinaryong video ang screen recording, kaya puwedeng i-save ang audio nito bilang MP3 o M4A."
+    },
+    {
+      "question": "Nasaan ang mga screen recording sa iPhone?",
+      "answer": "Sa Photos app, sa Media Types → Screen Recordings."
+    },
+    {
+      "question": "Bakit walang tunog ang screen recording?",
+      "answer": "Naka-off ang mikropono o bina-block ng app ang pag-record ng tunog. Bago mag-extract, tiyaking may tunog ang recording kapag pinapatugtog."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

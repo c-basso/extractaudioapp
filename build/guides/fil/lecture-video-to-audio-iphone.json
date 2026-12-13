@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-28",
+  "keywords": "gawing audio ang video lecture",
+  "title": "Paano gawing audio (MP3) ang video lecture sa iPhone",
+  "description": "Gawing MP3 ang na-record na lecture, webinar at talk sa iPhone at mag-aral habang bumibiyahe. Maliit na file, pakikinig offline, madaling i-share.",
+  "h1": "Paano gawing audio ang video lecture sa iPhone",
+  "eyebrow": "Pag-aaral",
+  "card_title": "Video lecture to audio",
+  "card_summary": "Mag-aral habang bumibiyahe gamit ang maliit na MP3.",
+  "quick_answer": "Para gawing audio ang video lecture, buksan ang recording sa Photos o Files, i-tap ang Share → “Extract Audio”, tapos “Extract Audio” sa Extract Audio from Video⁺. I-save ang MP3 sa Files at makinig offline – sa biyahe, sa gym o naka-off ang screen, at mas maliit pa ang file.",
+  "intro": "<p>Sa lecture, mas mahalaga ang sinasabi kaysa ipinapakita. Kapag ginawa mong audio ang video lecture, may podcast ka na mapapakinggan ulit kahit saan.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "Alisin ang intro at break (opsyonal)",
+        "text": "I-tap ang “Trim Video” para alisin ang paghihintay bago magsimula at ang Q&A na hindi mo kailangan.",
+        "image": 3
+      },
+      {
+        "name": "I-tap ang “Extract Audio”",
+        "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
+        "image": 2
+      },
+      {
+        "name": "I-save sa folder na “Lectures”",
+        "text": "I-tap ang Share → Save to Files at gumawa ng folder para sa bawat subject para mabilis mahanap ang mga recording.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Bakit maginhawa ang mag-aral gamit ang audio",
+      "html": "<ul>\n<li><strong>Maliit na file:</strong> mas maliit nang ilang beses ang isang oras na audio kaysa isang oras na video.</li>\n<li><strong>Naka-off ang screen:</strong> makinig kahit naka-lock ang phone at makatipid ng battery.</li>\n<li><strong>Kahit saan:</strong> sa jeep, MRT, habang naglalakad o sa gym – hindi kailangan ng Wi‑Fi.</li>\n</ul>"
+    },
+    {
+      "heading": "Gawing notes",
+      "html": "<p>Kailangan mo ng text? I-import ang audio sa transcription app na ginagamit mo na at maghanap sa text.</p>"
+    },
+    {
+      "heading": "Alamin ang mga patakaran",
+      "html": "<p>Maraming paaralan ang pumapayag na i-record ang lecture para sa sariling gamit pero hindi para ipamahagi. Alamin ang patakaran ng klase bago mag-record o mag-share ng lecture.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puwede bang pakinggan ang video sa iPhone kahit naka-off ang screen?",
+      "answer": "Karamihan ng video player ay humihinto kapag na-lock ang phone. Kapag ginawa mong MP3 ang video, mapapakinggan mo ito kahit naka-off ang screen sa Files o kahit anong audio player."
+    },
+    {
+      "question": "Kaya ba ng isang oras na lecture?",
+      "answer": "Oo. Ganoon din ang proseso para sa mahahabang recording, medyo mas matagal lang."
+    },
+    {
+      "question": "Puwede bang i-convert ang recording ng Zoom at webinar?",
+      "answer": "Oo, basta nasa Photos o Files na ng iPhone ang MP4 recording."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

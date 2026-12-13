@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "lyd fra skærmoptagelse iphone",
+  "title": "Sådan gemmer du lyden fra en skærmoptagelse på iPhone",
+  "description": "Gør en skærmoptagelse fra iPhone til en MP3- eller M4A-lydfil. Hvorfor optagelsen er uden lyd, hvordan du klipper den rigtige del ud og gemmer lyden.",
+  "h1": "Sådan gemmer du lyden fra en skærmoptagelse på iPhone",
+  "eyebrow": "Skærmoptagelse",
+  "card_title": "Lyd fra skærmoptagelse",
+  "card_summary": "Gem lyden, og find ud af, hvorfor den mangler.",
+  "quick_answer": "Skærmoptagelser fra iPhone gemmes i Fotos som videoer. For at få lyden skal du åbne optagelsen, trykke på Del → »Udtræk lyd«, beskære efter behov og trykke på »Udtræk lyd« i Udtræk lyd fra video⁺. Er filen uden lyd, blev lyden aldrig optaget – slå mikrofonen til, før du optager.",
+  "intro": "<p>Skærmoptagelse er en almindelig måde at gemme en talebesked, et opkald på højttaler eller et klip fra en app. Sådan beholder du kun lyden.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Find optagelsen i Fotos",
+        "text": "Skærmoptagelser findes i Fotos → Medietyper → Skærmoptagelser.",
+        "image": 2
+      },
+      {
+        "name": "Send til »Udtræk lyd«",
+        "text": "Åbn optagelsen, tryk på Del, og vælg »Udtræk lyd«.",
+        "image": 2
+      },
+      {
+        "name": "Beskær det ønskede stykke (valgfrit)",
+        "text": "Tryk på »Beskær video«, træk de gule markører til starten og slutningen af den ønskede del, lyt, og tryk på »Gem«.",
+        "image": 3
+      },
+      {
+        "name": "Udtræk og gem",
+        "text": "Tryk på »Udtræk lyd«, og gem MP3- eller M4A-filen i Filer.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Hvorfor er skærmoptagelsen uden lyd?",
+      "html": "<ul>\n<li><strong>Mikrofonen er slået fra:</strong> Hold fingeren på knappen Skærmoptagelse i Kontrolcenter, og slå »Mikrofon« til, så din stemme optages.</li>\n<li><strong>Lydløs tilstand:</strong> Nogle apps slår lyden fra i lydløs tilstand.</li>\n<li><strong>Beskyttet indhold:</strong> Mange streamingtjenester blokerer lyden ved skærmoptagelse – det er en begrænsning, der ikke kan omgås.</li>\n</ul>"
+    },
+    {
+      "heading": "Respektér privatlivet",
+      "html": "<p>Optag og gem kun opkald og samtaler med samtykke fra alle deltagere og i overensstemmelse med lovgivningen, hvor du bor.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man konvertere en skærmoptagelse til MP3?",
+      "answer": "Ja. En skærmoptagelse er en almindelig video, så lyden kan gemmes som MP3 eller M4A."
+    },
+    {
+      "question": "Hvor ligger skærmoptagelser på iPhone?",
+      "answer": "I appen Fotos under Medietyper → Skærmoptagelser."
+    },
+    {
+      "question": "Hvorfor har skærmoptagelsen ingen lyd?",
+      "answer": "Mikrofonen var slået fra, eller appen blokerer lydoptagelse. Tjek, at optagelsen afspilles med lyd, før du udtrækker."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

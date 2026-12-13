@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "audio registrazione schermo iphone",
+  "title": "Come salvare l’audio di una registrazione schermo su iPhone",
+  "description": "Trasforma una registrazione schermo dell’iPhone in un file MP3 o M4A. Scopri perché è muta, taglia la parte che ti serve e salva l’audio. Passaggi semplici.",
+  "h1": "Come salvare l’audio di una registrazione schermo su iPhone",
+  "eyebrow": "Registrazione schermo",
+  "card_title": "Audio di una registrazione schermo",
+  "card_summary": "Salva l’audio e capisci perché manca.",
+  "quick_answer": "Le registrazioni schermo dell’iPhone vengono salvate come video in Foto. Per salvarne l’audio, apri la registrazione, tocca Condividi, scegli Estrarre Audio da Video⁺, taglia se serve e tocca «Estrai audio». Se il file è muto, la registrazione non ha catturato suono: attiva il microfono prima di registrare.",
+  "intro": "<p>La registrazione schermo è un modo comune per conservare un messaggio vocale, una chiamata in vivavoce o un clip da un’app. Ecco come tenere solo l’audio.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trova la registrazione in Foto",
+        "text": "Le registrazioni schermo sono in Foto → «Tipi di media» → «Registrazioni schermo».",
+        "image": 2
+      },
+      {
+        "name": "Inviala all’app",
+        "text": "Apri la registrazione, tocca Condividi e scegli l’app.",
+        "image": 2
+      },
+      {
+        "name": "Taglia la parte che ti serve (facoltativo)",
+        "text": "Tocca «Taglia video», trascina i marcatori gialli all’inizio e alla fine della parte che vuoi, ascoltala e tocca «Salva».",
+        "image": 3
+      },
+      {
+        "name": "Estrai e salva",
+        "text": "Tocca «Estrai audio» e salva l’MP3 o l’M4A su File.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perché la mia registrazione schermo è muta?",
+      "html": "<ul>\n<li><strong>Microfono spento:</strong> nel Centro di Controllo tieni premuto il pulsante di registrazione schermo e attiva «Microfono» per registrare la tua voce.</li>\n<li><strong>Modalità silenziosa:</strong> alcune app non emettono suoni in modalità silenziosa.</li>\n<li><strong>Contenuti protetti:</strong> molte app di streaming bloccano l’audio nelle registrazioni schermo: è voluto e non si può aggirare.</li>\n</ul>"
+    },
+    {
+      "heading": "Rispetta la privacy",
+      "html": "<p>Registra e conserva chiamate o conversazioni solo con il consenso di tutti i partecipanti e nel rispetto delle leggi del tuo Paese.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Posso convertire una registrazione schermo in MP3?",
+      "answer": "Sì. Le registrazioni schermo sono normali video, quindi il loro audio si può salvare in MP3 o M4A."
+    },
+    {
+      "question": "Dove salva l’iPhone le registrazioni schermo?",
+      "answer": "Nell’app Foto, in «Tipi di media» → «Registrazioni schermo»."
+    },
+    {
+      "question": "Perché non si sente nulla nella mia registrazione schermo?",
+      "answer": "Il microfono era spento oppure l’app registrata blocca l’audio. Verifica che la registrazione abbia l’audio prima di estrarre."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

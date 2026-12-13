@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "videonun bir kısmının sesini çıkarma iphone",
+  "title": "iPhone’da videonun sadece bir kısmının sesini çıkarma",
+  "description": "Sadece 10 saniyelik ses mi lazım? iPhone’da videoyu kırp ve yalnızca o kısmı MP3 veya M4A olarak çıkar. İşaretleri sürükle, dinle, dışa aktar. Ücretsiz.",
+  "h1": "iPhone’da videonun sadece bir kısmının sesi nasıl çıkarılır?",
+  "eyebrow": "Kırpma",
+  "card_title": "Sesin bir kısmını çıkarma",
+  "card_summary": "Saniyesi saniyesine kırp.",
+  "quick_answer": "Videonun sadece bir kısmının sesini çıkarmak için videoyu Extract Audio from Video⁺ uygulamasında aç, “Videoyu Kırp”a dokun, sarı başlangıç ve bitiş işaretlerini istediğin kısmın çevresine sürükle, “Kaydet”e ve ardından “Sesi Çıkar”a dokun. Yalnızca seçilen kısım MP3 veya M4A olarak dışa aktarılır.",
+  "intro": "<p>Çoğu zaman tüm ses parçasına değil, sadece bir cümleye, nakarata veya ses efektine ihtiyacın olur. Önce kırparsan küçük ve temiz bir dosya elde edersin.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Uygulamayı aç ve bir video seç",
+        "text": "Extract Audio from Video⁺ uygulamasını aç ve Fotoğraflar’dan ya da Dosyalar’dan bir video seç. Daha hızlısı: Fotoğraflar’da videoda Paylaş’a dokunup uygulamayı seç.",
+        "image": 2
+      },
+      {
+        "name": "“Videoyu Kırp”a dokun",
+        "text": "Ses çıkarma ekranında zaman çizelgesini açmak için “Videoyu Kırp”a dokun.",
+        "image": 2
+      },
+      {
+        "name": "İşaretleri sürükle",
+        "text": "Soldaki sarı işareti başlangıca, sağdakini sona sürükle. Süreler tam seçimi gösterir. Dinle ve “Kaydet”e dokun.",
+        "image": 3
+      },
+      {
+        "name": "Parçayı çıkar ve kaydet",
+        "text": "“Sesi Çıkar”a dokun. Yalnızca kırpılan kısım dışa aktarılır — paylaş veya Dosyalar’a kaydet.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Hassas kırpma için ipuçları",
+      "html": "<ul>\n<li>Kelimeleri kesmemek için konuşmanın öncesinde ve sonrasında yarım saniye bırak.</li>\n<li>Zil sesi için en fazla 30 saniye seç.</li>\n<li>Aynı videodan birkaç parça mı lazım? Her biri için kırpmayı tekrarla — hepsi arşivde kalır.</li>\n</ul>"
+    },
+    {
+      "heading": "En sık kırpılanlar",
+      "html": "<p>Bir konuşmadan tek cümle, bir şarkının nakaratı, kurgu için bir ses efekti, çocuğunun ilk kelimeleri ya da uzun bir toplantının o önemli dakikası.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’da videonun sesini kesebilir miyim?",
+      "answer": "Evet. Videoyu Extract Audio from Video⁺ içinde ihtiyacın olan kısma kırp ve çıkar — yalnızca o kısım ses olarak kaydedilir."
+    },
+    {
+      "question": "Kırpma orijinal videoyu değiştirir mi?",
+      "answer": "Hayır. Fotoğraflar’daki orijinal değişmez; yalnızca dışa aktarılan ses dosyası kırpılır."
+    },
+    {
+      "question": "Aynı videodan birden fazla parça çıkarabilir miyim?",
+      "answer": "Evet. Her parça için yeniden kırp ve çıkar."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

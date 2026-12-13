@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov na mp3 iphone",
+  "title": "MOV na MP3 na iPhone – zvuk z videí z fotoaparátu iPhonu",
+  "description": "Videá z fotoaparátu iPhonu sú súbory MOV. Preveďte MOV na MP3 priamo v telefóne: vyberte video, orežte a ťuknite na „Extrahovať zvuk“. Zadarmo a offline.",
+  "h1": "Ako previesť MOV na MP3 na iPhone",
+  "eyebrow": "MOV na MP3",
+  "card_title": "MOV na MP3",
+  "card_summary": "Zvuk z videí z fotoaparátu iPhonu.",
+  "quick_answer": "Všetky videá z fotoaparátu iPhonu sa ukladajú vo formáte MOV. Ak chcete MP3, otvorte video vo Fotkách, ťuknite na Zdieľať → „Extrahovať zvuk“, podľa potreby orežte a ťuknite na „Extrahovať zvuk“ v Extrahovať zvuk z videa⁺. MP3 sa uloží do iPhonu – počítač nie je potrebný.",
+  "intro": "<p>MOV je videoformát Apple, v ktorom nahráva fotoaparát iPhonu: koncerty, prejavy, kamaráta s gitarou, hlas, ktorý si chcete uchovať. Ako MP3 si tento zvuk pustíte kdekoľvek.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlite video do aplikácie",
+        "text": "Otvorte video vo Fotkách alebo Súboroch, ťuknite na Zdieľať a zvoľte „Extrahovať zvuk“. Aplikácia sa otvorí s už načítaným videom.",
+        "image": 2
+      },
+      {
+        "name": "Orežte potrebný úsek (nepovinné)",
+        "text": "Ťuknite na „Orezať video“, posuňte žlté značky na začiatok a koniec požadovanej časti, vypočujte si ju a ťuknite na „Uložiť“.",
+        "image": 3
+      },
+      {
+        "name": "Ťuknite na „Extrahovať zvuk“",
+        "text": "Ťuknite na „Extrahovať zvuk“ – zvuková stopa sa prevedie priamo v iPhone za pár sekúnd a nič sa neodosiela na internet.",
+        "image": 2
+      },
+      {
+        "name": "Uložte alebo pošlite súbor",
+        "text": "Hotový zvukový súbor sa zobrazí v knižnici. Ťuknutím na Zdieľať ho uložíte do Súborov, pošlete cez AirDrop alebo do ľubovoľnej aplikácie.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kedy sa hodí MOV na MP3",
+      "html": "<ul>\n<li>Uchovať zvuk koncertu alebo vystúpenia, ktoré ste natočili.</li>\n<li>Premeniť prípitok alebo prejav na zvukovú spomienku.</li>\n<li>Poslať nahrávku skúšky kapele bez obrovského videa.</li>\n<li>Počúvať <a href=\"/sk/guides/lecture-video-to-audio-iphone/\">nahranú prednášku</a> na cestách.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K a filmový režim",
+      "html": "<p>Videá v HEVC a 4K sa spracujú rovnako. Prevádza sa len zvuk, takže aj veľmi veľké súbory MOV dajú kompaktné zvukové súbory.</p>"
+    },
+    {
+      "heading": "Prečo sa zaobísť bez počítača",
+      "html": "<p>Preniesť niekoľkogigabajtový MOV do počítača kvôli zvuku trvá dlhšie ako ho previesť v telefóne. Aplikácia to urobí tam, kde video už je.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "V akom formáte nahráva iPhone video?",
+      "answer": "Fotoaparát iPhonu nahráva súbory MOV, zvyčajne s videom HEVC alebo H.264 a zvukom AAC."
+    },
+    {
+      "question": "Dá sa previesť MOV na MP3 bez straty kvality?",
+      "answer": "Aplikácia zachová kvalitu pôvodnej nahrávky: MP3 znie rovnako ako video pri prehrávaní."
+    },
+    {
+      "question": "Môžem MOV uložiť ako M4A?",
+      "answer": "Áno, zvoľte formát M4A. Hodí sa na zvonenia a aplikácie Apple."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

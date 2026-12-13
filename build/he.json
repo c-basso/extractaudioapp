@@ -20,11 +20,15 @@
     "geo_region": "IL",
     "geo_placename": "Israel"
   },
+  "header": {
+    "app_name": "חילוץ אודיו מווידאו⁺"
+  },
   "app_info": {
     "name": "חילוץ אודיו מווידאו⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "ILS"
   },
   "nav": {
     "how": "איך זה עובד",
@@ -115,7 +119,18 @@
     "title": "מדריכים לכל צורך של “סרטון לאודיו”",
     "subtitle": "תשובות צעד אחר צעד לשאלות הנפוצות ביותר – עם צילומי מסך.",
     "all_label": "כל המדריכים",
-    "read_label": "לקריאה"
+    "read_label": "לקריאה",
+    "labels": {
+      "home": "דף הבית",
+      "guides": "מדריכים",
+      "reading_time": "{n} דקות קריאה"
+    },
+    "hub": {
+      "title": "מדריכים: איך להוציא סאונד מסרטון באייפון (MP3, M4A)",
+      "h1": "איך להוציא סאונד מסרטון באייפון: כל המדריכים",
+      "subtitle": "בחרו את המשימה. בכל מדריך יש תשובה קצרה, שלבים מדויקים עם צילומי מסך ופתרונות לבעיות נפוצות.",
+      "description": "מדריכים צעד אחר צעד לאייפון: סאונד מסרטון, MP4 ו‑MOV ל‑MP3 או M4A, חיתוך אודיו, שיר מסרטון ורינגטונים. בחינם ובלי ענן."
+    }
   },
   "faq": {
     "eyebrow": "שאלות",
@@ -152,21 +167,15 @@
     "support_text": "תמיכה",
     "languages_title": "שפות",
     "developer_info": "פותח על ידי Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. כל הזכויות שמורות."
+    "copyright": "© {year} c-basso. כל הזכויות שמורות.",
+    "about_text": "אודות"
   },
   "floating_cta": {
     "text": "הורדה בחינם"
   },
   "guide_ui": {
-    "lang": "he",
-    "dir": "rtl",
-    "og_locale": "he_IL",
-    "locale": "he-IL",
-    "home": "דף הבית",
-    "guides": "מדריכים",
     "guide": "מדריך",
     "updated": "עודכן:",
-    "min_read": "דקות קריאה",
     "by": "מאת",
     "quick_answer": "תשובה קצרה",
     "step_by_step": "צעד אחר צעד",
@@ -178,12 +187,6 @@
     "aside_shot_alt": "מסך חילוץ האודיו",
     "ratings": "דירוגים",
     "free": "חינם",
-    "iphone_app": "אפליקציה לאייפון",
-    "step": "שלב",
-    "hub_title": "מדריכים: איך להוציא סאונד מסרטון באייפון (MP3, M4A)",
-    "hub_description": "מדריכים צעד אחר צעד לאייפון: סאונד מסרטון, MP4 ו‑MOV ל‑MP3 או M4A, חיתוך אודיו, שיר מסרטון ורינגטונים. בחינם ובלי ענן.",
-    "hub_h1": "איך להוציא סאונד מסרטון באייפון: כל המדריכים",
-    "hub_sub": "בחרו את המשימה. בכל מדריך יש תשובה קצרה, שלבים מדויקים עם צילומי מסך ופתרונות לבעיות נפוצות.",
-    "published": "2026-09-28"
+    "step": "שלב"
   }
 }

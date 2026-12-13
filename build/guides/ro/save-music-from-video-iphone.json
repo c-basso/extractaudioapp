@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "extrage muzica din video iphone",
+  "title": "Cum extragi muzica dintr-un video pe iPhone (MP3 sau M4A)",
+  "description": "Salvează melodia sau muzica de fundal dintr-un video pe iPhone ca MP3 sau M4A. Decupează exact melodia, ascult-o offline și partajeaz-o oriunde. Ghid scurt.",
+  "h1": "Cum extragi muzica dintr-un video pe iPhone",
+  "eyebrow": "Muzică",
+  "card_title": "Muzică dintr-un video",
+  "card_summary": "Păstrează melodia, lasă imaginea.",
+  "quick_answer": "Ca să extragi muzica dintr-un video pe iPhone, deschide-l în Poze, atinge Partajează, alege Extract Audio from Video⁺, pune marcajele de decupare în jurul melodiei și atinge „Extrage audio”. Muzica se salvează ca MP3 sau M4A, gata de ascultat offline în Fișiere sau de trimis în orice aplicație.",
+  "intro": "<p>O melodie de la o nuntă, cover-ul unui prieten, muzica din propriul montaj — uneori cel mai important lucru dintr-un video e sunetul. Iată cum îl salvezi ca fișier muzical separat.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trimite videoclipul în aplicație",
+        "text": "Deschide videoclipul în Poze sau Fișiere, atinge Partajează și alege aplicația. Se deschide cu videoclipul deja încărcat.",
+        "image": 2
+      },
+      {
+        "name": "Decupează în jurul melodiei",
+        "text": "Atinge „Decupează video” și trage marcajele galbene astfel încât să rămână doar melodia. Ascultă începutul și sfârșitul.",
+        "image": 3
+      },
+      {
+        "name": "Atinge „Extrage audio”",
+        "text": "Atinge „Extrage audio”. Pista audio este convertită pe iPhone în câteva secunde — nu se încarcă nimic pe internet.",
+        "image": 2
+      },
+      {
+        "name": "Salvează sau partajează fișierul audio",
+        "text": "Noul fișier audio apare în bibliotecă. Atinge Partajează pentru a-l salva în Fișiere, a-l trimite prin AirDrop sau în orice aplicație.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sfaturi pentru cel mai bun sunet",
+      "html": "<ul>\n<li>Taie discuțiile și aplauzele de la început și de la sfârșit.</li>\n<li>MP3 pentru radioul mașinii și playere mai vechi, M4A pentru dispozitive Apple.</li>\n<li>Redenumește fișierul în Fișiere (ține apăsat → Redenumește) ca să-l găsești ușor.</li>\n</ul>"
+    },
+    {
+      "heading": "Despre drepturile de autor",
+      "html": "<p>Salvează muzică doar din videoclipurile tale sau din cele la care ai drepturi. Melodiile comerciale sunt protejate: o copie personală a propriei înregistrări e în regulă, republicarea muzicii altcuiva nu.</p>"
+    },
+    {
+      "heading": "Fă din ea ton de apel",
+      "html": "<p>Ai găsit cele 30 de secunde preferate? <a href=\"/ro/guides/video-to-ringtone-iphone/\">Fă din ele un ton de apel</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Cum iau melodia dintr-un video pe iPhone?",
+      "answer": "Trimite videoclipul în Extract Audio from Video⁺, decupează în jurul melodiei și atinge „Extrage audio”. Melodia se salvează ca fișier audio."
+    },
+    {
+      "question": "Pot adăuga melodia în Apple Music?",
+      "answer": "Aplicația Muzică de pe iPhone nu importă direct fișiere locale. Păstrează fișierul în Fișiere sau sincronizează-l de pe un Mac sau PC."
+    },
+    {
+      "question": "Merge și cu videoclipuri din WhatsApp sau Mesaje?",
+      "answer": "Da. Salvează mai întâi videoclipul în Poze sau Fișiere, apoi extrage sunetul."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

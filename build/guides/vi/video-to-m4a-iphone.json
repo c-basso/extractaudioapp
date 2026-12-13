@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-27",
+  "keywords": "chuyển video sang m4a trên iphone",
+  "title": "Chuyển video sang M4A trên iPhone — MP4 và MOV miễn phí",
+  "description": "Lưu âm thanh từ video thành M4A trên iPhone cho nhạc chuông, GarageBand và ứng dụng Apple. Miễn phí, trên máy, có cắt đoạn. MP4 hoặc MOV sang M4A trong 4 chạm.",
+  "h1": "Cách lưu âm thanh từ video thành M4A trên iPhone",
+  "eyebrow": "Video sang M4A",
+  "card_title": "Video sang M4A",
+  "card_summary": "Định dạng Apple cho nhạc chuông và GarageBand.",
+  "quick_answer": "Để chuyển video sang M4A trên iPhone, gửi video từ Ảnh hoặc Tệp vào “Tách âm thanh”, cắt nếu muốn, chạm “Tách âm thanh” và chọn M4A. Tách âm thanh từ video⁺ lưu tệp M4A (AAC) dùng được cho GarageBand, iMovie, trình phát nhạc và nhạc chuông.",
+  "intro": "<p>M4A là định dạng âm thanh gốc của Apple. Với chất lượng tương đương, nó nhẹ hơn MP3, và đó chính là định dạng iPhone cần cho nhạc chuông và dự án GarageBand.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Gửi video vào ứng dụng",
+        "text": "Mở video trong Ảnh hoặc Tệp, chạm Chia sẻ và chọn “Tách âm thanh”. Ứng dụng mở ra với video đã được nạp sẵn.",
+        "image": 2
+      },
+      {
+        "name": "Cắt đoạn cần lấy (tùy chọn)",
+        "text": "Chạm “Cắt video”, kéo hai điểm đánh dấu màu vàng tới đầu và cuối đoạn cần lấy, nghe thử rồi chạm “Lưu”.",
+        "image": 3
+      },
+      {
+        "name": "Tách sang M4A",
+        "text": "Chạm “Tách âm thanh” và chọn định dạng M4A.",
+        "image": 2
+      },
+      {
+        "name": "Lưu hoặc gửi tệp",
+        "text": "Tệp âm thanh xuất hiện trong thư viện. Chạm Chia sẻ để lưu vào Tệp, gửi qua AirDrop hoặc sang ứng dụng bất kỳ.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A hay MP3 — khi nào chọn M4A",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Phù hợp nhất cho</td><td>iPhone, Mac, nhạc chuông, GarageBand</td><td>Mọi thứ còn lại — Windows, Android, xe hơi</td></tr>\n<tr><td>Dung lượng tệp</td><td>Nhẹ hơn với cùng chất lượng</td><td>Nặng hơn một chút</td></tr>\n<tr><td>Tương thích</td><td>Rất tốt</td><td>Phổ biến nhất</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Đặt M4A làm nhạc chuông",
+      "html": "<p>Trên iOS 26, tệp M4A ngắn hơn 30 giây có thể đặt làm nhạc chuông ngay từ Tệp. Chi tiết: <a href=\"/vi/guides/video-to-ringtone-iphone/\">cách làm nhạc chuông từ video</a>.</p>"
+    },
+    {
+      "heading": "Mở trong GarageBand hoặc iMovie",
+      "html": "<p>Lưu M4A vào Tệp, sau đó nhập qua trình duyệt tệp trong GarageBand hoặc iMovie — làm nhạc nền, lời thuyết minh hoặc hiệu ứng âm thanh.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "M4A có tốt hơn MP3 không?",
+      "answer": "Ở cùng bitrate, M4A (AAC) thường nghe bằng hoặc hay hơn và nhẹ hơn. MP3 tương thích với nhiều thiết bị hơn."
+    },
+    {
+      "question": "Có thể tạo M4A bằng Phím tắt không?",
+      "answer": "Có, tác vụ “Mã hóa phương tiện” với tùy chọn “Chỉ âm thanh” tạo ra M4A. Nhưng không cắt được âm thanh hay lưu thành MP3 — ứng dụng thì làm được."
+    },
+    {
+      "question": "Lưu thành M4A có miễn phí không?",
+      "answer": "Có, tính năng tách cơ bản trong Tách âm thanh từ video⁺ là miễn phí, bao gồm xuất M4A."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

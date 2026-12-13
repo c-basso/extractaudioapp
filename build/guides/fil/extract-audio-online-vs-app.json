@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "extract audio from video online",
+  "title": "Kunin ang audio sa video: online o app sa iPhone?",
+  "description": "Online o app ba ang mas mainam para kunin ang audio sa video? Paghahambing ng privacy, bilis, limitasyon at trim sa iPhone – at ano ang pipiliin.",
+  "h1": "Kunin ang audio sa video online o gamit ang app: alin sa iPhone",
+  "eyebrow": "Online o app",
+  "card_title": "Online o app",
+  "card_summary": "Privacy, bilis at limitasyon – paghahambing.",
+  "quick_answer": "Gumagana ang online services sa kahit anong device, pero kailangang i-upload ang buong video, maghintay sa processing at i-download ang resulta – mabagal sa mobile data at hindi ligtas para sa personal na recording. Sa iPhone, mas mabilis ang app gaya ng Extract Audio from Video⁺, gumagana offline, nasa device lang ang video at may trim.",
+  "intro": "<p>Kapag hinanap mo ang “extract audio from video online”, dose-dosenang libreng website ang lalabas. Maginhawa sila sa laptop na may mabilis na internet. Iba ang sitwasyon sa iPhone.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-tap ang “Extract Audio”",
+        "text": "I-tap ang “Extract Audio” – direktang kino-convert sa iPhone ang audio track sa ilang segundo, at walang ina-upload sa internet.",
+        "image": 2
+      },
+      {
+        "name": "I-save o ipadala ang file",
+        "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Paghahambing",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Online service</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Privacy</td><td>Ina-upload ang video sa server ng iba</td><td>Nananatili sa iPhone</td></tr>\n<tr><td>Bilis</td><td>Upload + pila + download</td><td>Segundo, sa device</td></tr>\n<tr><td>Walang internet</td><td>Hindi</td><td>Oo</td></tr>\n<tr><td>Limit sa laki</td><td>Madalas sa libreng plan</td><td>Storage lang ng iPhone</td></tr>\n<tr><td>Trim</td><td>Minsan</td><td>May built-in na timeline</td></tr>\n<tr><td>Ads at pop-up</td><td>Madalas</td><td>Walang web ads</td></tr>\n<tr><td>Presyo</td><td>Libre pero may limitasyon</td><td>Libre ang basic features</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Kailan sulit ang online service",
+      "html": "<p>Kung nasa Windows computer ka at nandoon na ang video, puwede na ang maaasahang online converter. Huwag mag-upload ng personal: family video, work meeting o materyales ng kliyente.</p>"
+    },
+    {
+      "heading": "Kailan mas mainam ang app",
+      "html": "<p>Kung nasa iPhone ang video, panalo ang app: hindi mo na kailangang i-upload sa mobile network, maghintay at mag-download ng resulta, at eksakto mong mapuputol ang bahaging kailangan.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ligtas bang kunin ang audio sa video online?",
+      "answer": "Depende sa website. Ina-upload ang video sa third-party server, kaya iwasan ito sa personal na recording. Walang ina-upload ang mga app na gumagana sa device."
+    },
+    {
+      "question": "Puwede bang libreng kunin ang audio sa iPhone nang walang upload?",
+      "answer": "Oo. Libreng kino-convert ng Extract Audio from Video⁺ ang video direkta sa device, at hindi ipinapadala kahit saan ang video."
+    },
+    {
+      "question": "Bakit ang bagal ng online conversion sa phone?",
+      "answer": "Kailangan munang i-upload ang buong video. Malalaki ang video mula sa phone, at kadalasang mas mabagal ang upload speed sa mobile network kaysa sa download speed."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

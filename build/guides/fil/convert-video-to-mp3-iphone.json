@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "paano gawing mp3 ang video sa iphone",
+  "title": "Paano gawing MP3 ang video sa iPhone – mabilis at libre",
+  "description": "Gawing MP3 ang kahit anong video sa iPhone sa ilang segundo. Gumagana mula sa Photos, nananatili sa device ang file, at puwedeng i-trim bago i-export.",
+  "h1": "Paano gawing MP3 ang video sa iPhone",
+  "eyebrow": "Video to MP3",
+  "card_title": "Video to MP3 sa iPhone",
+  "card_summary": "Kahit anong video sa universal na MP3.",
+  "quick_answer": "Buksan ang video sa Photos, i-tap ang Share at piliin ang “Extract Audio” (Extract Audio from Video⁺). I-trim kung kailangan, i-tap ang “Extract Audio” at i-save bilang MP3. Nananatili sa iPhone ang file – puwede mo itong ipadala sa Files, AirDrop o kahit anong app. Hindi kailangan ng computer o account.",
+  "intro": "<p>Ang MP3 ang pinaka-compatible na audio format: tumutugtog ito sa kahit anong kotse, computer at editor. Ganito gawing MP3 ang video nang hindi binibitawan ang iPhone.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Ipadala ang video sa app",
+        "text": "Buksan ang video sa Photos o Files, i-tap ang Share at piliin ang “Extract Audio”. Magbubukas ang app na naka-load na ang video.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-extract bilang MP3",
+        "text": "I-tap ang “Extract Audio” at piliin ang MP3. Direkta sa iPhone ang conversion ng video to MP3.",
+        "image": 2
+      },
+      {
+        "name": "I-save o ipadala ang file",
+        "text": "Lalabas sa library ang handang audio file. I-tap ang Share para i-save ito sa Files, ipadala gamit ang AirDrop o sa kahit anong app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Bakit app at hindi online converter?",
+      "html": "<p>Kailangan sa online converter na i-upload ang buong video, maghintay sa pila at i-download ulit ang MP3 – mabagal sa mobile data at delikado para sa personal na video. Gumagana offline ang app, nasa device lang ang file at puwede mong i-trim bago i-convert. Buong paghahambing: <a href=\"/fil/guides/extract-audio-online-vs-app/\">online o app</a>.</p>"
+    },
+    {
+      "heading": "Anong mga video ang puwedeng gawing MP3?",
+      "html": "<p>Lahat ng nape-play ng iPhone: kuha ng camera (<a href=\"/fil/guides/mov-to-mp3-iphone/\">MOV</a>), na-download na video (<a href=\"/fil/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/fil/guides/screen-recording-to-audio-iphone/\">screen recording</a>, at video mula sa Messages, Messenger, Viber at AirDrop.</p>"
+    },
+    {
+      "heading": "Ano ang gagawin sa MP3",
+      "html": "<ul>\n<li>I-save sa <strong>Files</strong> at pakinggan offline.</li>\n<li>Ipadala sa computer gamit ang <strong>AirDrop</strong>.</li>\n<li>Gawing <a href=\"/fil/guides/video-to-ringtone-iphone/\">ringtone</a> ang 30 segundo.</li>\n<li>Idagdag sa GarageBand, CapCut o podcast editor.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kaya bang gawing MP3 ng iPhone ang video nang walang app?",
+      "answer": "Hindi direkta. Sa Shortcuts, M4A lang ang puwedeng i-save. Para sa MP3 sa iPhone, kailangan ng app o website."
+    },
+    {
+      "question": "Libre ba ang pag-convert sa MP3?",
+      "answer": "Oo, libre ang basic na conversion sa Extract Audio from Video⁺. Ang dagdag na features ay nasa in-app purchase."
+    },
+    {
+      "question": "Kailangan ba ng internet para gawing MP3 ang video?",
+      "answer": "Hindi. Sa iPhone ginagawa ang conversion at gumagana ito offline. Ang mga video lang na nasa iCloud ang kailangang i-download muna."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-27",
+  "keywords": "cum extragi audio din video pe iphone",
+  "title": "Cum extragi audio dintr-un video pe iPhone (ghid 2026)",
+  "description": "Extrage sunetul din orice video pe iPhone în 4 atingeri: alege videoclipul, decupează, atinge „Extrage audio” și salvează ca MP3 sau M4A. Gratuit, fără upload.",
+  "h1": "Cum extragi audio dintr-un video pe iPhone",
+  "eyebrow": "Ghid de bază",
+  "card_title": "Extrage audio din video pe iPhone",
+  "card_summary": "Metoda în 4 atingeri, din Poze sau Partajează.",
+  "quick_answer": "Ca să extragi audio dintr-un video pe iPhone, deschide Extract Audio from Video⁺, alege videoclipul din Poze, decupează-l dacă vrei și atinge „Extrage audio”. Aplicația salvează pista audio ca MP3 sau M4A pe iPhone în câteva secunde. E gratuită pentru început, funcționează offline și nu încarcă nimic.",
+  "intro": "<p>Aplicația Poze nu are un buton „salvează doar sunetul”. Poți crea o scurtătură (vezi <a href=\"/ro/guides/extract-audio-without-app-iphone/\">metoda fără aplicație</a>) sau poți încărca videoclipul pe un site, dar ambele sunt greoaie când vrei doar sunetul. Iată calea cea mai rapidă: o aplicație gratuită care funcționează direct din Partajează.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Deschide aplicația și alege un video",
+        "text": "Pornește Extract Audio from Video⁺ și alege un video din Poze sau Fișiere. Mai rapid: în Poze, atinge Partajează la videoclip și alege aplicația.",
+        "image": 2
+      },
+      {
+        "name": "Decupează porțiunea dorită (opțional)",
+        "text": "Atinge „Decupează video”, trage marcajele galbene la începutul și sfârșitul porțiunii dorite, ascult-o și atinge „Salvează”.",
+        "image": 3
+      },
+      {
+        "name": "Atinge „Extrage audio”",
+        "text": "Atinge „Extrage audio”. Pista audio este convertită pe iPhone în câteva secunde — nu se încarcă nimic pe internet.",
+        "image": 2
+      },
+      {
+        "name": "Salvează sau partajează fișierul audio",
+        "text": "Noul fișier audio apare în bibliotecă. Atinge Partajează pentru a-l salva în Fișiere, a-l trimite prin AirDrop sau în orice aplicație.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "De ce ai nevoie",
+      "html": "<ul>\n<li>Un iPhone cu iOS 18.6 sau mai nou.</li>\n<li>Extract Audio from Video⁺, gratuit în App Store (aproximativ 23 MB).</li>\n<li>Un video cu sunet: filmări cu camera (MOV), descărcări (MP4), înregistrări de ecran sau videoclipuri din Mesaje.</li>\n</ul>"
+    },
+    {
+      "heading": "Cel mai rapid: din Partajează",
+      "html": "<p>Nici nu trebuie să deschizi aplicația. În <strong>Poze</strong> sau <strong>Fișiere</strong>, deschide videoclipul, atinge <strong>Partajează</strong>, derulează rândul de aplicații și alege aplicația. Dacă nu o vezi, atinge „Mai multe” și adaug-o o dată la favorite — de acum va fi mereu la îndemână.</p>"
+    },
+    {
+      "heading": "MP3 sau M4A — ce alegi?",
+      "html": "<p><strong>MP3</strong> merge oriunde: Windows, Android, radioul mașinii, site-uri și programe de editare. <strong>M4A</strong> (AAC) este formatul Apple: mai mic la aceeași calitate, ideal pentru tonuri de apel, GarageBand și iMovie. Dacă nu ești sigur, alege MP3. Detalii în <a href=\"/ro/guides/convert-video-to-mp3-iphone/\">video în MP3</a> și <a href=\"/ro/guides/video-to-m4a-iphone/\">video în M4A</a>.</p>"
+    },
+    {
+      "heading": "Unde ajunge fișierul audio?",
+      "html": "<p>Fiecare fișier extras apare în biblioteca aplicației cu durata, dimensiunea și data. De acolo atinge <strong>Partajează → Salvează în Fișiere</strong> ca să-l pui în iCloud Drive sau „Pe iPhone”, ori trimite-l pe WhatsApp, Mail, Notițe, GarageBand sau prin AirDrop pe Mac.</p>"
+    },
+    {
+      "heading": "Rezolvarea problemelor",
+      "html": "<ul>\n<li><strong>Fișierul e mut.</strong> Videoclipul nu are pistă audio — des întâlnit la înregistrările de ecran fără microfon. Redă mai întâi videoclipul în Poze.</li>\n<li><strong>Videoclipul e în iCloud.</strong> Poze descarcă întâi originalul; așteaptă să se termine cercul de progres.</li>\n<li><strong>Am nevoie doar de 20 de secunde.</strong> Decupează înainte de extragere — vezi <a href=\"/ro/guides/trim-audio-from-video-iphone/\">cum extragi doar o parte din sunet</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Extragerea audio din video pe iPhone e gratuită?",
+      "answer": "Da. Extract Audio from Video⁺ se descarcă gratuit, iar extragerea de bază este gratuită. Achizițiile opționale din aplicație deblochează funcții extra."
+    },
+    {
+      "question": "Scade calitatea sunetului la extragere?",
+      "answer": "Aplicația convertește pista audio a videoclipului într-un MP3 sau M4A de calitate înaltă. Nu va suna mai bine decât originalul, dar la fel ca atunci când redai videoclipul."
+    },
+    {
+      "question": "Funcționează și cu videoclipuri lungi?",
+      "answer": "Da. Cursurile, concertele și ședințele merg la fel, doar durează puțin mai mult. Dacă ai nevoie de o parte, decupează întâi."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

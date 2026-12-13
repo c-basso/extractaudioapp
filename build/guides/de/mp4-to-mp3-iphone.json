@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "mp4 in mp3 umwandeln iphone",
+  "title": "MP4 in MP3 umwandeln auf dem iPhone – kostenlos, ohne Upload",
+  "description": "MP4 in MP3 umwandeln auf dem iPhone – kostenlos: Datei in Dateien oder Fotos öffnen, „Teilen“ tippen, App wählen. Offline, mit Zuschneiden. In 4 Schritten.",
+  "h1": "MP4 in MP3 umwandeln auf dem iPhone",
+  "eyebrow": "MP4 in MP3",
+  "card_title": "MP4 in MP3 umwandeln",
+  "card_summary": "Heruntergeladene MP4 aus Dateien oder Fotos.",
+  "quick_answer": "Um MP4 auf dem iPhone in MP3 umzuwandeln, öffnen Sie die Datei in Dateien oder Fotos, tippen auf „Teilen“ und wählen Audio aus Video – MP3 & M4A. Schneiden Sie bei Bedarf zu, tippen Sie auf „Audio extrahieren“, wählen Sie MP3 und sichern Sie. Kostenlos, auf dem Gerät, ohne Internet.",
+  "intro": "<p>MP4-Dateien kommen meist als Download, Mail-Anhang oder per AirDrop – und liegen deshalb oft in der App <strong>Dateien</strong> statt in Fotos. Die App kommt mit beidem klar.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "MP4-Datei finden",
+        "text": "Öffnen Sie Dateien (Downloads, iCloud Drive oder „Auf meinem iPhone“) oder Fotos und suchen Sie die MP4.",
+        "image": 2
+      },
+      {
+        "name": "An die App senden",
+        "text": "Datei gedrückt halten, „Teilen“ tippen und die App wählen. Die MP4 öffnet sich in der App.",
+        "image": 2
+      },
+      {
+        "name": "Gewünschten Teil zuschneiden (optional)",
+        "text": "Tippen Sie auf „Video zuschneiden“, ziehen Sie die gelben Marker an Anfang und Ende des gewünschten Teils, hören Sie kurz rein und tippen Sie auf „Sichern“.",
+        "image": 3
+      },
+      {
+        "name": "Als MP3 sichern",
+        "text": "Tippen Sie auf „Audio extrahieren“, wählen Sie MP3 und dann „Teilen“ → „In Dateien sichern“, um die MP3 neben der MP4 abzulegen.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4 vs. MP3 in einem Satz",
+      "html": "<p>MP4 ist ein Container mit Bild <em>und</em> Ton; MP3 ist nur Ton. Beim Umwandeln bleibt die Tonspur, das Bild fällt weg – die Datei wird viel kleiner und läuft in jedem Player.</p>"
+    },
+    {
+      "heading": "MP4 aus WhatsApp, Telegram und Mail",
+      "html": "<p>Sichern Sie den Anhang zuerst: im Chat Video öffnen → „Teilen“ → „Video sichern“ (in Fotos) oder „In Dateien sichern“. Dann wie oben vorgehen. Wandeln Sie nur Videos um, die Ihnen gehören oder für die Sie die Rechte haben.</p>"
+    },
+    {
+      "heading": "Lieber M4A?",
+      "html": "<p>Für Klingeltöne und Apple-Apps ist M4A die bessere Wahl. Siehe <a href=\"/de/guides/video-to-m4a-iphone/\">Video in M4A umwandeln</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kann ich MP4 auf dem iPhone kostenlos in MP3 umwandeln?",
+      "answer": "Ja. Audio aus Video – MP3 & M4A wandelt MP4 kostenlos direkt auf dem Gerät in MP3 um. In-App-Käufe schalten Extras frei."
+    },
+    {
+      "question": "Ist die MP3 kleiner als die MP4?",
+      "answer": "Ja, meist deutlich, weil die Videospur entfernt wird und nur der Ton bleibt."
+    },
+    {
+      "question": "Kann ich mehrere MP4-Dateien umwandeln?",
+      "answer": "Ja. Wandeln Sie sie nacheinander um – jede MP3 bleibt in der Mediathek der App."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

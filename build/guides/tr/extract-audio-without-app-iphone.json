@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-27",
+  "keywords": "iphone uygulamasız videodan ses çıkarma kestirme",
+  "title": "iPhone’da uygulamasız videodan ses çıkarma (Kestirmeler)",
+  "description": "iPhone’da hiçbir şey yüklemeden, Kestirmeler ve “Ortamı Kodla” ile videodan ses çıkarabilirsin. Kurulum, sınırlar (yalnızca M4A) ve daha hızlı bir yol.",
+  "h1": "iPhone’da uygulamasız videodan ses nasıl çıkarılır?",
+  "eyebrow": "Kestirme mi uygulama mı",
+  "card_title": "Uygulamasız (Kestirmeler)",
+  "card_summary": "Ücretsiz kestirme tarifi ve sınırları.",
+  "quick_answer": "Ek uygulama olmadan bir kestirme kullanılır: “Ortamı Kodla” eylemini ekle, “Yalnızca Ses”i aç, “Dosyayı Kaydet”i ekle ve “Paylaşma Sayfasında Göster”i aç. Sonra videoyu bu kestirmeyle paylaş. Yalnızca M4A üretir ve kırpamaz — MP3 veya kısa parçalar için uygulama daha hızlıdır.",
+  "intro": "<p>Apple’ın ücretsiz Kestirmeler uygulaması videodan sesi ayırabilir. Kurulumu yaklaşık iki dakika sürer. İşte tam tarif — ve sınırları.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Yeni bir kestirme oluştur",
+        "text": "Kestirmeler’i aç, +’ya dokun ve adını “Videodan ses” koy.",
+        "image": 2
+      },
+      {
+        "name": "“Ortamı Kodla”yı ekle",
+        "text": "“Eylem Ekle”ye dokun, “Ortamı Kodla”yı ara ve ekle, seçenekleri genişlet ve “Yalnızca Ses”i aç.",
+        "image": 2
+      },
+      {
+        "name": "“Dosyayı Kaydet”i ekle",
+        "text": "Sonuç Dosyalar’a gitsin diye “Dosyayı Kaydet” eylemini ekle.",
+        "image": 4
+      },
+      {
+        "name": "Paylaş menüsünde göster",
+        "text": "Kestirme ayarlarını aç (i simgesi), “Paylaşma Sayfasında Göster”i aç ve “Ortam”a izin ver. Şimdi Fotoğraflar’dan bir video paylaş ve kestirmeyi seç.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Kestirme yönteminin sınırları",
+      "html": "<ul>\n<li><strong>Yalnızca M4A</strong> — MP3 yok.</li>\n<li><strong>Kırpma yok</strong> — her zaman tüm ses parçası kaydedilir.</li>\n<li><strong>Arşiv yok</strong> — dosyalar Dosyalar’a gider, bulup yeniden adlandırmak sana kalır.</li>\n<li>Uzun videolarda kestirme net bir hata vermeden durabilir.</li>\n</ul>"
+    },
+    {
+      "heading": "Tek dokunuşluk alternatif",
+      "html": "<p>Extract Audio from Video⁺ aynı işi kırpma, MP3 veya M4A seçimi ve çıkardığın her şeyin arşiviyle yapar. Uygulama da Paylaş menüsünde olduğu için aynı hızdadır — ve kurulacak hiçbir şey yoktur.</p>"
+    },
+    {
+      "heading": "Uygulamasız diğer yollar",
+      "html": "<p>iMovie ve GarageBand de sesi ayırabilir, ama daha fazla adım gerekir ve dışa aktarma formatları sınırlıdır. Web siteleri de çalışır ama videoyu yüklemen gerekir — bkz. <a href=\"/tr/guides/extract-audio-online-vs-app/\">online mı uygulama mı</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone’da yerleşik bir ses çıkarıcı var mı?",
+      "answer": "Fotoğraflar’da düğme olarak yok. En yakını, Kestirmeler uygulamasındaki “Yalnızca Ses” açık “Ortamı Kodla” eylemidir."
+    },
+    {
+      "question": "Kestirme hangi formatta kaydeder?",
+      "answer": "M4A olarak. Kestirmeler ile MP3 kaydedilemez."
+    },
+    {
+      "question": "Kestirme sesi kırpabilir mi?",
+      "answer": "Rahatça değil. Kırpmak için Extract Audio from Video⁺ gibi zaman çizelgeli bir uygulama kullan."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

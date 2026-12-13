@@ -1,3 +1,4 @@
+const fs = require('fs');
 const path = require('path');
 
 const ROOT_DIR = path.join(__dirname, '..');
@@ -64,7 +65,7 @@ const URLS = LANGUAGES.map((lang) => {
 
 
 // Expected JSON-LD types that should be present on each generated page.
-// Keep this list in sync with `build/template.html` structured data scripts.
+// Keep this list in sync with the structured data scripts of `build/landing-template.html`.
 const EXPECTED_JSON_LD_TYPES = [
     'SoftwareApplication',
     'Organization',
@@ -88,7 +89,7 @@ const SUPPORT_EMAIL = 'c-basso@ya.ru';
 const DEVELOPER_NAME = 'Vladimir Ivakhnenko';
 const DEVELOPER_SITE_URL = 'https://c-basso.xyz/';
 const APP_STORE_DEVELOPER_URL = 'https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595';
-/** English-only "About" page (build/about.js). */
+/** English-only "About" page (build/about-template.html). */
 const SITE_ABOUT_URL = `${SITE_URL}about/`;
 
 /**
@@ -114,15 +115,6 @@ const ORGANIZATION_LD = {
     sameAs: [DEVELOPER_SITE_URL, APP_STORE_DEVELOPER_URL]
 };
 
-/** Footer link label for the About page, per language. */
-const ABOUT_LABEL_BY_LANG = {
-    en: 'About', ru: 'О разработчике', es: 'Acerca de', fr: 'À propos', de: 'Über uns', it: 'Chi siamo',
-    pt: 'Sobre', ja: '開発者について', ko: '소개', nl: 'Over ons', pl: 'O nas', ro: 'Despre', th: 'เกี่ยวกับ',
-    tr: 'Hakkında', uk: 'Про розробника', vi: 'Giới thiệu', cs: 'O nás', zh: '关于', da: 'Om os',
-    el: 'Σχετικά', fi: 'Tietoa', fil: 'Tungkol sa', he: 'אודות', hr: 'O nama', hu: 'Rólunk', id: 'Tentang',
-    ms: 'Tentang', no: 'Om oss', sk: 'O nás', sv: 'Om oss', bg: 'За нас', sl: 'O nas', ca: 'Quant a',
-    hi: 'परिचय', bn: 'পরিচিতি', ta: 'எங்களைப் பற்றி', te: 'మా గురించి', ml: 'ഞങ്ങളെക്കുറിച്ച്'
-};
 const APP_VERSION = '1.3.3';
 const APP_FILE_SIZE = '23.1 MB';
 /** Minimum iOS version from the App Store listing (see app.md). */
@@ -132,7 +124,7 @@ const APP_MIN_IOS = '18.6';
 const APP_RATING_US_VALUE = 4.7;
 const APP_RATING_US_COUNT = 40;
 
-/** Keyword guides. Content lives in `build/guides/<lang>.js`; pages are written to /guides/<slug>/ (en) and /<lang>/guides/<slug>/. */
+/** Keyword guides. Content lives in `build/guides/<slug>.json` (en) and `build/guides/<lang>/<slug>.json`; pages are written to /guides/<slug>/ and /<lang>/guides/<slug>/. */
 const GUIDES_PATH = 'guides/';
 const GUIDES_LANGUAGES = [DEFAULT_LANGUAGE, 'ru', 'de', 'es', 'fr', 'it', 'pt', 'ja', 'ko', 'nl', 'pl', 'ro', 'th', 'tr', 'uk', 'vi', 'cs', 'zh', 'da', 'el', 'fi', 'fil', 'he', 'hr', 'hu', 'id', 'ms', 'no', 'sk', 'sv', 'bg', 'sl', 'ca', 'hi', 'bn', 'ta', 'te', 'ml'];
 /**
@@ -143,18 +135,28 @@ const GUIDES_LANGUAGES = [DEFAULT_LANGUAGE, 'ru', 'de', 'es', 'fr', 'it', 'pt', 
  */
 const GUIDES_INDEXED_LANGUAGES = [DEFAULT_LANGUAGE, 'ru', 'it', 'fr', 'de', 'ja', 'vi', 'nl', 'es', 'pl', 'tr'];
 const isGuidesIndexed = (lang) => GUIDES_INDEXED_LANGUAGES.includes(lang);
-const ROBOTS_INDEX = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
-const ROBOTS_NOINDEX = 'noindex, follow';
 /** Site-relative guides hub path for a language, e.g. `guides/` or `ru/guides/` (no leading slash). */
 const guidesPathFor = (lang) => (lang === DEFAULT_LANGUAGE ? GUIDES_PATH : `${lang}/${GUIDES_PATH}`);
 
 /*
  * Guide API read by the website-deploy standard generator (same names in every site).
  * Every language in GUIDES_LANGUAGES is built; only GUIDES_INDEXED_LANGUAGES are announced:
- * GUIDE_HUBS / GUIDE_URLS (urls.txt) and the hreflang alternates list the indexed languages only.
+ * GUIDE_HUBS / GUIDE_URLS (urls.txt) and the hreflang alternates list the indexed languages only;
+ * guide and hub pages of GUIDE_NOINDEX_LANGUAGES get `noindex, follow` (`meta.noindex` in the templates).
  */
+const GUIDES_DIR = path.join(__dirname, 'guides');
 const GUIDE_LANGUAGES = GUIDES_LANGUAGES;
-const getGuideSlugs = (lang = DEFAULT_LANGUAGE) => require(`./guides/${lang}`).map((g) => g.slug);
+const GUIDE_NOINDEX_LANGUAGES = GUIDES_LANGUAGES.filter((lang) => !isGuidesIndexed(lang));
+const guideSlugsCache = new Map();
+/** Slugs of a language = the JSON files in its guides folder (display order is `priority` in the guide). */
+const getGuideSlugs = (lang = DEFAULT_LANGUAGE) => {
+    if (!guideSlugsCache.has(lang)) {
+        const dir = lang === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, lang);
+        const slugs = fs.existsSync(dir) ? fs.readdirSync(dir).filter((name) => name.endsWith('.json')).map((name) => name.slice(0, -5)).sort() : [];
+        guideSlugsCache.set(lang, slugs);
+    }
+    return guideSlugsCache.get(lang);
+};
 const guideHubUrl = (lang = DEFAULT_LANGUAGE) => `${SITE_URL}${guidesPathFor(lang)}`;
 const guideUrlForSlug = (slug, lang = DEFAULT_LANGUAGE) => `${guideHubUrl(lang)}${slug}/`;
 const guideHubOutputPath = (lang = DEFAULT_LANGUAGE) => path.join(ROOT_DIR, guidesPathFor(lang), 'index.html');
@@ -170,14 +172,7 @@ const GUIDE_URLS = GUIDES_INDEXED_LANGUAGES.flatMap((lang) =>
     getGuideSlugs(lang).map((slug) => ({ slug, lang, url: guideUrlForSlug(slug, lang), outputPath: guideOutputPathFor(slug, lang) }))
 );
 
-const ADDITIONAL_URLS = [
-    `${SITE_URL}llms.txt`,
-    SITE_ABOUT_URL,
-    ...GUIDES_INDEXED_LANGUAGES.flatMap((lang) => [
-        `${SITE_URL}${guidesPathFor(lang)}`,
-        ...require(`./guides/${lang}`).map((g) => `${SITE_URL}${guidesPathFor(lang)}${g.slug}/`)
-    ])
-];
+const ADDITIONAL_URLS = [`${SITE_URL}llms.txt`, SITE_ABOUT_URL, ...GUIDE_HUBS.map(({ url }) => url), ...GUIDE_URLS.map(({ url }) => url)];
 
 /** JSON-LD AggregateRating — sync with App Store (sum of storefront rating counts). */
 const SCHEMA_AGGREGATE_RATING_VALUE = 4.5;
@@ -185,49 +180,25 @@ const SCHEMA_AGGREGATE_RATING_COUNT = 290;
 const SCHEMA_AGGREGATE_BEST_RATING = 5;
 const SCHEMA_AGGREGATE_WORST_RATING = 1;
 
-/**
- * ISO 4217 for JSON-LD Offer.priceCurrency — primary market per locale page.
- * Aligned with typical App Store storefronts for that language.
- */
-const PRICE_CURRENCY_BY_LANG = {
-    en: 'USD',
-    ru: 'RUB',
-    es: 'EUR',
-    fr: 'EUR',
-    de: 'EUR',
-    it: 'EUR',
-    pt: 'BRL', // /pt/ targets Brazil (pt-BR copy)
-    ja: 'JPY',
-    ko: 'KRW',
-    nl: 'EUR',
-    pl: 'PLN',
-    ro: 'RON',
-    th: 'THB',
-    tr: 'TRY',
-    uk: 'UAH',
-    vi: 'VND',
-    cs: 'CZK',
-    zh: 'CNY',
-    da: 'DKK',
-    el: 'EUR',
-    fi: 'EUR',
-    fil: 'PHP',
-    he: 'ILS',
-    hr: 'EUR',
-    hu: 'HUF',
-    id: 'IDR',
-    ms: 'MYR',
-    no: 'NOK',
-    sk: 'EUR',
-    sv: 'SEK',
-    bg: 'EUR',
-    sl: 'EUR',
-    ca: 'EUR',
-    hi: 'INR',
-    bn: 'INR',
-    ta: 'INR',
-    te: 'INR',
-    ml: 'INR'
+/** Values every page gets as `meta.<name>` (website-deploy: SHARED_SITE_META). */
+const SHARED_SITE_META = {
+    // site_preview.png of every language
+    og_image_width: '1200',
+    og_image_height: '630',
+    about_url: SITE_ABOUT_URL,
+    app_version: APP_VERSION,
+    app_file_size: APP_FILE_SIZE,
+    app_min_ios: APP_MIN_IOS,
+    rating_value: SCHEMA_AGGREGATE_RATING_VALUE,
+    rating_count: SCHEMA_AGGREGATE_RATING_COUNT,
+    aggregate_rating_ld: {
+        '@type': 'AggregateRating',
+        ratingValue: SCHEMA_AGGREGATE_RATING_VALUE,
+        ratingCount: SCHEMA_AGGREGATE_RATING_COUNT,
+        bestRating: SCHEMA_AGGREGATE_BEST_RATING,
+        worstRating: SCHEMA_AGGREGATE_WORST_RATING
+    },
+    organization_ld: { '@context': 'https://schema.org', ...ORGANIZATION_LD }
 };
 
 module.exports = {
@@ -239,6 +210,11 @@ module.exports = {
     INDEX_NOW_KEY,
     ADDITIONAL_URLS,
     APP_STORE_APP_URL,
+    // names read by website-deploy
+    APP_STORE_URL: APP_STORE_APP_URL,
+    FOOTER_PRIVACY_URL: SITE_PRIVACY_URL,
+    FOOTER_TERMS_URL: SITE_TERMS_URL,
+    SHARED_SITE_META,
     SITE_PRIVACY_URL,
     SITE_TERMS_URL,
     SUPPORT_MAILTO_URL,
@@ -250,10 +226,8 @@ module.exports = {
     SITE_ABOUT_URL,
     ORGANIZATION_ID,
     ORGANIZATION_LD,
-    ABOUT_LABEL_BY_LANG,
     APP_VERSION,
     APP_FILE_SIZE,
-    PRICE_CURRENCY_BY_LANG,
     SCHEMA_AGGREGATE_RATING_VALUE,
     SCHEMA_AGGREGATE_RATING_COUNT,
     SCHEMA_AGGREGATE_BEST_RATING,
@@ -265,10 +239,10 @@ module.exports = {
     GUIDES_LANGUAGES,
     GUIDES_INDEXED_LANGUAGES,
     isGuidesIndexed,
-    ROBOTS_INDEX,
-    ROBOTS_NOINDEX,
     guidesPathFor,
+    GUIDES_DIR,
     GUIDE_LANGUAGES,
+    GUIDE_NOINDEX_LANGUAGES,
     GUIDE_HUBS,
     GUIDE_URLS,
     GUIDES_HUB_URL,

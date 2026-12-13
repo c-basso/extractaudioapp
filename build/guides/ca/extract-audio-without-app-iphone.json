@@ -1,0 +1,74 @@
+{
+  "priority": 6,
+  "published": "2026-09-28",
+  "keywords": "extreure àudio de vídeo iphone sense app",
+  "title": "Com extreure l’àudio d’un vídeo a l’iPhone sense app",
+  "description": "Pots treure l’àudio d’un vídeo a l’iPhone sense app – amb Dreceres i l’acció «Codificar multimèdia». Configuració completa, limitacions i l’opció més ràpida.",
+  "h1": "Com extreure l’àudio d’un vídeo a l’iPhone sense app",
+  "eyebrow": "Dreceres o app",
+  "card_title": "Sense app (Dreceres)",
+  "card_summary": "Una recepta gratuïta i les seves limitacions.",
+  "quick_answer": "Sense apps de tercers, pots extreure l’àudio amb Dreceres: afegeix l’acció «Codificar multimèdia», activa «Només àudio», afegeix «Desar l’arxiu» i activa que es mostri al full de compartir. Després envia el vídeo a la drecera. El resultat és només M4A i sense retallada; per a MP3 i fragments curts, l’app és més ràpida.",
+  "intro": "<p>L’app gratuïta Dreceres d’Apple sap separar el so del vídeo. La configuració triga uns minuts. Aquí tens la recepta exacta – i les seves limitacions.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Crea una drecera nova",
+        "text": "Obre Dreceres, toca + i posa-li el nom «Àudio del vídeo».",
+        "image": 2
+      },
+      {
+        "name": "Afegeix «Codificar multimèdia»",
+        "text": "Toca «Afegir una acció», busca «Codificar multimèdia», afegeix-la, obre les opcions amb la fletxa i activa «Només àudio».",
+        "image": 2
+      },
+      {
+        "name": "Afegeix «Desar l’arxiu»",
+        "text": "Afegeix l’acció «Desar l’arxiu» perquè el resultat vagi a Arxius.",
+        "image": 4
+      },
+      {
+        "name": "Mostra-la al menú Compartir",
+        "text": "Obre els detalls de la drecera (icona i), activa «Mostrar al full de compartir» i permet el tipus «Multimèdia». Ara envia un vídeo des de Fotos i tria la drecera.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Limitacions del mètode amb Dreceres",
+      "html": "<ul>\n<li><strong>Només M4A</strong> – no pots fer MP3.</li>\n<li><strong>Sense retallada</strong> – sempre es desa la pista d’àudio sencera.</li>\n<li><strong>Sense biblioteca</strong> – els arxius van a Arxius i els has de buscar i canviar de nom a mà.</li>\n<li>Amb vídeos llargs, la drecera es pot aturar sense cap error clar.</li>\n</ul>"
+    },
+    {
+      "heading": "L’opció d’un sol toc",
+      "html": "<p>Extract Audio from Video⁺ fa el mateix, però amb retallada, elecció entre MP3 i M4A i una biblioteca de tots els arxius extrets. L’app també és al menú Compartir, així que no és més lenta – i no has de muntar res.</p>"
+    },
+    {
+      "heading": "Altres mètodes sense app",
+      "html": "<p>També pots separar el so a iMovie o GarageBand, però hi ha més passos i menys formats d’exportació. Les webs també funcionen, però has de pujar el vídeo a internet – vegeu <a href=\"/ca/guides/extract-audio-online-vs-app/\">en línia o app</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’iPhone té una manera integrada d’extreure l’àudio?",
+      "answer": "Fotos no té cap botó específic. L’opció integrada més propera és l’acció «Codificar multimèdia» amb «Només àudio» a l’app Dreceres."
+    },
+    {
+      "question": "En quin format desa l’àudio la drecera?",
+      "answer": "En M4A. No és possible desar en MP3 amb Dreceres."
+    },
+    {
+      "question": "Puc retallar l’àudio amb una drecera?",
+      "answer": "No de manera senzilla. Per retallar, fes servir una app amb línia de temps, com Extract Audio from Video⁺."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-online-vs-app",
+    "video-to-m4a-iphone"
+  ]
+}

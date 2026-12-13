@@ -1,0 +1,74 @@
+{
+  "priority": 4,
+  "published": "2026-09-28",
+  "keywords": "mov till mp3 iphone",
+  "title": "MOV till MP3 på iPhone – ljud från iPhone-kamerans videor",
+  "description": "Videor från iPhone-kameran är MOV-filer. Konvertera MOV till MP3 direkt i telefonen: välj videon, trimma och tryck på ”Extrahera ljud”. Gratis och offline.",
+  "h1": "Så konverterar du MOV till MP3 på iPhone",
+  "eyebrow": "MOV till MP3",
+  "card_title": "MOV till MP3",
+  "card_summary": "Ljud från iPhone-kamerans videor.",
+  "quick_answer": "Alla videor från iPhone-kameran sparas i MOV-format. För att få en MP3 öppnar du videon i Bilder, trycker på Dela → ”Extrahera ljud”, trimmar vid behov och trycker på ”Extrahera ljud” i Extrahera ljud från video⁺. MP3-filen sparas på iPhone – ingen dator behövs.",
+  "intro": "<p>MOV är Apples videoformat, som iPhone-kameran spelar in i: konserter, tal, en vän med gitarr, en röst du vill spara. Som MP3 kan du lyssna på ljudet var som helst.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Skicka videon till appen",
+        "text": "Öppna videon i Bilder eller Filer, tryck på Dela och välj ”Extrahera ljud”. Appen öppnas med videon redan inläst.",
+        "image": 2
+      },
+      {
+        "name": "Trimma önskad del (valfritt)",
+        "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Tryck på ”Extrahera ljud”",
+        "text": "Tryck på ”Extrahera ljud” – ljudspåret konverteras direkt på iPhone på några sekunder och inget laddas upp till internet.",
+        "image": 2
+      },
+      {
+        "name": "Spara eller skicka filen",
+        "text": "Den färdiga ljudfilen visas i biblioteket. Tryck på Dela för att spara den i Filer, skicka den med AirDrop eller till vilken app som helst.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "När MOV till MP3 är användbart",
+      "html": "<ul>\n<li>Spara ljudet från en konsert eller ett uppträdande du filmat.</li>\n<li>Gör ett tal eller en skål till ett ljudminne.</li>\n<li>Skicka en repetitionsinspelning till bandet utan en jättestor video.</li>\n<li>Lyssna på en <a href=\"/sv/guides/lecture-video-to-audio-iphone/\">inspelad föreläsning</a> när du är på språng.</li>\n</ul>"
+    },
+    {
+      "heading": "HEVC, 4K och Filmiskt läge",
+      "html": "<p>HEVC- och 4K-videor hanteras på samma sätt. Bara ljudet konverteras, så även mycket stora MOV-filer ger kompakta ljudfiler.</p>"
+    },
+    {
+      "heading": "Varför du inte behöver en dator",
+      "html": "<p>Att föra över en MOV-fil på flera gigabyte till datorn för ljudets skull tar längre tid än att konvertera den i telefonen. Appen gör det där videon redan finns.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Vilket format spelar iPhone in video i?",
+      "answer": "iPhone-kameran spelar in MOV-filer, oftast med HEVC- eller H.264-video och AAC-ljud."
+    },
+    {
+      "question": "Kan man konvertera MOV till MP3 utan kvalitetsförlust?",
+      "answer": "Appen behåller kvaliteten från originalinspelningen: MP3-filen låter som videon vid uppspelning."
+    },
+    {
+      "question": "Kan man spara MOV som M4A?",
+      "answer": "Ja, välj formatet M4A. Det är praktiskt för ringsignaler och Apples appar."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "convert-video-to-mp3-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

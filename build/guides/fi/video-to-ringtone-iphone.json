@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "soittoääni videosta iphone",
+  "title": "Näin teet soittoäänen videosta iPhonella (iOS 26 ja 18)",
+  "description": "Tee mistä tahansa videosta iPhonen soittoääni: rajaa ääni 30 sekuntiin, tallenna Tiedostoihin ja napauta Jaa → ”Käytä soittoäänenä”. iOS 26 ja GarageBand.",
+  "h1": "Näin teet soittoäänen videosta iPhonella",
+  "eyebrow": "Soittoäänet",
+  "card_title": "Soittoääni videosta",
+  "card_summary": "”Käytä soittoäänenä” iOS 26:ssa – neljässä vaiheessa.",
+  "quick_answer": "Tehdäksesi soittoäänen videosta avaa se Irrota ääni videosta⁺-sovelluksessa, rajaa enintään 30 sekuntiin, irrota ääni M4A- tai MP3-muotoon ja tallenna Tiedostoihin. iOS 26:ssa paina tiedostoa pitkään Tiedostoissa ja napauta Jaa → ”Käytä soittoäänenä”. Vanhemmissa iOS-versioissa tuo ääni GarageBandiin ja vie se soittoäänenä.",
+  "intro": "<p>Nauru, kappale juhlista, koiran haukku – mikä tahansa ääni videoistasi voi olla soittoääni. iOS 26:ssa se on helppoa, kun sinulla on äänitiedosto.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Lähetä video sovellukseen",
+        "text": "Avaa video Kuvissa tai Tiedostoissa, napauta Jaa ja valitse ”Irrota ääni”. Sovellus avautuu video valmiiksi ladattuna.",
+        "image": 2
+      },
+      {
+        "name": "Rajaa 30 sekuntiin",
+        "text": "Napauta ”Rajaa video” ja valitse enintään 30 sekuntia – se on soittoäänen yläraja.",
+        "image": 3
+      },
+      {
+        "name": "Irrota ja tallenna Tiedostoihin",
+        "text": "Napauta ”Irrota ääni” (M4A tai MP3) ja sitten Jaa → Tallenna Tiedostoihin.",
+        "image": 4
+      },
+      {
+        "name": "Käytä soittoäänenä",
+        "text": "Paina Tiedostoissa äänitiedostoa pitkään ja napauta Jaa → ”Käytä soittoäänenä” (iOS 26). Tarkista kohdasta Asetukset → Äänet ja haptiikka → Soittoääni.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "iOS 18:ssa: GarageBand-menetelmä",
+      "html": "<ol>\n<li>Irrota ja rajaa ääni yllä kuvatulla tavalla ja tallenna se Tiedostoihin.</li>\n<li>Avaa GarageBand, luo ”Äänitallennin”-projekti ja siirry raitanäkymään.</li>\n<li>Avaa silmukkaselain → Tiedostot → ”Selaa kohteita Tiedostot-sovelluksesta” ja vedä ääni raidalle.</li>\n<li>Palaa kohtaan ”Omat kappaleet”, paina projektia pitkään → Jaa → Soittoääni → Vie.</li>\n</ol>"
+    },
+    {
+      "heading": "Miksi ”Käytä soittoäänenä” puuttuu",
+      "html": "<ul>\n<li>Tiedosto on yli 30 sekuntia pitkä – rajaa se uudelleen.</li>\n<li>Tiedosto ei ole MP3- tai M4A-muodossa.</li>\n<li>iPhonessa ei ole vielä iOS 26:ta – käytä GarageBandia.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kuinka pitkä iPhonen soittoääni voi olla?",
+      "answer": "Omat soittoäänet äänitiedostoista voivat olla enintään 30 sekuntia pitkiä."
+    },
+    {
+      "question": "Missä muodossa iPhonen soittoäänen pitää olla?",
+      "answer": "iOS 26:ssa ”Käytä soittoäänenä” -toiminnolla voi asettaa alle 30 sekunnin MP3- tai M4A-tiedostoja."
+    },
+    {
+      "question": "Voiko videon asettaa suoraan soittoääneksi?",
+      "answer": "Ei. Irrota ensin ääni videosta ja aseta sitten äänitiedosto soittoääneksi."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

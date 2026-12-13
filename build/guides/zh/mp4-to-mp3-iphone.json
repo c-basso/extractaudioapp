@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-27",
+  "keywords": "iphone mp4转mp3",
+  "title": "iPhone上MP4转MP3：免费转换，无需上传到网络",
+  "description": "在iPhone上免费把MP4转成MP3：在“文件”或“照片”中打开视频，轻点共享 →“提取音频”。离线可用，支持先裁剪再导出，只需四步。不用电脑，也不用注册账号。",
+  "h1": "如何在iPhone上把MP4转成MP3",
+  "eyebrow": "MP4转MP3",
+  "card_title": "iPhone上MP4转MP3",
+  "card_summary": "把“文件”和“照片”里的MP4转成MP3。",
+  "quick_answer": "要在iPhone上把MP4转成MP3，在“文件”或“照片”中打开文件，轻点共享按钮并选择“提取音频”。在从视频提取音频⁺中按需裁剪，轻点“提取音频”，选择MP3并存储。免费、本地处理、无需联网。",
+  "intro": "<p>MP4文件通常来自下载、邮件附件或隔空投送，所以经常存放在<strong>“文件”</strong>应用里，而不在“照片”中。本应用两者都支持。</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "找到MP4文件",
+        "text": "打开“文件”（下载项、iCloud云盘或“我的iPhone”）或“照片”，找到MP4。",
+        "image": 2
+      },
+      {
+        "name": "发送到“提取音频”",
+        "text": "长按文件，选择共享 →“提取音频”。MP4会在应用中打开。",
+        "image": 2
+      },
+      {
+        "name": "裁剪需要的片段（可选）",
+        "text": "轻点“裁剪视频”，把黄色标记拖到需要部分的开头和结尾，试听后轻点“存储”。",
+        "image": 3
+      },
+      {
+        "name": "存储为MP3",
+        "text": "轻点“提取音频”，选择MP3，然后共享 → 存储到“文件”，把MP3放在原来的MP4旁边。",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "MP4和MP3有什么区别",
+      "html": "<p>MP4是同时包含画面和声音的容器格式；MP3只有声音。把MP4转成MP3时会保留音轨、去掉画面：文件小得多，任何播放器都能播放。</p>"
+    },
+    {
+      "heading": "微信、QQ和邮件里的MP4",
+      "html": "<p>先保存附件：在聊天中打开视频 → 共享或“保存视频”（存到“照片”），或者存储到“文件”。然后按上面的步骤操作。请只转换你自己的视频或有权使用的视频。</p>"
+    },
+    {
+      "heading": "需要M4A？",
+      "html": "<p>做铃声或在Apple应用中使用时，M4A更合适。见<a href=\"/zh/guides/video-to-m4a-iphone/\">如何在iPhone上把视频存储为M4A</a>。</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "iPhone上可以免费把MP4转成MP3吗？",
+      "answer": "可以。从视频提取音频⁺在设备上免费把MP4转成MP3。App内购买可解锁更多功能。"
+    },
+    {
+      "question": "转换后的MP3会比MP4小吗？",
+      "answer": "会，通常小很多：视频画面被去掉，只保留声音。"
+    },
+    {
+      "question": "可以转换多个MP4吗？",
+      "answer": "可以。逐个转换即可——所有MP3都会保存在应用的资料库中。"
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

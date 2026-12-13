@@ -20,11 +20,15 @@
     "geo_region": "RO",
     "geo_placename": "Romania"
   },
+  "header": {
+    "app_name": "Extract Audio from Video⁺"
+  },
   "app_info": {
     "name": "Extract Audio from Video⁺",
     "alternate_name": "Extrage audio din video — MP3 și M4A",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "RON"
   },
   "nav": {
     "how": "Cum funcționează",
@@ -172,7 +176,18 @@
     "title": "Ghiduri pentru orice sarcină video-audio",
     "subtitle": "Răspunsuri pas cu pas la cele mai căutate întrebări, cu capturi de ecran.",
     "all_label": "Toate ghidurile",
-    "read_label": "Citește ghidul"
+    "read_label": "Citește ghidul",
+    "labels": {
+      "home": "Acasă",
+      "guides": "Ghiduri",
+      "reading_time": "{n} min de citit"
+    },
+    "hub": {
+      "title": "Ghiduri: cum extragi audio din video pe iPhone (MP3, M4A)",
+      "h1": "Extrage audio din video pe iPhone: toate ghidurile",
+      "subtitle": "Alege ce vrei să faci. Fiecare ghid are un răspuns rapid, pașii exacți cu capturi de ecran și soluții pentru problemele obișnuite.",
+      "description": "Ghiduri pas cu pas pentru iPhone: extrage audio din video, MP4 și MOV în MP3 sau M4A, decupează sunetul, salvează muzică, creează tonuri de apel. Gratuit."
+    }
   },
   "faq": {
     "eyebrow": "Întrebări",
@@ -257,20 +272,15 @@
     "support_text": "Asistență",
     "languages_title": "Limbi",
     "developer_info": "Dezvoltat de Vladimir Ivakhnenko (c-basso)",
-    "copyright": "© {year} c-basso. Toate drepturile rezervate."
+    "copyright": "© {year} c-basso. Toate drepturile rezervate.",
+    "about_text": "Despre"
   },
   "floating_cta": {
     "text": "Descarcă gratuit"
   },
   "guide_ui": {
-    "lang": "ro",
-    "og_locale": "ro_RO",
-    "locale": "ro-RO",
-    "home": "Acasă",
-    "guides": "Ghiduri",
     "guide": "Ghid",
     "updated": "Actualizat:",
-    "min_read": "min de citit",
     "by": "de",
     "quick_answer": "Răspuns rapid",
     "step_by_step": "Pas cu pas",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "ecranul de extragere audio",
     "ratings": "evaluări",
     "free": "Gratuit",
-    "iphone_app": "aplicație pentru iPhone",
-    "step": "Pasul",
-    "hub_title": "Ghiduri: cum extragi audio din video pe iPhone (MP3, M4A)",
-    "hub_description": "Ghiduri pas cu pas pentru iPhone: extrage audio din video, MP4 și MOV în MP3 sau M4A, decupează sunetul, salvează muzică, creează tonuri de apel. Gratuit.",
-    "hub_h1": "Extrage audio din video pe iPhone: toate ghidurile",
-    "hub_sub": "Alege ce vrei să faci. Fiecare ghid are un răspuns rapid, pașii exacți cu capturi de ecran și soluții pentru problemele obișnuite.",
-    "published": "2026-09-27"
+    "step": "Pasul"
   }
 }

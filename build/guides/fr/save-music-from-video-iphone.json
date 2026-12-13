@@ -1,0 +1,74 @@
+{
+  "priority": 8,
+  "published": "2026-09-27",
+  "keywords": "extraire la musique d’une vidéo iphone",
+  "title": "Extraire la musique d’une vidéo sur iPhone (MP3 ou M4A)",
+  "description": "Enregistrez la chanson ou la musique de fond d’une vidéo sur iPhone en MP3 ou M4A. Coupez pile sur le morceau, écoutez hors ligne, partagez. Guide rapide.",
+  "h1": "Comment extraire la musique d’une vidéo sur iPhone",
+  "eyebrow": "Musique",
+  "card_title": "Extraire la musique d’une vidéo",
+  "card_summary": "Gardez la chanson, laissez l’image.",
+  "quick_answer": "Pour extraire la musique d’une vidéo sur iPhone, ouvrez-la dans Photos, touchez Partager, choisissez Extraire Audio de Vidéo⁺, placez les repères de coupe autour de la chanson et touchez « Extraire l’audio ». La musique est enregistrée en MP3 ou M4A, à écouter hors ligne dans Fichiers ou à partager avec n’importe quelle app.",
+  "intro": "<p>Une chanson de mariage, la reprise d’un ami, la musique de votre propre montage : parfois, c’est le son qui compte. Voici comment l’enregistrer comme fichier musical à part.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envoyez la vidéo à l’app",
+        "text": "Ouvrez la vidéo dans Photos ou Fichiers, touchez Partager et choisissez l’app. Elle s’ouvre avec la vidéo déjà chargée.",
+        "image": 2
+      },
+      {
+        "name": "Coupez autour de la chanson",
+        "text": "Touchez « Couper la vidéo » et faites glisser les repères jaunes pour ne garder que la chanson. Écoutez le début et la fin.",
+        "image": 3
+      },
+      {
+        "name": "Touchez « Extraire l’audio »",
+        "text": "Touchez « Extraire l’audio ». La piste son est convertie sur votre iPhone en quelques secondes — rien n’est envoyé en ligne.",
+        "image": 2
+      },
+      {
+        "name": "Enregistrez ou partagez le fichier",
+        "text": "Le nouveau fichier audio apparaît dans la bibliothèque. Touchez Partager pour l’enregistrer dans Fichiers, l’envoyer par AirDrop ou vers n’importe quelle app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Astuces pour un meilleur son",
+      "html": "<ul>\n<li>Coupez les discussions et applaudissements au début et à la fin.</li>\n<li>MP3 pour l’autoradio et les anciens lecteurs, M4A pour les appareils Apple.</li>\n<li>Renommez le fichier dans Fichiers (appui long → Renommer) pour le retrouver.</li>\n</ul>"
+    },
+    {
+      "heading": "À propos des droits d’auteur",
+      "html": "<p>N’enregistrez que la musique de vos propres vidéos ou de celles dont vous avez les droits. Les chansons commerciales sont protégées : une copie personnelle de votre propre enregistrement, oui ; republier la musique d’autrui, non.</p>"
+    },
+    {
+      "heading": "Faites-en votre sonnerie",
+      "html": "<p>Vous avez trouvé vos 30 secondes préférées ? <a href=\"/fr/guides/video-to-ringtone-iphone/\">Transformez-les en sonnerie</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment récupérer la chanson d’une vidéo sur mon iPhone ?",
+      "answer": "Envoyez la vidéo à Extraire Audio de Vidéo⁺, coupez autour de la chanson et touchez « Extraire l’audio ». La chanson est enregistrée comme fichier audio."
+    },
+    {
+      "question": "Peut-on ajouter la chanson à Apple Music ?",
+      "answer": "L’app Musique de l’iPhone n’importe pas directement les fichiers locaux. Gardez le fichier dans Fichiers ou synchronisez-le depuis un Mac ou un PC."
+    },
+    {
+      "question": "Ça marche avec les vidéos reçues sur WhatsApp ou Messages ?",
+      "answer": "Oui. Enregistrez d’abord la vidéo dans Photos ou Fichiers, puis extrayez le son."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-ringtone-iphone",
+    "mov-to-mp3-iphone"
+  ]
+}

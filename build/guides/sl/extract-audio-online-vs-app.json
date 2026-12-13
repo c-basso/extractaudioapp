@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "published": "2026-09-28",
+  "keywords": "izvleči zvok iz videa online",
+  "title": "Izvleči zvok iz videa na spletu ali z aplikacijo na iPhonu?",
+  "description": "Izvlek zvoka iz videa na spletu ali z aplikacijo? Primerjamo zasebnost, hitrost, omejitve in obrezovanje na iPhonu – in kaj izbrati, ko je video v telefonu.",
+  "h1": "Izvlek zvoka iz videa na spletu ali z aplikacijo: kaj izbrati na iPhonu",
+  "eyebrow": "Splet ali aplikacija",
+  "card_title": "Splet ali aplikacija",
+  "card_summary": "Zasebnost, hitrost in omejitve – primerjava.",
+  "quick_answer": "Spletne storitve delujejo na vsaki napravi, a zahtevajo nalaganje celotnega videa, čakanje na obdelavo in prenos rezultata – počasi z mobilnimi podatki in nevarno za osebne posnetke. Na iPhonu je aplikacija, kot je Extract Audio from Video⁺, hitrejša, deluje brez povezave, video obdrži v napravi in zna obrezati zvok.",
+  "intro": "<p>Iskanje „izvleči zvok iz videa online“ vrne na desetine brezplačnih strani. Na prenosniku s hitrim internetom so priročne. Na iPhonu je drugače.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošljite video v aplikacijo",
+        "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
+        "image": 2
+      },
+      {
+        "name": "Obrežite želeni del (neobvezno)",
+        "text": "Dotaknite se „Trim Video“, povlecite rumeni oznaki na začetek in konec želenega dela, ga poslušajte in se dotaknite „Save“.",
+        "image": 3
+      },
+      {
+        "name": "Dotaknite se „Extract Audio“",
+        "text": "Dotaknite se „Extract Audio“ – zvočni posnetek se v nekaj sekundah pretvori neposredno v iPhonu in nič se ne naloži na splet.",
+        "image": 2
+      },
+      {
+        "name": "Shranite ali pošljite datoteko",
+        "text": "Končana zvočna datoteka se prikaže v knjižnici. Dotaknite se Deli, da jo shranite v Datoteke, pošljete prek AirDropa ali v katero koli aplikacijo.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Primerjava",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>Spletna storitev</th><th>Extract Audio from Video⁺</th></tr></thead><tbody>\n<tr><td>Zasebnost</td><td>Video se naloži na tuj strežnik</td><td>Ostane v iPhonu</td></tr>\n<tr><td>Hitrost</td><td>Nalaganje + vrsta + prenos</td><td>Sekunde, v napravi</td></tr>\n<tr><td>Brez interneta</td><td>Ne</td><td>Da</td></tr>\n<tr><td>Omejitve velikosti</td><td>Pogoste pri brezplačnih paketih</td><td>Samo prostor v iPhonu</td></tr>\n<tr><td>Obrezovanje</td><td>Včasih</td><td>Vgrajena časovnica</td></tr>\n<tr><td>Oglasi in pojavna okna</td><td>Pogosto</td><td>Brez spletnih oglasov</td></tr>\n<tr><td>Cena</td><td>Brezplačno z omejitvami</td><td>Osnovne funkcije brezplačne</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Kdaj je spletna storitev smiselna",
+      "html": "<p>Če sedite za računalnikom z Windows in je video že tam, zadošča zanesljiv spletni pretvornik. Ne nalagajte ničesar osebnega: družinskih videov, delovnih sestankov ali gradiva strank.</p>"
+    },
+    {
+      "heading": "Kdaj je aplikacija boljša",
+      "html": "<p>Ko je video v iPhonu, zmaga aplikacija: ni ga treba nalagati prek mobilnega omrežja, čakati in prenašati rezultata, potrebni odlomek pa izrežete natančno.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Ali je izvlek zvoka iz videa na spletu varen?",
+      "answer": "Odvisno od strani. Video se naloži na strežnik tretje osebe, zato se pri osebnih posnetkih temu raje izognite. Aplikacije, ki delujejo v napravi, ne nalagajo ničesar."
+    },
+    {
+      "question": "Ali lahko na iPhonu brezplačno izvlečem zvok brez nalaganja?",
+      "answer": "Da. Extract Audio from Video⁺ brezplačno pretvarja videe neposredno v napravi in video ne gre nikamor."
+    },
+    {
+      "question": "Zakaj je spletna pretvorba na telefonu tako počasna?",
+      "answer": "Najprej je treba naložiti celoten video. Videi s telefona so veliki, hitrost nalaganja v mobilnem omrežju pa je običajno precej nižja od hitrosti prenosa."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "extract-audio-without-app-iphone",
+    "mp4-to-mp3-iphone"
+  ]
+}

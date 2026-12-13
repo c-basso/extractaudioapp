@@ -1,0 +1,74 @@
+{
+  "priority": 5,
+  "published": "2026-09-28",
+  "keywords": "videó m4a iphone",
+  "title": "Videó M4A-ba iPhone-on – MP4 és MOV M4A-ba ingyen",
+  "description": "Mentse a videó hangját M4A-ként iPhone-on csengőhangokhoz, GarageBandhez és az Apple alkalmazásaihoz. Ingyen, a készüléken, vágással – négy koppintással.",
+  "h1": "Hogyan lehet a videó hangját M4A-ként menteni iPhone-on",
+  "eyebrow": "Videó M4A-ba",
+  "card_title": "Videó M4A-ba",
+  "card_summary": "Az Apple formátuma csengőhangokhoz és GarageBandhez.",
+  "quick_answer": "A videó M4A-ba alakításához iPhone-on küldje a videót a Fotókból vagy a Fájlokból a „Hang kinyerése” alkalmazásba, vágja meg, ha szeretné, koppintson a „Hang kinyerése” gombra, és válassza az M4A-t. A(z) Hang kinyerése videóból⁺ M4A (AAC) fájlt ment, amely GarageBandhez, iMovie-hoz, lejátszókhoz és csengőhangnak is megfelel.",
+  "intro": "<p>Az M4A az Apple saját hangformátuma. Hasonló minőség mellett kisebb az MP3-nál, és pontosan ezt várja az iPhone csengőhangokhoz és GarageBand-projektekhez.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Küldje a videót az alkalmazásba",
+        "text": "Nyissa meg a videót a Fotókban vagy a Fájlokban, koppintson a Megosztásra, és válassza a „Hang kinyerése” lehetőséget. Az alkalmazás a már betöltött videóval nyílik meg.",
+        "image": 2
+      },
+      {
+        "name": "Vágja ki a kívánt részt (nem kötelező)",
+        "text": "Koppintson a „Videó vágása” gombra, húzza a sárga jelölőket a kívánt rész elejére és végére, hallgassa meg, majd koppintson a „Mentés” gombra.",
+        "image": 3
+      },
+      {
+        "name": "Kinyerés M4A-ba",
+        "text": "Koppintson a „Hang kinyerése” gombra, és válassza az M4A formátumot.",
+        "image": 2
+      },
+      {
+        "name": "Mentse vagy küldje el a fájlt",
+        "text": "A kész hangfájl megjelenik a könyvtárban. Koppintson a Megosztásra, hogy a Fájlokba mentse, AirDroppal vagy bármely alkalmazásba küldje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "M4A vagy MP3 – mikor válassza az M4A-t",
+      "html": "<table class=\"guide-table\"><thead><tr><th></th><th>M4A (AAC)</th><th>MP3</th></tr></thead><tbody>\n<tr><td>Legjobb erre</td><td>iPhone, Mac, csengőhangok, GarageBand</td><td>Minden másra – Windows, Android, autó</td></tr>\n<tr><td>Fájlméret</td><td>Kisebb azonos minőségben</td><td>Kicsit nagyobb</td></tr>\n<tr><td>Kompatibilitás</td><td>Nagyon jó</td><td>Univerzális</td></tr>\n</tbody></table>"
+    },
+    {
+      "heading": "Állítsa be az M4A-t csengőhangnak",
+      "html": "<p>iOS 26-ban egy 30 másodpercnél rövidebb M4A-fájl közvetlenül a Fájlokból beállítható csengőhangnak. Részletesen: <a href=\"/hu/guides/video-to-ringtone-iphone/\">csengőhang készítése videóból</a>.</p>"
+    },
+    {
+      "heading": "Megnyitás GarageBandben vagy iMovie-ban",
+      "html": "<p>Mentse az M4A-t a Fájlokba, majd importálja a GarageBand vagy az iMovie fájlböngészőjén keresztül – háttérzenének, narrációnak vagy hangeffektusnak.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Jobb az M4A az MP3-nál?",
+      "answer": "Azonos bitsebességnél az M4A (AAC) általában ugyanolyan jól vagy jobban szól, és kevesebb helyet foglal. Az MP3 több eszközzel kompatibilis."
+    },
+    {
+      "question": "Készíthető M4A a Parancsokkal?",
+      "answer": "Igen, a „Média kódolása” művelet a „Csak hang” beállítással M4A-t hoz létre. Így viszont nem vághatja a hangot, és nem menthet MP3-at – az alkalmazásban igen."
+    },
+    {
+      "question": "Ingyenes az M4A-ként mentés?",
+      "answer": "Igen, a(z) Hang kinyerése videóból⁺ alapszintű kinyerése ingyenes, az M4A-exporttal együtt."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "convert-video-to-mp3-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

@@ -20,11 +20,15 @@
     "geo_region": "CN",
     "geo_placename": "China"
   },
+  "header": {
+    "app_name": "从视频提取音频⁺"
+  },
   "app_info": {
     "name": "从视频提取音频⁺",
     "alternate_name": "Extract Audio from Video⁺",
     "application_category": "MultimediaApplication",
-    "application_sub_category": "Audio"
+    "application_sub_category": "Audio",
+    "price_currency": "CNY"
   },
   "nav": {
     "how": "使用方法",
@@ -172,7 +176,18 @@
     "title": "各种“视频转音频”需求的教程",
     "subtitle": "针对最常见问题的分步解答，附带截图。",
     "all_label": "全部教程",
-    "read_label": "阅读"
+    "read_label": "阅读",
+    "labels": {
+      "home": "首页",
+      "guides": "教程",
+      "reading_time": "{n} 分钟阅读"
+    },
+    "hub": {
+      "title": "iPhone视频提取音频教程大全（MP3、M4A）",
+      "h1": "如何在iPhone上从视频提取音频：全部教程",
+      "subtitle": "选择你要完成的任务。每篇教程都有简要回答、带截图的准确步骤，以及常见问题的解决办法。",
+      "description": "iPhone分步教程：从视频提取音频、MP4和MOV转MP3或M4A、裁剪音频、保存视频里的音乐、用视频做铃声。免费，本地处理，无需上传。"
+    }
   },
   "faq": {
     "eyebrow": "常见问题",
@@ -257,20 +272,15 @@
     "support_text": "支持",
     "languages_title": "语言",
     "developer_info": "开发者：Vladimir Ivakhnenko（c-basso）",
-    "copyright": "© {year} c-basso。保留所有权利。"
+    "copyright": "© {year} c-basso。保留所有权利。",
+    "about_text": "关于"
   },
   "floating_cta": {
     "text": "免费下载"
   },
   "guide_ui": {
-    "lang": "zh",
-    "og_locale": "zh_CN",
-    "locale": "zh-CN",
-    "home": "首页",
-    "guides": "教程",
     "guide": "教程",
     "updated": "更新于：",
-    "min_read": "分钟阅读",
     "by": "作者：",
     "quick_answer": "简要回答",
     "step_by_step": "分步操作",
@@ -282,12 +292,6 @@
     "aside_shot_alt": "音频提取界面",
     "ratings": "个评分",
     "free": "免费",
-    "iphone_app": "iPhone应用",
-    "step": "步骤",
-    "hub_title": "iPhone视频提取音频教程大全（MP3、M4A）",
-    "hub_description": "iPhone分步教程：从视频提取音频、MP4和MOV转MP3或M4A、裁剪音频、保存视频里的音乐、用视频做铃声。免费，本地处理，无需上传。",
-    "hub_h1": "如何在iPhone上从视频提取音频：全部教程",
-    "hub_sub": "选择你要完成的任务。每篇教程都有简要回答、带截图的准确步骤，以及常见问题的解决办法。",
-    "published": "2026-09-27"
+    "step": "步骤"
   }
 }

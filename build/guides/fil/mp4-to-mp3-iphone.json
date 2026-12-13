@@ -1,0 +1,74 @@
+{
+  "priority": 3,
+  "published": "2026-09-28",
+  "keywords": "mp4 to mp3 iphone",
+  "title": "MP4 to MP3 sa iPhone: libreng converter, walang upload",
+  "description": "I-convert nang libre ang MP4 to MP3 sa iPhone: buksan ang file sa Files o Photos at i-tap ang Share → “Extract Audio”. Gumagana offline, may trim.",
+  "h1": "Paano i-convert ang MP4 to MP3 sa iPhone",
+  "eyebrow": "MP4 to MP3",
+  "card_title": "MP4 to MP3 sa iPhone",
+  "card_summary": "Mga MP4 mula sa Files at Photos – gawing MP3.",
+  "quick_answer": "Para i-convert ang MP4 to MP3 sa iPhone, buksan ang file sa Files o Photos, i-tap ang Share at piliin ang “Extract Audio”. Sa Extract Audio from Video⁺, i-trim kung gusto, i-tap ang “Extract Audio”, piliin ang MP3 at i-save. Libre, sa device, walang internet.",
+  "intro": "<p>Kadalasang dumarating ang MP4 bilang download, email attachment o sa AirDrop, kaya madalas itong nasa <strong>Files</strong> app sa halip na Photos. Gumagana ang app sa dalawa.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hanapin ang MP4 file",
+        "text": "Buksan ang Files (Downloads, iCloud Drive o “On My iPhone”) o Photos at hanapin ang MP4.",
+        "image": 2
+      },
+      {
+        "name": "Ipadala sa “Extract Audio”",
+        "text": "I-long press ang file at piliin ang Share → “Extract Audio”. Magbubukas ang MP4 sa app.",
+        "image": 2
+      },
+      {
+        "name": "I-trim ang gustong bahagi (opsyonal)",
+        "text": "I-tap ang “Trim Video”, i-drag ang mga dilaw na marker sa simula at dulo ng bahaging gusto mo, pakinggan, at i-tap ang “Save”.",
+        "image": 3
+      },
+      {
+        "name": "I-save bilang MP3",
+        "text": "I-tap ang “Extract Audio”, piliin ang MP3, tapos Share → Save to Files para nasa tabi ng original na MP4 ang MP3.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pagkakaiba ng MP4 at MP3",
+      "html": "<p>Ang MP4 ay container na may larawan at tunog; tunog lang ang laman ng MP3. Kapag ginawang MP3 ang MP4, naiiwan ang audio track at inaalis ang video: mas maliit ang file at tumutugtog sa kahit anong player.</p>"
+    },
+    {
+      "heading": "MP4 mula sa Messenger, Viber at email",
+      "html": "<p>I-save muna ang attachment: sa chat, buksan ang video → Share → “Save Video” (sa Photos) o “Save to Files”. Pagkatapos, sundin ang mga hakbang sa itaas. I-convert lang ang sarili mong video o mga video na may karapatan ka.</p>"
+    },
+    {
+      "heading": "Kailangan mo ng M4A?",
+      "html": "<p>Para sa ringtone at mga app ng Apple, mas bagay ang M4A. Tingnan ang <a href=\"/fil/guides/video-to-m4a-iphone/\">paano i-save ang video bilang M4A sa iPhone</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Puwede bang libreng i-convert ang MP4 to MP3 sa iPhone?",
+      "answer": "Oo. Libreng kino-convert ng Extract Audio from Video⁺ ang MP4 to MP3 direkta sa device. May dagdag na features sa in-app purchase."
+    },
+    {
+      "question": "Mas maliit ba ang MP3 kaysa MP4?",
+      "answer": "Oo, kadalasan mas maliit nang husto: inaalis ang video track at audio na lang ang natitira."
+    },
+    {
+      "question": "Puwede bang mag-convert ng maraming MP4?",
+      "answer": "Oo. I-convert isa-isa – nase-save lahat ng MP3 sa library ng app."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "extract-audio-online-vs-app"
+  ]
+}

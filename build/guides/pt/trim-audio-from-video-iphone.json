@@ -1,0 +1,70 @@
+{
+  "priority": 9,
+  "published": "2026-09-27",
+  "keywords": "cortar áudio de vídeo no iphone",
+  "title": "Extrair só uma parte do áudio de um vídeo no iPhone",
+  "description": "Precisa de só 10 segundos de som? Corte o vídeo no iPhone e extraia só esse trecho em MP3 ou M4A. Arraste os marcadores, ouça e exporte. Grátis.",
+  "h1": "Como extrair só uma parte do áudio de um vídeo no iPhone",
+  "eyebrow": "Corte",
+  "card_title": "Extrair só uma parte",
+  "card_summary": "Corte no segundo exato.",
+  "quick_answer": "Para extrair só uma parte do áudio de um vídeo no iPhone, abra no Extrair Áudio de Vídeo⁺, toque em «Cortar vídeo», arraste os marcadores amarelos de início e fim em volta do trecho, toque em «Salvar» e depois em «Extrair áudio». Só a parte selecionada é exportada, em MP3 ou M4A.",
+  "intro": "<p>Quase nunca você precisa da faixa inteira: só uma frase, um refrão ou um efeito sonoro. Cortando antes, você fica com um arquivo pequeno e limpo.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Abra o app e escolha um vídeo",
+        "text": "Abra o Extrair Áudio de Vídeo⁺ e escolha um vídeo de Fotos ou de Arquivos. Mais rápido: em Fotos, toque em Compartilhar no vídeo e escolha o app.",
+        "image": 2
+      },
+      {
+        "name": "Toque em «Cortar vídeo»",
+        "text": "Na tela de extração, toque em «Cortar vídeo» para abrir a linha do tempo.",
+        "image": 2
+      },
+      {
+        "name": "Arraste os marcadores",
+        "text": "Leve o marcador amarelo da esquerda até o início e o da direita até o fim. Os tempos mostram a seleção exata. Ouça e toque em «Salvar».",
+        "image": 3
+      },
+      {
+        "name": "Extraia e salve o trecho",
+        "text": "Toque em «Extrair áudio». Só a parte cortada é exportada — compartilhe ou salve em Arquivos.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Dicas para um corte preciso",
+      "html": "<ul>\n<li>Deixe meio segundo antes e depois da fala para não cortar palavras.</li>\n<li>Para toque, selecione no máximo 30 segundos.</li>\n<li>Vários trechos do mesmo vídeo? Repita o corte para cada um — tudo fica na biblioteca.</li>\n</ul>"
+    },
+    {
+      "heading": "O que mais se corta",
+      "html": "<p>Uma frase de um discurso, o refrão de uma música, um efeito para uma edição, as primeiras palavras do seu filho ou aquele minuto importante de uma reunião longa.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Dá para cortar o áudio de um vídeo no iPhone?",
+      "answer": "Sim. Corte o vídeo no trecho que você precisa no Extrair Áudio de Vídeo⁺ e extraia — só essa parte é salva como áudio."
+    },
+    {
+      "question": "Cortar altera o vídeo original?",
+      "answer": "Não. O original em Fotos continua intacto; só o áudio exportado é cortado."
+    },
+    {
+      "question": "Posso tirar várias partes do mesmo vídeo?",
+      "answer": "Sim. Corte e extraia de novo para cada parte."
+    }
+  ],
+  "related": [
+    "video-to-ringtone-iphone",
+    "save-music-from-video-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

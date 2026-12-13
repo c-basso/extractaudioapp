@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-27",
+  "keywords": "jak udělat vyzvánění z videa na iphonu",
+  "title": "Jak udělat vyzvánění z videa na iPhonu (iOS 26 a 18)",
+  "description": "Z jakéhokoli videa vyzvánění pro iPhone: ořízněte zvuk na 30 sekund, uložte do Souborů a klepněte na Sdílet → „Použít jako vyzvánění“. iOS 26 i GarageBand.",
+  "h1": "Jak udělat vyzvánění z videa na iPhonu",
+  "eyebrow": "Vyzvánění",
+  "card_title": "Vyzvánění z videa",
+  "card_summary": "„Použít jako vyzvánění“ v iOS 26 – ve 4 krocích.",
+  "quick_answer": "Chcete-li udělat vyzvánění z videa, otevřete ho v Extrahovat zvuk z videa⁺, ořízněte na 30 sekund, extrahujte zvuk do M4A nebo MP3 a uložte do Souborů. V iOS 26 soubor v Souborech podržte a klepněte na Sdílet → „Použít jako vyzvánění“. Ve starších verzích iOS importujte zvuk do GarageBandu a exportujte ho jako vyzvánění.",
+  "intro": "<p>Smích, píseň z večírku, štěkot psa – jakýkoli zvuk z vašich videí může být vyzváněním. V iOS 26 je to jednoduché, pokud máte zvukový soubor.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošlete video do aplikace",
+        "text": "Otevřete video ve Fotkách nebo Souborech, klepněte na Sdílet a zvolte „Extrahovat zvuk“. Aplikace se otevře s již načteným videem.",
+        "image": 2
+      },
+      {
+        "name": "Ořízněte na 30 sekund",
+        "text": "Klepněte na „Oříznout video“ a vyberte nejvýše 30 sekund – to je limit pro vyzvánění.",
+        "image": 3
+      },
+      {
+        "name": "Extrahujte a uložte do Souborů",
+        "text": "Klepněte na „Extrahovat zvuk“ (M4A nebo MP3) a pak Sdílet → Uložit do Souborů.",
+        "image": 4
+      },
+      {
+        "name": "Použít jako vyzvánění",
+        "text": "V Souborech podržte zvukový soubor a klepněte na Sdílet → „Použít jako vyzvánění“ (iOS 26). Zkontrolujte v Nastavení → Zvuky a haptika → Vyzvánění.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "V iOS 18: postup přes GarageBand",
+      "html": "<ol>\n<li>Extrahujte a ořízněte zvuk podle postupu výše a uložte ho do Souborů.</li>\n<li>Otevřete GarageBand, vytvořte projekt „Záznamník zvuku“ a přepněte do zobrazení stop.</li>\n<li>Otevřete prohlížeč smyček → Soubory → „Procházet položky z aplikace Soubory“ a přetáhněte zvuk na stopu.</li>\n<li>Vraťte se do „Mých skladeb“, podržte projekt → Sdílet → Vyzvánění → Exportovat.</li>\n</ol>"
+    },
+    {
+      "heading": "Proč chybí „Použít jako vyzvánění“",
+      "html": "<ul>\n<li>Soubor je delší než 30 sekund – ořízněte ho znovu.</li>\n<li>Soubor není ve formátu MP3 nebo M4A.</li>\n<li>iPhone ještě nemá iOS 26 – použijte GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Jak dlouhé může být vyzvánění na iPhonu?",
+      "answer": "Vlastní vyzvánění ze zvukových souborů mohou mít nejvýše 30 sekund."
+    },
+    {
+      "question": "Jaký formát potřebuje vyzvánění na iPhonu?",
+      "answer": "V iOS 26 lze přes „Použít jako vyzvánění“ nastavit soubory MP3 nebo M4A kratší než 30 sekund."
+    },
+    {
+      "question": "Dá se video nastavit jako vyzvánění přímo?",
+      "answer": "Ne. Nejdřív z videa extrahujte zvuk a pak zvukový soubor nastavte jako vyzvánění."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}

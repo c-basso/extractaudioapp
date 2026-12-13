@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-27",
+  "keywords": "convertire video in mp3 iphone",
+  "title": "Come convertire un video in MP3 su iPhone — veloce e gratis",
+  "description": "Converti qualsiasi video dell’iPhone in MP3 in pochi secondi con un convertitore gratuito. Da Foto, senza caricare file e con taglio prima dell’esportazione.",
+  "h1": "Come convertire un video in MP3 su iPhone",
+  "eyebrow": "Video in MP3",
+  "card_title": "Convertire video in MP3",
+  "card_summary": "Qualsiasi video dell’iPhone in un MP3 universale.",
+  "quick_answer": "Apri il video in Foto, tocca Condividi e scegli Estrarre Audio da Video⁺. Taglia se serve, tocca «Estrai audio» ed esporta in MP3. L’MP3 resta sul tuo iPhone: puoi salvarlo su File, inviarlo con AirDrop o a qualsiasi app. Senza computer, senza caricamenti e senza account.",
+  "intro": "<p>L’MP3 è il formato audio più compatibile: si riproduce in qualsiasi auto, computer e programma. Ecco come convertire qualsiasi video dell’iPhone in MP3 senza lasciare il telefono.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Invia il video all’app",
+        "text": "Apri il video in Foto o File, tocca Condividi e scegli l’app. Si apre con il video già caricato.",
+        "image": 2
+      },
+      {
+        "name": "Taglia la parte che ti serve (facoltativo)",
+        "text": "Tocca «Taglia video», trascina i marcatori gialli all’inizio e alla fine della parte che vuoi, ascoltala e tocca «Salva».",
+        "image": 3
+      },
+      {
+        "name": "Estrai in MP3",
+        "text": "Tocca «Estrai audio» e scegli MP3. La conversione avviene sul tuo iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Salva o condividi il file audio",
+        "text": "Il nuovo file audio compare nella libreria. Tocca Condividi per salvarlo su File, inviarlo con AirDrop o a qualsiasi app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Perché un’app e non un convertitore online?",
+      "html": "<p>I convertitori online ti obbligano a caricare tutto il video, aspettare e poi riscaricare l’MP3: lento con i dati mobili e rischioso per i video privati. L’app funziona offline, lascia il file sul dispositivo e taglia prima di convertire. Confronto: <a href=\"/it/guides/extract-audio-online-vs-app/\">online o app</a>.</p>"
+    },
+    {
+      "heading": "Quali video posso convertire in MP3?",
+      "html": "<p>Tutto ciò che l’iPhone riproduce: riprese della fotocamera (<a href=\"/it/guides/mov-to-mp3-iphone/\">MOV</a>), clip scaricati (<a href=\"/it/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/it/guides/screen-recording-to-audio-iphone/\">registrazioni schermo</a> e video ricevuti da Messaggi, WhatsApp o AirDrop.</p>"
+    },
+    {
+      "heading": "Cosa fare con l’MP3",
+      "html": "<ul>\n<li>Salvarlo su <strong>File</strong> e ascoltarlo offline.</li>\n<li>Inviarlo al Mac con <strong>AirDrop</strong>.</li>\n<li>Trasformare 30 secondi in una <a href=\"/it/guides/video-to-ringtone-iphone/\">suoneria</a>.</li>\n<li>Importarlo in GarageBand, CapCut o in un editor di podcast.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’iPhone può convertire un video in MP3 senza app?",
+      "answer": "Non direttamente. Comandi salva l’audio solo in M4A, non in MP3. Per un MP3 su iPhone serve un’app di conversione o un sito web."
+    },
+    {
+      "question": "La conversione in MP3 è gratuita?",
+      "answer": "Sì, la conversione di base in Estrarre Audio da Video⁺ è gratuita. Gli acquisti in-app aggiungono funzioni extra."
+    },
+    {
+      "question": "Serve il Wi-Fi per convertire un video in MP3?",
+      "answer": "No. La conversione avviene sull’iPhone e funziona offline. Solo i video archiviati su iCloud vanno scaricati prima."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

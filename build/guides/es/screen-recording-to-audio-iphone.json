@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "sacar audio de grabacion de pantalla iphone",
+  "title": "Cómo sacar el audio de una grabación de pantalla en iPhone",
+  "description": "Convierte una grabación de pantalla del iPhone en un archivo MP3 o M4A. Descubre por qué sale sin sonido, recorta lo que necesitas y guarda el audio.",
+  "h1": "Cómo sacar el audio de una grabación de pantalla en iPhone",
+  "eyebrow": "Grabación de pantalla",
+  "card_title": "Audio de una grabación de pantalla",
+  "card_summary": "Guarda el sonido y entiende por qué falta.",
+  "quick_answer": "Las grabaciones de pantalla del iPhone se guardan como vídeos en Fotos. Para sacar el audio, abre la grabación, toca «Compartir», elige Extraer Audio de Video⁺, recorta si quieres y toca «Extraer audio». Si el archivo sale en silencio, la grabación no captó sonido: activa el micrófono antes de grabar.",
+  "intro": "<p>Grabar la pantalla es una forma habitual de guardar un mensaje de voz, una llamada en altavoz o un clip de una app. Así te quedas solo con el sonido.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Busca la grabación en Fotos",
+        "text": "Las grabaciones de pantalla están en Fotos → «Tipos de contenido» → «Grabaciones de pantalla».",
+        "image": 2
+      },
+      {
+        "name": "Envíala a la app",
+        "text": "Abre la grabación, toca «Compartir» y elige la app.",
+        "image": 2
+      },
+      {
+        "name": "Recorta la parte que necesitas (opcional)",
+        "text": "Toca «Recortar vídeo», arrastra los marcadores amarillos al inicio y al final de la parte que quieres, escúchala y toca «Guardar».",
+        "image": 3
+      },
+      {
+        "name": "Extrae y guarda",
+        "text": "Toca «Extraer audio» y guarda el MP3 o M4A en Archivos.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "¿Por qué mi grabación de pantalla no tiene sonido?",
+      "html": "<ul>\n<li><strong>Micrófono apagado:</strong> en el Centro de control, mantén pulsado el botón de grabación de pantalla y activa «Micrófono» para grabar tu voz.</li>\n<li><strong>Modo silencio:</strong> algunas apps no suenan con el modo silencio activado.</li>\n<li><strong>Contenido protegido:</strong> muchas apps de streaming bloquean el sonido en las grabaciones de pantalla; es intencionado y no se puede evitar.</li>\n</ul>"
+    },
+    {
+      "heading": "Respeta la privacidad",
+      "html": "<p>Graba y guarda llamadas o conversaciones solo con el consentimiento de todos los participantes y respetando la ley de tu país.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo pasar una grabación de pantalla a MP3?",
+      "answer": "Sí. Las grabaciones de pantalla son vídeos normales, así que su audio se puede guardar en MP3 o M4A."
+    },
+    {
+      "question": "¿Dónde guarda el iPhone las grabaciones de pantalla?",
+      "answer": "En la app Fotos, en «Tipos de contenido» → «Grabaciones de pantalla»."
+    },
+    {
+      "question": "¿Por qué no se oye nada en mi grabación de pantalla?",
+      "answer": "El micrófono estaba apagado o la app grabada bloquea el sonido. Comprueba que la grabación suena antes de extraer."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

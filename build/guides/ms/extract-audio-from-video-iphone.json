@@ -1,0 +1,82 @@
+{
+  "priority": 1,
+  "published": "2026-09-28",
+  "keywords": "cara ekstrak audio daripada video di iphone",
+  "title": "Cara ekstrak audio daripada video di iPhone – panduan penuh",
+  "description": "Ambil audio daripada mana-mana video di iPhone dengan empat ketikan: pilih video, potong, ketik “Ekstrak Audio” dan simpan sebagai MP3 atau M4A. Percuma.",
+  "h1": "Cara ekstrak audio daripada video di iPhone",
+  "eyebrow": "Asas",
+  "card_title": "Ekstrak audio daripada video di iPhone",
+  "card_summary": "Cara empat ketikan – dari Foto atau melalui Kongsi.",
+  "quick_answer": "Untuk ekstrak audio daripada video di iPhone, buka Ekstrak Audio daripada Video⁺, pilih video dari Foto, potong jika perlu dan ketik “Ekstrak Audio”. Apl menyimpan trek audio sebagai MP3 atau M4A di iPhone dalam beberapa saat. Percuma dan berfungsi tanpa internet.",
+  "intro": "<p>Apl Foto di iPhone tiada butang “simpan audio sahaja”. Anda boleh membina pintasan (lihat <a href=\"/ms/guides/extract-audio-without-app-iphone/\">cara tanpa apl</a>) atau memuat naik video ke laman web, tetapi kedua-duanya perlahan jika anda hanya perlukan audio. Berikut cara paling pantas: apl percuma yang berfungsi terus dari menu Kongsi.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Buka apl dan pilih video",
+        "text": "Buka Ekstrak Audio daripada Video⁺ dan pilih video dari Foto atau Fail. Lebih pantas: dalam Foto, ketik Kongsi pada video dan pilih “Ekstrak Audio”.",
+        "image": 2
+      },
+      {
+        "name": "Potong bahagian yang dikehendaki (pilihan)",
+        "text": "Ketik “Potong Video”, seret penanda kuning ke awal dan akhir bahagian yang dikehendaki, dengar, kemudian ketik “Simpan”.",
+        "image": 3
+      },
+      {
+        "name": "Ketik “Ekstrak Audio”",
+        "text": "Ketik “Ekstrak Audio” – trek audio ditukar terus di iPhone dalam beberapa saat, dan tiada apa-apa dimuat naik ke internet.",
+        "image": 2
+      },
+      {
+        "name": "Simpan atau hantar fail",
+        "text": "Fail audio yang siap muncul dalam pustaka. Ketik Kongsi untuk menyimpannya ke Fail, menghantarnya melalui AirDrop atau ke mana-mana apl.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Apa yang anda perlukan",
+      "html": "<ul>\n<li>iPhone dengan iOS 18.6 atau lebih baharu.</li>\n<li>Ekstrak Audio daripada Video⁺ – percuma di App Store (kira-kira 23 MB).</li>\n<li>Video yang ada bunyi: rakaman kamera (MOV), video yang dimuat turun (MP4), rakaman skrin, video daripada Mesej atau WhatsApp.</li>\n</ul>"
+    },
+    {
+      "heading": "Cara paling pantas – melalui Kongsi",
+      "html": "<p>Anda tidak perlu pun membuka apl. Dalam <strong>Foto</strong> atau <strong>Fail</strong>, buka video, ketik <strong>Kongsi</strong>, leret deretan apl dan pilih <strong>“Ekstrak Audio”</strong>. Jika tidak kelihatan, ketik “Lagi” dan tambahkannya ke kegemaran – selepas itu ia sentiasa sedia.</p>"
+    },
+    {
+      "heading": "MP3 atau M4A – yang mana satu?",
+      "html": "<p><strong>MP3</strong> boleh dimainkan di mana-mana: Windows, Android, radio kereta, laman web dan penyunting video. <strong>M4A</strong> (AAC) ialah format asli Apple: lebih kecil pada kualiti yang sama, sesuai untuk nada dering, GarageBand dan iMovie. Jika ragu-ragu, pilih MP3. Selanjutnya: <a href=\"/ms/guides/convert-video-to-mp3-iphone/\">video ke MP3</a> dan <a href=\"/ms/guides/video-to-m4a-iphone/\">video ke M4A</a>.</p>"
+    },
+    {
+      "heading": "Di mana audio disimpan?",
+      "html": "<p>Setiap fail yang diekstrak muncul dalam pustaka apl bersama tempoh, saiz dan tarikh. Dari situ ketik <strong>Kongsi → Simpan ke Fail</strong> untuk meletakkannya di iCloud Drive atau “Pada iPhone Saya”, atau hantar ke WhatsApp, Telegram, Nota, GarageBand atau melalui AirDrop ke komputer.</p>"
+    },
+    {
+      "heading": "Jika ada masalah",
+      "html": "<ul>\n<li><strong>Fail tiada bunyi.</strong> Video itu sendiri tiada trek audio – ini berlaku pada rakaman skrin tanpa mikrofon. Semak video dalam Foto terlebih dahulu.</li>\n<li><strong>Video berada dalam iCloud.</strong> Foto memuat turun fail asal dahulu – tunggu sehingga selesai.</li>\n<li><strong>Hanya perlukan 20 saat.</strong> Potong sebelum mengekstrak – lihat <a href=\"/ms/guides/trim-audio-from-video-iphone/\">cara memotong sebahagian audio</a>.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bolehkah ekstrak audio daripada video di iPhone secara percuma?",
+      "answer": "Boleh. Ekstrak Audio daripada Video⁺ percuma dimuat turun dan ekstrak audio asas juga percuma. Ciri tambahan tersedia melalui pembelian dalam apl."
+    },
+    {
+      "question": "Adakah kualiti menurun semasa ekstrak audio?",
+      "answer": "Apl menyimpan trek audio video sebagai MP3 atau M4A berkualiti tinggi. Bunyi tidak akan lebih baik daripada asal, tetapi sama seperti semasa video dimainkan."
+    },
+    {
+      "question": "Bolehkah ekstrak audio daripada video yang panjang?",
+      "answer": "Boleh. Kuliah, konsert dan mesyuarat diproses dengan cara yang sama, cuma lebih lama sedikit. Jika hanya perlukan sebahagian, potong dahulu."
+    }
+  ],
+  "related": [
+    "convert-video-to-mp3-iphone",
+    "trim-audio-from-video-iphone",
+    "extract-audio-without-app-iphone"
+  ]
+}

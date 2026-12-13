@@ -1,0 +1,74 @@
+{
+  "priority": 2,
+  "published": "2026-09-28",
+  "keywords": "convertir vídeo a mp3 iphone",
+  "title": "Com convertir un vídeo a MP3 a l’iPhone – ràpid i gratis",
+  "description": "Converteix qualsevol vídeo de l’iPhone a MP3 en segons. Funciona des de Fotos, els arxius es queden al dispositiu i pots retallar abans d’exportar.",
+  "h1": "Com convertir un vídeo a MP3 a l’iPhone",
+  "eyebrow": "Vídeo a MP3",
+  "card_title": "Vídeo a MP3 a l’iPhone",
+  "card_summary": "Qualsevol vídeo a l’universal MP3.",
+  "quick_answer": "Obre el vídeo a Fotos, toca Compartir i tria «Extract Audio» (Extract Audio from Video⁺). Retalla si cal, toca «Extract Audio» i desa’l com a MP3. L’arxiu es queda a l’iPhone – el pots enviar a Arxius, per AirDrop o a qualsevol app. No cal ordinador ni compte.",
+  "intro": "<p>L’MP3 és el format d’àudio més compatible: es reprodueix a qualsevol cotxe, ordinador i editor. Així converteixes un vídeo a MP3 sense deixar l’iPhone.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Envia el vídeo a l’app",
+        "text": "Obre el vídeo a Fotos o Arxius, toca Compartir i tria «Extract Audio». L’app s’obre amb el vídeo ja carregat.",
+        "image": 2
+      },
+      {
+        "name": "Retalla la part que vols (opcional)",
+        "text": "Toca «Trim Video», arrossega els marcadors grocs a l’inici i al final de la part que vols, escolta-la i toca «Save».",
+        "image": 3
+      },
+      {
+        "name": "Extreu a MP3",
+        "text": "Toca «Extract Audio» i tria el format MP3. La conversió de vídeo a MP3 es fa directament a l’iPhone.",
+        "image": 2
+      },
+      {
+        "name": "Desa o comparteix l’arxiu",
+        "text": "L’arxiu d’àudio acabat apareix a la biblioteca. Toca Compartir per desar-lo a Arxius, enviar-lo per AirDrop o a qualsevol app.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Per què una app i no un convertidor en línia?",
+      "html": "<p>Els convertidors en línia et fan pujar tot el vídeo, esperar a la cua i tornar a descarregar l’MP3 – lent amb dades mòbils i arriscat per a vídeos personals. L’app funciona sense connexió, guarda l’arxiu al dispositiu i et deixa retallar abans de convertir. Comparativa detallada: <a href=\"/ca/guides/extract-audio-online-vs-app/\">en línia o app</a>.</p>"
+    },
+    {
+      "heading": "Quins vídeos puc convertir a MP3?",
+      "html": "<p>Tot el que reprodueix l’iPhone: gravacions de la càmera (<a href=\"/ca/guides/mov-to-mp3-iphone/\">MOV</a>), vídeos descarregats (<a href=\"/ca/guides/mp4-to-mp3-iphone/\">MP4</a>), <a href=\"/ca/guides/screen-recording-to-audio-iphone/\">gravacions de pantalla</a> i vídeos de Missatges, WhatsApp, Telegram i AirDrop.</p>"
+    },
+    {
+      "heading": "Què pots fer amb l’MP3",
+      "html": "<ul>\n<li>Desar-lo a <strong>Arxius</strong> i escoltar-lo sense connexió.</li>\n<li>Enviar-lo a l’ordinador per <strong>AirDrop</strong>.</li>\n<li>Fer-ne un <a href=\"/ca/guides/video-to-ringtone-iphone/\">to de trucada</a> de 30 segons.</li>\n<li>Afegir-lo a GarageBand, CapCut o un editor de pòdcasts.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’iPhone pot convertir un vídeo a MP3 sense app?",
+      "answer": "Directament, no. Dreceres només desa l’àudio com a M4A. Per a MP3 a l’iPhone necessites una app o una web."
+    },
+    {
+      "question": "La conversió a MP3 és gratuïta?",
+      "answer": "Sí, la conversió bàsica a Extract Audio from Video⁺ és gratuïta. Funcions extra amb compres dins l’app."
+    },
+    {
+      "question": "Cal internet per convertir un vídeo a MP3?",
+      "answer": "No. La conversió es fa a l’iPhone i funciona sense connexió. Només cal descarregar abans els vídeos desats a iCloud."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3-iphone",
+    "mov-to-mp3-iphone",
+    "video-to-m4a-iphone"
+  ]
+}

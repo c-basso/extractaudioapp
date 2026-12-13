@@ -1,148 +1,70 @@
 <!DOCTYPE html>
-<html lang="{{gui.lang}}" dir="{{gui.dir}}">
+<html lang="{{meta.html_lang}}" dir="{{meta.html_dir}}">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>{{page.title}}</title>
-    <meta name="description" content="{{page.description}}">
-    <meta name="author" content="{{site.author}}">
-    <meta name="robots" content="{{page.robots}}">
-    <meta name="theme-color" content="#1a1220">
-    <meta name="color-scheme" content="light">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="apple-itunes-app" content="app-id={{site.app_store_id}}">
-    <meta property="og:type" content="{{page.og_type}}">
-    <meta property="og:url" content="{{page.canonical}}">
-    <meta property="og:title" content="{{page.title}}">
-    <meta property="og:site_name" content="{{site.app_name}}">
-    <meta property="og:locale" content="{{gui.og_locale}}">
-    <meta property="og:description" content="{{page.description}}">
-    <meta property="og:image" content="{{site.og_image}}">
-    <meta property="og:image:width" content="{{site.og_image_width}}">
-    <meta property="og:image:height" content="{{site.og_image_height}}">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{page.title}}">
-    <meta name="twitter:description" content="{{page.description}}">
-    <meta name="twitter:image" content="{{site.og_image}}">
-    <link rel="canonical" href="{{page.canonical}}">
-{{page.alternates}}
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
-    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-{{page.jsonld}}
-    <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/fonts/fonts.css?v={{site.version}}">
-    <link rel="stylesheet" href="/css/landing.css?v={{site.version}}">
+{{> head-guide}}
+    <script type="application/ld+json">{{seo.structured_data.article|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.howto|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.faqpage|json}}</script>
+    <script type="application/ld+json">{{seo.structured_data.breadcrumb_list|json}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":{{app_info.name|json}},"description":{{meta.description|json}},"operatingSystem":"iOS {{meta.app_min_ios}}+","applicationCategory":"MultimediaApplication","image":"https://extractaudioapp.com/store/app-icon-512.webp","downloadUrl":{{header.download_url|json}},"installUrl":{{header.download_url|json}},"softwareVersion":{{meta.app_version|json}},"fileSize":{{meta.app_file_size|json}},"offers":{"@type":"Offer","price":"0","priceCurrency":{{app_info.price_currency|json}} },"aggregateRating":{{meta.aggregate_rating_ld|json}},"publisher":{"@id":"https://extractaudioapp.com/#organization"} }</script>
+    <script type="application/ld+json">{{meta.organization_ld|json}}</script>
 </head>
 <body class="lp guide-page">
-    <a class="skip-link" href="#main">{{ui.skip}}</a>
-    <header class="site-header">
-        <div class="wrap header-inner">
-            <a class="brand" href="{{site.home_url}}" aria-label="{{site.app_name}} — {{ui.home}}">
-                <img src="/images/logo.webp" alt="" width="36" height="36">
-                <span>{{site.app_name}}</span>
-            </a>
-            <nav class="nav" aria-label="{{ui.primary_nav}}">
-                <a href="{{site.home_url}}#how-it-works">{{nav.how}}</a>
-                <a href="{{site.hub_url}}">{{nav.guides}}</a>
-                <a href="{{site.home_url}}#faq">{{nav.faq}}</a>
-            </nav>
-            <a class="btn btn-small" href="{{site.store_url}}" data-cta="header">{{nav.download}}</a>
-        </div>
-    </header>
+{{> site-header}}
 
     <main id="main">
         <div class="wrap">
-            <nav class="breadcrumbs" aria-label="Breadcrumb">{{page.breadcrumbs}}</nav>
+            <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="{{nav.home_url}}">{{guides.labels.home|attr}}</a></li><li><a href="{{guides.hub_url}}">{{guides.labels.guides|attr}}</a></li><li aria-current="page">{{guide.card_title|attr}}</li></ol></nav>
         </div>
-{{page.body}}
-        <section class="cta" aria-labelledby="cta-title">
+
+        <section class="guide-hero">
             <div class="wrap">
-                <div class="cta-card">
-                    <img src="/store/app-icon-512.webp" alt="" width="96" height="96" loading="lazy">
-                    <h2 id="cta-title">{{cta.title}}</h2>
-                    <p>{{cta.subtitle}}</p>
-                    <a class="store-badge" href="{{site.store_url}}" data-cta="final">
-                        <img src="/images/download.svg" alt="{{site.download_alt}}" width="180" height="60" loading="lazy">
-                    </a>
-                </div>
+                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{guide.eyebrow|attr}} · {{guide_ui.guide|attr}}</p>
+                <h1>{{guide.h1|attr}}</h1>
+                <p class="guide-meta"><time datetime="{{guide.updated_iso}}">{{guide_ui.updated|attr}} {{guide.updated_label}}</time> · {{guide.reading_time}} · {{guide_ui.by|attr}} {{meta.author|attr}}</p>
+                <div class="answer-box"><strong>{{guide_ui.quick_answer|attr}}</strong>{{guide.quick_answer|attr}}</div>
             </div>
         </section>
+        <div class="wrap guide-layout">
+            <article class="guide-content">
+                {{guide.intro}}
+                <h2>{{guide_ui.step_by_step|attr}}</h2>
+                <ol class="guide-steps">
+{{#each guide.steps.items as |step|}}                <li class="guide-step" id="step-{{step.number}}">
+                    <img src="/screenshots/{{step.image}}.webp" alt="{{guide_ui.step|attr}} {{step.number}}: {{step.name|attr}}" width="460" height="995" loading="lazy" decoding="async">
+                    <div><h3><span>{{step.number}}.</span>{{step.name|attr}}</h3><p>{{step.text|attr}}</p></div>
+                </li>
+{{/each}}                </ol>
+                <div class="inline-cta">
+                    <img class="icon" src="/images/logo.webp" alt="" width="56" height="56" loading="lazy">
+                    <p>{{app_info.name|attr}}<span>{{guide_ui.inline_cta_sub}}</span></p>
+                    {{> store-badge place="inline" width="144" height="48"}}
+                </div>
+{{#each guide.sections as |section|}}                <h2>{{section.heading|attr}}</h2>
+{{section.html}}
+{{/each}}                <h2>{{guide_ui.faq_title|attr}}</h2>
+                <div class="faq-list">
+{{#each guide.faq as |faq|}}                <details class="faq-item"><summary><h3>{{faq.question|attr}}</h3><span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-answer"><p>{{faq.answer|attr}}</p></div></details>
+{{/each}}                </div>
+                <section class="related" aria-labelledby="related-title">
+                    <h2 id="related-title">{{guide_ui.related|attr}}</h2>
+                    <ul class="guide-grid">
+{{#each guide.related as |rel|}}                    {{> guide-card item="rel"}}
+{{/each}}                    </ul>
+                </section>
+            </article>
+            <aside class="guide-aside" aria-label="{{guide_ui.aside_label|attr}}">
+                <div class="aside-card">
+                    <img class="shot" src="{{guide.screenshot.src}}" alt="{{app_info.name|attr}} — {{guide_ui.aside_shot_alt|attr}}" width="460" height="995" loading="lazy">
+                    <h2>{{app_info.name|attr}}</h2>
+                    <p>★ {{meta.rating_value}} · {{meta.rating_count}}+ {{guide_ui.ratings|attr}}<br>{{guide_ui.free|attr}} · {{meta.app_file_size}} · iOS {{meta.app_min_ios}}+</p>
+                    {{> store-badge place="aside" width="144" height="48"}}
+                </div>
+            </aside>
+        </div>
+{{> final-cta}}
     </main>
 
-    <footer class="site-footer">
-        <div class="wrap footer-grid">
-            <div class="footer-brand">
-                <a class="brand" href="{{site.home_url}}"><img src="/images/logo.webp" alt="" width="36" height="36" loading="lazy"><span>{{site.app_name}}</span></a>
-                <p>{{footer.tagline}}</p>
-                <a class="store-badge" href="{{site.store_url}}" data-cta="footer"><img src="/images/download.svg" alt="{{site.download_alt}}" width="150" height="50" loading="lazy"></a>
-            </div>
-            <nav aria-label="{{footer.guides_title}}">
-                <h2>{{footer.guides_title}}</h2>
-                <ul>{{site.footer_guides}}</ul>
-            </nav>
-            <nav aria-label="{{footer.app_title}}">
-                <h2>{{footer.app_title}}</h2>
-                <ul>
-                    <li><a href="{{site.home_url}}">{{gui.home}}</a></li>
-                    <li><a href="{{site.home_url}}#how-it-works">{{nav.how}}</a></li>
-                    <li><a href="{{site.hub_url}}">{{guides.all_label}}</a></li>
-                    <li><a href="{{site.home_url}}#faq">{{nav.faq}}</a></li>
-                    <li><a href="{{site.store_url}}">App Store</a></li>
-                </ul>
-                <h2>{{footer.legal_title}}</h2>
-                <ul>
-                    <li><a href="/privacy.html">{{footer.privacy_text}}</a></li>
-                    <li><a href="/terms.html">{{footer.terms_text}}</a></li>
-                    <li><a href="{{site.about_url}}">{{site.about_text}}</a></li>
-                    <li><a href="mailto:c-basso@ya.ru">{{footer.support_text}}</a></li>
-                </ul>
-            </nav>
-        </div>
-        <div class="wrap footer-bottom">
-            <p><a href="{{site.about_url}}">{{footer.developer_info}}</a> · {{site.copyright}} · <time datetime="{{site.today}}">{{site.last_updated}}</time></p>
-        </div>
-    </footer>
-
-    <a class="floating-cta" href="{{site.store_url}}" data-cta="floating">
-        <img src="/images/logo.webp" alt="" width="28" height="28"> {{floating_cta.text}}
-    </a>
-
-    <script>
-    (function () {
-        var cta = document.querySelector('.floating-cta');
-        var top = document.querySelector('.guide-hero, .hub-hero');
-        var finalCta = document.querySelector('.cta');
-        if (!('IntersectionObserver' in window) || !cta || !top) return;
-        var seen = { top: true, cta: false };
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) { seen[e.target === top ? 'top' : 'cta'] = e.isIntersecting; });
-            cta.classList.toggle('show', !seen.top && !seen.cta);
-        });
-        io.observe(top);
-        if (finalCta) io.observe(finalCta);
-    })();
-    document.querySelectorAll('a[data-cta]').forEach(function (a) {
-        a.addEventListener('click', function () {
-            if (window.ym instanceof Function) window.ym(103201708, 'reachGoal', 'app_store_click', { place: a.getAttribute('data-cta'), page: location.pathname });
-        });
-    });
-    </script>
-
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js', 'ym');
-
-    ym(103201708, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/103201708" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+{{> site-footer}}
 </body>
 </html>

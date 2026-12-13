@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-27",
+  "keywords": "récupérer le son d’un enregistrement d’écran iphone",
+  "title": "Récupérer le son d’un enregistrement d’écran sur iPhone",
+  "description": "Transformez un enregistrement d’écran iPhone en fichier MP3 ou M4A. Comprenez pourquoi il est muet, coupez le bon passage et enregistrez le son. Étapes simples.",
+  "h1": "Comment récupérer le son d’un enregistrement d’écran sur iPhone",
+  "eyebrow": "Enregistrement d’écran",
+  "card_title": "Son d’un enregistrement d’écran",
+  "card_summary": "Gardez le son et comprenez pourquoi il manque.",
+  "quick_answer": "Les enregistrements d’écran de l’iPhone sont enregistrés comme vidéos dans Photos. Pour récupérer le son, ouvrez l’enregistrement, touchez Partager, choisissez Extraire Audio de Vidéo⁺, coupez si besoin et touchez « Extraire l’audio ». Si le fichier est muet, aucun son n’a été capté : activez le micro avant d’enregistrer.",
+  "intro": "<p>L’enregistrement d’écran est un moyen courant de garder un message vocal, un appel sur haut-parleur ou un extrait d’app. Voici comment ne garder que le son.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Trouvez l’enregistrement dans Photos",
+        "text": "Les enregistrements d’écran se trouvent dans Photos → « Types de médias » → « Enregistrements de l’écran ».",
+        "image": 2
+      },
+      {
+        "name": "Envoyez-le à l’app",
+        "text": "Ouvrez l’enregistrement, touchez Partager et choisissez l’app.",
+        "image": 2
+      },
+      {
+        "name": "Coupez le passage voulu (facultatif)",
+        "text": "Touchez « Couper la vidéo », faites glisser les repères jaunes au début et à la fin du passage souhaité, écoutez et touchez « Enregistrer ».",
+        "image": 3
+      },
+      {
+        "name": "Extrayez et enregistrez",
+        "text": "Touchez « Extraire l’audio » et enregistrez le MP3 ou M4A dans Fichiers.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Pourquoi mon enregistrement d’écran est-il muet ?",
+      "html": "<ul>\n<li><strong>Micro coupé :</strong> dans le Centre de contrôle, maintenez le bouton d’enregistrement de l’écran et activez « Microphone » pour enregistrer votre voix.</li>\n<li><strong>Mode silencieux :</strong> certaines apps ne produisent aucun son en mode silencieux.</li>\n<li><strong>Contenu protégé :</strong> de nombreuses apps de streaming bloquent le son dans les enregistrements d’écran — c’est voulu et impossible à contourner.</li>\n</ul>"
+    },
+    {
+      "heading": "Respectez la vie privée",
+      "html": "<p>N’enregistrez et ne conservez des appels ou conversations qu’avec l’accord de toutes les personnes concernées, et dans le respect de la loi de votre pays.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on convertir un enregistrement d’écran en MP3 ?",
+      "answer": "Oui. Un enregistrement d’écran est une vidéo normale : son audio peut être enregistré en MP3 ou M4A."
+    },
+    {
+      "question": "Où l’iPhone enregistre-t-il les enregistrements d’écran ?",
+      "answer": "Dans l’app Photos, sous « Types de médias » → « Enregistrements de l’écran »."
+    },
+    {
+      "question": "Pourquoi n’entend-on rien dans mon enregistrement d’écran ?",
+      "answer": "Le micro était coupé ou l’app enregistrée bloque le son. Vérifiez que l’enregistrement a du son avant d’extraire."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

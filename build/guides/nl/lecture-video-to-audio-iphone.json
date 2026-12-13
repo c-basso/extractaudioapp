@@ -1,0 +1,74 @@
+{
+  "priority": 11,
+  "published": "2026-09-27",
+  "keywords": "college video omzetten naar audio",
+  "title": "Een college-video omzetten naar audio op je iPhone (MP3)",
+  "description": "Zet opgenomen colleges, webinars en lezingen op je iPhone om naar MP3 en studeer overal. Kleine bestanden, offline luisteren en makkelijk delen. Stap voor stap.",
+  "h1": "Zo zet je een college-video om naar audio op je iPhone",
+  "eyebrow": "Studie",
+  "card_title": "College-video naar audio",
+  "card_summary": "Studeer overal met kleine MP3’s.",
+  "quick_answer": "Om een college-video om te zetten naar audio, open je de opname in Foto’s of Bestanden, tik je op Deel, kies je Audio uit Video naar MP3⁺ en tik je op ‘Audio extraheren’. Bewaar de MP3 in Bestanden en luister offline — in de trein, in de sportschool of met het scherm uit — voor een fractie van de opslag.",
+  "intro": "<p>Bij een college gaat het om wat er gezegd wordt, niet om wat je ziet. Als audio wordt het college een podcast die je overal kunt terugluisteren.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Stuur de video naar de app",
+        "text": "Open de video in Foto’s of Bestanden, tik op Deel en kies de app. De app opent met de video al geladen.",
+        "image": 2
+      },
+      {
+        "name": "Knip wachttijd en pauzes weg (optioneel)",
+        "text": "Tik op ‘Video bijsnijden’ om de wachttijd voor het begin en een vragenronde die je niet nodig hebt weg te knippen.",
+        "image": 3
+      },
+      {
+        "name": "Tik op ‘Audio extraheren’",
+        "text": "Tik op ‘Audio extraheren’. Het geluidsspoor wordt in seconden op je iPhone omgezet — er wordt niets geüpload.",
+        "image": 2
+      },
+      {
+        "name": "Bewaar in een map Colleges",
+        "text": "Tik op Deel → Bewaar in Bestanden en maak per vak een map, zodat je alles snel terugvindt.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Waarom studeren met audio",
+      "html": "<ul>\n<li><strong>Kleine bestanden:</strong> een uur audio neemt een fractie in van een uur video.</li>\n<li><strong>Scherm uit:</strong> luister met je telefoon vergrendeld en spaar je batterij.</li>\n<li><strong>Overal:</strong> trein, wandeling, sportschool — geen wifi nodig.</li>\n</ul>"
+    },
+    {
+      "heading": "Maak er aantekeningen van",
+      "html": "<p>Wil je tekst? Importeer de audio in de transcriptie-app die je al gebruikt en doorzoek later de transcriptie.</p>"
+    },
+    {
+      "heading": "Check de regels",
+      "html": "<p>Veel universiteiten staan opnemen voor eigen gebruik toe, maar niet het delen ervan. Check de regels van je vak voordat je een college opneemt of deelt.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik een video op mijn iPhone luisteren met het scherm uit?",
+      "answer": "De meeste videospelers pauzeren als je vergrendelt. Als MP3 kun je met het scherm uit luisteren in Bestanden of elke audiospeler."
+    },
+    {
+      "question": "Werkt het met een college van een uur?",
+      "answer": "Ja. Lange opnamen werken hetzelfde, ze duren alleen iets langer."
+    },
+    {
+      "question": "Kan ik Zoom- of webinaropnamen omzetten?",
+      "answer": "Ja, zodra de MP4-opname in Foto’s of Bestanden op je iPhone staat."
+    }
+  ],
+  "related": [
+    "screen-recording-to-audio-iphone",
+    "mp4-to-mp3-iphone",
+    "extract-audio-from-video-iphone"
+  ]
+}

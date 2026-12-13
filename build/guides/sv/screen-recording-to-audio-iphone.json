@@ -1,0 +1,70 @@
+{
+  "priority": 10,
+  "published": "2026-09-28",
+  "keywords": "ljud från skärminspelning iphone",
+  "title": "Så sparar du ljudet från en skärminspelning på iPhone",
+  "description": "Gör om en skärminspelning från iPhone till en MP3- eller M4A-ljudfil. Varför inspelningen saknar ljud, hur du klipper ut rätt del och sparar ljudet.",
+  "h1": "Så sparar du ljudet från en skärminspelning på iPhone",
+  "eyebrow": "Skärminspelning",
+  "card_title": "Ljud från skärminspelning",
+  "card_summary": "Spara ljudet och ta reda på varför det saknas.",
+  "quick_answer": "Skärminspelningar från iPhone sparas i Bilder som videor. För att få ljudet öppnar du inspelningen, trycker på Dela → ”Extrahera ljud”, trimmar vid behov och trycker på ”Extrahera ljud” i Extrahera ljud från video⁺. Saknar filen ljud spelades ljudet aldrig in – slå på mikrofonen innan du spelar in.",
+  "intro": "<p>Skärminspelning är ett vanligt sätt att spara ett röstmeddelande, ett samtal på högtalare eller ett klipp från en app. Så behåller du bara ljudet.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Hitta inspelningen i Bilder",
+        "text": "Skärminspelningar finns i Bilder → Medietyper → Skärminspelningar.",
+        "image": 2
+      },
+      {
+        "name": "Skicka till ”Extrahera ljud”",
+        "text": "Öppna inspelningen, tryck på Dela och välj ”Extrahera ljud”.",
+        "image": 2
+      },
+      {
+        "name": "Trimma önskad del (valfritt)",
+        "text": "Tryck på ”Trimma video”, dra de gula markörerna till början och slutet av delen du vill ha, lyssna och tryck på ”Spara”.",
+        "image": 3
+      },
+      {
+        "name": "Extrahera och spara",
+        "text": "Tryck på ”Extrahera ljud” och spara MP3- eller M4A-filen i Filer.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Varför saknar skärminspelningen ljud?",
+      "html": "<ul>\n<li><strong>Mikrofonen är av:</strong> håll fingret på knappen Skärminspelning i Kontrollcenter och slå på ”Mikrofon” så att din röst spelas in.</li>\n<li><strong>Ljudlöst läge:</strong> vissa appar stänger av sitt ljud i ljudlöst läge.</li>\n<li><strong>Skyddat innehåll:</strong> många streamingtjänster blockerar ljudet vid skärminspelning – det är en begränsning som inte går att kringgå.</li>\n</ul>"
+    },
+    {
+      "heading": "Respektera integriteten",
+      "html": "<p>Spela in och spara samtal bara med samtycke från alla deltagare och i enlighet med lagarna där du bor.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan man konvertera en skärminspelning till MP3?",
+      "answer": "Ja. En skärminspelning är en vanlig video, så ljudet kan sparas som MP3 eller M4A."
+    },
+    {
+      "question": "Var finns skärminspelningar på iPhone?",
+      "answer": "I appen Bilder under Medietyper → Skärminspelningar."
+    },
+    {
+      "question": "Varför har skärminspelningen inget ljud?",
+      "answer": "Mikrofonen var avstängd eller appen blockerar ljudinspelning. Kontrollera att inspelningen spelas upp med ljud innan du extraherar."
+    }
+  ],
+  "related": [
+    "extract-audio-from-video-iphone",
+    "trim-audio-from-video-iphone",
+    "lecture-video-to-audio-iphone"
+  ]
+}

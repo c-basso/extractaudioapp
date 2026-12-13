@@ -1,0 +1,70 @@
+{
+  "priority": 12,
+  "published": "2026-09-28",
+  "keywords": "zvonjenje iz videa iphone",
+  "title": "Kako narediti zvonjenje iz videa na iPhonu (iOS 26)",
+  "description": "Pretvorite kateri koli video v zvonjenje za iPhone: obrežite zvok na 30 sekund, shranite v Datoteke in se dotaknite Deli → «Uporabi kot zvonjenje».",
+  "h1": "Kako narediti zvonjenje iz videa na iPhonu",
+  "eyebrow": "Zvonjenja",
+  "card_title": "Zvonjenje iz videa",
+  "card_summary": "«Uporabi kot zvonjenje» v iOS 26 – v štirih korakih.",
+  "quick_answer": "Če želite narediti zvonjenje iz videa, ga odprite v Extract Audio from Video⁺, obrežite na največ 30 sekund, izvlecite zvok v M4A ali MP3 in ga shranite v Datoteke. V iOS 26 v Datotekah pridržite datoteko in se dotaknite Deli → «Uporabi kot zvonjenje». V starejših različicah iOS zvok uvozite v GarageBand in ga izvozite kot zvonjenje.",
+  "intro": "<p>Smeh, pesem z zabave, lajež psa – kateri koli zvok iz vaših videov lahko postane zvonjenje. V iOS 26 je to preprosto, če imate zvočno datoteko.</p>",
+  "screenshot": {
+    "src": "/screenshots/2.webp"
+  },
+  "steps": {
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pošljite video v aplikacijo",
+        "text": "Odprite video v Fotografijah ali Datotekah, se dotaknite Deli in izberite „Extract Audio“. Aplikacija se odpre z že naloženim videom.",
+        "image": 2
+      },
+      {
+        "name": "Obrežite na 30 sekund",
+        "text": "Dotaknite se „Trim Video“ in izberite največ 30 sekund – to je omejitev za zvonjenje.",
+        "image": 3
+      },
+      {
+        "name": "Izvlecite in shranite v Datoteke",
+        "text": "Dotaknite se „Extract Audio“ (M4A ali MP3), nato Deli → Shrani v Datoteke.",
+        "image": 4
+      },
+      {
+        "name": "Uporabi kot zvonjenje",
+        "text": "V Datotekah pridržite zvočno datoteko in se dotaknite Deli → «Uporabi kot zvonjenje» (iOS 26). Preverite v Nastavitve → Zvoki in haptika → Zvonjenje.",
+        "image": 4
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "V iOS 18: način z GarageBandom",
+      "html": "<ol>\n<li>Izvlecite in obrežite zvok, kot je opisano zgoraj, ter ga shranite v Datoteke.</li>\n<li>Odprite GarageBand, ustvarite projekt „Snemalnik zvoka“ in preklopite v pogled posnetkov.</li>\n<li>Odprite brskalnik zank → Datoteke → „Brskaj po elementih iz aplikacije Datoteke“ in povlecite zvok na sled.</li>\n<li>Vrnite se na „Moje skladbe“, pridržite projekt → Deli → Zvonjenje → Izvozi.</li>\n</ol>"
+    },
+    {
+      "heading": "Zakaj ni možnosti «Uporabi kot zvonjenje»",
+      "html": "<ul>\n<li>Datoteka je daljša od 30 sekund – obrežite jo znova.</li>\n<li>Datoteka ni v formatu MP3 ali M4A.</li>\n<li>iPhone še nima iOS 26 – uporabite GarageBand.</li>\n</ul>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kako dolgo je lahko zvonjenje na iPhonu?",
+      "answer": "Lastna zvonjenja iz zvočnih datotek so lahko dolga največ 30 sekund."
+    },
+    {
+      "question": "Kakšen format potrebuje zvonjenje za iPhone?",
+      "answer": "V iOS 26 lahko prek «Uporabi kot zvonjenje» nastavite datoteke MP3 ali M4A, krajše od 30 sekund."
+    },
+    {
+      "question": "Ali lahko video neposredno nastavim kot zvonjenje?",
+      "answer": "Ne. Najprej iz videa izvlecite zvok, nato zvočno datoteko nastavite kot zvonjenje."
+    }
+  ],
+  "related": [
+    "trim-audio-from-video-iphone",
+    "video-to-m4a-iphone",
+    "save-music-from-video-iphone"
+  ]
+}
