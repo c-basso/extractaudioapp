@@ -40,7 +40,7 @@
   },
   "hero": {
     "eyebrow": "Kostenloser Audio-Extraktor fürs iPhone",
-    "title_lead": "Video in MP3 umwandeln",
+    "title_lead": "Audio aus Video extrahieren",
     "title_accent": "auf dem iPhone",
     "subtitle": "Audio aus MP4- und MOV-Videos in Sekunden als MP3 oder M4A speichern. Genau zuschneiden, in Dateien sichern, überall teilen – alles direkt auf dem Gerät.",
     "bullets": [
@@ -127,8 +127,8 @@
   },
   "steps": {
     "eyebrow": "So funktioniert’s",
-    "heading": "So wandeln Sie ein Video auf dem iPhone in MP3 um",
-    "intro": "Vier Tipps vom Video zu MP3 oder M4A. Starten Sie in der App oder über „Teilen“ in Fotos.",
+    "heading": "So wandeln Sie ein Video auf dem iPhone in Audio um",
+    "intro": "Vier Schritte vom Video zu MP3 oder M4A. Starten Sie in der App oder über „Teilen“ in Fotos.",
     "items": [
       {
         "name": "Video auswählen",
@@ -271,7 +271,7 @@
   },
   "cta": {
     "title": "Der Ton, den Sie wollen, steckt schon in Ihrem Video.",
-    "subtitle": "Holen Sie ihn mit vier Tipps heraus – kostenlos, privat, direkt auf dem iPhone.",
+    "subtitle": "Holen Sie ihn in vier Schritten heraus – kostenlos, privat, direkt auf dem iPhone.",
     "button": "Laden im App Store"
   },
   "footer": {
