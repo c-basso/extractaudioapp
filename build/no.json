@@ -4,7 +4,6 @@
     "title": "Trekk ut lyd fra video på iPhone – MP3 og M4A gratis",
     "description": "Trekk ut lyd eller musikk fra hvilken som helst video på iPhone: MP4 og MOV til MP3 eller M4A på sekunder. Klipp, arkiver i Filer, uten skylagring. Gratis.",
     "keywords": "trekk ut lyd fra video iphone, trekk ut lyd fra video, hente lyd fra video, lyd fra video, video til mp3, konverter video til mp3, mp4 til mp3, mov til mp3, video til m4a, klippe lyd fra video, hente musikk fra video, trekk ut lyd fra video online, ringetone fra video iphone, app for å trekke ut lyd",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/no/",
     "og_title": "Trekk ut lyd fra video på iPhone – MP3 og M4A på sekunder",
     "og_description": "Gratis app for iPhone: gjør hvilken som helst video om til MP3 eller M4A rett på enheten. Klipp før eksport, bruk Del-menyen – ingenting lastes opp til servere.",
@@ -15,7 +14,6 @@
     "twitter_title": "Slik trekker du ut lyd fra video på iPhone – gratis",
     "twitter_description": "Hvilken som helst video til MP3 eller M4A på iPhone på sekunder. Alt skjer på enheten, uten sky. Grunnfunksjonene er gratis.",
     "twitter_image": "https://extractaudioapp.com/no/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/no/",
     "geo_region": "NO",
     "geo_placename": "Norway"
@@ -72,11 +70,11 @@
         "label": "formater"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "størrelse"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

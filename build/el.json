@@ -4,7 +4,6 @@
     "title": "Εξαγωγή ήχου από βίντεο στο iPhone – MP3 και M4A δωρεάν",
     "description": "Εξαγωγή ήχου ή μουσικής από οποιοδήποτε βίντεο στο iPhone: MP4 και MOV σε MP3 ή M4A σε δευτερόλεπτα. Περικοπή, αποθήκευση στα Αρχεία, χωρίς cloud. Δωρεάν.",
     "keywords": "εξαγωγή ήχου από βίντεο iphone, εξαγωγή ήχου από βίντεο, ήχος από βίντεο, μετατροπή βίντεο σε mp3, βίντεο σε mp3, mp4 σε mp3, mov σε mp3, βίντεο σε m4a, περικοπή ήχου από βίντεο, εξαγωγή μουσικής από βίντεο, εξαγωγή ήχου από βίντεο online, ήχος κλήσης από βίντεο iphone, εφαρμογή εξαγωγής ήχου",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/el/",
     "og_title": "Εξαγωγή ήχου από βίντεο στο iPhone – MP3 και M4A σε δευτερόλεπτα",
     "og_description": "Δωρεάν εφαρμογή για iPhone: μετατρέψτε οποιοδήποτε βίντεο σε MP3 ή M4A απευθείας στη συσκευή. Περικοπή, μενού Κοινής χρήσης, καμία μεταφόρτωση σε servers.",
@@ -15,7 +14,6 @@
     "twitter_title": "Εξαγωγή ήχου από βίντεο στο iPhone – δωρεάν",
     "twitter_description": "Οποιοδήποτε βίντεο σε MP3 ή M4A στο iPhone σε δευτερόλεπτα. Όλα στη συσκευή, χωρίς cloud. Βασικές λειτουργίες δωρεάν.",
     "twitter_image": "https://extractaudioapp.com/el/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/el/",
     "geo_region": "GR",
     "geo_placename": "Greece"
@@ -72,11 +70,11 @@
         "label": "μορφές"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "μέγεθος"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

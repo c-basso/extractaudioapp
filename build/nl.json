@@ -4,7 +4,6 @@
     "title": "Geluid uit video halen op iPhone — opslaan als MP3 of M4A",
     "description": "Haal het geluid uit elke video op je iPhone en sla het op als MP3 of M4A: MP4 en MOV in seconden. Knip, bewaar in Bestanden, zonder upload. Gratis.",
     "keywords": "geluid van video opslaan iphone, geluid uit video halen iphone, audio uit video halen iphone, audio uit video halen, geluid uit video halen iphone, audio uit video halen iphone, video naar mp3, video naar mp3 iphone, mp4 naar mp3, mov naar mp3, video omzetten naar audio, video naar m4a, audio uit video halen online, muziek uit video halen, beltoon van video iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/nl/",
     "og_title": "Geluid uit video halen en opslaan op je iPhone — MP3 en M4A",
     "og_description": "Gratis iPhone-app: haal het geluid uit elke video en sla het op als MP3 of M4A, direct op je toestel. Knip het stuk dat je wilt, zonder upload.",
@@ -15,7 +14,6 @@
     "twitter_title": "Geluid uit video halen op je iPhone — gratis",
     "twitter_description": "Elke video in seconden naar MP3 of M4A. Op je toestel, privé en gratis om te beginnen.",
     "twitter_image": "https://extractaudioapp.com/nl/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/nl/",
     "geo_region": "NL",
     "geo_placename": "Netherlands"
@@ -72,11 +70,11 @@
         "label": "formaten"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "grootte"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

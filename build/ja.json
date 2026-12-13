@@ -4,7 +4,6 @@
     "title": "iPhoneで動画から音声を抽出｜MP3・M4A変換アプリ（無料）",
     "description": "iPhoneの動画から音声だけを抽出。MP4・MOVを数秒でMP3やM4Aに変換し、必要な部分だけトリミングして「ファイル」に保存。音楽や講義、ボイスメモの保存に。処理は端末内で完結、アップロード不要。基本機能は無料です。",
     "keywords": "動画から音声を抽出, iPhone 動画 音声 抽出, 動画 音声だけ 保存, 動画をMP3に変換, MP4 MP3 変換 iPhone, MOV MP3 変換, 動画 M4A 変換, 動画から音楽を取り出す, 音声抽出 アプリ 無料, ショートカット 音声抽出, 動画 着信音 iPhone, 画面収録 音声 抽出",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/ja/",
     "og_title": "iPhoneで動画から音声を抽出｜MP3・M4Aに数秒で変換",
     "og_description": "無料のiPhoneアプリで、どんな動画もMP3やM4Aに変換。処理はすべて端末内で完結するのでアップロード不要、プライバシーも安心です。写真やファイルの「共有」からすぐ使え、必要な部分だけをトリミングして「ファイル」に保存・共有できます。",
@@ -15,7 +14,6 @@
     "twitter_title": "iPhoneで動画から音声を抽出｜無料アプリ",
     "twitter_description": "どんな動画も数秒でMP3・M4Aに。端末内で処理するのでアップロード不要、プライバシーも安心。「共有」からすぐ使えてトリミングにも対応、基本機能は無料です。",
     "twitter_image": "https://extractaudioapp.com/ja/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/ja/",
     "geo_region": "JP",
     "geo_placename": "Japan"
@@ -72,11 +70,11 @@
         "label": "出力形式"
       },
       {
-        "value": "23.1 MB",
+        "value": "{app_size} MB",
         "label": "サイズ"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

@@ -74,11 +74,20 @@ const APP_ID = '6744582065';
 
 const INDEX_NOW_KEY = '310407653a608d4d';
 
-/** Single App Store product URL for all locales (same app id). */
-const APP_STORE_URL = 'https://apps.apple.com/app/id6744582065';
+/** App Store listing, the same for all locales: JSON-LD, llms.txt, site.webmanifest. */
+const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
+/**
+ * The App Store link on the pages: a campaign link, so App Store Connect → Acquisition → Campaigns shows the
+ * downloads that came from the site (`pt` = provider token of the developer account, `ct` = campaign name).
+ * Every link is its own campaign, `<language>_<page>_<place>`: `en_home_hero`, `ru_hub_header`, `de_about_aside`,
+ * `ru_g_mp4_inline` (a guide: `ct` in its JSON). The tool fills `{lang}`; `{page_key}` and the place are filled in the
+ * templates (`{{header.download_url|fill:place=hero|attr}}`).
+ */
+const APP_STORE_PROVIDER_TOKEN = '118672082';
+const APP_STORE_CAMPAIGN_URL = `https://apps.apple.com/app/apple-store/id${APP_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct={lang}_{page_key}_{place}&mt=8`;
 
-const FOOTER_PRIVACY_URL = 'https://extractaudioapp.com/privacy.html';
-const FOOTER_TERMS_URL = 'https://extractaudioapp.com/terms.html';
+const FOOTER_PRIVACY_URL = `${SITE_URL}privacy.html`;
+const FOOTER_TERMS_URL = `${SITE_URL}terms.html`;
 
 const APP_PUBLISHER = 'c-basso';
 const SUPPORT_EMAIL = 'c-basso@ya.ru';
@@ -112,7 +121,9 @@ const ORGANIZATION_LD = {
 };
 
 const APP_VERSION = '1.3.9';
-const APP_FILE_SIZE = '23.1 MB';
+/** Download size in MB (App Store listing). Locales show it in their own format: `{app_size} MB`, `{app_size_comma} МБ`. */
+const APP_FILE_SIZE_MB = 23.1;
+const APP_FILE_SIZE = `${APP_FILE_SIZE_MB} MB`;
 /** Minimum iOS version from the App Store listing (see app.md). */
 const APP_MIN_IOS = '18.6';
 
@@ -178,8 +189,15 @@ const SHARED_SITE_META = {
     og_image_width: '1200',
     og_image_height: '630',
     about_url: SITE_ABOUT_URL,
+    app_store_id: APP_ID,
+    author: DEVELOPER_NAME,
+    support_email: SUPPORT_EMAIL,
+    developer_site_url: DEVELOPER_SITE_URL,
+    developer_store_url: APP_STORE_DEVELOPER_URL,
     app_version: APP_VERSION,
     app_file_size: APP_FILE_SIZE,
+    app_size: String(APP_FILE_SIZE_MB),
+    app_size_comma: String(APP_FILE_SIZE_MB).replace('.', ','),
     app_min_ios: APP_MIN_IOS,
     rating_value: SCHEMA_AGGREGATE_RATING_VALUE,
     rating_count: SCHEMA_AGGREGATE_RATING_COUNT
@@ -227,6 +245,7 @@ module.exports = {
     EXPECTED_GUIDES_HUB_JSON_LD_TYPES,
     APP_ID,
     APP_STORE_URL,
+    APP_STORE_CAMPAIGN_URL,
     SOFTWARE_APPLICATION_AGGREGATE_RATING,
     STRUCTURED_DATA,
     FOOTER_PRIVACY_URL,

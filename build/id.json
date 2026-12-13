@@ -4,7 +4,6 @@
     "title": "Cara mengambil audio dari video di iPhone – MP3 & M4A gratis",
     "description": "Ambil audio atau musik dari video apa pun di iPhone: MP4 dan MOV ke MP3 atau M4A dalam hitungan detik. Potong, simpan ke File, tanpa upload ke cloud. Gratis.",
     "keywords": "cara mengambil audio dari video di iphone, ekstrak audio dari video, memisahkan suara dari video, audio dari video, video ke mp3, cara mengubah video ke mp3 di iphone, mp4 ke mp3, mov ke mp3, video ke m4a, potong audio dari video, ambil lagu dari video, ekstrak audio dari video online, nada dering dari video iphone, aplikasi ekstrak audio",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/id/",
     "og_title": "Ekstrak audio dari video di iPhone – MP3 & M4A dalam hitungan detik",
     "og_description": "Aplikasi iPhone gratis: ubah video apa pun menjadi MP3 atau M4A langsung di perangkat. Potong dulu, pakai dari menu Bagikan, tanpa upload ke server mana pun.",
@@ -15,7 +14,6 @@
     "twitter_title": "Cara mengambil audio dari video di iPhone – gratis",
     "twitter_description": "Video apa pun ke MP3 atau M4A di iPhone dalam hitungan detik. Semua di perangkat, tanpa cloud. Fitur dasar gratis.",
     "twitter_image": "https://extractaudioapp.com/id/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/id/",
     "geo_region": "ID",
     "geo_placename": "Indonesia"
@@ -72,11 +70,11 @@
         "label": "format"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "ukuran"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

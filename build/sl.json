@@ -4,7 +4,6 @@
     "title": "Kako izvleči zvok iz videa na iPhonu – MP3 in M4A brezplačno",
     "description": "Izvlecite zvok ali glasbo iz katerega koli videa na iPhonu: MP4 in MOV v MP3 ali M4A v nekaj sekundah. Obrezovanje, shranjevanje v Datoteke. Brezplačno.",
     "keywords": "kako izvleči zvok iz videa na iphonu, izvleči zvok iz videa, zvok iz videa, video v mp3, pretvori video v mp3, pretvornik video v mp3, mp4 v mp3, mov v mp3, video v m4a, obrezati zvok iz videa, izvleči glasbo iz videa, izvleči zvok iz videa online, zvonjenje iz videa iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/sl/",
     "og_title": "Izvlecite zvok iz videa na iPhonu – MP3 in M4A v sekundah",
     "og_description": "Brezplačna aplikacija za iPhone: pretvorite kateri koli video v MP3 ali M4A neposredno v napravi. Obrezovanje, meni Deli, nič se ne naloži na strežnike.",
@@ -15,7 +14,6 @@
     "twitter_title": "Kako izvleči zvok iz videa na iPhonu – brezplačno",
     "twitter_description": "Kateri koli video v MP3 ali M4A na iPhonu v nekaj sekundah. Vse v napravi, brez oblaka. Osnovne funkcije so brezplačne.",
     "twitter_image": "https://extractaudioapp.com/sl/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/sl/",
     "geo_region": "SI",
     "geo_placename": "Slovenia"
@@ -72,11 +70,11 @@
         "label": "formati"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "velikost"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

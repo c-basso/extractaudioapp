@@ -4,7 +4,6 @@
     "title": "Jak extrahovat zvuk z videa na iPhonu – MP3 a M4A zdarma",
     "description": "Vyjměte zvuk nebo hudbu z jakéhokoli videa na iPhonu: MP4 a MOV na MP3 či M4A během pár sekund. Ořez, uložení do Souborů, bez nahrávání do cloudu. Zdarma.",
     "keywords": "jak extrahovat zvuk z videa na iphonu, extrahovat zvuk z videa, zvuk z videa, vyjmout zvuk z videa, vyjmout hudbu z videa, video na mp3, převod videa na mp3, převodník video na mp3, mp4 na mp3, mov na mp3, video na m4a, oříznout zvuk z videa, extrahovat zvuk z videa online, vyzvánění z videa iphone, aplikace na extrakci zvuku z videa",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/cs/",
     "og_title": "Extrahovat zvuk z videa na iPhonu – MP3 a M4A během pár sekund",
     "og_description": "Bezplatná aplikace pro iPhone: převeďte jakékoli video na MP3 nebo M4A přímo v zařízení. Ořez, nabídka Sdílet, žádné nahrávání na servery.",
@@ -15,7 +14,6 @@
     "twitter_title": "Jak extrahovat zvuk z videa na iPhonu – zdarma",
     "twitter_description": "Jakékoli video na MP3 nebo M4A na iPhonu během pár sekund. Vše v zařízení, bez cloudu. Základní funkce zdarma.",
     "twitter_image": "https://extractaudioapp.com/cs/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/cs/",
     "geo_region": "CZ",
     "geo_placename": "Czech Republic"
@@ -72,11 +70,11 @@
         "label": "formáty"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "velikost"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

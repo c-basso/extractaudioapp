@@ -15,8 +15,8 @@
     <meta name="twitter:description" content="{{about.description|attr}}">
     <link rel="canonical" href="{{meta.about_url}}">
 {{> head-common}}
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":{{about.title|json}},"description":{{about.description|json}},"url":{{meta.about_url|json}},"inLanguage":"en","dateModified":{{page.updated_iso|json}},"publisher":{"@id":"https://extractaudioapp.com/#organization"},"mainEntity":{"@id":"https://extractaudioapp.com/#organization"} }</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Vladimir Ivakhnenko","url":{{meta.about_url|json}},"email":"c-basso@ya.ru","jobTitle":"iOS developer","worksFor":{"@id":"https://extractaudioapp.com/#organization"},"sameAs":["https://c-basso.xyz/","https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":{{about.title|json}},"description":{{about.description|json}},"url":{{meta.about_url|json}},"inLanguage":"en","dateModified":{{page.updated_iso|json}},"publisher":{"@id":{{seo.structured_data.organization.@id|json}} },"mainEntity":{"@id":{{seo.structured_data.organization.@id|json}} } }</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{meta.author|json}},"url":{{meta.about_url|json}},"email":{{meta.support_email|json}},"jobTitle":"iOS developer","worksFor":{"@id":{{seo.structured_data.organization.@id|json}} },"sameAs":{{seo.structured_data.organization.sameAs|json}}}</script>
     <script type="application/ld+json">{{seo.structured_data.organization|json}}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{guides.labels.home|json}},"item":{{nav.home_url|json}} },{"@type":"ListItem","position":2,"name":"About","item":{{meta.about_url|json}} }]}</script>
 </head>
@@ -32,18 +32,18 @@
             <div class="wrap">
                 <p class="eyebrow"><span class="dot" aria-hidden="true"></span>About</p>
                 <h1>About {{header.app_name|attr}}</h1>
-                <p class="guide-meta"><time datetime="{{page.updated_iso}}">{{guides.labels.updated|attr}} {{page.updated_label}}</time> · {{guides.labels.by|attr}} Vladimir Ivakhnenko</p>
-                <div class="answer-box"><strong>In short</strong>{{header.app_name|attr}} is an iPhone app that turns videos into MP3 or M4A audio on the device. It is built and maintained by one independent developer, Vladimir Ivakhnenko, who publishes apps on the App Store as c-basso.</div>
+                <p class="guide-meta"><time datetime="{{page.updated_iso}}">{{guides.labels.updated|attr}} {{page.updated_label}}</time> · {{guides.labels.by|attr}} {{meta.author}}</p>
+                <div class="answer-box"><strong>In short</strong>{{header.app_name|attr}} is an iPhone app that turns videos into MP3 or M4A audio on the device. It is built and maintained by one independent developer, {{meta.author}}, who publishes apps on the App Store as c-basso.</div>
             </div>
         </section>
         <div class="wrap guide-layout">
             <article class="guide-content">
                 <h2>Who makes the app</h2>
-                <p>{{header.app_name|attr}} is made by <strong>Vladimir Ivakhnenko</strong>, an independent iOS developer. Apps are published under the name <strong>c-basso</strong>; the same person builds the app, answers support email and publishes the guides on this site.</p>
+                <p>{{header.app_name|attr}} is made by <strong>{{meta.author}}</strong>, an independent iOS developer. Apps are published under the name <strong>c-basso</strong>; the same person builds the app, answers support email and publishes the guides on this site.</p>
                 <ul>
-                    <li>Developer website: <a href="https://c-basso.xyz/" rel="me">c-basso.xyz</a></li>
-                    <li>All apps by the developer: <a href="https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595" rel="me">Vladimir Ivakhnenko on the App Store</a></li>
-                    <li>This app: <a href="{{header.download_url}}">{{header.app_name|attr}} on the App Store</a></li>
+                    <li>Developer website: <a href="{{meta.developer_site_url}}" rel="me">c-basso.xyz</a></li>
+                    <li>All apps by the developer: <a href="{{meta.developer_store_url}}" rel="me">{{meta.author}} on the App Store</a></li>
+                    <li>This app: <a href="{{header.download_url|fill:place=link|attr}}">{{header.app_name|attr}} on the App Store</a></li>
                 </ul>
 
                 <h2>The app</h2>
@@ -55,20 +55,20 @@
                 </ul>
 
                 <h2>How the app handles your files</h2>
-                <p>Conversion runs on your iPhone. Your videos and the audio files made from them are not uploaded to a server, and you do not need an account. The App Store privacy label lists only purchases, identifiers and diagnostics, all as data not linked to you. Details are in the <a href="https://extractaudioapp.com/privacy.html">privacy policy</a> and the <a href="https://extractaudioapp.com/terms.html">terms of use</a>.</p>
+                <p>Conversion runs on your iPhone. Your videos and the audio files made from them are not uploaded to a server, and you do not need an account. The App Store privacy label lists only purchases, identifiers and diagnostics, all as data not linked to you. Details are in the <a href="{{footer.privacy_url}}">privacy policy</a> and the <a href="{{footer.terms_url}}">terms of use</a>.</p>
 
                 <h2>How the guides on this site are written</h2>
                 <p>The <a href="{{footer.guides_hub_url}}">guides</a> are published by the developer and describe what {{header.app_name|attr}} and iOS actually do, with screenshots from the app. Where another option is simpler or free — Apple Shortcuts, an online converter, a video editor — the guides say so. When the app or iOS changes, the guides are updated and the date at the top of each guide changes with them. Guides in other languages are translations of the English versions.</p>
 
                 <h2>Contact</h2>
-                <p>Questions, bug reports, feature requests or press: email <a href="mailto:c-basso@ya.ru">c-basso@ya.ru</a>. You can write in English or Russian.</p>
+                <p>Questions, bug reports, feature requests or press: email <a href="mailto:{{meta.support_email}}">{{meta.support_email}}</a>. You can write in English or Russian.</p>
             </article>
             <aside class="guide-aside" aria-label="{{guides.labels.aside_label|attr}}">
                 <div class="aside-card">
                     <img class="shot" src="/screenshots/2.webp" alt="{{header.app_name|attr}} — audio extraction screen" width="460" height="995" loading="lazy">
                     <h2>{{header.app_name|attr}}</h2>
                     <p>{{guides.labels.free|attr}} · iOS {{meta.app_min_ios}}+</p>
-                    <a class="store-badge" href="{{header.download_url}}" data-cta="aside"><img src="/images/download.svg" alt="{{hero.download_alt|attr}}" width="144" height="48" loading="lazy"></a>
+                    <a class="store-badge" href="{{header.download_url|fill:place=aside|attr}}" data-cta="aside"><img src="/images/download.svg" alt="{{hero.download_alt|attr}}" width="144" height="48" loading="lazy"></a>
                 </div>
             </aside>
         </div>

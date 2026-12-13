@@ -4,7 +4,6 @@
     "title": "iPhone-ல் வீடியோவிலிருந்து ஆடியோ எடுப்பது எப்படி – இலவச MP3, M4A",
     "description": "iPhone-ல் எந்த வீடியோவிலிருந்தும் ஆடியோ அல்லது பாடலைப் பிரித்தெடுங்கள்: MP4, MOV-ஐ சில நொடிகளில் MP3 அல்லது M4A ஆக மாற்றுங்கள். டிரிம், சேமிப்பு – இலவசம்.",
     "keywords": "iphone-ல் வீடியோவிலிருந்து ஆடியோ பிரித்தெடுப்பது எப்படி, வீடியோவிலிருந்து ஆடியோ, வீடியோவை mp3 ஆக மாற்று, வீடியோ to mp3, mp4 to mp3, mov to mp3, வீடியோ to m4a, வீடியோவிலிருந்து பாடல் எடுப்பது, ஆடியோ டிரிம், ஆன்லைனில் வீடியோவிலிருந்து ஆடியோ, வீடியோவிலிருந்து ரிங்டோன் iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/ta/",
     "og_title": "iPhone-ல் வீடியோவிலிருந்து ஆடியோ – நொடிகளில் MP3, M4A",
     "og_description": "iPhone-க்கான இலவச ஆப்: எந்த வீடியோவையும் சாதனத்திலேயே MP3 அல்லது M4A ஆக மாற்றுங்கள். டிரிம், பகிர் மெனு – எதுவும் சர்வருக்குப் பதிவேற்றப்படாது.",
@@ -15,7 +14,6 @@
     "twitter_title": "iPhone-ல் வீடியோவிலிருந்து ஆடியோ பிரித்தெடுப்பது எப்படி – இலவசம்",
     "twitter_description": "iPhone-ல் எந்த வீடியோவையும் நொடிகளில் MP3 அல்லது M4A ஆக்குங்கள். அனைத்தும் சாதனத்திலேயே, கிளவுட் இல்லை. அடிப்படை அம்சங்கள் இலவசம்.",
     "twitter_image": "https://extractaudioapp.com/ta/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/ta/",
     "geo_region": "IN",
     "geo_placename": "India"
@@ -72,11 +70,11 @@
         "label": "வடிவங்கள்"
       },
       {
-        "value": "23.1 MB",
+        "value": "{app_size} MB",
         "label": "அளவு"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

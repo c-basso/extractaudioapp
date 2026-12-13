@@ -4,7 +4,6 @@
     "title": "iPhone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോ എങ്ങനെ എടുക്കാം – സൗജന്യ MP3, M4A",
     "description": "iPhone-ൽ ഏത് വീഡിയോയിൽ നിന്നും ഓഡിയോ അല്ലെങ്കിൽ പാട്ട് എടുക്കൂ: MP4, MOV സെക്കൻഡുകളിൽ MP3 അല്ലെങ്കിൽ M4A ആക്കൂ. ട്രിം, ഫയലുകളിൽ സേവ് – സൗജന്യം.",
     "keywords": "iphone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോ എങ്ങനെ എടുക്കാം, വീഡിയോയിൽ നിന്ന് ഓഡിയോ, video il ninnu audio, വീഡിയോ mp3 ആക്കുക, വീഡിയോ to mp3, mp4 to mp3, mov to mp3, വീഡിയോ to m4a, വീഡിയോയിൽ നിന്ന് പാട്ട് എടുക്കുക, ഓഡിയോ ട്രിം, ഓൺലൈനായി വീഡിയോയിൽ നിന്ന് ഓഡിയോ, വീഡിയോയിൽ നിന്ന് റിംഗ്‌ടോൺ iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/ml/",
     "og_title": "iPhone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോ – സെക്കൻഡുകളിൽ MP3, M4A",
     "og_description": "iPhone-നുള്ള സൗജന്യ ആപ്പ്: ഏത് വീഡിയോയും ഉപകരണത്തിൽ തന്നെ MP3 അല്ലെങ്കിൽ M4A ആക്കൂ. ട്രിം, പങ്കിടൽ മെനു – ഒന്നും സെർവറിലേക്ക് അപ്‌ലോഡ് ചെയ്യില്ല.",
@@ -15,7 +14,6 @@
     "twitter_title": "iPhone-ൽ വീഡിയോയിൽ നിന്ന് ഓഡിയോ എങ്ങനെ എടുക്കാം – സൗജന്യം",
     "twitter_description": "iPhone-ൽ ഏത് വീഡിയോയും സെക്കൻഡുകളിൽ MP3 അല്ലെങ്കിൽ M4A ആക്കൂ. എല്ലാം ഉപകരണത്തിൽ തന്നെ, ക്ലൗഡ് ഇല്ല. അടിസ്ഥാന ഫീച്ചറുകൾ സൗജന്യം.",
     "twitter_image": "https://extractaudioapp.com/ml/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/ml/",
     "geo_region": "IN",
     "geo_placename": "India"
@@ -72,11 +70,11 @@
         "label": "ഫോർമാറ്റുകൾ"
       },
       {
-        "value": "23.1 MB",
+        "value": "{app_size} MB",
         "label": "വലുപ്പം"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

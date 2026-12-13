@@ -16,14 +16,14 @@
                     <li><a href="{{nav.home_url}}#how-it-works">{{nav.how}}</a></li>
                     <li><a href="{{footer.guides_hub_url}}">{{guides.all_label}}</a></li>
                     <li><a href="{{nav.home_url}}#faq">{{nav.faq}}</a></li>
-                    <li><a href="{{header.download_url}}">App Store</a></li>
+                    <li><a href="{{header.download_url|fill:place=footer_link|attr}}">App Store</a></li>
                 </ul>
                 <h2>{{footer.legal_title}}</h2>
                 <ul>
                     <li><a href="/privacy.html">{{footer.privacy_text}}</a></li>
                     <li><a href="/terms.html">{{footer.terms_text}}</a></li>
                     <li><a href="{{meta.about_url}}">{{footer.about_text}}</a></li>
-                    <li><a href="mailto:c-basso@ya.ru">{{footer.support_text}}</a></li>
+                    <li><a href="mailto:{{meta.support_email}}">{{footer.support_text}}</a></li>
                 </ul>
             </nav>
         </div>
@@ -32,7 +32,7 @@
         </div>
     </footer>
 
-    <a class="floating-cta" href="{{header.download_url}}" data-cta="floating">
+    <a class="floating-cta" href="{{header.download_url|fill:place=floating|attr}}" data-cta="floating">
         <img src="/images/logo.webp" alt="" width="28" height="28"> {{floating_cta.text}}
     </a>
 

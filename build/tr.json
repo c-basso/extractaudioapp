@@ -4,7 +4,6 @@
     "title": "iPhone’da videodan ses çıkarma — ücretsiz MP3 ve M4A",
     "description": "Her videodan sesi iPhone’da çıkar: MP4 ve MOV’u saniyeler içinde MP3 veya M4A’ya çevir. Kırp, Dosyalar’a kaydet ve paylaş — buluta yüklemeden. Ücretsiz başla.",
     "keywords": "videodan ses çıkarma, videodan ses çıkarma iphone, videodan ses ayırma, videoyu mp3 yapma, video mp3 çevirme iphone, mp4 mp3 dönüştürme, mov mp3, video m4a, videodan ses çıkarma online, videodan müzik çıkarma, iphone zil sesi yapma video, ekran kaydı ses",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/tr/",
     "og_title": "iPhone’da videodan ses çıkarma — saniyeler içinde MP3 ve M4A",
     "og_description": "Ücretsiz iPhone uygulaması: her videoyu doğrudan cihazında MP3 veya M4A’ya çevir. İstediğin kısmı kırp, kaydet ve paylaş — hiçbir şey yüklenmez.",
@@ -15,7 +14,6 @@
     "twitter_title": "iPhone’da videodan ses çıkarma — ücretsiz",
     "twitter_description": "Her videoyu saniyeler içinde MP3 veya M4A’ya çevir. Cihazda, gizli ve başlamak ücretsiz.",
     "twitter_image": "https://extractaudioapp.com/tr/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/tr/",
     "geo_region": "TR",
     "geo_placename": "Turkey"
@@ -72,11 +70,11 @@
         "label": "formatlar"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "boyut"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

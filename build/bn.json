@@ -4,7 +4,6 @@
     "title": "iPhone-এ ভিডিও থেকে অডিও কীভাবে বের করবেন – বিনামূল্যে MP3 ও M4A",
     "description": "iPhone-এ যেকোনো ভিডিও থেকে অডিও বা গান বের করুন: MP4 ও MOV কয়েক সেকেন্ডে MP3 বা M4A-তে। ট্রিম করুন, ফাইলে সেভ করুন। বিনামূল্যে, ক্লাউড ছাড়াই।",
     "keywords": "iphone-এ ভিডিও থেকে অডিও কীভাবে বের করবেন, ভিডিও থেকে অডিও বের করা, ভিডিও থেকে অডিও, ভিডিও থেকে mp3, ভিডিওকে mp3 করুন, mp4 থেকে mp3, mov থেকে mp3, ভিডিও থেকে m4a, ভিডিও থেকে গান বের করা, অডিও ট্রিম, অনলাইনে ভিডিও থেকে অডিও, ভিডিও থেকে রিংটোন iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/bn/",
     "og_title": "iPhone-এ ভিডিও থেকে অডিও বের করুন – সেকেন্ডে MP3 ও M4A",
     "og_description": "iPhone-এর জন্য বিনামূল্যের অ্যাপ: যেকোনো ভিডিও সরাসরি ডিভাইসেই MP3 বা M4A-তে রূপান্তর করুন। ট্রিম, শেয়ার মেনু – কিছুই সার্ভারে আপলোড হয় না।",
@@ -15,7 +14,6 @@
     "twitter_title": "iPhone-এ ভিডিও থেকে অডিও কীভাবে বের করবেন – বিনামূল্যে",
     "twitter_description": "iPhone-এ যেকোনো ভিডিও কয়েক সেকেন্ডে MP3 বা M4A-তে। সবকিছু ডিভাইসে, ক্লাউড ছাড়াই। মূল ফিচারগুলো সম্পূর্ণ বিনামূল্যে।",
     "twitter_image": "https://extractaudioapp.com/bn/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/bn/",
     "geo_region": "IN",
     "geo_placename": "India"
@@ -72,11 +70,11 @@
         "label": "ফরম্যাট"
       },
       {
-        "value": "23.1 MB",
+        "value": "{app_size} MB",
         "label": "সাইজ"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

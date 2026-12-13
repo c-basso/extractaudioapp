@@ -4,7 +4,6 @@
     "title": "Com extreure l’àudio d’un vídeo a l’iPhone – MP3 i M4A gratis",
     "description": "Extreu l’àudio o la música de qualsevol vídeo a l’iPhone: MP4 i MOV a MP3 o M4A en segons. Retalla, desa a Arxius i comparteix. Gratis i sense núvol.",
     "keywords": "com extreure l’àudio d’un vídeo a l’iphone, extreure àudio de vídeo, àudio d’un vídeo, vídeo a mp3, convertir vídeo a mp3, convertidor de vídeo a mp3, mp4 a mp3, mov a mp3, vídeo a m4a, retallar àudio de vídeo, extreure música de vídeo, extreure àudio de vídeo en línia, to de trucada de vídeo iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/ca/",
     "og_title": "Extreu l’àudio d’un vídeo a l’iPhone – MP3 i M4A en segons",
     "og_description": "App gratuïta per a iPhone: converteix qualsevol vídeo a MP3 o M4A directament al dispositiu. Retallada, menú Compartir i res no es puja als servidors.",
@@ -15,7 +14,6 @@
     "twitter_title": "Com extreure l’àudio d’un vídeo a l’iPhone – gratis",
     "twitter_description": "Qualsevol vídeo a MP3 o M4A a l’iPhone en segons. Tot al dispositiu, sense núvol. Les funcions bàsiques són gratuïtes.",
     "twitter_image": "https://extractaudioapp.com/ca/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/ca/",
     "geo_region": "ES",
     "geo_placename": "Spain"
@@ -72,11 +70,11 @@
         "label": "formats"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "mida"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

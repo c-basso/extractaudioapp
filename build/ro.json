@@ -4,7 +4,6 @@
     "title": "Extrage audio din video pe iPhone — MP3 și M4A gratuit",
     "description": "Extrage sunetul din orice video pe iPhone: MP4 și MOV în MP3 sau M4A în câteva secunde. Decupează, salvează în Fișiere și partajează — fără upload în cloud.",
     "keywords": "extrage audio din video, extragere audio din video, cum extragi sunetul dintr-un video iphone, sunet din video iphone, video în mp3, video în mp3 iphone, mp4 în mp3, mov în mp3, video în m4a, convertor video mp3, extrage audio din video online, muzică din video, ton de apel din video iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/ro/",
     "og_title": "Extrage audio din video pe iPhone — MP3 și M4A în secunde",
     "og_description": "Aplicație gratuită pentru iPhone: transformă orice video în MP3 sau M4A direct pe dispozitiv. Decupează, salvează și partajează, fără upload.",
@@ -15,7 +14,6 @@
     "twitter_title": "Extrage audio din video pe iPhone — gratuit",
     "twitter_description": "Orice video în MP3 sau M4A în câteva secunde. Pe dispozitiv, privat, gratuit pentru început.",
     "twitter_image": "https://extractaudioapp.com/ro/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/ro/",
     "geo_region": "RO",
     "geo_placename": "Romania"
@@ -72,11 +70,11 @@
         "label": "formate"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "dimensiune"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],

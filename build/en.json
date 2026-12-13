@@ -4,7 +4,6 @@
     "title": "Extract Audio from Video on iPhone — Free MP3 & M4A App",
     "description": "Extract audio from any video on iPhone. Convert MP4 and MOV to MP3 or M4A in seconds — on-device, private, free to start. Trim, save and share from Photos.",
     "keywords": "extract audio from video, extract audio from video on iphone, how to extract audio from video on iphone, iphone extract audio from video, extract audio from video app, video to mp3, convert video to mp3 iphone, mp4 to mp3 iphone, mov to mp3, video to m4a, extract sound from video, audio extractor iphone, save music from video",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/",
     "og_title": "Extract Audio from Video on iPhone — MP3 & M4A in Seconds",
     "og_description": "Free iPhone audio extractor: turn any video into MP3 or M4A on your device. Trim, save to Files, share. No upload, no account.",
@@ -15,7 +14,6 @@
     "twitter_title": "Extract Audio from Video on iPhone — Free App",
     "twitter_description": "Turn any iPhone video into MP3 or M4A in seconds. On-device, private, free to start.",
     "twitter_image": "https://extractaudioapp.com/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/",
     "geo_region": "US",
     "geo_placename": "United States"
@@ -61,11 +59,11 @@
         "label": "output formats"
       },
       {
-        "value": "23.1 MB",
+        "value": "{app_size} MB",
         "label": "app size"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],
@@ -312,8 +310,8 @@
       "Typical use cases: Save music from videos, extract lecture audio, create podcast clips, remix audio for creative projects"
     ],
     "numbers": [
-      "App size: ~23 MB (version 1.3.3)",
-      "Requires: iOS 18.6 or later, iPhone"
+      "App size: {app_file_size} (version {app_version})",
+      "Requires: iOS {app_min_ios} or later, iPhone"
     ]
   }
 }

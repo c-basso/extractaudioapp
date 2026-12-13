@@ -10,6 +10,6 @@
                 <a href="{{footer.guides_hub_url}}">{{nav.guides}}</a>
                 <a href="{{nav.home_url}}#faq">{{nav.faq}}</a>
             </nav>
-            <a class="btn btn-small" href="{{header.download_url}}" data-cta="header">{{nav.download}}</a>
+            <a class="btn btn-small" href="{{header.download_url|fill:place=header|attr}}" data-cta="header">{{nav.download}}</a>
         </div>
     </header>

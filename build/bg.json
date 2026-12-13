@@ -4,7 +4,6 @@
     "title": "Как да извадите звука от видео на iPhone – MP3 безплатно",
     "description": "Извлечете звук или музика от всяко видео на iPhone: MP4 и MOV в MP3 или M4A за секунди. Изрязване, запис във Файлове, без качване в облака. Безплатно.",
     "keywords": "как да извадя звука от видео на iphone, извличане на звук от видео, извадете звука от видео, звук от видео, видео в mp3, конвертиране на видео в mp3, mp4 в mp3, mov в mp3, видео в m4a, изрязване на звук от видео, извличане на музика от видео, извличане на звук от видео онлайн, мелодия от видео iphone",
-    "author": "Vladimir Ivakhnenko",
     "og_url": "https://extractaudioapp.com/bg/",
     "og_title": "Извлечете звук от видео на iPhone – MP3 и M4A за секунди",
     "og_description": "Безплатно приложение за iPhone: превърнете всяко видео в MP3 или M4A директно на устройството. Изрязване, меню „Споделяне“, нищо не се качва на сървъри.",
@@ -15,7 +14,6 @@
     "twitter_title": "Как да извадите звука от видео на iPhone – безплатно",
     "twitter_description": "Всяко видео в MP3 или M4A на iPhone за секунди. Всичко на устройството, без облак. Основните функции са безплатни.",
     "twitter_image": "https://extractaudioapp.com/bg/site_preview.png",
-    "app_store_id": "6744582065",
     "canonical": "https://extractaudioapp.com/bg/",
     "geo_region": "BG",
     "geo_placename": "Bulgaria"
@@ -72,11 +70,11 @@
         "label": "формати"
       },
       {
-        "value": "23,1 MB",
+        "value": "{app_size_comma} MB",
         "label": "размер"
       },
       {
-        "value": "iOS 18.6+",
+        "value": "iOS {app_min_ios}+",
         "label": "iPhone"
       }
     ],
