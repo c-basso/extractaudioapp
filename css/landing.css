@@ -180,6 +180,9 @@ p { margin: 0 0 1em; }
 .footer-langs { margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.12); }
 .footer-langs p { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0; }
 .footer-bottom { margin-top: 24px; font-size: .85rem; opacity: .7; }
+/* Inline link in running text: underline so it doesn't rely on color alone (WCAG 1.4.1) */
+.footer-bottom a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.footer-bottom a:hover { text-decoration-thickness: 2px; }
 
 /* Touch targets on phones/tablets: footer links >= 44px tall */
 @media (pointer: coarse) {

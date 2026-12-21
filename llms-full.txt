@@ -23,7 +23,7 @@
 - Requires: iOS 18.6 or later, iPhone
 - App Store rating: 4.5 out of 5 from 290 ratings
 - Public website: https://extractaudioapp.com/
-- Last website build date: 2026-12-13
+- Last website build date: 2026-12-21
 
 ## Main sections
 - [Home](https://extractaudioapp.com/): Product overview, how it works, FAQ, and App Store link
@@ -934,4 +934,4 @@ Yes. Trim the audio to 30 seconds, save it to Files, then on iOS 26 tap Share â†
 - Privacy: https://extractaudioapp.com/privacy.html
 - Terms: https://extractaudioapp.com/terms.html
 
-Last updated: 2026-12-13
+Last updated: 2026-12-21
