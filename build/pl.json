@@ -290,5 +290,34 @@
   },
   "floating_cta": {
     "text": "Pobierz za darmo"
+  },
+  "about": {
+    "title": "O aplikacji Extract Audio from Video⁺ i jej twórcy",
+    "description": "Extract Audio from Video⁺ to aplikacja na iPhone’a, którą tworzy niezależny deweloper Vladimir Ivakhnenko (c-basso): Twoje pliki, prywatność i kontakt z pomocą.",
+    "h1": "O aplikacji Extract Audio from Video⁺",
+    "job_title": "Deweloper iOS",
+    "in_short_label": "W skrócie",
+    "in_short": "Extract Audio from Video⁺ to aplikacja na iPhone’a, która zamienia filmy na dźwięk MP3 lub M4A bezpośrednio na urządzeniu. Tworzy ją i rozwija jeden niezależny deweloper, Vladimir Ivakhnenko, który publikuje aplikacje w App Store pod nazwą c-basso.",
+    "who_heading": "Kto tworzy aplikację",
+    "who_text": "Aplikację Extract Audio from Video⁺ tworzy Vladimir Ivakhnenko, niezależny deweloper iOS. Aplikacje ukazują się pod nazwą c-basso; ta sama osoba rozwija aplikację, odpowiada na wiadomości do pomocy technicznej i publikuje poradniki w tej witrynie.",
+    "who_site_label": "Strona dewelopera:",
+    "who_store_label": "Wszystkie aplikacje dewelopera:",
+    "who_store_link": "Vladimir Ivakhnenko w App Store",
+    "who_app_label": "Ta aplikacja:",
+    "who_app_link": "Extract Audio from Video⁺ w App Store",
+    "app_heading": "Aplikacja",
+    "app_what": "Co robi: wyodrębnia dźwięk z filmu (MP4, MOV i innych formatów odtwarzanych przez iPhone’a), zachowuje go jako MP3 lub M4A, przycina do potrzebnego fragmentu oraz udostępnia lub zachowuje w Plikach. Działa też z menu Udostępnij w Zdjęciach i Plikach.",
+    "app_platform": "Tylko na iPhone’a, wymaga systemu iOS {app_min_ios} lub nowszego. Interfejs jest dostępny po angielsku i w 30 innych językach.",
+    "app_price": "Pobieranie i korzystanie są darmowe; opcjonalne zakupy w aplikacji odblokowują dodatkowe funkcje.",
+    "app_release": "Pierwsze wydanie w App Store: 18 kwietnia 2025 r.; aktualna wersja to {app_version}.",
+    "data_heading": "Jak aplikacja obchodzi się z Twoimi danymi",
+    "data_text": "Konwersja odbywa się na Twoim iPhonie. Twoje filmy i utworzone z nich pliki audio nie są wysyłane na serwer, a do wyodrębniania dźwięku nie potrzebujesz konta.",
+    "data_third_party": "Usługi firm trzecich używane w aplikacji, takie jak Adapty czy Firebase, mogą zbierać zanonimizowane dane o użyciu na potrzeby analityki i działania aplikacji. Etykieta prywatności w App Store wymienia tylko zakupy, identyfikatory i diagnostykę — wszystkie jako dane niepowiązane z Tobą.",
+    "guides_heading": "Jak powstają poradniki w tej witrynie",
+    "guides_text": "Poradniki publikuje deweloper. Opisują to, co Extract Audio from Video⁺ i iOS faktycznie robią, i zawierają zrzuty ekranu z aplikacji. Jeśli inne rozwiązanie jest prostsze lub darmowe (Skróty od Apple, konwerter online, edytor wideo), poradnik o tym mówi. Gdy zmienia się aplikacja lub iOS, poradniki są aktualizowane, a wraz z nimi zmienia się data na początku każdego poradnika. Poradniki w innych językach są tłumaczeniami wersji angielskich.",
+    "other_apps_heading": "Inne aplikacje dewelopera",
+    "contact_heading": "Kontakt",
+    "contact_text": "Pytania, zgłoszenia błędów, propozycje funkcji lub kontakt dla prasy:",
+    "contact_languages": "Możesz pisać po angielsku lub po rosyjsku."
   }
 }

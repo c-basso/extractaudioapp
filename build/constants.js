@@ -94,7 +94,7 @@ const SUPPORT_EMAIL = 'c-basso@ya.ru';
 const DEVELOPER_NAME = 'Vladimir Ivakhnenko';
 const DEVELOPER_SITE_URL = 'https://c-basso.xyz/';
 const APP_STORE_DEVELOPER_URL = 'https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595';
-/** English-only "About" page (build/about-template.html). */
+/** "About" page of the default language (build/about-template.html); the other languages: /<lang>/about/, see `extraPages` in website.config.js. */
 const SITE_ABOUT_URL = `${SITE_URL}about/`;
 
 /**

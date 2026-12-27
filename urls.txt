@@ -181,3 +181,13 @@ https://extractaudioapp.com/tr/guides/trim-audio-from-video-iphone/
 https://extractaudioapp.com/tr/guides/video-to-m4a-iphone/
 https://extractaudioapp.com/tr/guides/video-to-ringtone-iphone/
 https://extractaudioapp.com/about/
+https://extractaudioapp.com/ru/about/
+https://extractaudioapp.com/es/about/
+https://extractaudioapp.com/fr/about/
+https://extractaudioapp.com/de/about/
+https://extractaudioapp.com/it/about/
+https://extractaudioapp.com/ja/about/
+https://extractaudioapp.com/nl/about/
+https://extractaudioapp.com/pl/about/
+https://extractaudioapp.com/tr/about/
+https://extractaudioapp.com/vi/about/

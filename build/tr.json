@@ -290,5 +290,34 @@
   },
   "floating_cta": {
     "text": "Ücretsiz indir"
+  },
+  "about": {
+    "title": "Extract Audio from Video⁺ Hakkında: Uygulamayı Kim Yapıyor",
+    "description": "Extract Audio from Video⁺, bağımsız geliştirici Vladimir Ivakhnenko’nun (c-basso) iPhone uygulamasıdır: dosyalarını nasıl işlediği ve desteğe nasıl ulaşacağın.",
+    "h1": "Extract Audio from Video⁺ Hakkında",
+    "job_title": "iOS geliştiricisi",
+    "in_short_label": "Kısaca",
+    "in_short": "Extract Audio from Video⁺, videoları doğrudan cihazda MP3 veya M4A sese dönüştüren bir iPhone uygulamasıdır. Uygulamayı tek bir bağımsız geliştirici, Vladimir Ivakhnenko geliştirir ve günceller; uygulamalarını App Store’da c-basso adıyla yayımlar.",
+    "who_heading": "Uygulamayı kim yapıyor",
+    "who_text": "Extract Audio from Video⁺ uygulamasını bağımsız iOS geliştiricisi Vladimir Ivakhnenko yapıyor. Uygulamalar c-basso adıyla yayımlanır; uygulamayı geliştiren, destek e-postalarını yanıtlayan ve bu sitedeki rehberleri yayımlayan kişi aynıdır.",
+    "who_site_label": "Geliştiricinin web sitesi:",
+    "who_store_label": "Geliştiricinin tüm uygulamaları:",
+    "who_store_link": "App Store’da Vladimir Ivakhnenko",
+    "who_app_label": "Bu uygulama:",
+    "who_app_link": "App Store’da Extract Audio from Video⁺",
+    "app_heading": "Uygulama",
+    "app_what": "Ne yapar: videodan sesi çıkarır (MP4, MOV ve iPhone’un oynatabildiği diğer biçimler), MP3 veya M4A olarak kaydeder, yalnızca istediğin kısım kalacak şekilde kırpar, paylaşır veya Dosyalar’a kaydeder. Fotoğraflar ve Dosyalar’daki Paylaş düğmesinden de çalışır.",
+    "app_platform": "Yalnızca iPhone içindir; iOS {app_min_ios} veya sonraki bir sürüm gerekir. Arayüz İngilizce ve 30 dilde daha kullanılabilir.",
+    "app_price": "İndirmesi ve kullanması ücretsizdir; ek özellikler için isteğe bağlı uygulama içi satın alımlar vardır.",
+    "app_release": "App Store’da ilk kez 18 Nisan 2025’te yayımlandı; güncel sürüm {app_version}.",
+    "data_heading": "Uygulama verilerini nasıl işler",
+    "data_text": "Dönüştürme iPhone’unda yapılır. Videoların ve onlardan oluşturulan ses dosyaları bir sunucuya yüklenmez; ses çıkarmak için hesap gerekmez.",
+    "data_third_party": "Uygulamada kullanılan Adapty veya Firebase gibi üçüncü taraf hizmetler, analiz ve uygulamanın işleyişi için anonimleştirilmiş kullanım verileri toplayabilir. App Store gizlilik etiketinde yalnızca satın alımlar, tanıtıcılar ve tanılama yer alır; hepsi seninle ilişkilendirilmeyen veriler olarak listelenir.",
+    "guides_heading": "Bu sitedeki rehberler nasıl yazılıyor",
+    "guides_text": "Rehberleri geliştirici yayımlar; Extract Audio from Video⁺ ve iOS’in gerçekte ne yaptığını uygulamadan ekran görüntüleriyle anlatırlar. Başka bir seçenek daha basit veya ücretsizse (Apple’ın Kestirmeler uygulaması, çevrimiçi bir dönüştürücü, bir video düzenleyici) rehberler bunu belirtir. Uygulama veya iOS değiştiğinde rehberler güncellenir ve her rehberin başındaki tarih de değişir. Diğer dillerdeki rehberler İngilizce sürümlerin çevirisidir.",
+    "other_apps_heading": "Geliştiricinin diğer uygulamaları",
+    "contact_heading": "İletişim",
+    "contact_text": "Sorular, hata bildirimleri, özellik istekleri veya basın için:",
+    "contact_languages": "İngilizce veya Rusça yazabilirsin."
   }
 }

@@ -62,7 +62,7 @@
 
     <header class="site-header">
         <div class="wrap header-inner">
-            <a class="brand" href="{{meta.canonical}}" aria-label="{{header.app_name}} — {{ui.home}}">
+            <a class="brand" href="{{meta.canonical|path}}" aria-label="{{header.app_name}} — {{ui.home}}">
                 <img src="/images/logo.webp" alt="" width="36" height="36">
                 <span>{{header.app_name}}</span>
             </a>
@@ -199,7 +199,7 @@
             <ul class="guide-grid">
                 {{#each guides.items as |g|}}
                 <li>
-                    <a class="guide-card" href="{{g.url}}">
+                    <a class="guide-card" href="{{g.url|path}}">
                         <span class="guide-tag">{{g.eyebrow}}</span>
                         <h3>{{g.title}}</h3>
                         <p>{{g.summary}}</p>
@@ -208,7 +208,7 @@
                 </li>
                 {{/each}}
             </ul>
-            <div class="center"><a class="btn btn-ghost" href="{{guides.hub_url}}">{{guides.all_label}} <span aria-hidden="true">→</span></a></div>
+            <div class="center"><a class="btn btn-ghost" href="{{guides.hub_url|path}}">{{guides.all_label}} <span aria-hidden="true">→</span></a></div>
         </div>
     </section>
     {{/if}}
@@ -224,7 +224,7 @@
                     <summary><h3>{{item.question}}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
                     <div class="faq-answer">
                         <p>{{item.answer}}</p>
-                        {{#if item.learn_more_url}}<a class="learn-more" href="{{item.learn_more_url}}">{{item.link_label}} <span aria-hidden="true">→</span></a>{{/if}}
+                        {{#if item.learn_more_url}}<a class="learn-more" href="{{item.learn_more_url|path}}">{{item.link_label}} <span aria-hidden="true">→</span></a>{{/if}}
                     </div>
                 </details>
                 {{/each}}
@@ -250,7 +250,7 @@
     <footer class="site-footer">
         <div class="wrap footer-grid">
             <div class="footer-brand">
-                <a class="brand" href="{{meta.canonical}}"><img src="/images/logo.webp" alt="" width="36" height="36" loading="lazy"><span>{{header.app_name}}</span></a>
+                <a class="brand" href="{{meta.canonical|path}}"><img src="/images/logo.webp" alt="" width="36" height="36" loading="lazy"><span>{{header.app_name}}</span></a>
                 <p>{{footer.tagline}}</p>
                 <a class="store-badge" href="{{header.download_url|fill:place=footer|attr}}" data-cta="footer"><img src="/images/download.svg" alt="{{hero.download_alt}}" width="150" height="50" loading="lazy"></a>
             </div>
@@ -259,7 +259,7 @@
                 <h2>{{footer.guides_title}}</h2>
                 <ul>
                     {{#each footer.guides as |g|}}
-                    <li><a href="{{g.url}}">{{g.title}}</a></li>
+                    <li><a href="{{g.url|path}}">{{g.title}}</a></li>
                     {{/each}}
                 </ul>
             </nav>
@@ -269,15 +269,15 @@
                 <ul>
                     <li><a href="#how-it-works">{{nav.how}}</a></li>
                     <li><a href="#faq">{{nav.faq}}</a></li>
-                    {{#if guides.items}}<li><a href="{{guides.hub_url}}">{{guides.all_label}}</a></li>{{/if}}
+                    {{#if guides.items}}<li><a href="{{guides.hub_url|path}}">{{guides.all_label}}</a></li>{{/if}}
                     <li><a href="{{header.download_url|fill:place=footer_link|attr}}">App Store</a></li>
                 </ul>
                 <h2>{{footer.legal_title}}</h2>
                 <ul>
-                    <li><a href="{{footer.privacy_url}}">{{footer.privacy_text}}</a></li>
-                    <li><a href="{{footer.terms_url}}">{{footer.terms_text}}</a></li>
-                    <li><a href="{{meta.about_url}}">{{footer.about_text}}</a></li>
-                    <li><a href="mailto:{{meta.support_email}}">{{footer.support_text}}</a></li>
+                    <li><a href="{{footer.privacy_url|path}}">{{footer.privacy_text}}</a></li>
+                    <li><a href="{{footer.terms_url|path}}">{{footer.terms_text}}</a></li>
+{{#if pages.about}}                    <li><a href="{{pages.about.url|path}}">{{footer.about_text|attr}}</a></li>
+{{/if}}                    <li><a href="mailto:{{meta.support_email}}">{{footer.support_text}}</a></li>
                 </ul>
             </nav>
         </div>
@@ -285,12 +285,12 @@
             <h2>{{footer.languages_title}}</h2>
             <p>
                 {{#each meta.language_links as |lang|}}
-                <a href="{{lang.url}}" hreflang="{{lang.hreflang}}">{{lang.code}}</a>
+                <a href="{{lang.url|path}}" hreflang="{{lang.hreflang}}">{{lang.code}}</a>
                 {{/each}}
             </p>
         </div>
         <div class="wrap footer-bottom">
-            <p><a href="{{meta.about_url}}">{{footer.developer_info}}</a> · {{footer.copyright}} · <time datetime="{{meta.last_updated_iso}}">{{guides.labels.updated}} {{footer.last_updated_label_date}}</time></p>
+            <p>{{#if pages.about}}<a href="{{pages.about.url|path}}">{{/if}}{{footer.developer_info}}{{#if pages.about}}</a>{{/if}} · {{footer.copyright}} · <time datetime="{{meta.last_updated_iso}}">{{guides.labels.updated}} {{footer.last_updated_label_date}}</time></p>
         </div>
     </footer>
 

@@ -290,5 +290,34 @@
   },
   "floating_cta": {
     "text": "Tải miễn phí"
+  },
+  "about": {
+    "title": "Giới thiệu Tách âm thanh từ video⁺ và nhà phát triển",
+    "description": "Tách âm thanh từ video⁺ là ứng dụng iPhone của nhà phát triển độc lập Vladimir Ivakhnenko (c-basso): cách ứng dụng xử lý tệp của bạn và cách liên hệ hỗ trợ.",
+    "h1": "Giới thiệu Tách âm thanh từ video⁺",
+    "job_title": "Nhà phát triển iOS",
+    "in_short_label": "Tóm tắt",
+    "in_short": "Tách âm thanh từ video⁺ là ứng dụng iPhone chuyển video thành âm thanh MP3 hoặc M4A ngay trên máy. Ứng dụng do một nhà phát triển độc lập, Vladimir Ivakhnenko, xây dựng và duy trì; anh phát hành ứng dụng trên App Store dưới tên c-basso.",
+    "who_heading": "Ai làm ra ứng dụng",
+    "who_text": "Tách âm thanh từ video⁺ do Vladimir Ivakhnenko, một nhà phát triển iOS độc lập, làm ra. Các ứng dụng được phát hành dưới tên c-basso; cùng một người phát triển ứng dụng, trả lời email hỗ trợ và đăng các hướng dẫn trên trang web này.",
+    "who_site_label": "Trang web của nhà phát triển:",
+    "who_store_label": "Tất cả ứng dụng của nhà phát triển:",
+    "who_store_link": "Vladimir Ivakhnenko trên App Store",
+    "who_app_label": "Ứng dụng này:",
+    "who_app_link": "Tách âm thanh từ video⁺ trên App Store",
+    "app_heading": "Ứng dụng",
+    "app_what": "Ứng dụng làm gì: tách âm thanh từ video (MP4, MOV và các định dạng khác mà iPhone phát được), lưu thành MP3 hoặc M4A, cắt lấy đúng đoạn bạn cần, rồi chia sẻ hoặc lưu vào Tệp. Ứng dụng cũng dùng được từ nút Chia sẻ trong Ảnh và Tệp.",
+    "app_platform": "Chỉ dành cho iPhone, yêu cầu iOS {app_min_ios} trở lên. Giao diện có tiếng Anh và 30 ngôn ngữ khác.",
+    "app_price": "Tải về và sử dụng miễn phí, có mua hàng trong ứng dụng tùy chọn cho các tính năng bổ sung.",
+    "app_release": "Phát hành lần đầu trên App Store ngày 18 tháng 4 năm 2025; phiên bản hiện tại là {app_version}.",
+    "data_heading": "Ứng dụng xử lý dữ liệu của bạn như thế nào",
+    "data_text": "Việc chuyển đổi diễn ra trên iPhone của bạn. Video và các tệp âm thanh tạo ra từ video không được tải lên máy chủ, và bạn không cần tài khoản để tách âm thanh.",
+    "data_third_party": "Các dịch vụ bên thứ ba dùng trong ứng dụng, chẳng hạn Adapty hoặc Firebase, có thể thu thập dữ liệu sử dụng đã ẩn danh để phân tích và phục vụ hoạt động của ứng dụng. Nhãn quyền riêng tư trên App Store chỉ liệt kê mục mua hàng, mã định danh và chẩn đoán, tất cả đều là dữ liệu không liên kết với bạn.",
+    "guides_heading": "Các hướng dẫn trên trang này được viết như thế nào",
+    "guides_text": "Các hướng dẫn do nhà phát triển đăng, mô tả đúng những gì Tách âm thanh từ video⁺ và iOS thực sự làm, kèm ảnh màn hình từ ứng dụng. Khi có cách khác đơn giản hơn hoặc miễn phí (Phím tắt của Apple, công cụ chuyển đổi trực tuyến, trình chỉnh sửa video), hướng dẫn sẽ nói rõ. Khi ứng dụng hoặc iOS thay đổi, các hướng dẫn được cập nhật và ngày ở đầu mỗi hướng dẫn cũng đổi theo. Hướng dẫn bằng các ngôn ngữ khác là bản dịch từ bản tiếng Anh.",
+    "other_apps_heading": "Ứng dụng khác của nhà phát triển",
+    "contact_heading": "Liên hệ",
+    "contact_text": "Câu hỏi, báo lỗi, đề xuất tính năng hoặc liên hệ báo chí:",
+    "contact_languages": "Bạn có thể viết bằng tiếng Anh hoặc tiếng Nga."
   }
 }

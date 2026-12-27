@@ -290,5 +290,34 @@
   },
   "floating_cta": {
     "text": "Descargar gratis"
+  },
+  "about": {
+    "title": "Acerca de Extraer Audio de Video⁺ y de su desarrollador",
+    "description": "Extraer Audio de Video⁺ es una app para iPhone del desarrollador independiente Vladimir Ivakhnenko (c-basso): cómo trata tus archivos y cómo escribir a soporte.",
+    "h1": "Acerca de Extraer Audio de Video⁺",
+    "job_title": "Desarrollador de iOS",
+    "in_short_label": "En resumen",
+    "in_short": "Extraer Audio de Video⁺ es una app para iPhone que convierte vídeos en audio MP3 o M4A en el propio dispositivo. La crea y la mantiene un único desarrollador independiente, Vladimir Ivakhnenko, que publica sus apps en el App Store con el nombre c-basso.",
+    "who_heading": "Quién hace la app",
+    "who_text": "Extraer Audio de Video⁺ es obra de Vladimir Ivakhnenko, desarrollador independiente de iOS. Las apps se publican con el nombre c-basso; la misma persona desarrolla la app, responde a los correos de soporte y publica las guías de este sitio.",
+    "who_site_label": "Sitio web del desarrollador:",
+    "who_store_label": "Todas las apps del desarrollador:",
+    "who_store_link": "Vladimir Ivakhnenko en el App Store",
+    "who_app_label": "Esta app:",
+    "who_app_link": "Extraer Audio de Video⁺ en el App Store",
+    "app_heading": "La app",
+    "app_what": "Qué hace: extrae el audio de un vídeo (MP4, MOV y otros formatos que reproduce el iPhone), lo guarda en MP3 o M4A, lo recorta para quedarte solo con la parte que necesitas y lo comparte o lo guarda en Archivos. También funciona desde el botón «Compartir» en Fotos y Archivos.",
+    "app_platform": "Solo para iPhone; requiere iOS {app_min_ios} o posterior. La interfaz está disponible en inglés y en otros 30 idiomas.",
+    "app_price": "Se descarga y se usa gratis, con compras dentro de la app opcionales para funciones adicionales.",
+    "app_release": "Se publicó por primera vez en el App Store el 18 de abril de 2025; la versión actual es la {app_version}.",
+    "data_heading": "Cómo trata la app tus datos",
+    "data_text": "La conversión se hace en tu iPhone. Tus vídeos y los archivos de audio que se obtienen de ellos no se suben a ningún servidor, y no necesitas una cuenta para extraer audio.",
+    "data_third_party": "Los servicios de terceros que usa la app, como Adapty o Firebase, pueden recopilar datos de uso anonimizados con fines de análisis y para el funcionamiento de la app. La etiqueta de privacidad del App Store solo indica compras, identificadores y diagnósticos, todos como datos no vinculados a ti.",
+    "guides_heading": "Cómo se escriben las guías de este sitio",
+    "guides_text": "Las guías las publica el desarrollador y describen lo que Extraer Audio de Video⁺ e iOS hacen de verdad, con capturas de la app. Cuando otra opción es más sencilla o gratuita (Atajos de Apple, un conversor online, un editor de vídeo), las guías lo dicen. Cuando la app o iOS cambian, las guías se actualizan y con ellas cambia la fecha que aparece al principio de cada guía. Las guías en otros idiomas son traducciones de las versiones en inglés.",
+    "other_apps_heading": "Otras apps del desarrollador",
+    "contact_heading": "Contacto",
+    "contact_text": "Preguntas, avisos de errores, sugerencias de funciones o prensa:",
+    "contact_languages": "Puedes escribir en inglés o en ruso."
   }
 }

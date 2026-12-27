@@ -11,7 +11,7 @@
 
 ## Project Structure
 
-- `build/template.html` - Template of the home pages; `build/guide-template.html`, `build/guides-hub-template.html`, `build/about-template.html` + `build/partials/` - guide, hub and About pages (standard data of `website-deploy`)
+- `build/template.html` - Template of the home pages; `build/guide-template.html`, `build/guides-hub-template.html`, `build/about-template.html` + `build/partials/` - guide, hub and About pages (standard data of `website-deploy`). The About page (`/about/`, `/<lang>/about/` for `GUIDES_INDEXED_LANGUAGES`) has no text in its template: every sentence is in the `about` block of `build/<lang>.json`; its list of other apps comes from `website-deploy/sites.json`
 - `build/content-dates.json` - Page dates kept by the build (commit it, do not edit by hand)
 - `website.config.js` - Options for the shared `website-deploy` tool (`npm run build` generates the HTML pages and `urls.txt`); site constants and the guide API are in `build/constants.js`
 - `build/*.json` - Translation files for multiple languages (en, ru, de, es, fr, it, pt)

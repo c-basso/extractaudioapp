@@ -290,5 +290,34 @@
   },
   "floating_cta": {
     "text": "Gratis downloaden"
+  },
+  "about": {
+    "title": "Over Audio uit Video naar MP3⁺: wie de iPhone-app maakt",
+    "description": "Audio uit Video naar MP3⁺ is een iPhone-app van de onafhankelijke ontwikkelaar Vladimir Ivakhnenko (c-basso): omgang met je bestanden en contact met support.",
+    "h1": "Over Audio uit Video naar MP3⁺",
+    "job_title": "iOS-ontwikkelaar",
+    "in_short_label": "In het kort",
+    "in_short": "Audio uit Video naar MP3⁺ is een iPhone-app die video’s op het toestel zelf omzet naar MP3- of M4A-audio. De app wordt gemaakt en onderhouden door één onafhankelijke ontwikkelaar, Vladimir Ivakhnenko, die zijn apps in de App Store uitbrengt onder de naam c-basso.",
+    "who_heading": "Wie de app maakt",
+    "who_text": "Audio uit Video naar MP3⁺ is gemaakt door Vladimir Ivakhnenko, een onafhankelijke iOS-ontwikkelaar. De apps verschijnen onder de naam c-basso; dezelfde persoon bouwt de app, beantwoordt supportmails en publiceert de handleidingen op deze site.",
+    "who_site_label": "Website van de ontwikkelaar:",
+    "who_store_label": "Alle apps van de ontwikkelaar:",
+    "who_store_link": "Vladimir Ivakhnenko in de App Store",
+    "who_app_label": "Deze app:",
+    "who_app_link": "Audio uit Video naar MP3⁺ in de App Store",
+    "app_heading": "De app",
+    "app_what": "Wat de app doet: audio uit een video halen (MP4, MOV en andere formaten die de iPhone afspeelt), opslaan als MP3 of M4A, bijsnijden tot het stuk dat je nodig hebt en delen of bewaren in Bestanden. De app werkt ook via de deelknop in Foto’s en Bestanden.",
+    "app_platform": "Alleen voor iPhone, vereist iOS {app_min_ios} of nieuwer. De interface is beschikbaar in het Engels en 30 andere talen.",
+    "app_price": "Gratis te downloaden en te gebruiken, met optionele in-app aankopen voor extra functies.",
+    "app_release": "Voor het eerst uitgebracht in de App Store op 18 april 2025; de huidige versie is {app_version}.",
+    "data_heading": "Hoe de app met je gegevens omgaat",
+    "data_text": "Het omzetten gebeurt op je iPhone. Je video’s en de audiobestanden die ervan worden gemaakt, worden niet naar een server geüpload, en je hebt geen account nodig om audio te extraheren.",
+    "data_third_party": "Diensten van derden die in de app worden gebruikt, zoals Adapty of Firebase, kunnen geanonimiseerde gebruiksgegevens verzamelen voor analyse en voor de werking van de app. Het privacylabel in de App Store vermeldt alleen aankopen, identificatiegegevens en diagnostische gegevens, allemaal als gegevens die niet aan jou zijn gekoppeld.",
+    "guides_heading": "Hoe de handleidingen op deze site worden geschreven",
+    "guides_text": "De handleidingen worden door de ontwikkelaar gepubliceerd en beschrijven wat Audio uit Video naar MP3⁺ en iOS werkelijk doen, met screenshots uit de app. Als een andere optie eenvoudiger of gratis is (Opdrachten van Apple, een online converter, een video-editor), dan staat dat in de handleiding. Als de app of iOS verandert, worden de handleidingen bijgewerkt en verandert de datum bovenaan elke handleiding mee. Handleidingen in andere talen zijn vertalingen van de Engelse versies.",
+    "other_apps_heading": "Andere apps van de ontwikkelaar",
+    "contact_heading": "Contact",
+    "contact_text": "Vragen, bugmeldingen, verzoeken om functies of persvragen:",
+    "contact_languages": "Je kunt in het Engels of Russisch schrijven."
   }
 }

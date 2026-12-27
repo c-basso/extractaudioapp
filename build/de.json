@@ -290,5 +290,34 @@
   },
   "floating_cta": {
     "text": "Kostenlos laden"
+  },
+  "about": {
+    "title": "Über Audio aus Video – MP3 & M4A: Wer die App entwickelt",
+    "description": "Audio aus Video – MP3 & M4A ist eine iPhone-App des unabhängigen Entwicklers Vladimir Ivakhnenko (c-basso): Umgang mit Ihren Dateien und Kontakt zum Support.",
+    "h1": "Über Audio aus Video – MP3 & M4A",
+    "job_title": "iOS-Entwickler",
+    "in_short_label": "Kurz gesagt",
+    "in_short": "Audio aus Video – MP3 & M4A ist eine iPhone-App, die Videos direkt auf dem Gerät in MP3- oder M4A-Audio umwandelt. Entwickelt und gepflegt wird sie von einem einzelnen unabhängigen Entwickler, Vladimir Ivakhnenko, der seine Apps im App Store unter dem Namen c-basso veröffentlicht.",
+    "who_heading": "Wer die App entwickelt",
+    "who_text": "Audio aus Video – MP3 & M4A stammt von Vladimir Ivakhnenko, einem unabhängigen iOS-Entwickler. Die Apps erscheinen unter dem Namen c-basso; dieselbe Person entwickelt die App, beantwortet Support-E-Mails und veröffentlicht die Anleitungen auf dieser Website.",
+    "who_site_label": "Website des Entwicklers:",
+    "who_store_label": "Alle Apps des Entwicklers:",
+    "who_store_link": "Vladimir Ivakhnenko im App Store",
+    "who_app_label": "Diese App:",
+    "who_app_link": "Audio aus Video – MP3 & M4A im App Store",
+    "app_heading": "Die App",
+    "app_what": "Was sie kann: Audio aus einem Video extrahieren (MP4, MOV und andere Formate, die das iPhone abspielt), als MP3 oder M4A speichern, auf den gewünschten Teil zuschneiden und teilen oder in Dateien sichern. Sie funktioniert auch über „Teilen“ in Fotos und Dateien.",
+    "app_platform": "Nur für das iPhone, erfordert iOS {app_min_ios} oder neuer. Die Oberfläche gibt es auf Englisch und in 30 weiteren Sprachen.",
+    "app_price": "Download und Nutzung sind kostenlos; optionale In-App-Käufe schalten zusätzliche Funktionen frei.",
+    "app_release": "Erstveröffentlichung im App Store am 18. April 2025; die aktuelle Version ist {app_version}.",
+    "data_heading": "Wie die App mit Ihren Daten umgeht",
+    "data_text": "Die Umwandlung läuft auf Ihrem iPhone. Ihre Videos und die daraus erstellten Audiodateien werden nicht auf einen Server hochgeladen, und zum Extrahieren von Audio brauchen Sie kein Konto.",
+    "data_third_party": "In der App verwendete Dienste von Drittanbietern wie Adapty oder Firebase können anonymisierte Nutzungsdaten für Analysen und für die Funktion der App erfassen. Das Datenschutzetikett im App Store nennt nur Käufe, Kennungen und Diagnose – jeweils als nicht mit Ihnen verknüpfte Daten.",
+    "guides_heading": "Wie die Anleitungen auf dieser Website entstehen",
+    "guides_text": "Die Anleitungen werden vom Entwickler veröffentlicht und beschreiben, was Audio aus Video – MP3 & M4A und iOS tatsächlich tun, mit Screenshots aus der App. Wenn ein anderer Weg einfacher oder kostenlos ist (Apple Kurzbefehle, ein Online-Konverter, ein Videoeditor), steht das in der Anleitung. Wenn sich die App oder iOS ändert, werden die Anleitungen aktualisiert, und das Datum am Anfang der jeweiligen Anleitung ändert sich mit. Anleitungen in anderen Sprachen sind Übersetzungen der englischen Fassungen.",
+    "other_apps_heading": "Weitere Apps des Entwicklers",
+    "contact_heading": "Kontakt",
+    "contact_text": "Fragen, Fehlerberichte, Funktionswünsche oder Presseanfragen:",
+    "contact_languages": "Sie können auf Englisch oder Russisch schreiben."
   }
 }
